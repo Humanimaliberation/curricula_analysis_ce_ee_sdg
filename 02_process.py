@@ -181,7 +181,7 @@ def _new_client():
 
 def api_call(systemprompt, message):
     client = _new_client()
-    response = client.chat.completions.create(
+    raw_response = client.chat.completions.with_raw_response.create(
         model=MODEL,
         #temperature=0,
         timeout=180,
@@ -196,12 +196,56 @@ def api_call(systemprompt, message):
             }
         ]
     )
+    response = raw_response.parse()
     #console.log(resonse.output_text) # js-syntax???
     #return response.choices[0].message.content
+    call_cost, key_spend = _extract_budget(raw_response.headers)
+    usage_line = _format_cache_usage(response, call_cost, key_spend)
     raw = response.choices[0].message.content or ""
     if not raw.strip():
         raise ValueError("Empty model response.")
-    return raw
+    return raw, usage_line, call_cost
+
+
+def _format_cache_usage(response, call_cost, key_spend):
+    usage = getattr(response, "usage", None)
+    if usage is None:
+        usage_part = "no usage info returned by API"
+    else:
+        cached = 0
+        details = getattr(usage, "prompt_tokens_details", None)
+        if details is not None:
+            cached = getattr(details, "cached_tokens", 0) or 0
+        prompt_tokens = getattr(usage, "prompt_tokens", 0) or 0
+        completion_tokens = getattr(usage, "completion_tokens", 0) or 0
+        usage_part = (
+            f"prompt_tokens={prompt_tokens} "
+            f"cached_tokens={cached} completion_tokens={completion_tokens}"
+        )
+    return f"USAGE was: {usage_part} | {_format_budget_usage(call_cost, key_spend)}"
+
+
+def _extract_budget(headers):
+    # Budget/cost info comes from LiteLLM proxy response headers, not the OpenAI response body.
+    def _to_float(value):
+        try:
+            return float(value)
+        except (TypeError, ValueError):
+            return None
+    if not headers:
+        return None, None
+    return _to_float(headers.get("x-litellm-response-cost")), _to_float(headers.get("x-litellm-key-spend"))
+
+
+def _format_budget_usage(call_cost, key_spend):
+    if call_cost is None and key_spend is None:
+        return "budget info: not provided by API"
+    parts = []
+    if call_cost is not None:
+        parts.append(f"call_cost=${call_cost:.4f}")
+    if key_spend is not None:
+        parts.append(f"key_spend_total=${key_spend:.4f}")
+    return "BUDGET was: " + " ".join(parts)
 
 
 def _output_paths(filename, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW):
@@ -256,7 +300,7 @@ def process_input_file(filename, input_dir, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW, sy
     os.makedirs(fp_dir_out, exist_ok=True)
     os.makedirs(fp_dir_raw, exist_ok=True)
 
-    raw = api_call(systemprompt, message)
+    raw, usage_line, call_cost = api_call(systemprompt, message)
     # Save model text as-is for easier debugging (no extra JSON escaping).
     Path(fp_raw_out).write_text(raw, encoding="utf-8")
 
@@ -280,8 +324,30 @@ def process_input_file(filename, input_dir, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW, sy
     with open(fp_out, "w", encoding="utf-8") as f:
         json.dump(parsed_modules, f, indent=4, ensure_ascii=False)
 
-    print(f"OK: {filename} -> {len(parsed_modules)} Module analysiert")
-    print(f"Output saved to: {fp_out}")
+    print(f"OK ({len(parsed_modules)} Module analysiert): {filename}")
+    print(f"Output saved to: {os.path.relpath(fp_out)}")
+    print(f"{usage_line} [{filename}]")
+
+    return {"modules": len(parsed_modules), "cost": call_cost}
+
+
+def _accumulate_stats(totals, result):
+    if result is None:
+        return
+    totals["files"] += 1
+    totals["modules"] += result["modules"]
+    if result["cost"] is None:
+        totals["cost_unknown"] = True
+    else:
+        totals["cost"] += result["cost"]
+
+
+def _print_summary(totals):
+    cost_note = " (incomplete: budget info missing for some calls)" if totals["cost_unknown"] else ""
+    print(
+        f"\nSummary: {totals['files']} file(s), {totals['modules']} module(s) processed, "
+        f"total budget used: ${totals['cost']:.4f}{cost_note}"
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -291,9 +357,12 @@ def process_input_file(filename, input_dir, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW, sy
 
 if __name__ == "__main__":
     fp_input = os.path.abspath(INPUT_PATH)
+    totals = {"files": 0, "modules": 0, "cost": 0.0, "cost_unknown": False}
 
     if os.path.isfile(fp_input):
-        process_input_file(os.path.basename(fp_input), os.path.dirname(fp_input))
+        result = process_input_file(os.path.basename(fp_input), os.path.dirname(fp_input))
+        _accumulate_stats(totals, result)
+        _print_summary(totals)
     elif os.path.isdir(fp_input):
         input_dir = fp_input
         input_filenames = sorted(
@@ -319,7 +388,9 @@ if __name__ == "__main__":
             print("No files selected for processing.")
         elif MAX_WORKERS == 1 or len(selected_filenames) == 1:
             for filename in selected_filenames:
-                process_input_file(filename, input_dir)
+                result = process_input_file(filename, input_dir)
+                _accumulate_stats(totals, result)
+            _print_summary(totals)
         else:
             errors = []
             with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
@@ -330,11 +401,12 @@ if __name__ == "__main__":
                 for future in as_completed(future_to_filename):
                     filename = future_to_filename[future]
                     try:
-                        future.result()
+                        _accumulate_stats(totals, future.result())
                     except Exception as exc:
                         errors.append((filename, exc))
                         print(f"ERROR: {filename} -> {exc}")
 
+            _print_summary(totals)
             if errors:
                 failed = ", ".join(name for name, _ in errors)
                 raise RuntimeError(f"{len(errors)} file(s) failed: {failed}")
