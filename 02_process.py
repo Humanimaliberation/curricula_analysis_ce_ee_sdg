@@ -2,9 +2,9 @@
 Send module JSON files together with a system prompt to an LLM via the OpenAI-compatible
 API to evaluate the SDG/CE relevance of each module's content.
 
-Processes either a single input file (--file) or all JSON files in the input directory
-(--all-modules), writing the parsed results to DIR_OUT and the raw model responses to
-DIR_RAW. Existing output files are skipped unless --overwrite is set.
+Processes either a single input file or all JSON files in a directory, depending on whether
+--input points to a file or a directory, writing the parsed results to DIR_OUT and the raw
+model responses to DIR_RAW. Existing output files are skipped unless --overwrite is set.
 
 Run `python <script-name> --help` for the full list of command line options.
 """
@@ -12,6 +12,7 @@ Run `python <script-name> --help` for the full list of command line options.
 import argparse
 import os
 import json
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from openai import OpenAI
 from pathlib import Path
 
@@ -20,9 +21,6 @@ from pathlib import Path
 # Konfiguration
 # ---------------------------------------------------------------------------
 
-INPUT_MODE = "single"  # "single" or "all"
-INPUT_FILE = "FH_SWF_Wirtschaftspsychologie_B_Sc_FPO19_11_2025_chunk_4_of_16.json" # ignored if INPUT_MODE == "all" or script is called with --all-modules
-DIR_IN = "01_chunks_input"
 DIR_OUT = "02_llm_output"
 DIR_RAW = "02_llm_output_raw"
 
@@ -34,6 +32,9 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 BASE_URL = "https://hub.ki.fh-swf.de/v1" # uncomment if default endpoint is used
 
 OVERWRITE = False # set to True to overwrite existing output files, or use --overwrite command line argument
+MAX_WORKERS = 1
+STOP_AFTER = None
+IGNORE_PROCESSED_FILES = False
 
 # ---------------------------------------------------------------------------
 # Kommandozeilenargumente
@@ -43,27 +44,28 @@ def _env_truthy(value):
     return str(value).strip().lower() in ("1", "true", "yes", "on")
 
 
+def _positive_int(value):
+    try:
+        ivalue = int(value)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError(f"Expected a positive integer, got: {value!r}") from exc
+    if ivalue < 1:
+        raise argparse.ArgumentTypeError(f"Expected a positive integer, got: {value!r}")
+    return ivalue
+
+
 _parser = argparse.ArgumentParser(
     description="Send module JSON files with a system prompt to the LLM API for SDG/CE relevance evaluation."
 )
-_mode_group = _parser.add_mutually_exclusive_group()
 
-_mode_group.add_argument(
-    "--all-modules",
-    action="store_true",
-    help=f"Iterate through all JSON files in {DIR_IN!r}, skipping files whose output already exists.",
-)
-_mode_group.add_argument(
-    "--file",
-    type=str,
-    metavar="FILENAME",
-    help=f"Process only FILENAME from {DIR_IN!r}. Default: {INPUT_FILE!r}.",
-)
 _parser.add_argument(
-    "--dir-in",
+    "--input",
     type=str,
-    metavar="DIR_IN",
-    help=f"Override the input directory DIR_IN containing JSON files. Default: {DIR_IN!r}.",
+    required=True,
+    metavar="PATH",
+    help="Path to a single JSON file or a directory of JSON files. A file processes only that file; "
+         "a directory processes all JSON files in it, skipping ones whose output already exists "
+         "(subject to --stop-after).",
 )
 _parser.add_argument(
     "--dir-out",
@@ -87,7 +89,9 @@ _parser.add_argument(
     "--out-id",
     type=str,
     metavar="OUT_ID",
-    help=f"Free-form label embedded in output filenames to tell runs apart (e.g. different prompts/models). Independent of --prompt. Default: {OUT_ID!r}.",
+    help=f"Free-form label embedded in output filenames to tell runs apart (e.g. for prompts/runs). Independent of --prompt. "
+         "Output filenames follow the pattern 'out_<out-id>_<model>_<original filename>'. "
+         f"Default: {OUT_ID!r}.",
 )
 _parser.add_argument(
     "--model",
@@ -113,16 +117,29 @@ _parser.add_argument(
     action="store_true",
     help="Overwrite an existing output file instead of skipping it. Can also be enabled via the OVERWRITE environment variable.",
 )
+_parser.add_argument(
+    "--max-workers",
+    "--max-parallel-calls",
+    dest="max_workers",
+    type=_positive_int,
+    metavar="N",
+    help=f"Maximum number of parallel API calls when --input points to a directory. Use 1 for sequential processing (default: {MAX_WORKERS}).",
+)
+_parser.add_argument(
+    "--stop-after",
+    type=_positive_int,
+    metavar="N",
+    help="Stop after at most N selected input files when --input points to a directory.",
+)
+_parser.add_argument(
+    "--ignore-processed-files",
+    action="store_true",
+    help="With --stop-after, count only files that would trigger a new API call (skip files with existing output/raw files). Only relevant when --input points to a directory.",
+)
 _args = _parser.parse_args()
 
-if _args.all_modules:
-    INPUT_MODE = "all"
-elif _args.file:
-    INPUT_MODE = "single"
-    INPUT_FILE = _args.file
+INPUT_PATH = _args.input
 
-if _args.dir_in:
-    DIR_IN = _args.dir_in
 if _args.dir_out:
     DIR_OUT = _args.dir_out
 if _args.dir_raw:
@@ -139,6 +156,12 @@ if _args.base_url:
     BASE_URL = _args.base_url
 if _args.overwrite:
     OVERWRITE = True
+if _args.max_workers:
+    MAX_WORKERS = _args.max_workers
+if _args.stop_after:
+    STOP_AFTER = _args.stop_after
+if _args.ignore_processed_files:
+    IGNORE_PROCESSED_FILES = True
 
 OUTPUT_PREFIX = f"out_{OUT_ID}_{MODEL}_"
 
@@ -149,12 +172,15 @@ systemprompt = Path(fp_systemprompt).read_text(encoding="utf-8") # read system p
 # Hilfsfunktionen
 # ---------------------------------------------------------------------------
 
-client = OpenAI(
-    api_key=OPENAI_API_KEY,
-    base_url=BASE_URL if 'BASE_URL' in globals() else None
-)
+def _new_client():
+    return OpenAI(
+        api_key=OPENAI_API_KEY,
+        base_url=BASE_URL,
+    )
+
 
 def api_call(systemprompt, message):
+    client = _new_client()
     response = client.chat.completions.create(
         model=MODEL,
         #temperature=0,
@@ -178,16 +204,31 @@ def api_call(systemprompt, message):
     return raw
 
 
-def process_input_file(filename, DIR_IN=DIR_IN, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW, systemprompt=systemprompt):
-    fp_in = os.path.abspath(os.path.join(DIR_IN, filename))
-
-    if not os.path.exists(fp_in):
-        raise FileNotFoundError(f"Input file not found: {fp_in}\n(use --dir-in to specify a different input directory or --file to specify a different input file)")
-
+def _output_paths(filename, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW):
     fp_dir_out = os.path.abspath(DIR_OUT)
     fp_dir_raw = os.path.abspath(DIR_RAW)
     fp_out = os.path.join(fp_dir_out, f"{OUTPUT_PREFIX}{filename}")
     fp_raw_out = os.path.join(fp_dir_raw, f"{OUTPUT_PREFIX}{filename.replace('.json', '_raw.json')}")
+    return fp_dir_out, fp_dir_raw, fp_out, fp_raw_out
+
+
+def _would_skip_file(filename, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW):
+    if OVERWRITE:
+        return False
+    _, _, fp_out, fp_raw_out = _output_paths(filename, DIR_OUT, DIR_RAW)
+    return os.path.exists(fp_out) or os.path.exists(fp_raw_out)
+
+
+def process_input_file(filename, input_dir, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW, systemprompt=systemprompt):
+    fp_in = os.path.abspath(os.path.join(input_dir, filename))
+
+    if not os.path.exists(fp_in):
+        raise FileNotFoundError(
+            f"Input file not found: {fp_in}\n"
+            "(use --input to specify an existing JSON file or directory)"
+        )
+
+    fp_dir_out, fp_dir_raw, fp_out, fp_raw_out = _output_paths(filename, DIR_OUT, DIR_RAW)
 
     if os.path.exists(fp_out) and not OVERWRITE:
         print(f"SKIP: {filename} \n-> output already exists: {fp_out}\n(use --overwrite or set OVERWRITE=1 to force)")
@@ -249,17 +290,56 @@ def process_input_file(filename, DIR_IN=DIR_IN, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW
 
 
 if __name__ == "__main__":
-    if INPUT_MODE == "single":
-        process_input_file(INPUT_FILE)
-    elif INPUT_MODE == "all":
+    fp_input = os.path.abspath(INPUT_PATH)
+
+    if os.path.isfile(fp_input):
+        process_input_file(os.path.basename(fp_input), os.path.dirname(fp_input))
+    elif os.path.isdir(fp_input):
+        input_dir = fp_input
         input_filenames = sorted(
             name
-            for name in os.listdir(DIR_IN)
+            for name in os.listdir(input_dir)
             if name.lower().endswith(".json")
         )
         if not input_filenames:
-            raise ValueError(f"No JSON files found in input folder: {DIR_IN}")
-        for filename in input_filenames:
-            process_input_file(filename)
+            raise ValueError(f"No JSON files found in input folder: {input_dir}")
+
+        selected_filenames = input_filenames
+        if STOP_AFTER is not None and IGNORE_PROCESSED_FILES:
+            selected_filenames = [
+                name
+                for name in input_filenames
+                if not _would_skip_file(name, DIR_OUT=DIR_OUT, DIR_RAW=DIR_RAW)
+            ]
+
+        if STOP_AFTER is not None:
+            selected_filenames = selected_filenames[:STOP_AFTER]
+
+        if not selected_filenames:
+            print("No files selected for processing.")
+        elif MAX_WORKERS == 1 or len(selected_filenames) == 1:
+            for filename in selected_filenames:
+                process_input_file(filename, input_dir)
+        else:
+            errors = []
+            with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+                future_to_filename = {
+                    executor.submit(process_input_file, filename, input_dir): filename
+                    for filename in selected_filenames
+                }
+                for future in as_completed(future_to_filename):
+                    filename = future_to_filename[future]
+                    try:
+                        future.result()
+                    except Exception as exc:
+                        errors.append((filename, exc))
+                        print(f"ERROR: {filename} -> {exc}")
+
+            if errors:
+                failed = ", ".join(name for name, _ in errors)
+                raise RuntimeError(f"{len(errors)} file(s) failed: {failed}")
     else:
-        raise ValueError("INPUT_MODE must be either 'single' or 'all'.")
+        raise FileNotFoundError(
+            f"Input path not found: {fp_input}\n"
+            "(use --input to point to an existing JSON file or a directory of JSON files)"
+        )
