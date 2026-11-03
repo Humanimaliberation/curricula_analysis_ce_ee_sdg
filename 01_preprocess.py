@@ -15,19 +15,20 @@ zusammengeführt.
 Die Einträge in "modules_not_found" werden verworfen.
 """
 
+import argparse
 import json
 import re
 import os
 
 # ---------------------------------------------------------------------------
-# Konfiguration
+# Konfiguration (Default-Werte, über Kommandozeile mit argparse überschreibbar)
 # ---------------------------------------------------------------------------
 
 CHUNKSIZE = 10  # Anzahl der Module pro Chunk (für die spätere Verarbeitung mit LLM)
 
-dir_in = "00_modulliste_pdf2json"
-dir_out = "01_chunks_input"
-dir_not_found = "01_chunks_ohne_zuordnung"
+DIR_IN = "00_modulliste_pdf2json"
+DIR_OUT = "01_chunks_input"
+DIR_NOT_FOUND = "01_chunks_ohne_zuordnung"
 
 # Keys, die NICHT in die einzelnen Modul-JSON-Dateien übernommen werden sollen.
 BLACKLIST = {
@@ -55,6 +56,19 @@ BLACKLIST = {
     "sonstige_informationen",
     # "verwendung_andere_studiengaenge",  # wird separat via merge_studiengaenge() verarbeitet
     # "studiengang",                      # wird separat via merge_studiengaenge() verarbeitet
+    # Zusatzfelder, die nur bei der XML-Extraktion anfallen (00_xml2json.py):
+    "modulnummer",
+    "modulart",  # redundant zu "ist_pflichtmodul" (nur Werte "Pflichtfach"/"Wahlpflichtfach", geprueft ueber ganzen Korpus)
+    "zuordnung_studiengang",  # redundant zu "studiengang" (im gesamten Korpus nie abweichend)
+    "lehrveranstaltungen",  # Kursform-Liste (Vorlesung/Labor/...), kein Inhalt - wie "lehrformen" bereits ausgeschlossen
+    "sws",  # i.d.R. redundant zu "kontaktzeit" (Ausnahme: fehlende Kontaktzeit-Angabe trotz vorhandenem sws, <0.2% der Module)
+    "gruppengroesse",
+    # Vorbefüllte Nachhaltigkeits-/SDG-Einschätzung: nicht ans LLM geben, da der
+    # Systemprompt die Bewertung "ausschließlich" auf modulbezeichnung, inhalte
+    # und qualifikationsziele stützen soll; außerdem je nach PO-Version komplett
+    # fehlend oder nur mit Platzhaltern ("ggf. möglich", "keine") gefüllt, was zu
+    # inkonsistenter Beeinflussung des Modells zwischen Modulen führen würde.
+    "nachhaltigkeit_sdg",
 }
 
 def filter_module(module: dict, blacklist: set) -> dict:
@@ -102,7 +116,8 @@ def merge_studiengaenge(module: dict) -> dict:
     return module
 
 
-def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST) -> None:
+def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST,
+                             chunksize: int = CHUNKSIZE) -> None:
     """
     Liest eine einzelne Modulliste-JSON-Datei ein und schreibt für Chunks von Modulen
     in "modules" eine gefilterte JSON-Datei nach:
@@ -118,12 +133,12 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
 
     basename = os.path.splitext(os.path.basename(fp_in))[0]
     os.makedirs(dir_out, exist_ok=True)
-    os.makedirs(dir_not_found, exist_ok=True)
+    os.makedirs(DIR_NOT_FOUND, exist_ok=True)
 
     print(f"[{basename}] Studiengang: {studiengang}")
 
-    chunks = (len(modules) + CHUNKSIZE - 1) // CHUNKSIZE  # Berechnung der Gesamtzahl der Chunks
-    for chunk, i in enumerate(range(0, len(modules), CHUNKSIZE), start=1):
+    chunks = (len(modules) + chunksize - 1) // chunksize  # Berechnung der Gesamtzahl der Chunks
+    for chunk, i in enumerate(range(0, len(modules), chunksize), start=1):
         chunk_modules = modules[i:i + CHUNKSIZE]
         file_out = f"{basename}_chunk_{chunk}_of_{chunks}.json"
         fp_out = os.path.abspath(os.path.join(dir_out, file_out))
@@ -137,20 +152,21 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
 
     if modules_not_found:
         # optional: separat protokollieren, welche Module nicht gefunden wurden
-        fp_not_found = os.path.abspath(os.path.join(dir_not_found, file_out))
+        fp_not_found = os.path.abspath(os.path.join(DIR_NOT_FOUND, file_out))
         with open(fp_not_found, "w", encoding="utf-8") as f_out:
             json.dump(modules_not_found, f_out, ensure_ascii=False, indent=2)
         print(f"  -> {len(modules_not_found)} nicht gefundene Module protokolliert in "
               f"{fp_not_found}")
 
 
-def process_all(dir_in: str, dir_out: str, blacklist: set = BLACKLIST) -> None:
+def process_all(dir_in: str, dir_out: str, blacklist: set = BLACKLIST,
+                 chunksize: int = CHUNKSIZE) -> None:
     """Verarbeitet alle Modulliste-JSON-Dateien in `dir_in`."""
     for file_in in sorted(os.listdir(dir_in)):
         if not file_in.lower().endswith(".json"):
             continue
         fp_in = os.path.abspath(os.path.join(dir_in, file_in))
-        process_modulliste_file(fp_in, dir_out, blacklist)
+        process_modulliste_file(fp_in, dir_out, blacklist, chunksize)
 
 
 # ---------------------------------------------------------------------------
@@ -175,16 +191,38 @@ def modules_to_dataframe(fp_in: str):
 # Beispielaufruf
 # ---------------------------------------------------------------------------
 
-if __name__ == "__main__":
-###    # Einzeldatei-Beispiel:
-###    file_in = "FH_SWF_Wirtschaftspsychologie_B_Sc_FPO19_11_2025.json" # BEISPIEL, später in loop über alle Dateien im Verzeichnis
-###    fp_in = os.path.abspath(os.path.join(dir_in, file_in))
-###
-###    dir_out = f"{dir_in}/filtered_{file_in.replace('.json', '')}"  # z.B. "modules/filtered_FH_SWF_Agrarwirtschaft_B_Sc_M_Sc_FPO23_03_2026/"
-###    process_modulliste_file(fp_in, dir_out)
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Zerlegt die Modullisten von Modulhandbüchern in Chunks und filtert die Einträge.",
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
+    )
+    parser.add_argument(
+        "-i", "--input-dir",
+        dest="dir_in",
+        default=DIR_IN,
+        help="Verzeichnis mit den Modulliste-JSON-Dateien (Input)",
+    )
+    parser.add_argument(
+        "-o", "--output-dir",
+        dest="dir_out",
+        default=DIR_OUT,
+        help="Zielverzeichnis für die erzeugten Chunk-JSON-Dateien (Output)",
+    )
+    parser.add_argument(
+        "-c", "--chunksize",
+        dest="chunksize",
+        type=int,
+        default=CHUNKSIZE,
+        help="Anzahl der Module pro Chunk",
+    )
+    return parser.parse_args()
 
-    # Alle Modullisten im Verzeichnis "modules" verarbeiten:
-    process_all(dir_in, dir_out)
+
+if __name__ == "__main__":
+    args = parse_args()
+
+    # Alle Modullisten im Eingabeverzeichnis verarbeiten:
+    process_all(args.dir_in, args.dir_out, chunksize=args.chunksize)
 
 
 # NOTES
