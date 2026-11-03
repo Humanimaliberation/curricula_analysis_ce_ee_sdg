@@ -26,7 +26,8 @@ DIR_IN = "01_chunks_input"
 DIR_OUT = "02_llm_output"
 DIR_RAW = "02_llm_output_raw"
 
-PROMPT_VERSION = "ce_v0_2"
+PROMPT_FILE = "systemprompt_ce_v0_7.md"  # Pfad zur Systemprompt-Datei, die an das LLM gesendet wird
+OUT_ID = "ce_v0_7"  # frei wählbares Label für Output-Dateinamen; unabhängig von PROMPT_FILE von Hand aktuell halten
 
 MODEL = "gpt-5-mini" # e.g. "gpt-5.5" # "gpt-5-mini" # "gpt-4o-mini" # "gpt-4o" # "gpt-4o-mini" # "gpt-4o" # "anthropic/claude-opus-4-8" # "anthropic/claude-sonett-4-6"
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
@@ -77,10 +78,16 @@ _parser.add_argument(
     help=f"Override the raw output directory DIR_RAW for '*_raw.json' files. Default: {DIR_RAW!r}.",
 )
 _parser.add_argument(
-    "--prompt-version",
+    "--prompt",
     type=str,
-    metavar="PROMPT_VERSION",
-    help=f"Override the prompt version used for the system prompt. Default: {PROMPT_VERSION!r}.",
+    metavar="PROMPT_FILE",
+    help=f"Path to the system prompt markdown file to send to the LLM. Default: {PROMPT_FILE!r}.",
+)
+_parser.add_argument(
+    "--out-id",
+    type=str,
+    metavar="OUT_ID",
+    help=f"Free-form label embedded in output filenames to tell runs apart (e.g. different prompts/models). Independent of --prompt. Default: {OUT_ID!r}.",
 )
 _parser.add_argument(
     "--model",
@@ -92,7 +99,8 @@ _parser.add_argument(
     "--openai-api-key",
     type=str,
     metavar="OPENAI_API_KEY",
-    help=f"Override the OpenAI API key used for the API call. Default (from environment variable OPENAI_API_KEY): {OPENAI_API_KEY!r}.",
+    help="Override the OpenAI API key used for the API call. Default: read from environment variable OPENAI_API_KEY "
+         f"({'set' if OPENAI_API_KEY else 'NOT set'}). Never printed here to avoid leaking secrets.",
 )
 _parser.add_argument(
     "--base-url",
@@ -119,8 +127,10 @@ if _args.dir_out:
     DIR_OUT = _args.dir_out
 if _args.dir_raw:
     DIR_RAW = _args.dir_raw
-if _args.prompt_version:
-    PROMPT_VERSION = _args.prompt_version
+if _args.prompt:
+    PROMPT_FILE = _args.prompt
+if _args.out_id:
+    OUT_ID = _args.out_id
 if _args.model:
     MODEL = _args.model
 if _args.openai_api_key:
@@ -130,10 +140,9 @@ if _args.base_url:
 if _args.overwrite:
     OVERWRITE = True
 
-SYSTEMPROMPT_FILE = f"systemprompt_{PROMPT_VERSION}.md"
-OUTPUT_PREFIX = f"out_prompt_{PROMPT_VERSION}_{MODEL}_"
+OUTPUT_PREFIX = f"out_{OUT_ID}_{MODEL}_"
 
-fp_systemprompt = os.path.abspath(SYSTEMPROMPT_FILE)
+fp_systemprompt = os.path.abspath(PROMPT_FILE)
 systemprompt = Path(fp_systemprompt).read_text(encoding="utf-8") # read system prompt as raw text
 
 # ---------------------------------------------------------------------------
