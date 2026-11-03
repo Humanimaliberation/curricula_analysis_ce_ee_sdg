@@ -2,10 +2,11 @@
 """Extrahiert Modulhandbuch-XML (XSL-FO aus HISinOne) in das modulliste.json-Format.
 
 Aufruf:
-    python3 00_xml2json.py [XML ...] [-o AUSGABEORDNER]
+    python3 00_xml2json.py [-i EINGABEDATEI_ODER_ORDNER] [-o AUSGABEDATEI_ODER_ORDNER]
 
 Ohne Argumente werden alle XML-Dateien aus 00_modulliste_xml/ verarbeitet und nach
-00_modulliste_xml2json/<xml-name>-modulliste.json geschrieben.
+00_modulliste_xml2json/<xml-name>-modulliste.json geschrieben. -o auf eine Datei
+(Endung .json) ist nur bei einer einzelnen Eingabedatei erlaubt.
 
 Aufbau der XML: Jedes Modul besteht aus mehreren fo:table, deren Zeilen
 (fo:table-row) abwechselnd Label-Zellen (background-color #cccccc) und
@@ -246,14 +247,33 @@ def convert(path):
 def main():
     here = Path(__file__).parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("xml", nargs="*", type=Path)
-    ap.add_argument("-o", "--out", type=Path, default=here / "00_modulliste_xml2json")
+    ap.add_argument("-i", "--in", dest="in_path", type=Path, default=here / "00_modulliste_xml",
+                     help="XML-Datei oder Ordner mit XML-Dateien (Default: %(default)s)")
+    ap.add_argument("-o", "--out", dest="out_path", type=Path, default=None,
+                     help="Ziel-JSON-Datei oder Zielordner (Default: 00_modulliste_xml2json/)")
     args = ap.parse_args()
-    files = args.xml or sorted((here / "00_modulliste_xml").glob("*.xml"))
-    args.out.mkdir(parents=True, exist_ok=True)
+
+    if args.in_path.is_file():
+        files = [args.in_path]
+    elif args.in_path.is_dir():
+        files = sorted(args.in_path.glob("*.xml"))
+    else:
+        ap.error(f"--in: Pfad nicht gefunden: {args.in_path}")
+
+    # .json-Endung bei --out meint eine einzelne Zieldatei, sonst gilt --out als Ordner
+    out_is_file = args.out_path is not None and args.out_path.suffix.lower() == ".json"
+    if out_is_file and len(files) != 1:
+        ap.error("--out kann nur bei einer einzelnen Eingabedatei auf eine Datei zeigen")
+
+    if out_is_file:
+        args.out_path.parent.mkdir(parents=True, exist_ok=True)
+    else:
+        out_dir = args.out_path if args.out_path is not None else here / "00_modulliste_xml2json"
+        out_dir.mkdir(parents=True, exist_ok=True)
+
     for f in files:
         data = convert(f)
-        target = args.out / f"{f.stem}-modulliste.json"
+        target = args.out_path if out_is_file else out_dir / f"{f.stem}-modulliste.json"
         target.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"{f.name}: {len(data['modules'])} Module -> {target}", file=sys.stderr)
 

@@ -18,7 +18,7 @@ Skript `NN_*.py` liest typischerweise aus einem Ordner `(NN-1)_*/` und schreibt 
 **XML → JSON (`00_xml2json.py`)**:
 
 Die XML-Modulhandbücher (XSL-FO aus HISinOne) sind einheitlich aufgebaut: Feldnamen stehen in grau hinterlegten Tabellenzellen (`#cccccc`), Werte in den folgenden Zellen/Zeilen; ein Modul beginnt mit dem Label „Modultitel“, der Studiengang steht auf dem Deckblatt. Ungültige Zeichenreferenzen werden vor dem Parsen entfernt.
-Aufruf: `python3 00_xml2json.py [XML ...] [-o Ordner]` (Standard: alle XML in `00_modulliste_xml/`).
+Aufruf: `python3 00_xml2json.py [-i Eingabedatei_oder_Ordner] [-o Ausgabedatei_oder_Ordner]` (Standard: alle XML in `00_modulliste_xml/`, Ausgabe nach `00_modulliste_xml2json/`).
 
 Abdeckung der JSON-Felder:
 
