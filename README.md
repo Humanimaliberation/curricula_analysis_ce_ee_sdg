@@ -8,17 +8,17 @@ Skript `NN_*.py` liest typischerweise aus einem Ordner `(NN-1)_*/` und schreibt 
 
 | Skript                     | Input                                     | Output                                          | Beschreibung                                                                                              |
 |----------------------------|-------------------------------------------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| – (PDF-Extraktion, extern) | –                                         | `00_modulliste_quelle/`                         | Quell-JSONs je Modulhandbuch, unverändert                                                                 |
-| `00_xml2json.py`           | `00_mhb_xml/`                             | `00_modulliste_xml/`                            | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                      |
-| `01_preprocess_vX_X.py`    | `00_modulliste_quelle/`                   | `01_chunks_input/`; `01_chunks_ohne_zuordnung/` | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                       |
-| `02_process_vX_X.py`       | `01_chunks_input/`                        | `02_llm_output/`; `02_llm_output_raw/`          | Je Chunk API-Call ans LLM (Systemprompt); geparste und rohe Antwort speichern                             |
-| `03_postprocess_vX_X.py`   | `02_llm_output/`; `00_modulliste_quelle/` | `03_merged_tmp/`; `03_ergebnisse/`              | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren |
+| – (PDF-Extraktion, extern) | –                                           | `00_modulliste_pdf2json/`                       | Quell-JSONs je Modulhandbuch, unverändert                                                                 |
+| `00_xml2json.py`           | `00_modulliste_xml/`                       | `00_modulliste_xml2json/`                       | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                      |
+| `01_preprocess_vX_X.py`    | `00_modulliste_pdf2json/`                  | `01_chunks_input/`; `01_chunks_ohne_zuordnung/` | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                       |
+| `02_process_vX_X.py`       | `01_chunks_input/`                         | `02_llm_output/`; `02_llm_output_raw/`          | Je Chunk API-Call ans LLM (Systemprompt); geparste und rohe Antwort speichern                             |
+| `03_postprocess_vX_X.py`   | `02_llm_output/`; `00_modulliste_pdf2json/`| `03_merged_tmp/`; `03_ergebnisse/`              | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren |
 | `04_analyse.py`            | `03_ergebnisse/`                          | `04_grafiken/` (WIP)                            | Statistische Auswertungen, ggf. interaktives Dashboard                                                    |
 
 **XML → JSON (`00_xml2json.py`)**:
 
 Die XML-Modulhandbücher (XSL-FO aus HISinOne) sind einheitlich aufgebaut: Feldnamen stehen in grau hinterlegten Tabellenzellen (`#cccccc`), Werte in den folgenden Zellen/Zeilen; ein Modul beginnt mit dem Label „Modultitel“, der Studiengang steht auf dem Deckblatt. Ungültige Zeichenreferenzen werden vor dem Parsen entfernt.
-Aufruf: `python3 00_xml2json.py [XML ...] [-o Ordner]` (Standard: alle XML in `00_mhb_xml/`).
+Aufruf: `python3 00_xml2json.py [XML ...] [-o Ordner]` (Standard: alle XML in `00_modulliste_xml/`).
 
 Abdeckung der JSON-Felder:
 

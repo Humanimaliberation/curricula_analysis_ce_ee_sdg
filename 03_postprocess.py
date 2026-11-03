@@ -22,12 +22,12 @@ import argparse
 # EINSTELLUNGEN
 # ============================================================
 
-DIR_MODULES = "00_modulliste_quelle"  # Modullisten (werden mit LLM-Daten angereichert)
+DIR_MODULES = "00_modulliste_pdf2json"  # Modullisten (werden mit LLM-Daten angereichert)
 DIR_LLM_DATA = "02_llm_output"        # Prozessierte (LLM-bewertete) Chunks
 DIR_TMP = "03_merged_tmp"             # Wieder zusammengefügte, noch unangereicherte Chunks
 DIR_OUTPUT = "03_ergebnisse"          # Fertige, angereicherte Ergebnisse (JSON + CSV)
 
-MUSTER_MODULLISTE = re.compile(r"^(.+)-modulliste\.json$") # Erfasst Modulhandbuch-Namen aus den Dateinamen (z.B. 00_modulliste_quelle/)
+MUSTER_MODULLISTE = re.compile(r"^(.+)-modulliste\.json$") # Erfasst Modulhandbuch-Namen aus den Dateinamen (z.B. 00_modulliste_pdf2json/)
 MUSTER_MODULLISTE_RATED = re.compile(r"^(.+)_rated\.json$") # Erfasst Modulhandbuch-Namen aus bereits angereicherten Ergebnissen (z.B. 03_ergebnisse_ce/), die als Input für einen weiteren Anreicherungs-Durchlauf (z.B. SDG) dienen
 MUSTER_OUT_CHUNK = re.compile(r"^(.+)_chunk_(\d+)_of_(\d+)\.json$") # Erfasst Basisname, Chunk-Nummer und Gesamtzahl aus den Dateinamen der Chunks
 

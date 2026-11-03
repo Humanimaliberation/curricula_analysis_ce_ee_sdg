@@ -25,7 +25,7 @@ import os
 
 CHUNKSIZE = 10  # Anzahl der Module pro Chunk (für die spätere Verarbeitung mit LLM)
 
-dir_in = "00_modulliste_quelle"
+dir_in = "00_modulliste_pdf2json"
 dir_out = "01_chunks_input"
 dir_not_found = "01_chunks_ohne_zuordnung"
 

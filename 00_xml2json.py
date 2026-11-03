@@ -4,8 +4,8 @@
 Aufruf:
     python3 00_xml2json.py [XML ...] [-o AUSGABEORDNER]
 
-Ohne Argumente werden alle XML-Dateien aus 00_mhb_xml/ verarbeitet und nach
-00_modulliste_xml/<xml-name>-modulliste.json geschrieben.
+Ohne Argumente werden alle XML-Dateien aus 00_modulliste_xml/ verarbeitet und nach
+00_modulliste_xml2json/<xml-name>-modulliste.json geschrieben.
 
 Aufbau der XML: Jedes Modul besteht aus mehreren fo:table, deren Zeilen
 (fo:table-row) abwechselnd Label-Zellen (background-color #cccccc) und
@@ -247,9 +247,9 @@ def main():
     here = Path(__file__).parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("xml", nargs="*", type=Path)
-    ap.add_argument("-o", "--out", type=Path, default=here / "00_modulliste_xml")
+    ap.add_argument("-o", "--out", type=Path, default=here / "00_modulliste_xml2json")
     args = ap.parse_args()
-    files = args.xml or sorted((here / "00_mhb_xml").glob("*.xml"))
+    files = args.xml or sorted((here / "00_modulliste_xml").glob("*.xml"))
     args.out.mkdir(parents=True, exist_ok=True)
     for f in files:
         data = convert(f)
