@@ -8,6 +8,9 @@ Ohne Argumente werden alle XML-Dateien aus 00_modulliste_xml/ verarbeitet und na
 00_modulliste_xml2json/<xml-name>-modulliste.json geschrieben. -o auf eine Datei
 (Endung .json) ist nur bei einer einzelnen Eingabedatei erlaubt.
 
+Die Studiengangs-Metadaten vom Deckblatt (studiengang, abschluss, po_version, stand,
+fachbereich) stehen auf oberster Ebene der JSON-Datei; "fachbereich" zusätzlich je Modul.
+
 Aufbau der XML: Jedes Modul besteht aus mehreren fo:table, deren Zeilen
 (fo:table-row) abwechselnd Label-Zellen (background-color #cccccc) und
 Wert-Zellen enthalten. Ein Modul beginnt mit dem Label "Modultitel".
@@ -172,10 +175,12 @@ def cover_info(root):
     txt = " ".join(" ".join(seq.itertext()).split())
     m = re.search(r"Modulhandbuch (.+?) Prüfungsordnungsversion (\d{4})", txt)
     studiengang = m.group(1).strip() if m else None
-    fb = re.search(r"Fachbereich ([^\n]+?)(?:$|\s{2,})", txt)
-    stand = re.search(r"Stand:\s*([\d.]+)", txt)
+    fb = re.search(r"Fachbereich (.+)$", txt)
+    stand = re.search(r"Stand:\s*(\d{1,2}\.\d{1,2}\.\d{4})", txt)
+    ab = re.match(r"(Bachelor|Master)\b", studiengang or "")
     return {
         "studiengang": studiengang,
+        "abschluss": ab.group(1) if ab else None,
         "po_version": m.group(2) if m else None,
         "fachbereich": fb.group(1).strip() if fb else None,
         "stand": stand.group(1) if stand else None,
@@ -241,7 +246,15 @@ def convert(path):
     root = load_xml(path)
     cover = cover_info(root)
     mods = [convert_module(m, cover) for m in parse_modules(root)]
-    return {"studiengang": cover["studiengang"], "modules": mods, "modules_not_found": []}
+    return {
+        "studiengang": cover["studiengang"],
+        "abschluss": cover["abschluss"],
+        "po_version": cover["po_version"],
+        "stand": cover["stand"],
+        "fachbereich": cover["fachbereich"],
+        "modules": mods,
+        "modules_not_found": [],
+    }
 
 
 def main():

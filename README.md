@@ -6,28 +6,28 @@ Ordner und Skripte sind mit zweistelligen Stufen-Präfixen (`00_`, `01_`, ...) b
 Pipeline-Reihenfolge auch alphabetisch (z.B. im Dateibrowser) korrekt sortiert erscheint. Ein
 Skript `NN_*.py` liest typischerweise aus einem Ordner `(NN-1)_*/` und schreibt nach `NN_*/`.
 
-| Skript                     | Input                                     | Output                                          | Beschreibung                                                                                              |
-|----------------------------|-------------------------------------------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| Skript                     | Input                                       | Output                                          | Beschreibung                                                                                              |
+|----------------------------|---------------------------------------------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | – (PDF-Extraktion, extern) | –                                           | `00_modulliste_pdf2json/`                       | Quell-JSONs je Modulhandbuch, unverändert                                                                 |
-| `00_xml2json.py`           | `00_modulliste_xml/`                       | `00_modulliste_xml2json/`                       | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                      |
-| `01_preprocess_vX_X.py`    | `00_modulliste_pdf2json/`                  | `01_chunks_input/`; `01_chunks_ohne_zuordnung/` | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                       |
-| `02_process_vX_X.py`       | `01_chunks_input/`                         | `02_llm_output/`; `02_llm_output_raw/`          | Je Chunk API-Call ans LLM (Systemprompt); geparste und rohe Antwort speichern                             |
-| `03_postprocess_vX_X.py`   | `02_llm_output/`; `00_modulliste_pdf2json/`| `03_merged_tmp/`; `03_ergebnisse/`              | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren |
-| `04_analyse.py`            | `03_ergebnisse/`                          | `04_grafiken/` (WIP)                            | Statistische Auswertungen, ggf. interaktives Dashboard                                                    |
+| `00_xml2json.py`           | `00_modulliste_xml/`                        | `00_modulliste_xml2json/`                       | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                                  |
+| `01_preprocess_vX_X.py`    | `00_modulliste_pdf2json/`                   | `01_chunks_input/`; `01_chunks_ohne_zuordnung/` | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                       |
+| `02_process_vX_X.py`       | `01_chunks_input/`                          | `02_llm_output/`; `02_llm_output_raw/`          | Je Chunk API-Call ans LLM (Systemprompt); geparste und rohe Antwort speichern                             |
+| `03_postprocess_vX_X.py`   | `02_llm_output/`; `00_modulliste_pdf2json/` | `03_merged_tmp/`; `03_ergebnisse/`              | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren |
+| `04_analyse.py`            | `03_ergebnisse/`                            | `04_grafiken/` (WIP)                            | Statistische Auswertungen, ggf. interaktives Dashboard                                                    |
 
-**XML → JSON (`00_xml2json.py`)**:
+**XML → JSON (**`00_xml2json.py`**)**:
 
 Die XML-Modulhandbücher (XSL-FO aus HISinOne) sind einheitlich aufgebaut: Feldnamen stehen in grau hinterlegten Tabellenzellen (`#cccccc`), Werte in den folgenden Zellen/Zeilen; ein Modul beginnt mit dem Label „Modultitel“, der Studiengang steht auf dem Deckblatt. Ungültige Zeichenreferenzen werden vor dem Parsen entfernt.
 Aufruf: `python3 00_xml2json.py [-i Eingabedatei_oder_Ordner] [-o Ausgabedatei_oder_Ordner]` (Standard: alle XML in `00_modulliste_xml/`, Ausgabe nach `00_modulliste_xml2json/`).
 
 Abdeckung der JSON-Felder:
 
-| Status | Felder |
-|---|---|
-| Direkt vorhanden | `modulbezeichnung`, `modulverantwortung`, `lehrende`, `workload_stunden`, `credits`, `studiensemester`, `dauer`, `haeufigkeit_angebot`, `qualifikationsziele`, `inhalte`, `verwendung_andere_studiengaenge`, `pruefungsvoraussetzungen`, `pruefungsformen`, `voraussetzungen_credits`, `stellenwert_note`, `literatur`, `sonstige_informationen`, `studiengang`, `ist_pflichtmodul` |
-| Abgeleitet | `kontaktzeit` (SWS + h), `selbststudium`, `besondere_teilnahmevoraussetzungen` (formal + inhaltlich), `lehr_und_lernform(en)` (aus „Lehr- und Lernformen“), `fachbereich` (Deckblatt) |
-| Nicht in der XML | `seite` (nur beim PDF-Rendern erzeugt), `lehrformen` (XML hat nur „Zugehörige Lehrveranstaltungen“), `vertiefungen` |
-| Zusatzfelder nur in XML | `modulnummer`, `modulart`, `zuordnung_studiengang`, `sws`, `gruppengroesse`, `lehrveranstaltungen`, `nachhaltigkeit_sdg` |
+| Status                  | Felder                                                                                                                                                                                                                                                                                                                                                                              |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Direkt vorhanden        | `modulbezeichnung`, `modulverantwortung`, `lehrende`, `workload_stunden`, `credits`, `studiensemester`, `dauer`, `haeufigkeit_angebot`, `qualifikationsziele`, `inhalte`, `verwendung_andere_studiengaenge`, `pruefungsvoraussetzungen`, `pruefungsformen`, `voraussetzungen_credits`, `stellenwert_note`, `literatur`, `sonstige_informationen`, `studiengang`, `ist_pflichtmodul` |
+| Abgeleitet              | `kontaktzeit` (SWS + h), `selbststudium`, `besondere_teilnahmevoraussetzungen` (formal + inhaltlich), `lehr_und_lernform(en)` (aus „Lehr- und Lernformen“), `fachbereich` (Deckblatt)                                                                                                                                                                                               |
+| Nicht in der XML        | `seite` (nur beim PDF-Rendern erzeugt), `lehrformen` (XML hat nur „Zugehörige Lehrveranstaltungen“), `vertiefungen`                                                                                                                                                                                                                                                                 |
+| Zusatzfelder nur in XML | `modulnummer`, `modulart`, `zuordnung_studiengang`, `sws`, `gruppengroesse`, `lehrveranstaltungen`, `nachhaltigkeit_sdg`                                                                                                                                                                                                                                                            |
 
 Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise abgetrennt (z.B. „LL.M.“, „LfbA“ bleiben im `full_name`). Ob die Zusatzfelder in `01_preprocess` stören, ist ungetestet.
 
