@@ -1,0 +1,2305 @@
+{
+  "studiengang": "Technische Informatik (TI)",
+  "modules": [
+    {
+      "modulbezeichnung": "Algorithmen und Datenstrukturen",
+      "seite": 7,
+      "modulverantwortung": {
+        "full_name": "Steffen Helke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Steffen Helke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Sem. Unterricht; Übung; Praktikum (2 SWS; 1 SWS; 1 SWS)",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden grundlegende Konzepte des Algorithmenentwurfs und elementare Datenstrukturen in interaktiver Form vermittelt. Hierzu gehören Frontalunterricht und offene Diskussionsrunden. In den vorlesungsbegleitenden Übungen und Praktika entwerfen die Studierenden unter Anleitung eigene Algorithmen in Pseudocode und setzen ausgewählte Lösungen in einer Programmiersprache praktisch um.",
+      "qualifikationsziele": "Die Studierenden kennen elementare Datenstrukturen und grundlegende Algorithmen zur Lösung von Standardproblemen der Informatik. Sie sind dazu befähigt, für ein gegebenes Anwendungsproblem eine geeignete Datenstruktur auszuwählen und darauf basierend einen Algorithmus mit praktikabler Laufzeit zu entwerfen. Sie können für unterschiedliche Algorithmen die Laufzeiteffizienz bestimmen und so die Algorithmen mathematisch präzise vergleichen. Zusätzlich besitzen sie die praktische Fähigkeit, einen konzeptuellen Algorithmenentwurf in einer konkreten Programmiersprache umzusetzen.",
+      "inhalte": "Grundprinzipien des Entwurfs und der Analyse von Algorithmen; Effizienz von Algorithmen und Methoden zur Aufwandsabschätzung (O-Kalkül); einfache Datenstrukturen wie Objekte, Felder, Stapel, Queues und verkettete Listen; komplexere Strukturen wie Bäume, Graphen, Heaps und Hashtabellen; Standardalgorithmen zum Suchen und Sortieren; spezielle Algorithmen auf Bäumen und Graphen; Breiten- und Tiefensuche; Rekursion; Korrektheit von Algorithmen (Hoare-Kalkül)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Schulkenntnisse Mathematik, gutes Textverständnis",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur; E-Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "seminaristischer Unterricht, Übung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Thomas H. Cormen, Charles E. Leiserson, Ronald Rivest, Clifford Stein: Algorithmen - Eine Einführung. Oldenbourg Verlag, 4. Auflage, 2013.",
+        "Thomas Ottmann, Peter Widmayer: Algorithmen und Datenstrukturen. Springer-Verlag; 6. Auflage, 2017.",
+        "Robert Sedgewick, Kevin Wayne: Algorithmen und Datenstrukturen. Pearson Studium; 4. Auflage 2014."
+      ],
+      "sonstige_informationen": "Studienort: Hagen; SWS gesamt: 4; gepl. Gruppengröße: 45; min. Credits: 3; Studiengangszuordnung: TI und MTI; TI: 0, MTI: 0.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Arbeits- und Lerntechniken",
+      "seite": 9,
+      "modulverantwortung": {
+        "full_name": "Elke Schönenberg-Zickerick",
+        "title": "Dipl.-Ing. MM"
+      },
+      "lehrende": [
+        {
+          "full_name": "Elke Schönenberg-Zickerick",
+          "title": "Dipl.-Ing. MM"
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "2,05",
+      "kontaktzeit": "45 h / 4 SWS",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung 2 SWS; seminaristischer Unterricht 2 SWS, in denen die erworbenen Kenntnisse aus den Vorlesungen praktisch erarbeitet und umgesetzt werden, was eine aktive Teilnahme voraussetzt",
+      "qualifikationsziele": "Die Studierenden wenden die Arbeits- und Lerntechniken und die Grundlagen wissenschaftlichen Arbeitens an; reflektieren das eigene Lernverhalten und gestalten den Wissenserwerb und -transfer; bearbeiten diese anhand der vorgestellten Werkzeuge optimal und effizient, sowohl in Einzelarbeit als auch in Gruppenarbeit; entwickeln Strategien zum gezielten Erwerb von Information und setzen dieses neue Wissen ein, um ihr erarbeitetes Fachwissen aktiv in eine wissenschaftliche Diskussion einzubringen; entwickeln geeignete Lernstrategien und praktizieren diese; definieren Ziele für die eigene Entwicklung, reflektieren ihre Stärken und Schwächen und planen die eigene Entwicklung; arbeiten mit anderen Menschen effektiv und effizient zusammen.",
+      "inhalte": "Gestaltung und Optimierung des Studiums; Selbstmotivation, Selbststeuerung / Verhaltensbeeinflussung und personale Erfolgskriterien; Selbstmanagement; Zeitmanagement; Lernen und Lernstrategien; Kreativitätstechniken; Intuitive und diskursive Problemlösungsmethoden; Informationsbeschaffung; wissenschaftliches Arbeiten; Erweiterung des eigenen Handwerkskoffers um weitere Lernwerkzeuge",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Keine formalen, aber persönliche Voraussetzungen: Engagement, Freude an der Arbeit, Initiative und ähnliche Voraussetzungen",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Karsten, G. (2012): So lernen Sieger. Die 50 besten Lerntipps. München: Wilhelm Goldmann Verlag.",
+        "Knieß, M. (2006): Kreativitätstechniken, Methoden und Übungen. München: Beck im dtv.",
+        "Rost, F. (2012): Lern- und Arbeitstechniken für das Studium. Wiesbaden: VS Verlag für Sozialwissenschaften.",
+        "Schneider, H., Klaus, H. (2008): Mensch und Arbeit. Arbeitsbuch für Studium und Praxis. Düsseldorf: Symposion Publishing.",
+        "Schulz von Thun, F., Ruppel, J., Startmann, R. (2003): Miteinander Reden. Kommunikationspsychologie für Führungskräfte. Reinbek bei Hamburg: Rowohlt.",
+        "Simon, W. (2007): GABALs großer Methodenkoffer. Persönlichkeitsentwicklung. Offenbach: GABAL Verlag.",
+        "Theisen, M. R. (2013): Wissenschaftliches Arbeiten. Erfolgreich bei Bachelor und Masterarbeit. München: Franz Vahlen Verlag"
+      ],
+      "sonstige_informationen": "Studienort: Hagen",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Ausfallsichere Systeme",
+      "seite": 11,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Seminaristischer Unterricht, Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden die einzelnen Themen sowohl in einer Kombination von Frontalunterricht und umfassenden Diskussionen als auch in Form kurzer studentischer Seminarbeiträge besprochen. Im begleitenden Praktikum wird projektähnlich für ein komplexes technisches System eine Steuerung entwickelt, deren Fehlertoleranz entsprechend der Erkenntnisse aus dem seminaristischen Teil der Veranstaltung schrittweise verfeinert wird.",
+      "qualifikationsziele": "Die Studierenden haben die Konzepte der Fehlertoleranz und der Fehlerintoleranz verstanden und sind in der Lage, beide Ansätze in sinnvoller Kombination für technische Aufgabenstellungen anzuwenden. Sie kennen Fehlermodelle, sind in der Lage, für ein bestehendes System Fehlermodelle aufzustellen und daraus entsprechende Fehlertoleranzmechanismen abzuleiten. Sie bewerten verlässliche Systeme hinsichtlich verschiedener Maße.",
+      "inhalte": "Verlässlichkeitsmaße; Systembewertung; Störungsmodelle; Fehlermodellierung; Fehlerdiagnose; Konsensprobleme; Softwarefehlertoleranz; Testverfahren; Fallstudien",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Mikrocontrollerprogrammierung, C-Programmierung",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Vertiefungswahlpflichtmodul",
+        "Ergänzungswahlpflichtmodul"
+      ],
+      "literatur": [
+        "Martin L. Shooman: Reliability of Computer Systems and Networks: Fault Tolerance, Analysis, and Design; John Wiley & Sons; 1. Auflage 2002",
+        "Marvin Rausand: Reliability of Safety-Critical Systems: Theory and Applications; John Wiley & Sons; 2014"
+      ],
+      "sonstige_informationen": "Das Modul entspricht inhaltlich dem englischsprachigen Modul \"Fault-Tolerant Systems\". Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten. Studienort: Ha oder Lüd. Geplante Gruppengröße TI: 42.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Automatisierungssysteme",
+      "seite": 13,
+      "modulverantwortung": {
+        "full_name": "Harald Mundinger",
+        "title": "Prof. Dipl.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Harald Mundinger",
+          "title": "Prof. Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "In dieser Veranstaltung steht der praktische Umgang mit Automatisierungseinheiten im Vordergrund. In der Vorlesung werden die generellen Prinzipien vorgestellt und deren Umsetzung im wesentlichen an einer SPS erläutert. Das dort vermittelte Wissen wird im Praktikum vertieft. Zur Unterstützung erhalten die Studierende auf Wunsch eine Entwicklungsumgebung zur Konfiguration, Programmierung und Simulation von speicherprogrammierbaren Steuerungen, die auch im Labor eingesetzt wird. Diese ermöglicht es, auch außerhalb des Labors Praktikumsaufgaben zu lösen.",
+      "qualifikationsziele": "Die Studierenden beschreiben und erläutern die Methoden der Automatisierung und Systementwicklung, erläutern den Aufbau und die Funktion der einsetzbaren Gerätetechnik, erläutern den Aufbau und die Funktion von modernen SPSen, sind in der Lage, Automatisierungssysteme zu entwerfen und zu konfigurieren, sind in der Lage, einfache digitale Steuerungen und Regelungen in einer SPS zu realisieren, sind in der Lage, einfache Automatisierungsaufgaben zu lösen, beschreiben den Aufbau und die Funktion von modernen Bussystemen zur industriellen Kommunikation und erläutern den Aufbau und die Funktion von Bedien- und Beobachtungssystemen.",
+      "inhalte": "Aufgaben und Komponenten eines Automatisierungssystems; Aufbau und Funktion einer digitalen Automatisierungseinheit; Aufbau und Arbeitsweise einer SPS; Programmiersprachen für speicherprogrammierbare Steuerungen; Gerätetechnik und deren Einsatzgebiete; Hard- und Softwarestrukturen von Automatisierungssystemen; Regelkreisstrukturen und Realisierung digitaler Regler; Bussysteme in der Automatisierungstechnik, Netzwerk-Topologien; OSI-Schichtenmodell, Überblick über Busstandards; Engineering- und Diagnosewerkzeuge für Automatisierungssysteme; Prozessvisualisierung, Man-Machine-Interface.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "min. Credits: 3",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Kombinationsprüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Gevatter, H.J.: Automatisierungstechnik; Springer-Verlag",
+        "Schnell, G.: Bussysteme in der Automatisierungstechnik, Vieweg-Verlag",
+        "Jakoby, W.: Automatisierung -Algorithmen und Programme, Springer-Verlag",
+        "Reinhardt, H.: Automatisierungstechnik, Springer-Verlag",
+        "Reißenweber, B.: Feldbussysteme zur industriellen Kommunikation; Oldenbourg-Verlag",
+        "Früh, K.F. (Hrsg.): Handbuch der Prozessautomatisierung, Oldenbourg-Verlag",
+        "Grötsch, E.: SPS1 Speicherprogrammierbare Steuerungen, Oldenbourg-Verlag",
+        "Strohrmann, G.: Automatisierungstechnik, Oldenbourg-Verlag"
+      ],
+      "sonstige_informationen": "Studienort: Hagen. Bonuspunkte: Durch die erfolgreiche Teilnahme am Praktikum kann eine Verbesserung von bis zu zwei Teilnoten in der Prüfung erreicht werden. Erwartete Vorkenntnisse: Elektrotechnik 1+2, prozedurale Programmierung, Systemarchitektur 1.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Bachelor Thesis",
+      "seite": 15,
+      "modulverantwortung": {
+        "full_name": "alle Professorinnen und Professoren des Fachbereichs",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Professorinnen und Professoren des Fachbereichs",
+          "title": null
+        }
+      ],
+      "workload_stunden": 360,
+      "credits": 12,
+      "studiensemester": "7",
+      "dauer": "9 Wochen",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "30 h",
+      "selbststudium": "330 h",
+      "lehrformen": "Bachelorarbeit",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden beherrschen die Grundlagen des wissenschaftlichen Arbeitens in ihrem Fachgebiet und bearbeiten ingenieurmäßig innerhalb einer vorgegebenen Frist eine praxisorientierte Aufgabe aus dem Bereich des gewählten Studiengangs weitgehend selbstständig. Sie setzen sich dabei kritisch mit wissenschaftlichen Ergebnissen auseinander und ordnen diese in den jeweiligen Erkenntnisstand ein. Sie wenden Grundlagen wissenschaftlicher Forschungsmethodik an, um eigenständige Projekte zu bearbeiten und überwachen und steuern dabei ihren eigenen Fortschritt. Sie präsentieren schriftlich komplexe fachbezogene Inhalte klar und zielgruppengerecht.",
+      "inhalte": null,
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Kenntnisse aus den ersten sechs Semestern",
+      "pruefungsvoraussetzungen": "entfallen",
+      "pruefungsformen": "---",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "17 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Die Bachelor Thesis ist üblicherweise eine anwendungsorientierte Arbeit, in der Wissen in praktische Lösungen umgesetzt werden soll. Sie kann aber auch eine theoretische Arbeit sein. Eine anwendungsorientierte Bachelor Thesis sollte folgende Teilelemente enthalten: Einarbeitung in die Aufgabenstellung; Analyse und Lösungsansatz; Modellierung und Spezifikation; Umsetzungsstrategie und Realisierung; Verifikation und Bewertung der Ergebnisse; Wissenschaftliche Dokumentation unter Berücksichtigung der o.a. Teilelemente. Die Bachelor Thesis ist eine weitgehend selbstständige Durchführung einer ingenieurwissenschaftlichen Arbeit unter Betreuung. Sie wird typisch als Einzelarbeit ausgegeben, kann aber auch eine Gruppenarbeit sein, wobei bei einer Gruppenarbeit jeder Teilnehmer eigenständig einen Teil der Aufgabenstellung bearbeiten muss. Die Arbeit kann in der Hochschule oder einem Unternehmen durchgeführt werden. Literatur: Abhängig vom Thema.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Betriebssysteme",
+      "seite": 17,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "2,05",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Es werden die Funktionen eines Standard-Betriebssystems erläutert und die Systemfunktionen vorgestellt, die zur Realisierung systemnaher Problemstellungen verfügbar sind. Im Praktikum werden unter dem Betriebssystem Linux systemnahe Programme entwickelt und getestet. Darüber hinaus wird eine einfache Multitaskingumgebung auf einem Mikrocontroller realisiert. Zur Unterstützung bei der Erarbeitung der Inhalte existiert ein umfangreicher Foliensatz.",
+      "qualifikationsziele": "Die Studierenden haben den prinzipiellen Aufbau eines Betriebssystems verstanden und kennen die Funktionsweise der einzelnen Bestandteile eines Betriebssystems. Sie sind in der Lage, dieses allgemeine Wissen auf konkrete Betriebssysteme anzuwenden und solche Betriebssysteme hinsichtlich der Anforderungen beim Einsatz in technischen Systemen zu beurteilen. Sie entwickeln technische Anwendungen unter Standardbetriebssystemen (Schwerpunkt Linux).",
+      "inhalte": "Aufbau von Standard-Betriebssystemen, Prozesse, Threads, Speicherverwaltung und Zugriffsschutz, Dateisysteme Inter-Prozess-Kommunikation unter System V - IPC, Ausnahmebehandlung und Signale. Alle Themen werden zunächst allgemein gehalten, wobei eine Vertiefung am Beispiel UNIX/Linux durchgeführt wird.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "C-Programmierkenntnisse; Programmierung von Mikrocontrollern",
+      "pruefungsvoraussetzungen": "keine Angabe",
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "5 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "W. Stallings: Operating Systems - Internals and Design Principles; 8th Edition; Pearson 2014",
+        "E. Glatz: Betriebssysteme: Grundlagen, Konzepte, Systemprogrammierung; dpunkt.Verlag 2015",
+        "A. S. Tanenbaum: Moderne Betriebssysteme; 3. Auflage, Pearson Studium 2009",
+        "S. A. Rago, W. Richard Stevens: Advanced Programming in the UNIX Environment; 3rd edition; Addison Wesley 2013"
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten. Studienort: Hagen. Geplante Gruppengröße: 40. SWS gesamt: 4.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Cryptography",
+      "seite": 19,
+      "modulverantwortung": {
+        "full_name": "Annika Meyer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Annika Meyer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "In the lecture course, the students are presented with concepts, methods, protocols and cryptographic primitives, and with practically relevant attacks. The laboratory comprises implementing those cryptographic methods, deploying attacks on some unprotected implementations and taking countermeasures. Here the students also use well-established crypto libraries.",
+      "qualifikationsziele": "The students understand the IT security key concepts of integrity, confidentiality, authenticity and non-repudiability. Moreover, the students are aware of the different security notions for symmetric and for asymmetric cryptosystems and they know which cryptographic primitives and protocols are considered secure today. In specific cases, they are able to design and to implement IT security concepts which provide the above security objectives. If appropriate, the students use well-established open source implementations of cryptographic protocols and primitives.\n\nHaving attacked several IT security measures in different ways, the students have a profound understanding of practical security, especially of implementation issues. They apply appropriate countermeasures against those practical attacks.",
+      "inhalte": "Basics: IT security objectives\n\nCryptographic primitives:\n- symmetric ciphers (stream ciphers, (lightweight) block ciphers and modes of operation, AES)\n- asymmetric ciphers (RSA, elliptic curve cryptography)\n- hash functions (SHA functions family)\n\nCryptographic Protocols:\n- Diffie Hellman key agreement\n- hybrid cryptosystems\n- digital signatures\n- certificates\n\nPractical attacks and counter measures:\n- side channel attacks\n- dictionary attacks\n- attacks on low-entropy keys",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "min. Credits 3",
+      "pruefungsvoraussetzungen": "bestandene Prüfung",
+      "pruefungsformen": "Hausarbeit mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Eckert, Claudia: IT-Sicherheit. Konzepte - Verfahren - Protokolle. Oldenbourg Verlag",
+        "Welschenbach, Michael: Cryptography in C and C++. Apress-Verlag"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Datenbanken",
+      "seite": 21,
+      "modulverantwortung": {
+        "full_name": "Studiendekan/N.N.",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Studiendekan/N.N.",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Sem. Unterricht; Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden die einzelnen Themen sowohl in einer Kombination von Frontalunterricht und umfassenden Diskussionen als auch in Form kurzer studentischer Seminarbeiträge besprochen. Im begleitenden Praktikum wird der Umgang mit DBMS geübt, es werden Datenbanken mittlerer Komplexität angelegt und in projektähnlicher Weise Datenbankanwendungen entwickelt.",
+      "qualifikationsziele": "Die Studierenden kennen die verschiedenen Arten von Datenbanken und sind in der Lage, anhand einer Aufgabenstellung eine Datenbank auszuwählen. Sie sind mit dem Aufbau von Datenbankanwendungen vertraut und können diese für kleine Problemstellungen entwickeln. Sie entwerfen Datenbanken mit dem ERM (Entity Relationship Model). Die Abfragesprache SQL ist den Studierenden vertraut und sie sind in der Lage, auch komplexe Anfragen in SQL zu stellen. Sie beherrschen den praktischen Umgang mit einem ausgewählten Datenbank-Managementsystem und sind in der Lage, dieses Wissen auf andere Systeme zu verallgemeinern.",
+      "inhalte": "Grundlagen; Datenbankentwurf; Entity Relationship Model (ERM), Normalisierung; Abfragesprache SQL (Structured Query Language); Datenbank-Techniken (Transaktionskonzept, Sperren, Index, ...); Datenbankanwendungen; Praktischer Umgang mit einem DBMS; Netzwerkeinbindung von Datenbanken",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET, MT, TI, MTI",
+      "besondere_teilnahmevoraussetzungen": "nein",
+      "pruefungsvoraussetzungen": "Grundlegende Programmierkenntnisse",
+      "pruefungsformen": "Klausur; mündliche Prüfung; Kombinationsprüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Seminaristischer Unterricht; Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Werden in der Veranstaltung bekanntgegeben"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Digitale Systeme 1",
+      "seite": 23,
+      "modulverantwortung": {
+        "full_name": "Karol Niewiadomski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karol Niewiadomski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "In der Vorlesung werden die wichtigsten Sprachelemente von VHDL vorgestellt und ihre Anwendung anhand einfacher, praxisnaher Schaltungsbeispiele in VHDL erläutert. Zur Unterstützung bei der Erarbeitung der Inhalte existiert ein umfangreiches Skript. In den Übungen sind einfache digitale Schaltungen mit VHDL zu beschreiben und ihre Funktionsweise unter Quartus II und ModelSim am Rechner zu überprüfen und zu simulieren. Die notwendige Entwicklungssoftware steht auf den Internetseiten von Altera kostenlos zur Verfügung. Im Praktikum sind verschiedene digitale Systeme (Zähler, Rechenwerke, Schnittstellen) unter Quartus II in VHDL zu entwickeln und auf dem DE2 Board von Altera in Hardware zu realisieren. Dafür besteht eine Teilnahmepflicht, da das Lernziel nur durch das Arbeiten an den dort vorhandenen Entwicklungsboards und experimentellen Einrichtungen erzielt werden kann.",
+      "qualifikationsziele": "Nach Teilnahme an allen Veranstaltungen des Moduls haben die Studierenden den Einsatz und die Anwendung von Hardwarebeschreibungssprachen wie VHDL in der kombinatorischen und in der sequenziellen Logik verstanden. Der Aufbau programmierbarer, digitaler Bausteine wie PLDs, CPLDs, und FPGAs wurde verstanden, und diese können für die Entwicklung digitaler Schaltungen eingesetzt werden. Die Studierenden haben gelernt, ein professionelles Hardware Entwicklungssystem wie Quartus II von Altera für die Entwicklung eigener digitaler Systeme einzusetzen und anzuwenden. Dazu benutzen sie das Entwicklungsboard DE2 von Altera. Sie können dieses programmieren und seine Schnittstellen analysieren und nutzen.",
+      "inhalte": "Einführung in das Hardware Entwicklungssystem Quartus II von Altera (Compiler, Fitter, Simulator)\nAufbau und Funktion des DE2 Entwicklungsboards\nEinführung in VHDL (Zielsetzung, Sprachelemente)\nEntwurf von Schaltnetzen mit VHDL (Mitläufige Programmierung, kombinatorische Systeme)\nEntwurf von Schaltwerken mit VHDL (Sequentielle Sprachstrukturen, Register, Zähler, FSM)\nAufbau und Arbeitsweise von programmierbaren Bausteinen (PLDs, CPLDs, FPGAs, ASICs)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Teilnahmepflicht im Praktikum",
+      "pruefungsvoraussetzungen": "keine expliziten Prüfungsvoraussetzungen angegeben; Voraussetzung für Vergabe der Credits: bestandene Prüfung",
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Vorlesung, Übung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Brown, Stephen; Vranesic, Zvonko; 2008: \"Fundamentals of Digital Logic with VHDL Design\". McGraw Hill",
+        "Brown, Stephen; 2013: \"Studyguide for Fundamentals of Digital Logic with VHDL Design\". Academic Internet Publ.",
+        "Dueck, Rober K.; 2011: \"Digital Design with CPLD Applications and VHDL\". Thomson, Demar Learning",
+        "Ritter, Jörg; Molitor, Paul; 2004: \"VHDL - Eine Einführung\". Pearson Studium",
+        "Reichardt, Jürgen; Schwarz, Bernd; 2015: \"VHDL-Synthese\". Oldenbourg Verlag",
+        "Urbanski, Klaus; Woitowitz, Roland; 2012: \"Digitaltechnik\". Springer Verlag",
+        "http://www.altera.com"
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Digitale Systeme 2",
+      "seite": 25,
+      "modulverantwortung": {
+        "full_name": "Karol Niewiadomski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karol Niewiadomski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "In der Vorlesung werden Codes und ihre Bedeutung zur verlustlosen Datenkompression und zur Fehler erkennenden bzw. Fehler korrigierenden Datenübertragung vorgestellt und an praktischen Beispielen erläutert. Es existiert ein umfangreiches Skript. In den Übungen werden digitale Codes für konkrete Problemstellungen entwickelt und ihre Eigenschaften anlysiert. Für die Codierung/Decodierung werden Schaltungen in VHDL entworfen und unter Quartus II am Rechner simuliert. Die notwendige Entwicklungssoftware steht auf den Internetseiten von Altera kostenlos zur Verfügung. Im Praktikum werden auch komplexe digitale Systeme in mehreren Entwicklungsstufen unter Quartus II in VHDL konstruiert und auf dem DE2 Board realisiert. Es besteht eine Teilnahmepflicht, da das Lernziel nur durch das Arbeiten an den dort vorhandenen Entwicklungsboards und experimentellen Einrichtung erreicht werden kann.",
+      "qualifikationsziele": "Nach erfolgreichem Abschluss des Moduls verstehen die Studierenden VHDL praxisnah anzuwenden. Die Arbeitsweise, der allgemeine Einsatz und die Anwendung von Codes wurde kennengelernt und verstanden. Der Aufbau und die Anwendung spezieller Codes wie Quellcodes und Kanalcodes wurde verstanden. Die Codes können angewendet und ihre Eigenschaften exemplarisch analysiert werden. Schaltungen zur Kanal-Codierung und -Decodierung können in VHDL entworfen und realisiert werden.",
+      "inhalte": "Grundlagen der Codierung; Grundlegende Begriffe der Informationstheorie; Die Quellencodierung (Huffman-Code, Arithmetischer Code, Lauflängencodierung, Katalogbasierte Codierungen); Die Kanalcodierung (Blockcodes, zyklische Codes, BCH-Codes, RS-Codes); Faltungscodes (Trellisdiagramme, Viterbi Algorithmus, Punktierung, Hard- und Softdecision); Realisation von Codern in VHDL",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Teilnahmepflicht im Praktikum",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Vorlesung, Übung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Bossert, Martin; 2014: \"Kanalcodierung\", Springer Verlag.",
+        "Dankmeier, Wilfrid; 2006: \"Grundkurs Codierung\", Vieweg Verlag.",
+        "Neubauer, Andre; 2006: \"Informationstheorie und Quellencodierung\", Schlembach Fachverlag.",
+        "Neubauer, Andre; 2006: \"Kanalcodierung\", Schlembach Fachverlag.",
+        "Sweeney, Peter; 1992: \"Codierung zur Fehlererkennung und Fehlerkorrektur\", Hanser Verlag.",
+        "Werner, Martin; 2008: \"Information und Codierung\", Vieweg-Teubner.",
+        "http://www.altera.com"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Digitaltechnik",
+      "seite": 27,
+      "modulverantwortung": {
+        "full_name": "Karol Niewiadomski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karol Niewiadomski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Die Lehrveranstaltungen werden als Vorlesungen und Übungen angeboten. In den Vorlesungen werden Begriffe, Analyse- und Syntheseverfahren und Methoden der Digitaltechnik erläutert und an praktischen Beispielen veranschaulicht. Zur Unterstützung bei der Erarbeitung der Vorlesungsinhalte existiert ein umfangreiches Skript. Die Übungen dienen zur Vertiefung des Stoffes und finden in kleineren Gruppen statt. Im Übungsunterricht werden Aufgaben (mit Lösungen) vorgestellt und von den Studierenden selbstständig bearbeitet, die Lösungen werden gemeinsam analysiert und diskutiert. Die Entwicklung von einfachen VHDL Programmen wird am Rechner vorgenommen und von den Studierenden mit Hilfe von ModelSim simuliert und untersucht.",
+      "qualifikationsziele": "Nach Teilnahme an allen Veranstaltungen des Moduls haben die Studierenden die Unterschiede zwischen analogen und digitalen Systemen verstanden. Sie können Zahlensysteme anwenden und in einander umformen. Die Grundlagen der Boole'schen Algebra haben Sie verstanden und können damit einfache digitale Netze analysieren und entwerfen. Die Studierende besitzen elementare Grundkenntnisse der Hardwarebeschreibungssprache VHDL und können diese im Rahmen von Entwicklungssystemen wie ModelSim von Mentor Graphics / Altera für kombinatorische Logiken einsetzen und anwenden. Der Aufbau und die Arbeitsweise digitaler Bauelemente und Halbleiterspeicher kann erinnert werden. Der/die Studierende ist am Ende der Veranstaltung in der Lage, eigenständig, einfache digitale Schaltungen zu analysieren, zu entwerfen und zu simulieren. Dazu werden Verfahren zur systematischen Analyse und zur (rechnerbasierten) Entwicklung von Digitalen Schaltungen im Übungsunterricht vorgestellt und von den Studierenden aktiv angewendet.",
+      "inhalte": "Begriffe, Zahlensysteme und Codes; Rechnen in Binärsystemen; Boole'sche Algebra; Verknüpfungen und Schaltsymbole; Analyse und Synthese einfacher digitaler Schaltnetze; Elementare Grundlagen der Hardwarebeschreibungssprache VHDL; Handhabung und Einsatz der ModelSim ALTERA Starter Edition; Entwicklung einfacher digitaler Schaltungen (Schaltnetze) in VHDL; Beschreibung von Schaltwerken (Flipflops); Grundlagen digitaler Bauelemente und Speicher (TTL, CMOS).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "73",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Beuth, K.; 2006: Digitaltechnik, Vogel Verlag",
+        "Borgmeyer, J.; 2009: Grundlagen der Digitaltechnik, Hanser Verlag",
+        "Fricke, K.; 2014: Digitaltechnik, Springer-Vieweg Verlag",
+        "Reichardt, J.; 2013: Lehrbuch Digitaltechnik, Oldenbourg Verlag",
+        "Urbanski, K.; Woitowitz, R.; 2012: Digitaltechnik, Springer Verlag",
+        "Wöstenkühler, G.W.; 2016: Grundlagen der Digitaltechnik, Hanser Verlag"
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Echtzeitsysteme",
+      "seite": 29,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Vorlesung; Praktikum",
+      "lehr_und_lernform": "In der Vorlesung werden die theoretischen Grundlagen Bezug zu einem realen Echtzeitsystem (freeRTOS) erläutert. Im Praktikum werden die erarbeiteten Kenntnisse vertieft und praktisch angewendet. Dazu wird eine Reihe eher kleiner Praktikumsversuche bearbeitet, die jeweils ein spezielles Problem zum Inhalt haben. Schwerpunkt im Praktikum ist zudem die strukturierte Fehlersuche in Echtzeitprogrammen. Abschließend müssen die Studierenden die Implementierung mit dem aufgezeichneten Timing-Diagramm der Task-Verläufe erläutern und es werden gegebenenfalls Verbesserungsmaßnahmen diskutiert.",
+      "qualifikationsziele": "Die Studierenden haben die Grundlagen von Echtzeitsteuerungen verstanden und sind in der Lage, kleinere Echtzeitanwendungen zu realisieren. Sie kennen den Aufbau und die prinzipielle Funktionsweise von Echtzeitbetriebssystemen und sind in der Lage, auf Basis des Betriebssystems freeRTOS Echtzeitlösungen strukturiert zu implementieren. Sie kennen grundlegende Verfahren des Echtzeitschedulings und sie können mit dem Problem der Prioritäteninvertierung umgehen. Ihnen ist die Problematik des \"parallelen Programmierens\" vertraut und sie können verschiedene Synchronisations- und Taskkommunikationsverfahren einsetzen. Die Grundlagen der Echtzeitkommunikation sind ihnen bekannt.",
+      "inhalte": "Einführung in die Echtzeitprogrammierung, Definitionen und Anforderungen; Funktionsweise von Echtzeit-Betriebssysteme, Task Management; Echtzeitscheduling, Online- und Offlineverfahren; Grundlagen der Task-Synchronisation; Das Problem der Prioritäteninvertierung; Interrupts und Treiber; Abschätzung der längstmöglichen Ausführungszeit; Grundlagen der Task-Kommunikation; Grundlagen der Echtzeit-Kommunikation; Realisierung von Echtzeitanwendungen mit dem Betriebssystem freeRTOS in C (mit Bezug zu den obigen Themen)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "C-Programmierungskenntnisse; grundsätzliche Arbeitsweise von Rechnern",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "15",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "E. Kienzle, J. Friedrichs: Programmierung von Echtzeitsystemen; Hanser Verlag 2009",
+        "Qing Li: Real-Time Concepts; CRC Press 2003",
+        "freeRTOS: http://www.freertos.org; [03/2015]",
+        "C.M. Krishna, K.G. Shin, Real-Time Systems, McGraw-Hill, 1997",
+        "Jane W. S. Lui, Real-Time Systems, Prentice Hall, 2000",
+        "W. Stallings: Operating Systems, 5th ed., Prentice Hall, 2004"
+      ],
+      "sonstige_informationen": "Damit die Studierenden vorbereitende Arbeiten auch außerhalb des Labors durchführen können, existiert ein Simulator, der den Steuerrechner und einen Teil der im Labor verfügbaren Peripherie simuliert.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Effiziente Algorithmen",
+      "seite": 31,
+      "modulverantwortung": {
+        "full_name": "Steffen Helke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Steffen Helke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Sem. Unterricht; Übung; Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden grundlegende Konzepte und Methoden des erweiterten Algorithmenentwurfs in interaktiver Form vermittelt. Hierzu gehören Frontalunterricht und offene Diskussionsrunden. In den vorlesungsbegleitenden Übungen und Praktika entwerfen die Studierenden unter Anleitung eigene Algorithmen in Pseudocode und setzen ausgewählte Lösungen in einer Programmiersprache praktisch um.",
+      "qualifikationsziele": "Die Studierenden kennen fortgeschrittene Datenstrukturen und Algorithmen zur effizienten Lösung von Standardproblemen der Informatik. Sie kennen Bewertungskriterien, um die Qualität und Effizienz eines gegebenen Algorithmus fundiert zu bewerten. Sie können für ein gegebenes Algorithmenproblem eine geeignete Entwurfsmethode auswählen, den Lösungsalgorithmus in Pseudocode notieren und schließlich den Algorithmus in einer konkreten Programmiersprache umsetzen. Sie sind dazu in der Lage, für ausgewählte Algorithmen Korrektheitsbeweise anzugeben.",
+      "inhalte": "Methoden zum Entwurf effizienter Algorithmen; Prinzipien zur Beurteilung der Qualität und Effizienz von Algorithmen; Korrektheit von Algorithmen (Hoare-Kalkül); Graphenalgorithmen (Tiefen-, Breitensuche, Spannbäume, Kürzeste Wege); Algorithmen für Optimierungsprobleme (Branch-and-Bound, Backtracking, Dynamische Programierung, Greedy-Algorithmen, Heuristische Suche)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Inhalte der Veranstaltung \"Algorithmen und Datenstrukturen\" und \"Prozedurale Programmierung\"",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "0 % (TI), 0 % (MTI)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Thomas H. Cormen, Charles E. Leiserson, Ronald Rivest, Clifford Stein: Algorithmen - Eine Einführung. Oldenburg Verlag, 4. Auflage, 2013.",
+        "Thomas Ottmann, Peter Widmeyer: Algorithmen und Datenstrukturen. Springer-Verlag, 6. Auflage, 2017.",
+        "Robert Sedgewick, Kevon Wayne: Algorithmen und Datenstrukturen. Pearson Studium, 4. Auflage, 2014."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Einführung in die Messtechnik",
+      "seite": 33,
+      "modulverantwortung": {
+        "full_name": "Harald Mundinger",
+        "title": "Prof. Dipl.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Harald Mundinger",
+          "title": "Prof. Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std",
+      "selbststudium": "105 Std",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Diese Veranstaltung ist anwendungsorientiert und vermittelt den Studierenden ein grundsätzliches Verständnis der Messverfahren und Komponenten der Messtechnik.",
+      "qualifikationsziele": "Nach dem Besuch des Moduls haben die Studierenden ein Grundverständnis der Aspekte, die beim Messen elektrischer sowie einiger anderer physikalischer Größen zu berücksichtigen sind. Sie verstehen Vierleitermessung, Wechselstrom-Messbrücken und grundlegende Messverstärkerschaltungen und analysieren diese Schaltungen. Sie kennen den Aufbau einer digitalen Messwerterfassungskette, verstehen die wichtigsten AD- und DA-Wandler-Prinzipien und wählen diese anwendungsspezifisch aus. Weiterhin verstehen sie die prinzipielle Funktion eines digitalen Speicheroszilloskops und können es nutzen. Für die Messgrößen Temperatur, Druck, Luftfeuchte sowie für einige lichttechnische Größen kennen sie die Eigenschaften der wichtigsten Sensoren und wählen diese anwendungsspezifisch aus.",
+      "inhalte": "Es werden grundlegende Kenntnisse in den Bereichen elektrisches Messen elektrischer Größen, analoge und digitale Messelektronik, digitale Messsysteme und einige Grundlagen der Messsignalverarbeitung vermittelt. Inhalte: Grundlagen der Messtechnik; Maßeinheiten; Messfehler und Fehlerarten; Kenngrößen von Signalen; Messen elektrischer Größen, u.a. mit Drei- und Vierleiterschaltungen; Gleich- und Wechselstrom-Messbrücken; Messverstärker und Grundschaltungen mit Operationsverstärkern; Digitale Messwerterfassungssysteme; grundlegende Digital-Analog- und Analog-Digitalwandler; Funktionsweise digitaler Speicheroszilloskope; Messen ausgewählter nichtelektrischer Größen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Mathematik: Rechnen im komplexen Zahlenraum; Integrieren. Elektrotechnik: Analyse von Wechselstromnetzwerken im Zeitbereich und komplexe Wechselstromrechnung.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Diese Veranstaltung ist anwendungsorientiert und vermittelt den Studierenden ein grundsätzliches Verständnis der Messverfahren und Komponenten der Messtechnik.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "E. Schrüfer: Elektrische Messtechnik, 11. Auflage, Carl-Hanser-Verlag, 2014",
+        "J. Hoffmann: Taschenbuch der Messtechnik, 7. Auflage, Carl-Hanser-Verlag, 2015",
+        "W. Kester (Analog Devices): The Data Conversion Handbook, 2005 (im Internet als Download: www.analog.com)"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Einführung in die Regelungstechnik",
+      "seite": 35,
+      "modulverantwortung": {
+        "full_name": "Harald Mundinger",
+        "title": "Prof. Dipl.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Harald Mundinger",
+          "title": "Prof. Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "42",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Diese Veranstaltung ist praktisch orientiert und soll den Studierenden ein grundsätzliches Verständnis der Zusammenhänge der Mess-, Steuer- und Regelungstechnik vermitteln. Auf die Anwendung der Laplace-Transformation wird verzichtet und stattdessen an Vorwissen aus der Elektrotechnik angeknüpft. Die Vorlesung vermittelt überwiegend physikalische Zusammenhänge und praktisches Faktenwissen, das in den Übungen u.a. durch Simulation der Regelkreise am Rechner vertieft wird.",
+      "qualifikationsziele": "Die Studierenden kennen den grundlegenden Aufbau einer Steuerung und einer Regelung und verstehen, welchen Einfluss die Eigenschaften der Messwerterfassung auf Regelungen haben. Sie können das Gegenkopplungsprinzip herleiten und anwenden. Insbesondere kennen sie die grundlegenden Begriffe der Regelungstechnik gemäß IEC 60050-351 und können diese auf technische und nicht-technische Systeme übertragen. Sie können für einfache Systeme aus physikalischen Gleichungen einen Wirkungsplan erstellen, mit Hilfe der Wirkungsplan-Algebra vereinfachen und mit MatLab/Simulink simulieren. Sie kennen die Eigenschaften der elementaren Übertragungsglieder im Zeit- und im Frequenzbereich und können daraus die Eigenschaften verschalteter Übertragungsglieder herleiten. Sie können im Zeit- und im Frequenzbereich den stationären Zustand von Regelungen bestimmen und anhand von Bode-Diagrammen grundlegende Stabilitätsuntersuchungen durchführen. Anhand von Einstellregeln können sie einen PID-Regler parametrieren und verstehen anhand des Bode-Diagramms die resultierenden Eigenschaften der Regelung. Weiterhin verstehen sie das Prinzip der Störgrößenaufschaltung und der Kaskadenregelung und können diese auf konkrete Aufgabenstellungen übertragen. Sie können Zweipunkt- und Dreipunktregler im Zeitbereich analysieren und aus Parametern zeitkontinuierlicher Regler die Differenzengleichungen digitaler Regler bestimmen.",
+      "inhalte": "Abgrenzung Steuerung / Regelung und grundlegende Anforderungen an Regelungen; Betrachtung von Messsystemen im Hinblick auf regelungstechnische Aufgabenstellungen; Beispiele technischer und nicht-technischer Regelkreise; Gegenkopplungsprinzip und grundlegende Begriffe (insb. IEC 60050-351); Wirkungsplan; Modellbildung einfacher Systeme und Einführung in die Simulation (MatLab/Simulink); Übertragungsglieder und deren Eigenschaften im Zeit- und im Frequenzbereich; Ermittlung des stationären Zustands von Regelungen; Bode-Diagramm und grundlegende Stabilitätsuntersuchungen (i. W. Phasenrand); PID-Regler und dessen Parametrierung mit Einstellregeln; kurzer Überblick: Störgrößenaufschaltung und Kaskadenregelungen; Zweipunkt- und Dreipunktregler im Zeitbereich; kurzer Überblick: Digitale Regler.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Mathematik: Rechnen im komplexen Zahlenraum; Integrieren; Lösen linearer gewöhnlicher Differentialgleichungen. Elektrotechnik: Analyse von Wechselstromnetzwerken im Zeitbereich; komplexe Wechselstromrechnung. Grundlegende Kenntnisse der Messtechnik.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, mündliche Prüfung, Hausarbeit, Kombinationsprüfung, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Vorlesung, Übung; praktisch orientiert mit Simulation der Regelkreise am Rechner",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "H. Lutz: Taschenbuch der Regelungstechnik, 10. Auflage, Europa-Lehrmittel, 2014",
+        "H. Czichos: Mechatronik - Grundlagen und Anwendungen technischer Systeme, Vieweg & Teubner Verlag, 2008",
+        "O. Föllinger: Regelungstechnik: Einführung in die Methoden und ihre Anwendung, 10. Auflage, Verlag Hüthig, 2008",
+        "Jörg Kahlert: Crashkurs Regelungstechnik, 2. Auflage, VDE VERLAG GmbH, 2015"
+      ],
+      "sonstige_informationen": "Studienort: Hagen. SWS gesamt: 4. Geplante Gruppengröße: 30. Min. Credits: 3. Das Modul ist für TI, MTI und WI-EuG verwendbar; in TI als Pflichtmodul, zusätzlich als Ergänzungswahlpflichtmodul ausgewiesen.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Elektronik 1",
+      "seite": 37,
+      "modulverantwortung": {
+        "full_name": "Meike Barfuß",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Meike Barfuß",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "Vorlesung zur Vermittlung des Stoffes; vorlesungsbegleitende Übung zur Anwendung und Vertiefung des Stoffes; zusätzliche Übungsaufgaben zum eigenständigen Arbeiten mit den Lerninhalten; im Praktikum Berechnung und Aufbau eingeführter Schaltungen mit anschließenden Messungen und Simulationen (PSpice) nach Anleitung; zehnminütiger vorbereiteter Vortrag zu den Inhalten des Praktikums.",
+      "qualifikationsziele": "Am Ende der Lehrveranstaltung kennen und erläutern die Studierenden Funktion, Aufbau und Verwendung gängiger elektronischer Grundbauelemente und Grundschaltungen. Neben den physikalischen Grundlagen verstehen sie auch die idealisierte mathematische Beschreibung dieser Bauelemente sowie deren Grenzen in Bezug auf Toleranzen, Temperatur- und Frequenzverhalten und wenden sie an. So analysieren sie kleine lineare und nichtlineare Schaltungen im Zeit- und Frequenzbereich, z.B. RC-Hoch- und Tiefpässe, Begrenzer-Schaltungen und Transistorschalter. Als Hilfsmittel zu Analyse und Design setzen sie neben der Schaltungsberechnung auch die Simulation ein. Im Praktikum bauen sie unter Anleitung einige vorbereitete Schaltungen auf und verifizieren so ihre Berechnungen unter Zuhilfenahme der erforderlichen Messgeräte. Sie arbeiten mit Datenblättern. Im Laufe der Veranstaltung verstehen sie auch die Grundzüge ingenieurmäßigen Denkens und Arbeitens.",
+      "inhalte": "Grundschaltungen mit Spulen und Kondensatoren im Zeit- und Frequenzbereich; lineare Operationsverstärkerschaltungen; Einführung in die Halbleiterphysik; Dioden; Funktion und Großsignalverhalten von Bipolartransistoren und MOS-FETs; Aufbau und Funktion logischer Grundschaltungen; grundlegendes zu Design und Aufbau elektronischer Schaltungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET)",
+      "besondere_teilnahmevoraussetzungen": "Differential- und Integralrechnung, Exponential- und Logarithmusfunktion; Komplexe Wechselstromrechnung; Berechnung linearer Netzwerke; Digitaltechnik.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, mündliche Prüfung, E-Klausur; Antwortwahlverfahren markiert.",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "0 %",
+      "lehr_und_lernformen": "Vorlesung, Übung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Böhmer, Erwin: Elemente der angewandten Elektronik, Vieweg, 2009",
+        "Lindner, Brauer, Lehmann: Taschenbuch der Elektrotechnik und Elektronik, Fachbuchverlag Leipzig, 2004",
+        "Millman, J.; Grabel, A.: Microelectronics, McGraw-Hill, 1988",
+        "Oehme, W.F.; Huemer, M.; Pfaff, M.: Elektronik und Schaltungstechnik, Hanser, 2011",
+        "Tietze, U.; Schenk, C.: Halbleiterschaltungstechnik, Springer, 2012",
+        "Beetz, Bernhard: Elektroniksimulation mit PSpice, Vieweg, 2008",
+        "Heinemann, Robert: PSpice, Einführung in die Elektroniksimulation, Hanser, 2009"
+      ],
+      "sonstige_informationen": "Studienort: Hagen; geplanter zehnminütiger Vortrag zu Praktikumsinhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Elektrotechnik 1",
+      "seite": 39,
+      "modulverantwortung": {
+        "full_name": "Sven Exnowski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Sven Exnowski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Am Ende der Lehrveranstaltung beschreiben die Studierenden die grundlegenden Eigenschaften des elektrostatischen Feldes und des elektrischen Strömungsfeldes. Sie führen Berechnungen an einfachen linearen und nichtlinearen elektrischen Gleichstromnetzwerken durch und können die Ergebnisse interpretieren und analysieren. Die Studierenden verstehen die grundlegenden Vorgänge in Kondensatoren und können einfache Berechnungen bzgl. der elektrischen Eigenschaften und Dimensionierung von Kondensatoren sicher durchführen.",
+      "inhalte": "Grundbegriffe und Basisgrößen des elektrischen Strömungsfeldes; Der elektrische Grundstromkreis; Der verzweigte Stromkreis; Gesetze zur Berechnung elektrischer Stromkreise; Verfahren zur Berechnung linearer Netzwerke; Elektrische Energie und elektrische Leistung; Wirkungsgrad und Anpassung; Nichtlineare Gleichstromkreise; Die elektrischen Feldgrößen; Berechnung einfacher elektrostatischer Felder; Die Kapazität von Kondensatoren; Zusammenschaltung von Kondensatoren; Verschiebestrom; Energie des elektrostatischen Feldes; Kräfte im elektrostatischen Feld",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Hagmann, G.: \"Grundlagen der Elektrotechnik\", AULA-Verlag (2013)",
+        "Hagmann, G.: \"Aufgabensammlung zu den Grundlagen der Elektrotechnik\", AULA-Verlag (2013)",
+        "Lindner, H.: \"Elektroaufgaben, B.1\", Hanser (2009)",
+        "Nerreter, W.: \"Grundlagen der Elektrotechnik\", Hanser (2006)",
+        "Weißgerber W.: \"Elektrotechnik für Ingenieure 1\", Vieweg (2009)"
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Elektrotechnik 2",
+      "seite": 41,
+      "modulverantwortung": {
+        "full_name": "Sven Exnowski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Sven Exnowski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "In den Vorlesungen werden theoretische Grundlagen, Begriffe und Methoden erläutert und auf praktische Beispiele und Übungsaufgaben angewendet. Die Übungen dienen zur Vertiefung des Stoffes und finden in kleineren Gruppen statt. Es werden in Hausarbeit bearbeitete Aufgaben vorgestellt oder Aufgaben selbstständig bearbeitet. Die Lösungen werden analysiert und diskutiert. Hierbei erhalten die Studierenden bei Bedarf individuelle Hilfestellung. Das Praktikum wird im Labor durchgeführt. In kleinen Teilnehmergruppen werden Laborversuche durchgeführt, einfache Schaltungen aufgebaut und diese messtechnisch erfasst. Die Messungen werden ausgewertet und die Ergebnisse im Rahmen einer schriftlichen Ausarbeitung dargestellt. Die Teilnahme am Praktikum ist anwesenheitspflichtig, da die Lernergebnisse nur durch das praktische Arbeiten an den vorhandenen Laboraufbauten erreicht werden können.",
+      "qualifikationsziele": "Die Studierenden sind in der Lage, physikalische Zusammenhänge der Elektrizitätslehre und des Magnetismus zu erläutern. Sie können ihr Wissen bei der Lösung von Aufgaben aus dem Bereich der magnetischen Felder anwenden. Mithilfe der komplexen Rechnung und Zeigerdiagrammen lösen sie einfache Wechselstromnetzwerke. Die Studierenden sind in der Lage, einfache Gleich- und Wechselstromschaltungen praktisch aufzubauen und Spannungen und Ströme in der Schaltung zu messen. Sie beschreiben die Ergebnisse und dokumentieren sie in einem technischen Bericht.",
+      "inhalte": "Das magnetische Feld: Die magnetischen Feldgrößen; Das Durchflutungsgesetz; Berechnung einfacher magnetischer Felder (stromdurchflossener Leiter, Koaxialleitung); Kräfte im magnetischen Feld (stromführender Leiter, bewegte Ladung im Magnetfeld); Das Induktionsgesetz; Selbstinduktivität und Gegeninduktivität. Wechselstromtechnik: Sinusförmige Wechselgrößen; Mittelwerte periodischer zeitabhängiger Größen; Wechselstromwiderstände; Berechnung einfacher Wechselstromnetze; Leistungen im Wechselstromkreis. Einführung in Drehstromsysteme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Kenntnisse der Elektrotechnik 1: Netzwerkberechnung, elektrisches Feld und Strömungsfeld; Mathematische Grundlagen: insbesondere komplexe Zahlen und Grundkenntnisse der Differential- und Integralrechnung",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "0 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik, AULA-Verlag, 2013",
+        "Hagmann, G.: Aufgabensammlung zu den Grundlagen der Elektrotechnik, AULA-Verlag, 2013",
+        "Weißgerber W.: Elektrotechnik für Ingenieure, Band 1 und 2, Springer Vieweg, 2015",
+        "Weißgerber W.: Elektrotechnik für Ingenieure - Klausurenrechnen, Springer Vieweg, 2015",
+        "Zastrow, D.: Elektrotechnik: Ein Grundlagenbuch, Springer Vieweg, 2014",
+        "Lindner, H.: Elektroaufgaben, Band 1 und 2, Hanser, 2014",
+        "Nerreter, W.: Grundlagen der Elektrotechnik, Hanser, 2011",
+        "Ose R.: Elektrotechnik für Ingenieure, Grundlagen, Hanser, 2013 u.a."
+      ],
+      "sonstige_informationen": "Studienort: Hagen. Geplante Gruppengröße: 148. Mindestcredits: 3. Studienleistung/Praktikum offenbar anwesenheitspflichtig laut Lehrform.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Elektrotechnik 3",
+      "seite": 43,
+      "modulverantwortung": {
+        "full_name": "Judith Ackers",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Judith Ackers",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "In den Vorlesungen werden theoretische Grundlagen, Begriffe und Methoden erläutert und auf praktische Beispiele und Übungsaufgaben angewendet. Die Übungen dienen zur Vertiefung des Stoffes und finden in kleineren Gruppen statt. Es werden in Hausarbeit bearbeitete Aufgaben vorgestellt oder Aufgaben selbstständig bearbeitet. Die Lösungen werden analysiert und diskutiert. Hierbei erhalten die Studierenden bei Bedarf individuelle Hilfestellung. Das Praktikum wird im Labor durchgeführt. In kleinen Teilnehmergruppen werden Laborversuche durchgeführt, einfache Schaltungen aufgebaut und diese messtechnisch erfasst. Die Messungen werden ausgewertet und die Ergebnisse im Rahmen einer schriftlichen Ausarbeitung dargestellt. Die Teilnahme am Praktikum ist anwesenheitspflichtig, da die Lernergebnisse nur durch das praktische Arbeiten an den vorhandenen Laboraufbauten erreicht werden können.",
+      "qualifikationsziele": "Am Ende der Lehrveranstaltung sind die Studierenden in der Lage, physikalische Zusammenhänge der Elektrizitätslehre und des Magnetismus im speziellen Bereich der Wechselstromtechnik zu erklären. Sie berechnen symmetrische und unsymmetrische Dreiphasensysteme, analysieren komplexere Schaltungen der Wechselstromtechnik im Frequenzbereich und lösen einfache Ausgleichsvorgänge mithilfe von Differentialgleichungen. Die Studierenden sind in der Lage, auch komplexere Wechselstromschaltungen praktisch aufzubauen und Messungen in der Schaltung durchzuführen. Sie interpretieren die Ergebnisse und dokumentieren sie in einem technischen Bericht.",
+      "inhalte": "Mehrphasensysteme; symmetrische und unsymmetrische verkettete Dreiphasensysteme; Leistung in Dreiphasensystemen; Vertiefung der Berechnung von Wechselstromnetzwerken; spezielle Wechselstromschaltungen (z.B. Schwingkreise und einfache analoge Filter); Ortskurven; Ausgleichsvorgänge in einfachen linearen Netzwerken bei Gleichspannung und bei sinusförmiger Erregung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Kenntnisse der Elektrotechnik 1 & 2: Netzwerkberechnung, magnetisches Feld; Wechselstromtechnik, Mathematische Grundlagen: insbesondere komplexe Zahlen und Differentialgleichungen",
+      "pruefungsvoraussetzungen": "bestandene Prüfung",
+      "pruefungsformen": "Klausur, mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik, AULA-Verlag, 2017",
+        "Hagmann, G.: Aufgabensammlung zu den Grundlagen der Elektrotechnik, AULA-Verlag, 2017",
+        "Weißgerber W.: Elektrotechnik für Ingenieure, Band 2 und 3, Springer Vieweg, 2018",
+        "Weißgerber W.: Elektrotechnik für Ingenieure - Klausurenrechnen, Springer Vieweg, 2018",
+        "Zastrow, D.: Elektrotechnik: Ein Grundlagenbuch, Springer Vieweg, 2017",
+        "Lindner, H.: Elektroaufgaben, Band 1 und 2, Hanser, 2018",
+        "Nerreter, W.: Grundlagen der Elektrotechnik, Hanser, 2011",
+        "Ose R.: Elektrotechnik für Ingenieure, Grundlagen, Hanser, 2013 u.a."
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Ereignisbasierte Systeme",
+      "seite": 45,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "135",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung zur Vermittlung der grundlegenden Kenntnisse; Praktikum zum Erlangen eigener Programmierfähigkeiten.",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen verstehen die Studierenden ereignisbasierte Systeme und können ereignisbasierte Architekturen und die Verarbeitung von verschiedenen Ereignistypen beschreiben. Sie sind in der Lage, die erlernten Konzepte und Verfahren anhand ihrer Eigenschaften zu beurteilen und für den Entwurf von Anwendungen einzusetzen.",
+      "inhalte": "Softwarearchitektur(muster): Ereignisbasierte Architektur (Ereignisproduzent, Ereigniskanal, Ereignisverarbeitung, Aktivität); Typen der Ereignisverarbeitung und Abstraktion (Verarbeitung einfacher und komplexer Ereignisse, Verarbeitung von Ereignisströmen); Publish-Subscribe Systeme; Entwurfsmuster: Model-View-Controller und Model-View; Betrachtung von Werkzeugen; Beispielanwendungen, z.B. grafische Benutzeroberfläche (GUI), Remote Monitoring.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Inhalte der Lehrveranstaltungen zur Programmierung",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,46",
+      "lehr_und_lernformen": "Vorlesung zur Vermittlung der grundlegenden Kenntnisse; Praktikum zum Erlangen eigener Programmierfähigkeiten.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Das Lehrmaterial wird in der Veranstaltung bekannt gegeben."
+      ],
+      "sonstige_informationen": "Anmerkung zur Studienleistung: Für das Programmierpraktikum besteht Anwesenheitspflicht, da das Lernziel nur durch das Erstellen eigener Programme an den dafür bereitgestellten Geräten erreicht werden kann.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Ethisches Hacking",
+      "seite": 47,
+      "modulverantwortung": {
+        "full_name": "Steffen Helke",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Steffen Helke",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "TI: 45",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Sem. Unterricht, Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht wird den Studierenden in interaktiver Form für unterschiedliche Anwendungen das Know-how zur Durchführung von Angriffen und zum Aufbau von wirksamen Schutzmaßnahmen gegen diese Angriffe vermittelt. Im Praktikum setzen die Studierenden typische Angriffsszenarien unter Laborbedingungen selbst um. Sie entwickeln Demonstratoren mit eigenen Komponenten aus Hardware oder Software, um ausgewählte Angriffe nachzustellen und so besser zu verstehen. Sie erlernen ferner den Umgang mit professionellen Werkzeugen zur Schwachstellenanalyse.",
+      "qualifikationsziele": "Die Studierenden kennen wichtige Angriffsvektoren in unterschiedlichen Anwendungsdomänen. Sie sind dazu in der Lage, Schwachstellen mit Hilfe von analytischen Methoden und Werkzeugen aufzudecken, diese für Angriffe auszunutzen und wirksame Gegenmaßnahmen aufzubauen.",
+      "inhalte": "Software-Sicherheit (z.B. Buffer-Overflows); Netzwerk-Sicherheit (z.B. Paket-Sniffing, Spoofing und DoS-Angriffe); Web-Sicherheit (z.B. SQL-Injection und Cross-Site-Scripting); System-Sicherheit (z.B. Seitenkanalangriffe); Mobile-Sicherheit (z.B. Android-Rooting, Repackaging)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Grundkenntnisse über Rechnernetze, IT-Sicherheit, Kryptographie und Programmierung",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Eckert, Claudia: IT-Sicherheit. Konzepte - Verfahren - Protokolle. Oldenbourg Verlag, 10. Auflage, 2018.",
+        "Schneier, Bruce: Applied Cryptography, Wiley, 1996.",
+        "Anderson, Ross: Security Engineering, Wiley, 2001.",
+        "Bishop, Matt: Computer Security: Art and Science , Addison-Wesley, 2002."
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus zu bekommen.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Fast Data - Verarbeitung von Ereignisströmen",
+      "seite": 49,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "TI: 45",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Sem. Unterricht; Praktikum",
+      "lehr_und_lernform": "Seminaristischer Unterricht zur Vermittlung der grundlegenden Kenntnisse; Praktikum zur Vertiefung des Stoffes durch eigene Anwendung",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen kennen die Studierenden Big Data und Fast Data Konzepte und die entsprechenden Systemarchitekturen. Die Studierenden verstehen die eingesetzten Methoden aus dem Bereich Batch- sowie Stream Processing und können diese beschreiben. Sie sind in der Lage entsprechende Analysemethoden anzuwenden, um aus Ereignisströmen Erkenntnisse zu generieren.",
+      "inhalte": "Grundlagen und Anwendungsbereiche; Übergang von Big Data zu Fast Data; Lambda- vs. Kappa-Architektur; Batch- und Stream Processing; Methoden der Echtzeitanalyse von Ereignisströmen; Betrachtung von Entwicklungswerkzeugen; Beispielanwendungen: z.B. Remote Monitoring, Smart Home, Floating Car Data",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Programmierkenntnisse",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur; mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Seminaristischer Unterricht zur Vermittlung der grundlegenden Kenntnisse; Praktikum zur Vertiefung des Stoffes durch eigene Anwendung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Das Lehrmaterial wird in der Veranstaltung bekannt gegeben."
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Fault-Tolerant Systems",
+      "seite": 51,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1x pro Jahr",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Seminaristischer Unterricht; Praktikum",
+      "lehr_und_lernform": "The different topics are addressed both in a combination of classical lecture with extended discussions as well as based on short student presentations. The practical part is focused on the development of a control system for a complex technical system in a project-like manner. The fault-tolerance of this system is improved according to the insights from the theoretical part.",
+      "qualifikationsziele": "The students know the concepts of fault-tolerance and fault-intolerance and are able to apply a reasonable combination of these approaches to technical challenges. They are aware of fault models. They define fault models for existing systems and derive fault-tolerance mechanisms from these models. They evaluate dependable systems with respect to different measures.",
+      "inhalte": "Dependability measures; System evaluation; Impairment models; Fault modeling; Fault diagnosis; Consensus problems; Software fault-tolerance; Testing; Case studies",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET, MT",
+      "besondere_teilnahmevoraussetzungen": "Programming of microcontrollers; Programming in C; English language skills",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150%",
+      "lehr_und_lernformen": "Seminaristischer Unterricht; Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Martin L. Shooman: Reliability of Computer Systems and Networks: Fault Tolerance, Analysis, and Design; John Wiley & Sons; 1st edition 2002",
+        "Marvin Rausand: Reliability of Safety-Critical Systems: Theory and Applications; John Wiley & Sons; 2014"
+      ],
+      "sonstige_informationen": "This module equals the module \"Ausfallsichere Systeme\" (german language). It is possible to get a bonus for the final degree by active participation in the practical part. Studienort: Hagen oder Lüdenscheid.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Funktionale Sicherheit",
+      "seite": 53,
+      "modulverantwortung": {
+        "full_name": "Steffen Helke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Steffen Helke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "1",
+      "haeufigkeit_angebot": "2,05",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Die Lehrveranstaltungen werden als Vorlesungen und Praktika angeboten. In den Vorlesungen werden Begriffe, Verfahren und Methoden erläutert und auf ausgewählte Übungsaufgaben angewendet. In den Praktika werden ausgewählte Themen aus der Vorlesung vertieft. Dabei werden anerkannte Software-Tools genutzt.",
+      "qualifikationsziele": "Die Studierenden kennen den Entwicklungszyklus zur Erstellung sicherer Software. Sie kennen die Anforderungen zur Erstellung sicherer Software, kennen Design-Regeln des Entwurfs und bei der Kodierung und kennen Verfahren zur Sicherstellung von Software-Qualität. Sie wenden dieses Wissen beim Entwurf von Programmen an. Sie kennen verschiedene Testverfahren und -hilfsmittel und können diese einsetzen. Der Einsatz professioneller Tools ist den Studierenden vertraut.",
+      "inhalte": "Software-Entwicklungsprozesse; Anforderungen an die Entwicklung zuverlässiger Systeme; Software-Architekturen zuverlässiger Systeme; Versionsverwaltung und Versionskontrollsysteme; Firmwarestandards (Misra, CERT-C); Dokumentationssysteme; Modellbasierte Entwurfsverfahren; Verifikationsverfahren; Teststrategien und Testverfahren",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Gute Programmierkenntnisse, Grundlagen Software-Engineering",
+      "pruefungsvoraussetzungen": "bestandene Prüfung",
+      "pruefungsformen": "Klausur, mündliche Prüfung, Hausarbeit, Referat, Kombinationsprüfung, E-Klausur, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "J. Ganssle: The Art of Designing Embedded Systems; Elsevier Verlag, 2. Auflage 2008",
+        "R. C. Seacord: Secure Coding in C and C++; Addison Wesley Verlag, 2. Auflage 2013",
+        "Chr. Johner, M. Hölzer-Klüpfel, S. Wittorf: Basiswissen Medizinische Software; dpunkt Verlag, 2012",
+        "A. Spillner, T. Linz: Basiswissen Softwaretest; dpunkt Verlag 2012",
+        "S. McConnell: Code Complete; 2nd Edition, Microsoft Press 2004"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "IP-Netzwerke und deren Programmierung",
+      "seite": 55,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "2,05",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Die Prinzipien moderner Netzwerke, wie sie zum Beispiel im Internet Verwendung finden, werden in der Vorlesung entlang des OSI-Referenzmodells schichtenweise (von der physischen zur Anwendungsschicht) erläutert. Im Anschluss daran wird auf die Realisierung IP-basierter Anwendung im Kontext technischer Aufgabenstellungen eingegangen. Im Praktikum werden die erarbeiteten Kenntnisse vertieft. Dabei werden zunächst allgemeine Netzwerktechniken und Testverfahren vorgestellt. Anschließend werden IP-basierte Anwendungen auf Basis des Linux-Betriebssystems realisiert. Zur Unterstützung bei der Erarbeitung der Inhalte existiert ein umfangreicher Foliensatz.",
+      "qualifikationsziele": "Die Studierenden haben die allgemeinen Grundlagen des Internets und internetbasierender Netzwerke verstanden und sind in der Lage, Teilnehmernetze zu realisieren und in das Internet zu integrieren. Die Studierenden entwerfen und implementieren IP-basierte Anwendungen effizient. Sie sind mit den entsprechenden Designansätzen und Programmierverfahren vertraut und haben die speziellen Anforderungen netzwerkbasierter Umgebungen verstanden.",
+      "inhalte": "Allgemeine Grundlagen und Begriffsdefinitionen; Sicherungsschicht mit Paketformaten und Zugriffsprotokollen; Netzwerkschicht und Routingverfahren; Aufbau, Funktion und Realisierung von Transportprotokollen; Anwendungsprotokolle für verteilte Anwendungen; IP-basierte Anwendungen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "C-Programmierkenntnisse, Betriebssysteme",
+      "pruefungsvoraussetzungen": "keine / entfällt",
+      "pruefungsformen": "mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "J. F. Kurose, K. W. Ross: Computer Networking - A Top Down Approach; 6th Edition; Pearson Education 2012",
+        "W. R. Stevens: Unix Network Programming: The Sockets Networking API; Prentice Hall; 3. Auflage 2003",
+        "M. Zahn: UNIX-Netzwerkprogrammierung; Springerverlag 2006",
+        "S. A. Rago, W. Richard Stevens: Advanced Programming in the UNIX Environment; 3rd edition; Addison Wesley 2013"
+      ],
+      "sonstige_informationen": "Studienort: Hagen. Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "IT-Sicherheit",
+      "seite": 57,
+      "modulverantwortung": {
+        "full_name": "Steffen Helke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Steffen Helke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Sem. Unterricht; Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden den Studierenden in interaktiver Form Konzepte der IT-Sicherheit, kryptographische Verfahren und Protokolle sowie praktisch relevante Angriffe vorgestellt. Im Praktikum erproben die Studierenden Angriffe auf exemplarische, bewusst ungeschützte Anwendungen. So können sie die Funktionsweise der Angriffe und die Relevanz der anschließend zu implementierenden Gegenmaßnahmen verinnerlichen. Weiterhin erlernen die Studierenden im Praktikum den Umgang mit gängigen Krypto-Bibliotheken.",
+      "qualifikationsziele": "Die Studierenden sind dazu in der Lage, sichere Softwaresysteme zu modellieren, zu entwerfen und zu analysieren. Sie wissen, wie Sicherheitsanforderungen mit Hilfe modernster Techniken umgesetzt werden können. Sie haben ein fundiertes Wissen über gängige Verschlüsselungsverfahren, praxisrelevante kryptographische Protokolle und typische Angriffsvektoren.",
+      "inhalte": "Grundbegriffe der IT-Sicherheit, Schutzziele, Angreifermodelle; Prozessmodelle für Security Engineering, Misuse Cases, Attack Trees; Sicherheitsmodelle (BLP & BIBA), IFC-Sprachen; Asymmetrische und Symmetrische Verschlüsselung (RSA, AES, Elliptic-Curve-Kryptographie); Hashfunktionen, Block- und Stromchiffren, Betriebsmodi; kryptographische Protokolle (NSP, Kerberos, Diffie-Hellman); Zertifikate und digitale Signaturen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET, MT, TI, MTI",
+      "besondere_teilnahmevoraussetzungen": "Kenntnisse aus dem Modul \"Software Engineering\" und Programmierkenntnisse",
+      "pruefungsvoraussetzungen": "keine / nein",
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "39",
+      "lehr_und_lernformen": "Seminaristischer Unterricht; Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": [
+        "Vertiefungswahlpflichtmodul",
+        "Ergänzungswahlpflichtmodul"
+      ],
+      "literatur": [
+        "Eckert, Claudia: IT-Sicherheit. Konzepte - Verfahren - Protokolle. Oldenbourg Verlag, 10. Auflage, 2018.",
+        "Anderson, Ross: Security Engineering, Wiley, 2001.",
+        "Schneier, Bruce: Applied Cryptography, Wiley, 1996.",
+        "Pfitzmann, Andreas: Sicherheit in Rechnernetzen, Skript, 2000.",
+        "Bishop, Matt: Computer Security: Art and Science, Addison-Wesley, 2002"
+      ],
+      "sonstige_informationen": "Bonuspunkte: Im Praktikum können Bonuspunkte für die Klausurbenotung erworben werden.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "seite": 59,
+      "modulverantwortung": {
+        "full_name": "alle Professorinnen und Professoren des Fachbereichs",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Professorinnen und Professoren des Fachbereichs",
+          "title": null
+        }
+      ],
+      "workload_stunden": 90,
+      "credits": 3,
+      "studiensemester": "7",
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "1 Std",
+      "selbststudium": "89 Std",
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die / Der Studierende soll nachweisen, dass sie / er befähigt ist, Inhalt und Ergebnisse der Bachelor-Thesis, ihre fachlichen Grundlagen, ihre fachübergreifenden Zusammenhänge und ihre außerfachlichen Bezüge mündlich darzustellen. Sie / Er soll das Vorgehen bei der Durchführung begründen sowie die Bedeutung der Arbeit für die Praxis einschätzen können.",
+      "inhalte": "entfällt",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Alle bisherigen Module des Studiengangs erfolgreich abgeschlossen",
+      "pruefungsvoraussetzungen": "entfallen",
+      "pruefungsformen": "mündliche Prüfung mit Kurzvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "90 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "* endgültige Prüfungsform siehe Prüfungsplan    ** gesonderte Modulbeschreibung *** siehe Prüfungsordnung",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Kommunikationsnetze",
+      "seite": 61,
+      "modulverantwortung": {
+        "full_name": "Karol Niewiadomski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karol Niewiadomski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung; Praktikum",
+      "lehr_und_lernform": "In der Vorlesung werden leitungsgebundene Kommunikationsnetze vorgestellt und an praktischen Beispielen erläutert. Die Grundzüge der Übertragungstechnik und Modulationsverfahren werden erläutert. Zur Unterstützung bei der Erarbeitung der Inhalte existiert ein umfangreiches Skript. Im Praktikum werden Übertragungssysteme messtechnisch erfasst und die Ergebnisse am Rechner ausgewertet. Es besteht eine Anwesenheitspflicht, da das Lernziel nur durch das Arbeiten an den dort vorhandenen Messgeräten, Apparaturen und experimentellen Einrichtungen erreicht werden kann. Dazu gehören unterschiedliche Übertragungsstrecken, Modulationsverfahren und -techniken, die Darstellung von Signalen im Zeit- und Frequenzbereich, sowie eine einfache Protokollanalyse.",
+      "qualifikationsziele": "Nach Teilnahme an allen Lehrveranstaltungen des Moduls verstehen die Studierenden die Begriffe und Grundlagen der Kommunikationstechnik und können sie anwenden. Die verschiedenen Formen, Strukturen und Einsatzgebiete analoger und schwerpunktmäßig digitaler Kommunikationsnetze wurden verstanden. Die spezifischen Eigenschaften unterschiedlicher Übertragungsmedien wie Twisted Pair Kabel und Lichtwellenleiter, und Übertragungstechniken, Multiplex-, und Modulationsverfahren wurden verstanden, so dass sie optimal eingesetzt werden können. Das OSI-Schichtenmodell wurde verstanden und und kann angewendet werden. Der Aufbau, der Zweck und die Arbeitsweise von Protokollen für unterschiedliche Anwendungen wurde verstanden.",
+      "inhalte": "Einführung; Der analoge Teilnehmeranschluss; Der digitale Teilnehmeranschluss; Das ISDN Protokoll; Übertragungstechniken; Übertragungsmedien; Durchschalte- und Speichervermittlungssysteme; Das Ethernet",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150 %",
+      "lehr_und_lernformen": "Vorlesung; Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Vertiefungswahlpflichtmodul",
+        "Ergänzungswahlpflichtmodul"
+      ],
+      "literatur": [
+        "Haaß, Wolf-Dieter: Handbuch der Kommunikationsnetze. Springer Verlag.",
+        "Kurose, James F.; Ross, Keith W. (2014): Computer Networking. Addison-Wesley.",
+        "Kanbach, Andreas; Körber, Andreas (1999): ISDN - Die Technik. Hüthig Verlag.",
+        "Rech, Jörg (2014): Ethernet. Heise Verlag.",
+        "Schlager, Ronald (2015): Das OSI-Modell - einfach erklärt. Copyrighted Material.",
+        "Sigmund, Gerd (2014): Technik der Netze. VDE Verlag."
+      ],
+      "sonstige_informationen": "Studienort: Hagen. Anwesenheitspflicht im Praktikum.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Kryptographie",
+      "seite": 63,
+      "modulverantwortung": {
+        "full_name": "Annika Meyer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Annika Meyer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden den Studierenden in interaktiver Form Konzepte der IT-Sicherheit, kryptographische Verfahren und Protokolle sowie praktisch relevante Angriffe vorgestellt. Im Praktikum erproben die Studierenden Angriffe auf exemplarische, bewusst ungeschützte Anwendungen. So können sie die Funktionsweise der Angriffe und die Relevanz der anschließend zu implementierenden Gegenmaßnahmen verinnerlichen. Weiterhin erlernen die Studierenden im Praktikum den Umgang mit gängigen Krypto-Bibliotheken.",
+      "qualifikationsziele": "Die Studierenden kennen die Bedeutung der Schutzziele Datenintegrität, Vertraulichkeit, Authentizität und Verbindlichkeit sowie Methoden und kryptographische Primitiven, die zur Erreichung dieser Schutzziele eingesetzt werden. Sie verstehen die grundlegenden Sicherheitsbegriffe der Kryptographie und wissen, welche kryptographischen Verfahren nach aktuellem Stand der Technik als hinreichend sicher gelten. In einfachen Kontexten können sie geeignete Verfahren zur Erreichung der Schutzziele auswählen und implementieren, auch mit Hilfe von Open Source-Kryptobibliotheken. Weiterhin kennen die Studierenden praktisch relevante Angriffe auf die behandelten Schutzmaßnahmen, insbesondere auch solche, die erst durch eine ungeeignete Implementierung möglich werden, und können die entsprechenden Gegenmaßnahmen anwenden.",
+      "inhalte": "Grundlagen: Schutzziele der IT-Sicherheit; Kryptographische Primitiven: Symmetrische Verfahren (Stromchiffren, Blockchiffren und ihre Modi, AES, Lightweight-Chiffren), Asymmetrische Verfahren (RSA, Elliptic Curve Cryptography), Hash-Funktionen (SHA-Familie); Kryptographische Protokolle: Diffie-Hellman-Schlüsselvereinbarung, Hybride Verschlüsselungsverfahren, Digitale Unterschriften, Zertifikate; Praktische Angriffe auf kryptographische Verfahren und Protokolle sowie jeweilige Gegenmaßnahmen: Seitenkanalangriffe, Wörterbuchangriffe, Angriffe auf Grundlage geringer Entropie.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Kenntnisse aus dem Modul \"Software Engineering\" und Programmierkenntnisse",
+      "pruefungsvoraussetzungen": "Leistungsbonus im Praktikum möglich",
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "TI"
+      ],
+      "literatur": [
+        "Eckert, Claudia: IT-Sicherheit. Konzepte - Verfahren - Protokolle. Oldenbourg Verlag, 10. Auflage, 2018.",
+        "Anderson, Ross: Security Engineering, Wiley, 2001.",
+        "Schneier, Bruce: Applied Cryptography, Wiley, 1996.",
+        "Pfitzmann, Andreas: Sicherheit in Rechnernetzen, Skript, 2000.",
+        "Bishop, Matt: Computer Security: Art and Science, Addison-Wesley, 2002."
+      ],
+      "sonstige_informationen": "Bonuspunkte: Im Praktikum können Bonuspunkte für die Klausurbenotung erworben werden. Studienort: Hagen. Geplante Gruppengröße TI: 42. SWS gesamt: 4 (2 SWS Vorlesung, 2 SWS Praktikum). Leistungsbonus: ja.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "LED-Technik",
+      "seite": 65,
+      "modulverantwortung": {
+        "full_name": "Meike Barfuß",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Meike Barfuß",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Vorlesung; Praktikum",
+      "lehr_und_lernform": "Vorlesung mit Beispielaufgaben zur Vermittlung des Stoffes; im Praktikum Messungen an vorbereiteten Aufbauten zur Vertiefung der in der Vorlesung vermittelten Grundlagen, u.a. vergleichender Aufbau einfacher Treiberelektroniken, Flackern von LED-Licht, messtechnische Ermittlung der LED-Parameter, Temperatureinfluss auf Spektrum und Lichtstrom der LEDs, Farbmischung, DALI und DMX, Messen von Temperaturen und Temperaturverteilungen in LED-Leuchten; zehnminütiger vorbereiteter Vortrag zu den Inhalten des Praktikums; Erarbeitung eines unbekannten Aspektes der LED-Technik ggf. mithilfe von Laboraufbauten in Form einer Hausaufgabe mit Fachvortrag",
+      "qualifikationsziele": "Am Ende der Lehrveranstaltung kennen und erläutern die Studierenden den Aufbau von LED-Leuchten und ihrer Komponenten. Die Studierenden verstehen die Grundlagen des LED-Leuchtenbaus und können diese anwenden. Die Teilsysteme Thermomanagement, LED-Modul, Treiber und Ansteuerung sowie die daraus resultierenden Anforderungen an das Leuchtengehäuse können sie theoretisch und praktisch beurteilen und verschiedene Systeme vergleichen. So können sie auch LED-Leuchten bzgl. ihres Aufbaus bewerten. Außerdem können sie mithilfe der gewonnen Erkenntnisse z.B. Farbmetrik die Lichtqualität bewerten. Sie verstehen die Möglichkeiten gängiger Lichtsteuerungen aus der Theorie und der Anwendung im Praktikum, z.B. DALI und DMX, und können sie anwendungsabhängig auswählen.",
+      "inhalte": "Lichttechnische Grundgrößen; Licht und Farbe; LED: Halbleiterphysik, elektrische, thermische und weitere Eigenschaften, Datenblätter, Binnings; LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer; LED-Module: Leiterplattentechnologien, Realisierung von Leiterplatten, Design Rules, Zhaga; Thermomanagement: Grundlagen, Beispiele, Maßnahmen zur Wärmeableitung; LED-Ansteuerung: Leistungselektronikkonzepte, Regelungskonzepte insbesondere von Lichtstrom, Lichtspektrum und der Lichtfarbe, circadiane Lichtsteuerung; Bussysteme in der Lichttechnik, Lichtsteuerung, Vernetzung von Leuchten, Leuchten im IoT",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Elektronik 1 oder Elektronik in der Medizintechnik; Elektrotechnik 1+2",
+      "pruefungsvoraussetzungen": "bestandene Prüfung",
+      "pruefungsformen": "Klausur; mündliche Prüfung; Referat; Kombinationsprüfung; E-Klausur; mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "15 %",
+      "lehr_und_lernformen": "Vorlesung; Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "A. Zukauskas, M. S. Shur, R. Caska: Introduction to Solid-State Lighting, John Wiley & Sons Inc. 2002; E.F. Schubert, Light Emitting Diodes, Cambridge 2006",
+        "R. Baer, Beleuchtungstechnik, Huss Medien 2006",
+        "H. Lange (Hrsg.): Handbuch für Beleuchtung, ecomed Verlagsgesellschaft AG & Co.KG 2016 (laufend aktualisiert); Khanh, T.Q.; Bodrogi, P.; u.a. LED Lighting, Wiley 2015",
+        "Krückenberg, Johannes: HochleistungsLEDs in der Praxis, Franzis",
+        "Fördergemeinschaft gutes Licht, Lichtwissen 20 und 17 bei www.licht.de, 2015",
+        "www.osram-os.com",
+        "www.cree.com"
+      ],
+      "sonstige_informationen": "Leistungspunkte für das erfolgreich durchgeführte Praktikum",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Machine Learning im Internet of Things (IoT)",
+      "seite": 67,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Seminaristischer Unterricht; Praktikum",
+      "lehr_und_lernform": "Seminaristischer Unterricht zur Vermittlung der grundlegenden Kenntnisse; Praktikum zur Vertiefung des Stoffes durch eigene Anwendung",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen kennen die Studierenden IoT-Cloud-Plattformen sowie Datenanalyse- und Machine Learning-Methoden. Die Studierenden sind mit den vermittelten Lernverfahren sowie Methoden vertraut und können diese beschreiben. Sie sind in der Lage die Methoden anhand ihrer Eigenschaften zu beurteilen und entsprechend einzusetzen, um aus den Daten Wissen zu gewinnen und besser handeln zu können.",
+      "inhalte": "Anwendungsbeispiele aus dem Bereich Internet of Things (IoT); Betrachtung von IoT-Cloud-Plattformen; Prinzipien: Datenanalyse und Machine Learning; Maschinelle Lernverfahren: überwachtes Lernen und unüberwachtes Lernen; Methoden und Algorithmen: z.B. Naive Bayes Klassifikator, k-Nearest Neighbours Algorithmus, Lineare Regression, Diskriminanzanalyse, Principal und Independent Component Analysis, Clustering, Neuronale Netze, u.a. Convolutional Neural Networks, Support Vector Machines, Expectation Maximization Algorithmus, Random Forest; Beispielhafte Betrachtung von Werkzeugen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Programmierkenntnisse",
+      "pruefungsvoraussetzungen": "bestandene Prüfung",
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht; Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "TI"
+      ],
+      "literatur": [
+        "Das Lehrmaterial wird in der Veranstaltung bekannt gegeben."
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Mathematik 1",
+      "seite": 69,
+      "modulverantwortung": {
+        "full_name": "Annika Meyer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Annika Meyer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 210,
+      "credits": 7,
+      "studiensemester": "1",
+      "dauer": "1",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "8 SWS / 90 h",
+      "selbststudium": "120 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "In der Vorlesung werden Begriffe und Methoden erläutert und auf ausgewählte Übungsaufgaben angewendet. Die Übungen finden in kleineren Gruppen statt, in denen die Studierenden selbstständig Übungsaufgaben bearbeiten und bei Bedarf individuelle Hilfestellung erhalten. Hier werden Teamarbeit und Arbeitssystematik gefördert und die klare Darstellung von Lösungsweg und Ergebnis geübt. Zur Veranschaulichung wird die Simulationssoftware MATLAB eingesetzt. Die benötigten MATLAB-Funktionalitäten werden im Praktikum in kleineren Gruppen vermittelt und von den Studierenden anhand kleiner Beispielaufgaben eingeübt. Auch im Praktikum erhalten die Studierenden bei Bedarf individuelle Hilfestellung durch die Praktikumsleiter.",
+      "qualifikationsziele": "Die Studierenden verstehen grundlegende mathematische Konzepte wie zum Beispiel reelle Funktionen oder komplexe Zahlen. Sie können diesbezüglich Lösungswege klar und korrekt be- und aufschreiben und vor bzw. in der Gruppe präsentieren und diskutieren. Ergebnisse mathematischer Berechnungen können sie, auch unter Zuhilfenahme von Software wie MATLAB, auf Plausibilität und Korrektheit prüfen. Die Studierenden schätzen ihre mathematischen Kenntnisse und Fertigkeiten realistisch ein, entwickeln diese, auch in der Gruppe, konstruktiv weiter und nehmen bei Bedarf Hilfen des Fachbereichs in Anspruch. Weiterhin kennen sie die Relevanz der behandelten Inhalte in weiterführenden Veranstaltungen und können sie dort sicher anwenden. Nach der Veranstaltung befinden sich die anfangs aufgrund der unterschiedlichen Vorbildung zum Teil stark differierenden Mathematikkenntnisse der Studierenden auf einem weitgehend einheitlichen Niveau.",
+      "inhalte": "Allgemeine Grundlagen; Matrizen, Determinanten und Gleichungssysteme; Folgen und Funktionen; Spezielle Funktionen; Vektorrechnung; Komplexe Zahlen; Berechnungen zu den o.g. Inhalten mit MATLAB",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Sicherer Umgang mit grundlegenden Funktionen wie Polynomen, Potenz-, Wurzel-, Exponential-, Logarithmus- und trigonometrischen Funktionen sowie mit Termumformungen und der Bruchrechnung",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "155",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Behrends: Analysis, Band 1: Ein Lernbuch für den sanften Wechsel von der Schule zur Uni, Vieweg Verlag, Braunschweig",
+        "Croft / Davison / Hargreaves: Engineering Mathematics, A Foundation for Electronic, Electrical, Communications and System Engineers, Pearson, Prentice Hall",
+        "Leupold: Mathematik - Ein Studienbuch für Ingenieure, Band 1 und 2, Fachbuchverlag Leipzig im Carl Hanser Verlag, München",
+        "Papula: Mathematik für Ingenieure, Band 1 bis 2, Vieweg Verlag, Braunschweig",
+        "Preuß / Wenisch: Lehr- und Übungsbuch Mathematik, Band 1-2, Fachbuchverlag Leipzig im Carl Hanser Verlag, München"
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Mathematik 2",
+      "seite": 71,
+      "modulverantwortung": {
+        "full_name": "Annika Meyer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Annika Meyer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 210,
+      "credits": 7,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "68 Std.",
+      "selbststudium": "142 Std.",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Die Lehrveranstaltungen werden als Vorlesungen und Übungen angeboten. In den Vorlesungen werden Begriffe und Methoden erläutert und auf ausgewählte Beipielaufgaben angewendet. Die Übungen finden in kleineren Gruppen statt, in denen die Studierenden selbstständig Übungsaufgaben bearbeiten und bei Bedarf individuelle Hilfestellung erhalten. Hier werden Teamarbeit und Arbeitssystematik gefördert und die klare Darstellung von Lösungsweg und Ergebnis geübt. Zur Veranschaulichung wird die Simulationssoftware MATLAB eingesetzt.",
+      "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Abschluss in der Lage, mit den vermittelten Inhalten sicher umzugehen und die gelernten Verfahren in den weiterführenden Veranstaltungen des Studiums eigenständig einzusetzen. Dazu werden die Fähigkeit des strukturierten Denkens weiter geschult und in den Gruppenübungen Teamarbeit und Arbeitssystematik weiter gefördert. Die mathematisch korrekte Darstellung und Präsentation der Ergebnisse wird verstärkt geübt, sodass die Studierenden ihre mathematischen Kenntnisse nicht nur anwenden können, sondern das Ergebnis ihrer Arbeit auch verständlich darstellen und präsentieren können.",
+      "inhalte": "Differentialrechnung, Integralrechnung, Differentialgleichungen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Inhalte des Moduls Mathematik 1",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,87 %",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Croft / Davison / Hargreaves: Engineering Mathematics, A Foundation for Electronic, Electrical, Communications and System Engineers, Pearson, Prentice Hall, 2012",
+        "Dobner / Engelmann: Analysis1 und Analysis2, Mathematik-Studienhilfen, Fachbuchverlag Leipzig im Carl Hanser Verlag, München, 2007 und 2013",
+        "Leupold: Mathematik - Ein Studienbuch für Ingenieure, Band 1 und 2, Fachbuchverlag Leipzig im Carl Hanser Verlag, München, 2006",
+        "Papula: Mathematik für Ingenieure, Band 1 und 2, Vieweg Verlag, Braunschweig, 2011",
+        "Preuß / Wenisch: Lehr- und Übungsbuch Mathematik, Band 1-3, Fachbuchverlag Leipzig im Carl Hanser Verlag, München, 2003"
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Mikrocontroller",
+      "seite": 73,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "In dieser Veranstaltung steht die praktische Arbeit mit Mikrocontrollern im Vordergrund. In der Vorlesung und in der Übung werden entsprechend die generellen Prinzipien vorgestellt und deren Umsetzung mit einem realen Mikrocontroller erläutert. Im Praktikum wird dieses Wissen vertieft und den Studierenden die Möglichkeit geboten, an einem Mikrocontrollersystem praktische Erfahrungen zu sammeln. Zur Unterstützung bei der Erarbeitung der Inhalte existiert ein ausführlicher Foliensatz. Die/der Studierende erhält Unterstützung bei der Nutzung preiswerter Entwicklungssysteme. Diese sowie ein den Studierenden zur Verfügung gestellter Simulator ermöglichen es, eigene Erfahrungen auch außerhalb des Labors zu sammeln und somit die Bearbeitung der Praktikumsaufgaben vorzubereiten.",
+      "qualifikationsziele": "Die/der Studierende hat die Funktionsweise, den Aufbau und die Programmierung von Mikrocontrollern verstanden. Sie/er kennt Methoden zur Analyse von Problemstellungen und zum Design von Software und kann diese auf kleinere Aufgabenstellungen unter Beachtung von Randbedingungen wie Robustheit, Wiederverwendbarkeit und Effizienz anwenden. Sie/er ist in der Lage, kleinere Steuerungsaufgaben eigenständig mittels eines Mikrocontrollers zu realisieren und entsprechende Programme in den Sprachen Assembler und C zu entwickeln. Die/der Studierende ist mit dem Umgang mit Entwicklungsumgebungen für Mikrocontroller vertraut. Sie/er ist in der Lage, sich in eine neue Mikrocontrollerumgebung (anderer Mikrocontroller, andere Entwicklungsumgebung) eigenständig einzuarbeiten.",
+      "inhalte": "In dem Modul Mikrocontroller werden grundlegende Kenntnisse der Funktionsweise, Aufbau und Programmierung von Mikrocontroller-Systemen unter Berücksichtigung studiengangsspezifischer Einsatzgebiete vermittelt. Inhalte:\n- Aufbau und Funktionsweise von Prozessoren\n- Grundlagen der Assembler-Programmierung\n- Hardwareaufbau von Mikrocontroller-Systemen\n- Software-Entwicklungssysteme\n- Strukturierte Programmierung in Assembler\n- Interrupt-Verarbeitung\n- Hardwarenahe Programmierung in C\n- Peripherieanschluss einschließlich der softwaretechnischen Behandlung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Kenntnisse in C-Programmierung; Grundlagen der Elektrotechnik (Gleichstrom); Grundkenntnisse boolesche Algebra; Grundlagen Digitaltechnik",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "H. Bähring: Anwendungsorientierte Mikroprozessoren: Mikrocontroller und Digitale Signalprozessoren; 4. Auflage; Springer Verlag 2010",
+        "Th. Flik, H. Liebig, M. Menge: Mikroprozessortechnik und Rechnerstrukturen; 7. Auflage; Springer Verlag 2005",
+        "M. Sturm: Mikrocontrollertechnik: Am Beispiel der MSP430-Familie; 2. Auflage; Carl Hanser Verlag GmbH & Co. KG 2011",
+        "M. Walter, S. Tappertzhofen: Das MSP430 Mikrocontroller Buch; 1. Auflage; Elektor 2011",
+        "J. Luecke: Analog and Digital Circuits for Electronic Control System Applications; Elsevier 2005",
+        "J. H. Davies: MSP430 Microcontroller Basics; Elsevier Verlag 2008",
+        "www.ti.com"
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Nichttechnisches Wahlpflichtmodul",
+      "seite": 75,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "15",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std",
+      "selbststudium": "105 Std",
+      "lehrformen": "Sem. Unterricht, 4 SWS",
+      "lehr_und_lernform": "abhängig vom jeweiligen Modul",
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen aus dem nichttechnischen Bereich vertraut. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "inhalte": "dem nichttechnischen Bereich zuzuordnende Themen. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "sind der jeweiligen Modulbeschreibung zu entnehmen",
+      "pruefungsvoraussetzungen": "bestandene Prüfung",
+      "pruefungsformen": "Klausur, Antwortwahlverfahren, mündliche Prüfung, Hausarbeit, Referat, Kombinationsprüfung, E-Klausur, mit Fachvortrag; abhängig vom jeweiligen Modul",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom jeweiligen Modul",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Objektorientierte Programmierung",
+      "seite": 77,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 210,
+      "credits": 6,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "68 h / 6 SWS",
+      "selbststudium": "142 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "Vorlesung zur Vermittlung der grundlegenden Kenntnisse; Übung zur Vertiefung des Stoffes; Praktikum zum Erlangen eigener Programmierfähigkeiten",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen kennen die Studierenden die objektorientierte Programmiersprache C++. Die Studierenden können einfache objektorientierte Programme deuten und interpretieren. Sie sind in der Lage für einfache Aufgabenstellungen strukturierte und modularisierte objektorientierte Programme zu erstellen.",
+      "inhalte": "Grundlegende Begriffe; Vorgehensweise für die objektorientierte Entwicklung von Programmen; Klassen und Objekte; Vererbung; Streams; Templates; Bibliotheken: z.B. Standard Template Library (STL), Qt; Fehlerbehandlung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Inhalte des Moduls Prozedurale Programmierung",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,87 %",
+      "lehr_und_lernformen": "Vorlesung zur Vermittlung der grundlegenden Kenntnisse; Übung zur Vertiefung des Stoffes; Praktikum zum Erlangen eigener Programmierfähigkeiten",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Andre Willms, C++ , Addison-Wesley Verlag 2005",
+        "Helmut Herold, GoTo Objektorientierung, Addison - Wesley Verlag 2001",
+        "Andre Willms, Go To C++ Programmierung, Addison - Wesley Verlag 1999",
+        "Ulrich Breymann, Der C++ Programmierer, Hanser Verlag 2014",
+        "Ulrich Kaiser, C/C++ - das umfassende Lehrbuch, Galileo Computing 2014",
+        "Bjarne Stroustrup, Die C++ Programmiersprache, Hanser Verlag 2015",
+        "Torsten Will, Einführung in C++, Galileo Computing 2015"
+      ],
+      "sonstige_informationen": "Für das Programmierpraktikum besteht Anwesenheitspflicht, da das Lernziel nur durch das Erstellen eigener Programme an den dafür bereitgestellten Geräten erreicht werden kann.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Parallele und verteilte Programmierung",
+      "seite": 79,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Die Prinzipien der parallelen und verteilten Programmierung werden in der Vorlesung unter Verwendung praktischer Beispiele erläutert, wobei sowohl auf die grundlegenden parallelen Algorithmen als auch auf Besonderheiten der möglichen Ausführungsumgebungen eingegangen wird. Im Praktikum werden die erarbeiteten Kenntnisse vertieft. Dabei werden zunächst grundlegende Algorithmen realisiert und hinsichtlich ihrer Skalierbarkeit und Effizienz evaluiert. Anschließend werden komplexere verteilte und parallele Anwendungen auf Basis von beispielsweise MPI oder OpenMP entwickelt und bewertet.",
+      "qualifikationsziele": "Die Studierenden haben die allgemeinen Grundlagen paralleler und verteilter Programmierung verstanden. Sie kennen die Unterschiede und Konsequenzen der beiden grundlegenden Rechnermodelle \"shared memory\" und \"message passing\" und können sie effizient programmieren. Sie kennen verteilte und parallele Algorithmen und sind in der Lage, diese umzusetzen. Ausgewählte Programmierumgebungen für parallele und verteilte Systeme sind ihnen bekannt. Sie sind mit den Besonderheiten der parallelen und verteilten Programmierung vertraut und können eigenständig entsprechende Programme entwerfen.",
+      "inhalte": "Motivation für parallele und verteilte Verarbeitung; Parallele Rechnerarchitekturen; Grundlagen paralleler Programmierung; Parallele und verteilte Algorithmen; Implementierung von parallelen und verteilten Algorithmen; Werkzeuge und Bibliotheken (MPI, OpenMP); Leistungsbewertung paralleler und verteilter Anwendungen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "C-Programmierkenntnisse; Betriebssysteme; Kenntnisse der Netzwerkprogrammierung; Kenntnisse verteilter Systeme",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "mündliche Prüfung, Kombinationsprüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "TI"
+      ],
+      "literatur": [
+        "Quinn, M.: Parallel programming in C with MPI and OpenMP, McGraw-Hill, 2003.",
+        "Grama, A.; Gupta, A.; Karypis, V.; Kumar: Introduction to Parallel Computing, Pearson Education, 2003."
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten. (Literatur wird noch weiter aktualisiert.)",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Praxisprojekt",
+      "seite": 83,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "alle Dozentinnen und Dozenten des Fachbereichs",
+          "title": null
+        }
+      ],
+      "workload_stunden": 300,
+      "credits": 10,
+      "studiensemester": "7",
+      "dauer": null,
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "0 SWS / 50 h",
+      "selbststudium": "250 h",
+      "lehrformen": "Projektarbeit",
+      "lehr_und_lernform": "Die Projektarbeit ist eine weitgehend selbstständige Arbeit unter Betreuung. Sie wird in der Regel in kleinen Gruppen mit bis zu maximal fünf Teilnehmern erstellt. Für die Koordination und Abstimmung finden regelmäßige Besprechungen statt.",
+      "qualifikationsziele": "Die Studierenden wenden theoretisch erarbeitete Erkenntnisse und Fähigkeiten an und setzen sie in praktische Lösungen um, indem sie eigenständig Aufgabenstellungen mittlerer Komplexität lösen. Sie erproben im Team alle in der Industrie üblichen Schritte bei der Umsetzung von der Idee bis zur Lösung und stellen die für die Durchführung, Nutzung, Weiterentwicklung oder Wartung benötigten Unterlagen bereit. Hierbei arbeiten die Studierenden zielorientiert mit anderen zusammen, organisieren sich selbst und präsentieren ihre Arbeitsergebnisse in angemessener Form.",
+      "inhalte": "Es werden aktuelle Themen aus dem gewählten Studiengang bearbeitet. Neben den fachlichen Inhalten, die vom Thema abhängen, werden folgende Inhalte berücksichtigt: Informationsbeschaffung und Literaturrecherchen; praktisches Arbeiten mit Projektmanagementverfahren und -Hilfsmitteln; praktisches Arbeiten mit professionellen Entwicklungshilfsmitteln; Projektorganisation und -Abwicklung; Projektdokumentation wie Pflichtenhefte, Projektpläne, Protokolle, Spezifikationen, Handbücher oder Datenblätter.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Das Praxisprojekt setzt die in den ersten sechs Semestern vermittelten Kenntnisse voraus.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Projektarbeit",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "4,1 %",
+      "lehr_und_lernformen": "Projektarbeit ist eine weitgehend selbstständige Arbeit unter Betreuung in kleinen Gruppen bis maximal fünf Teilnehmern mit regelmäßigen Besprechungen.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Abhängig vom Thema"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 50. Studienleistung: entfällt. Studienort: 42. Endgültige Prüfungsform siehe Prüfungsplan; gesonderte Modulbeschreibung für WI-Energie und Gebäude; min. Credits siehe Prüfungsordnung.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Prozedurale Programmierung",
+      "seite": 85,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 240,
+      "credits": 8,
+      "studiensemester": "TI: 0 / MTI: 0",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1/Jahr",
+      "kontaktzeit": "68 Std.",
+      "selbststudium": "172 Std.",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "Vorlesung zur Vermittlung der grundlegenden Kenntnisse; Übung zur Vertiefung des Stoffes; Praktikum zum Erlangen eigener Programmierfähigkeiten",
+      "qualifikationsziele": "Nach dem erfolgreichem Abschluss der Lehrveranstaltungen kennen die Studierenden die prozedurale Programmiersprache C. Die Studierenden können einfache Programme deuten und interpretieren. Sie sind in der Lage für einfache Aufgabenstellungen strukturierte und modularisierte Programme zu erstellen.",
+      "inhalte": "Grundlegende Begriffe; Vorgehensweise für die prozedurale Entwicklung von Programmen; Kontrollstrukturen; Zeiger und Vektoren; Funktionen; Felder; Speicherplatzverwaltung; Dateihandling; Strukturen; einfach verkettete Listen; Typische Fehler und Debugging",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "3,28 %",
+      "lehr_und_lernformen": "Vorlesung, Übung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Willms, Andre. - Programmierung lernen, Addison - Wesley Verlag 1998",
+        "Krüger, G., Go To C Programmierung, Addison - Wesley Verlag 1998",
+        "Peter Baeumle-Courth, Praktische Einführung in C, Oldenbourg Verlag 2012",
+        "Thomas Theis, Einstieg in C, Galileo Computing 2014",
+        "Manfred Dausmann, C als erste Programmiersprache, Teubner Verlag 2008"
+      ],
+      "sonstige_informationen": "Anmerkung zur Studienleistung: Für das Programmierpraktikum besteht Anwesenheitspflicht, da das Lernziel nur durch das Erstellen eigener Programme an den dafür bereitgestellten Geräten erreicht werden kann.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Präsentationstechniken",
+      "seite": 81,
+      "modulverantwortung": {
+        "full_name": "Elke Schönenberg-Zickerick",
+        "title": "Dipl.-Ing. MM"
+      },
+      "lehrende": [
+        {
+          "full_name": "Elke Schönenberg-Zickerick",
+          "title": "Dipl.-Ing. MM"
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Seminaristischer Unterricht",
+      "lehr_und_lernform": "- seminaristischer Unterricht; praktische Arbeit im Vordergrund, Vorträge zu unterschiedlichen Themen werden vorbereitet und gehalten sowie mittels Videoanalyse besprochen und analysiert.",
+      "qualifikationsziele": "Die Studierenden sind in der Lage, zielgruppengerecht Präsentationen zu planen, zu erstellen und vor einer Gruppe vorzutragen, diskutieren in der Gruppe die Vortragsinhalte, beantworten Fragen der Mitstudierenden und Lehrenden, geben wertschätzendes Feedback, sprechen vor Publikum mit und ohne Medieneinsatz, setzen rhetorische Mittel selbstbewusst, reflektiert und zielgerichtet ein, bearbeiten und präsentieren komplexe fachbezogene Inhalte klar und zielgruppengerecht, vertreten diese argumentativ und reflektieren kritisch ihre Vorträge anhand von Videoanalysen.",
+      "inhalte": "Rhetorik; Der 1. Eindruck; Situationsangemessenheit kommunikativer Situationen; Unterschiede in mündlicher und schriftlicher Kommunikation; Redetechniken und -gliederungen; sprachliche Verständlichkeit und bildhafte Assoziativität; freie Rede und unterstützende Manuskriptgestaltung; professioneller Umgang mit Manuskript und Outfit; Visualisierung von Gedanken; Kreativität; Eigenwahrnehmung und Fremdwahrnehmung; Schlagfertigkeitstraining.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Grundkenntnisse und Inhalte der Veranstaltung Arbeits- und Lerntechniken",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Kombinationsprüfung mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150 %",
+      "lehr_und_lernformen": "Sem. Unterricht",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Müller, M. (2003): Trainingsprogramm Schlüsselqualifikationen. Die besten Übungen aus Karriere-Seminaren. Frankfurt am Main: Eichborn Verlag.",
+        "Prescott, E. (2002): Lehrbuch der Rhetorik. Das praxisnahe Nachschlagewerk. Zürich: Oesch Verlag.",
+        "Püttjer, C., Schnierda, U. (2001): Optimal präsentieren. So überzeugen Sie mit Körpersprache. Ffm: Campus Verlag.",
+        "Schulz von Thun, F., Ruppel, J., Startmann, R. (2003): Miteinander Reden. Kommunikationspsychologie für Führungskräfte. Reinbek bei Hamburg: Rowohlt.",
+        "Simon, W. (2007): GABALs großer Methodenkoffer. Persönlichkeitsentwicklung. Offenbach: GABAL Verlag.",
+        "Ternes, D. (2008): Kommunikation - eine Schlüsselqualifikation. Einführung zu wesentlichen Bereichen zwischenmenschlicher Kommunikation. Paderborn: Junfermann Verlag.",
+        "Theisen, M. R. (2013): Wissenschaftliches Arbeiten. Erfolgreich bei Bachelor und Masterarbeit. München: Franz Vahlen Verlag."
+      ],
+      "sonstige_informationen": "Leistungsbonus: In der Modulprüfung kann eine Notenverbesserung um den Notenwert 0,7 durch eine aktive, erfolgreiche Teilnahme erreicht werden.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Rechnerorganisation",
+      "seite": 87,
+      "modulverantwortung": {
+        "full_name": "Jan Richling",
+        "title": "Prof. Dr.-Ing. habil."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jan Richling",
+          "title": "Prof. Dr.-Ing. habil."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "In dieser Veranstaltung steht die Wirkungsweise von 32/64-Bit-Systemen und deren Handhabung in technischen Umgebungen im Vordergrund. In der Vorlesung werden entsprechend die generellen Prinzipien vorgestellt und deren Umsetzung in einem realen System erläutert. Zur Unterstützung bei der Erarbeitung der Inhalte existiert ein umfangreiches Skript und ein ausführlicher Foliensatz.\n\nIm Praktikum wird der Entwurf komplexer hardwarenaher Software geübt. Zur Implementierung kommt ein 32bittiges Mehrkernsystem auf Basis des ARM Cortex A7 zum Einsatz, an dem die Studierenden umfangreiche Messungen insbesondere zum Verständnis der Funktionsweise serieller Bussysteme und moderner Beschleunigungstechniken vornehmen.",
+      "qualifikationsziele": "Die/der Studierende kennt den hardwaretechnischen Aufbau von 32(64)-Bit-Systemen, hat die wesentlichen Eigenschaften und Funktionen der einzelnen Baugruppen verstanden und ist in der Lage, 32(64)-Bit-Systeme in technischen Umgebungen einzusetzen. Zur Beherrschung der höheren Komplexität gegenüber kleineren μ Controllern wendet sie/er ausgewählte Software-Methoden an, die einen strukturierten Entwurf unterstützen, sodass derartige Systeme effizient und sicher genutzt werden. Der/dem Studierenden sind die Beschleunigungstechniken moderner Prozessoren bekannt und sie/er kann dieses Wissen bei der Entwicklung effizienter Software einsetzen.",
+      "inhalte": "In der Veranstaltung Rechnerorganisation wird die Hardwarestruktur von 32(64)-Bit-Systemen behandelt und deren Auswirkungen auf die Software. Inhalte:\n\nVorlesung:\n* Allgemeine Strukturen von 32-Bit-Systemen\n* Serielle und parallele Bussysteme\n* Organisation von byteparallelen Speichern\n* Busbrückenbausteine\n* Interruptverarbeitung in 32-Bit-Systemen\n* Direct Memory Access\n* 32/64-Bit-Prozessoren\n* Beschleunigungtechniken\n* Cache-Speicher\n* Mehrkernrechner\n\nPraktikum: Implementierung von komplexen, hardwarenahen Softwarelösungen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Aufbau und Programmierung von Mikrocontrollern",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "150",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "H. Bähring: Anwendungsorientierte Mikroprozessoren: Mikrocontroller und Digitale Signalprozessoren; 4. Auflage; Springer Verlag 2010",
+        "Th. Flik, H. Liebig, M. Menge: Mikroprozessortechnik und Rechnerstrukturen; 7. Auflage; Springer Verlag 2005",
+        "Andrew S. Tanenbaum, Todd Austin: Structured Computer Organization; Prentice Hall; Revised edition 2012",
+        "William Stallings: Computer Organization & Architecture; Pearson Education Limited; 10th Revised edition 2015",
+        "T. Shanley, D. Anderson: PCI System Architecture; 4th Edition, 1999",
+        "Zu manchen englischsprachigen Büchern existieren (meist ältere) deutsche Übersetzungen. Diese können für die Veranstaltung ebenfalls verwendet werden."
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Seminar",
+      "seite": 89,
+      "modulverantwortung": {
+        "full_name": "Studiengangskoordinator*in/alle Dozent*innen des Fachbereichs",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Studiengangskoordinator*in/alle Dozent*innen des Fachbereichs",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "7",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "2,05",
+      "kontaktzeit": "23 h",
+      "selbststudium": "127 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": "2 SWS Seminar mit wissenschaftlichem Diskurs und Feedback-Runden",
+      "qualifikationsziele": "Die Studierenden präsentieren vor einem Auditorium beispielhaft Anwendungsfelder ihres Studiengangs und deren technische Grundlagen nach weitgehend eigenständiger Einarbeitung, diskutieren in der Gruppe die Vortragsinhalte, beantworten die Fragen der Mitstudierenden und Lehrenden, geben den KommilitonInnen wertschätzendes Feedback zu deren Vorträgen und verfassen eine kurze verständliche Dokumentation, die den Grundzügen des wissenschaftlichen Arbeitens entspricht.",
+      "inhalte": "Es werden jeweils aktuelle Themenbereiche aus den gewählten Studiengängen in Vorträgen der Studierenden behandelt und mit den SeminarteilnehmerInnen diskutiert.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "In den ersten Semestern vermittelte Grundkenntnisse des gewählten Studiengangs und, je nach Thema, spezielle Kenntnisse der Veranstaltungen des 5. und 6. Fachsemesters",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Hausarbeit, Kombinationsprüfung mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom aktuellen Thema"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Software Engineering",
+      "seite": 91,
+      "modulverantwortung": {
+        "full_name": "Steffen Helke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Steffen Helke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Seminaristischer Unterricht; Praktikum",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden die Konzepte des Software Engineerings in interaktiver Form vermittelt. Hierzu gehören Frontalunterricht und offene Diskussionsrunden. In begleitenden Praktika werden die Studierenden in Teams aufgeteilt. Jedes Team durchläuft schrittweise für ein konkretes Anwendungsbeispiel die Entwicklungsphasen Analyse, Entwurf, Implementierung und Test und entwickelt dabei ausgewählte Entwicklungsartefakte.",
+      "qualifikationsziele": "Die Studierenden sind dazu befähigt, Methoden, Verfahren und Werkzeuge zur systematische Erstellung von großen Softwaresystemen anzuwenden. Sie kennen Techniken der Projektorganisation, Methoden zur Problem- und Anforderungsanalyse sowie Vorgehen und Notationen für objektorientierte Analyse und Entwurf. Ihnen sind Strategien zur systematischen Umsetzung der Modelle in Programmcode bekannt. Ferner haben sie ein Überblickswissen zu relevanten Entwurfsmustern, Architekturstilen und Testverfahren. Durch die Arbeit im Team haben die Studierenden ihre Sozialkompetenz erweitert.",
+      "inhalte": "Vorgehensmodelle und Projektorganisation; Objektorientierte Entwicklungsmethoden; Anforderungsanalyse; Objektorientierten Analyse und Entwurf (UML); Entwurf reaktiver Systeme (Statecharts); Softwarearchitekturen; Entwurfsmuster; Qualitätssicherung; Testverfahren (Black- und Whitebox); Softwareinspektion und Reengineering",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik (ET), Medizintechnik (MT), Technische Informatik (TI), Medizintechnische Informatik (MTI)",
+      "besondere_teilnahmevoraussetzungen": "Grundlagen objektorientierter Programmierung, z.B. in Java oder C++",
+      "pruefungsvoraussetzungen": "keine Angabe",
+      "pruefungsformen": "Klausur, mündliche Prüfung, E-Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht; Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Helmut Balzert. Lehrbuch der Softwaretechnik, Band 1&2. Spektrum Akademischer Verlag, 3. Auflage 2012.",
+        "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides. Design Patterns: Elements of Reusable Object-Oriented Software. Addison-Wesley, 2010.",
+        "Bernd Oestereich. Analyse und Design mit der UML 2.5: Objektorientierte Softwareentwicklung, De Gruyter Oldenbourg, 11. Auflage, 2013.",
+        "Ian Sommerville. Software Engineering. Addison-Wesley, 2010.",
+        "Peter Liggesmeyer. Software-Qualität. Spektrum Akademischer Verlag, 2002.",
+        "Martin Fowler. Refactoring. Adison-Wesley, 2000."
+      ],
+      "sonstige_informationen": "Studienort: Hagen; geplante Gruppengröße: 43; Mindestcredits: 3; Studienleistung: keine Angabe",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Softwareprojekt",
+      "seite": 93,
+      "modulverantwortung": {
+        "full_name": "Studiengangskoordinator / Dozentinnen und Dozenten der MTI und TI",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Studiengangskoordinator / Dozentinnen und Dozenten der MTI und TI",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nein",
+      "kontaktzeit": "23 h",
+      "selbststudium": "127 h",
+      "lehrformen": "Sem. Unterricht, 2 SWS",
+      "lehr_und_lernform": "Die Veranstaltung wird in seminaristischer Form durchgeführt.",
+      "qualifikationsziele": "Die Studierenden führen an praxisrelevanten Beispielen im Team ein Softwareprojekt von der Analyse, über den Entwurf, die Implementierung, die Modultests bis hin zum Integrationstest durch. Sie erstellen, aufbauend auf ein vorgegebenes Lastenheft, ein Grobkonzept, ein Feinkonzept und schließlich ein Pflichtenheft, bevor sie mit der Implementierung starten und machen so Erfahrungen im ingenieurmäßigen Vorgehen bei der Softwareentwicklung. Neben der eigenständigen fachlichen Behandlung eines Teilprojektes werden die Schlüsselqualifikationen Handlungskompetenz, Kommunikation, Teamfähigkeit und Projektdokumentation gefördert.",
+      "inhalte": "Praxisrelevante Softwareprojekte aus den Laboren, Lehr-, Forschungs- und Entwicklungsschwerpunkten des Fachbereichs, in denen Kenntnisse der Programmierung und insbesondere des Software Engineering im Team eingesetzt, vertieft und erweitert werden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "gute Programmier-Kenntnisse, erfolgreiche Teilnahme am Modul Software-Engineering",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Hausarbeit mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Vorstellung der Aufgabenstellung durch die Lehrende / den Lehrenden; Bildung von Projektteams (in der Regel bestehend aus 3 Studierenden); Team- und Einzelgespräche; Problemlösung durch die Studierenden inkl. Präsentation der (Zwischen-)Ergebnisse (Analyse-, Entwurfs-, Implementierungs-Modelle) vor dem Auditorium.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "zum Thema Software Engineering: siehe Literaturangaben zum Modul Software Engineering",
+        "weitere Quellenangaben: abhängig von den konkreten Projektaufgaben"
+      ],
+      "sonstige_informationen": "5 ECTS, 150 h Workload; 120 h = 15 * 8 h. Bearbeitungsdauer 15 Wochen: 2 h/Woche Kontaktzeit + 6 h/Woche Bearbeitung in Selbstlernphase. 30 h Erstellung der Hausarbeit (kann in der vorlesungsfreien Zeit bis zum Semesterende erstellt werden).",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Spezielle Gebiete der Technischen Informatik",
+      "seite": 95,
+      "modulverantwortung": {
+        "full_name": "Studiendekan / DozentInnen des Studiengangs Technische Informatik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Studiendekan / DozentInnen des Studiengangs Technische Informatik",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "8, 9",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "keine Angabe",
+      "kontaktzeit": "45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "abhängig vom Dozenten",
+      "lehr_und_lernform": "abhängig vom Dozenten",
+      "qualifikationsziele": "Das Modul 'Spezielle Gebiete der Technischen Informatik' dient zur Vertiefung der Kenntnisse der Studierenden in einem speziellen Gebiet der Technischen Informatik. Die zu erreichenden Lernergebnisse und Kompetenzen werden vom jeweiligen Dozenten rechtzeitig vor Beginn der Veranstaltung bekanntgegeben.",
+      "inhalte": "Für dieses Wahlpflichtmodul kann kein bestimmter Modulinhalt angegeben werden, da sich die zu behandelnden Themenstellungen durch regelmäßige Aktualisierungen von Semester zu Semester ändern können. Diese inhaltliche Flexibilität ist insbesondere notwendig, um die erforderliche Aktualität der Lehre im Hinblick auf den jeweiligen Stand von Wissenschaft und Technik zu gewährleisten.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "MTI",
+      "besondere_teilnahmevoraussetzungen": "abhängig vom aktuellen Thema",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, mündliche Prüfung, Hausarbeit, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom Dozenten",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom Thema"
+      ],
+      "sonstige_informationen": "Sonstige Informationen: 9 / 0 (wie im Dokument aufgeführt, ohne nähere Bezeichnung). Studienort: Hagen. Geplante Gruppengröße: 5. min. Credits: 1.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Technisches Englisch",
+      "seite": 97,
+      "modulverantwortung": {
+        "full_name": "Bruce Ranney",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Bruce Ranney",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1",
+      "haeufigkeit_angebot": "ja",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "Seminaristischer Unterricht",
+      "lehr_und_lernform": "Seminaristischer Unterricht, gelenktes und freies Unterrichtsgespräch, selbstständige Erarbeitung ausgewählter Themenbereiche in häuslicher Partner- und Gruppenarbeit mit Präsentation der Ergebnisse im Plenum der Gruppe.",
+      "qualifikationsziele": "Erwerb von fachsprachlichem Vokabular aus den nachfolgend aufgeführten Bereichen; Verbesserung der allgemeinen mündlichen und schriftlichen Kommunikationsfertigkeiten im Englischen; Verbesserung der Vortragstechnik; Befähigung zur Beschreibung technischer Produkte und Produktionsprozesse; Verbesserung der Fertigkeiten zur schnellen Extraktion relevanter Informationen aus technischen Texten; arbeitsbedingte Emails auf Englisch verfassen sowie Präsentationen in englischer Sprache beherrschen. Das Niveau der Sprachkenntnisse ist vergleichbar mit dem GER für Sprachen B2.",
+      "inhalte": "Wortschatzvertiefung; Erwerb von Fachvokabular, Fachtexte lesen, verstehen, schriftlich und mündlich wiedergeben; Wiederholung und Vertiefung gängiger Satzbaupläne sowie gängiger sprachlicher Wendungen; Vermeiden von Sprech- und Sprachfallen (z.B. Germanismen); Vorträge erstellen und präsentieren; berufliche Emails verstehen und erstellen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Gemeinsamer Europäischer Referenzrahmen für Sprachen (GER): B1 – Fortgeschrittene Sprachverwendung.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "5",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, gelenktes und freies Unterrichtsgespräch, selbstständige Erarbeitung ausgewählter Themenbereiche in häuslicher Partner- und Gruppenarbeit mit Präsentation der Ergebnisse im Plenum der Gruppe.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Selbsterstellte Übungshefte des Lehrenden sowohl zu Grammatik und zu fachlichen Themen, die im Unterricht behandelt werden, als auch zur Vorbereitung der Klausur."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Elektrotechnik",
+      "seite": 99,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "ist der jeweiligen Modulbeschreibung zu entnehmen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1",
+      "haeufigkeit_angebot": "keine Angabe",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "lehr_und_lernform": "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Elektrotechnik vertraut.",
+      "inhalte": "der Elektrotechnik zuzuordnende Themen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "sind der jeweiligen Modulbeschreibung zu entnehmen",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur; Antwortwahlverfahren; mündliche Prüfung; Hausarbeit; Referat; Kombinationsprüfung; E-Klausur; mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05",
+      "lehr_und_lernformen": "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom jeweiligen Modul"
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Gebäudesystemtechnik",
+      "seite": 101,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "keine Angabe",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std",
+      "selbststudium": "105 Std",
+      "lehrformen": "abhängig vom jeweiligen Modul",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Gebäudesystemtechnik vertraut. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "inhalte": "der Gebäudesystemtechnik zuzuordnende Themen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET: --; MT: --; MTI: --",
+      "besondere_teilnahmevoraussetzungen": "Die Studierenden sind mit bestimmten Themen der Gebäudesystemtechnik vertraut.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, Antwortwahlverfahren, mündliche Prüfung, Hausarbeit, Referat, Prüfung, E-Klausur, mit Fachvortrag; Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom jeweiligen Modul",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom jeweiligen Modul"
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten. Studienort: Hagen. SWS gesamt: 4. gepl. Gruppengröße: 42. min. Credits: 3. Studienleistung: nein. Leistungsbonus: gegebenenfalls möglich.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Informatik",
+      "seite": 103,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "ist der jeweiligen Modulbeschreibung zu entnehmen",
+      "dauer": "1 Sem.",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "abhängig vom jeweiligen Modul",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Informatik vertraut. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "inhalte": "der Informatik zuzuordnende Themen. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Die Studierenden sind mit bestimmten Themen der Informatik vertraut.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, Antwortwahlverfahren, mündliche Prüfung, Hausarbeit, Referat, Kombinationsprüfung, E-Klausur, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom jeweiligen Modul",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom jeweiligen Modul"
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Medieninformatik",
+      "seite": 105,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "keine Angabe",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std",
+      "selbststudium": "105 Std",
+      "lehrformen": "abhängig vom jeweiligen Modul",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Medieninformatik vertraut. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "inhalte": "der Medieninformatik zuzuordnende Themen. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET: --; MT: --; MTI: --",
+      "besondere_teilnahmevoraussetzungen": "Die Studierenden sind mit bestimmten Themen der Informatik vertraut.",
+      "pruefungsvoraussetzungen": "sind der jeweiligen Modulbeschreibung zu entnehmen",
+      "pruefungsformen": "Klausur, Antwortwahlverfahren, mündliche Prüfung, Hausarbeit, Referat, Kombinationsprüfung, E-Klausur, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom jeweiligen Modul",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom jeweiligen Modul"
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten. Studienort: Hagen. SWS gesamt: 4. geplante Gruppengröße: 42. min. Credits: 3. Leistungsbonus: nein.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Medizintechnik",
+      "seite": 107,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std.",
+      "selbststudium": "105 Std.",
+      "lehrformen": "abhängig vom jeweiligen Modul",
+      "lehr_und_lernform": "abhängig vom jeweiligen Modul",
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Medizintechnik vertraut. Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "inhalte": "der Medizintechnik zuzuordnende Themen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET: --; MT: --; MTI: --",
+      "besondere_teilnahmevoraussetzungen": "keine Angabe",
+      "pruefungsvoraussetzungen": "min. Credits 3; Studienleistung: nein",
+      "pruefungsformen": "Klausur, Antwortwahlverfahren, mündliche Prüfung, Hausarbeit, Referat, E-Klausur, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom jeweiligen Modul",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen."
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten. Studienort: Hagen. Geplante Gruppengröße: 42. SWS gesamt: 4. Leistungsbonus: ja.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Robotik",
+      "seite": 109,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "abhängig vom jeweiligen Modul",
+      "lehr_und_lernform": "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Robotik vertraut.",
+      "inhalte": "der Robotik zuzuordnende Themen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "TI",
+      "besondere_teilnahmevoraussetzungen": "Die Studierenden sind mit bestimmten Themen der Robotik vertraut.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, Antwortwahlverfahren, mündliche Prüfung, Hausarbeit, Referat, Kombinationsprüfung, E-Klausur, mit Fachvortrag",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom jeweiligen Modul"
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Themen der Technischen Informatik",
+      "seite": 111,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "keine Angabe",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45 Std",
+      "selbststudium": "105 Std",
+      "lehrformen": "abhängig vom jeweiligen Modul",
+      "lehr_und_lernform": "Genaueres ist der jeweiligen Modulbeschreibung zu entnehmen.",
+      "qualifikationsziele": "Die Studierenden sind mit bestimmten Themen der Technischen Informatik vertraut.",
+      "inhalte": "der Technischen Informatik zuzuordnende Themen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "ET: --; MT: --; TI: ; MTI: --",
+      "besondere_teilnahmevoraussetzungen": "Die Studierenden sind mit bestimmten Themen der Technischen Informatik vertraut.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur, mündliche Prüfung, Hausarbeit, Referat, Kombinationsprüfung, E-Klausur, mit Fachvortrag; genaue Form je nach Modulbeschreibung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "2,05 %",
+      "lehr_und_lernformen": "abhängig vom jeweiligen Modul",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "abhängig vom jeweiligen Modul"
+      ],
+      "sonstige_informationen": "Die Ergänzungswahlpflichtmodule, die angeboten werden, werden in dem Zusatz-Modulhandbuch aufgeführt und dort entsprechend beschrieben. Gegebenenfalls ist es möglich, in dem jeweiligen Modul Bonuspunkte für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Verteilte Systeme und Internet of Things",
+      "seite": 113,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Vorlesung; Praktikum",
+      "lehr_und_lernform": "Vorlesung zur Vermittlung der grundlegenden Kenntnisse; Praktikum zur Vertiefung des Stoffes durch eigene Anwendung",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen verstehen die Studierenden Verteilte Systeme und das Paradigma Internet of Things (IoT). Sie können verteilte Architekturen und IoT-Plattformen beschreiben. Die Studierenden sind in der Lage die kennengelernten Technologien und Protokolle anhand ihrer Eigenschaften zu beurteilen und für den Entwurf von verteilten Anwendungen einzusetzen.",
+      "inhalte": "Grundlagen verteilter Systeme: Basisarchitekturen, Zeitsynchronisation und Nebenläufigkeitskontrolle, entfernte Funktions- und Methodenaufrufe, Middleware-Konzepte und Kommunikationsmodelle; Anwendungsbeispiele aus z.B. den Bereichen Industrie 4.0, Smart Home/Building und Medizintechnik; Einführung Eingebettete Sensornetze und Cyber-Physikalische Systeme; Paradigma Internet of Things (IoT); Betrachtung von IoT-Plattformen (Hardware/Software); Von intelligenten Objekten zu verteilten und vernetzten Systemen; Ausgewählte Protokolle und Standards: z.B. MQTT, CoAP, 6LoWPAN, IEEE 802.15.4, ZigBee, Bluetooth LE, Z-Wave, LoRaWAN",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Programmierkenntnisse",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur; mündliche Prüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "15%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Tanenbaum and Wetherall, 'Computer Networks', Pearson",
+        "Coulouris, Dollimore, Kindberg, Blair, 'Distributed Systems: Concepts and Design', Pearson",
+        "Tanenbaum and Van Steen, 'Distributed Systems: Principles and Paradigms', Pearson",
+        "Vasseur and Dunkels, 'Interconnecting Smart Objects With IP', Morgan Kaufmann",
+        "Zu manchen englischsprachigen Büchern existieren deutsche Übersetzungen, die ebenso verwendet werden können."
+      ],
+      "sonstige_informationen": "Es ist möglich, durch die aktive Teilnahme am Praktikum einen Notenbonus für die Prüfung zu erhalten.",
+      "studiengang": "Technische Informatik"
+    },
+    {
+      "modulbezeichnung": "Web-Technologien",
+      "seite": 115,
+      "modulverantwortung": {
+        "full_name": "Studiendekan/N.N.",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Studiendekan/N.N.",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1",
+      "haeufigkeit_angebot": "1",
+      "kontaktzeit": "45",
+      "selbststudium": "105",
+      "lehrformen": "Sem. Unterricht; Übung",
+      "lehr_und_lernform": "Im seminaristischen Unterricht werden die einzelnen Themen sowohl in einer Kombination von Frontalunterricht und umfassenden Diskussionen als auch in Form kurzer studentischer Seminarbeiträge besprochen. Im begleitenden Praktikum werden (auf projekt-ähnliche Weise) Webseiten und Webanwendungen entwickelt, die entsprechend der Erkenntnisse aus dem seminaristischen Teil der Veranstaltung schrittweise verfeinert wird.",
+      "qualifikationsziele": "Die Studierenden kennen die wichtigsten aktuell verwendeten Technologien des Webs, können sie (und neue Technologien) beurteilen und kleinere Programmieraufgaben lösen. Sie sind in der Lage, statische und dynamische Websites mittlerer Komplexität softwaretechnisch zu entwickeln. Sie sind mit den Regeln der ergonomischen Gestaltung von Webseiten vertraut.",
+      "inhalte": "Dokumentenformat HTML: Seitenaufbau, Textauszeichnung und -strukturierung, Formulare, Framesets, Stylesheets; Web-Design und Web-Ergonomie; Dynamische Dokumente; Klientenseitige Progammierung: Java Script, Java Applets, Plug-ins; Serverseitige Programmierung: CGI-Skripte, PHP, Servlets; Weiterentwicklung der Web Standards (XML, XHTML); Einführung in die Nutzung von Datenbanken und SQL",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Grundlegende Programmierkenntnisse",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur; mündliche Prüfung; Kombinationsprüfung",
+      "voraussetzungen_credits": "bestandene Prüfung",
+      "stellenwert_note": "20%",
+      "lehr_und_lernformen": "Seminaristischer Unterricht; Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Stefan Münz: http://www.selfhtml.org",
+        "M. Hoffmann: Modernes Webdesign; Galileo Press 2008",
+        "K. Laborenz: CSS-Praxis; Galileo Press 2008",
+        "Weitere Referenzen werden in der Veranstaltung bekannt gegeben."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Technische Informatik"
+    }
+  ],
+  "modules_not_found": []
+}

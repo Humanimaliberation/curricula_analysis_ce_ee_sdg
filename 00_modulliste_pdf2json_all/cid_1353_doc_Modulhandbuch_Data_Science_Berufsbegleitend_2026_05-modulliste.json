@@ -1,0 +1,2103 @@
+{
+  "studiengang": "Master Data Science",
+  "modules": [
+    {
+      "modulbezeichnung": "Abschlussarbeit Master",
+      "seite": 6,
+      "modulverantwortung": {
+        "full_name": "Fachvertreter",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Fachvertreter",
+          "title": null
+        }
+      ],
+      "workload_stunden": 600,
+      "credits": 20,
+      "studiensemester": "5",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 0 h",
+      "selbststudium": "600 h",
+      "lehrformen": "Eigenständige Recherche relevanter Quellen, eigenständiges Literatur- und Quellenstudium, eigene empirische Untersuchungen und Analysen, persönliche Beratung durch den/die beteiligte(n) Professor(in)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind in der Lage, innerhalb einer vorgegebenen Frist eine Aufgabe aus der Wirtschaftswissenschaft, der Technik oder aus einer Kombination beider Gebiete selbstständig mit den in der Anwendung erprobten wissenschaftlichen und fachpraktischen Methoden zu bearbeiten und in fachübergreifende Zusammenhänge zu stellen.",
+      "inhalte": "Die Masterarbeit ist entweder eine eigenständige Untersuchung oder betrachtet ein bekanntes Thema unter neuen Aspekten. Die konkreten Inhalte hängen von der mit der Prüferin bzw. dem Prüfer vereinbarten Aufgabenstellung ab. Die Kandidatin oder der Kandidat hat das Recht, Vorschläge für das Thema der Masterarbeit zu machen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Mindestens 60 erbrachte Credits in den Modulprüfungen der Pflicht- und Wahlpflichtmodule des Studiums gemäß Prüfungsordnung, davon mindestens 42 Credits in den Pflichtmodulen gemäß der Prüfungsordnung",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Masterarbeit (schriftliche Ausarbeitung)",
+      "voraussetzungen_credits": "Bestandene Abschlussarbeit",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Bernd M. Filz et al.: Wissenschaftliches Arbeiten",
+        "Norbert Franck / Joachim Stary: Die Technik wissenschaftlichen Arbeitens",
+        "Martin Kornmeier: Wissenschaftstheorie und Wissenschaftliches Arbeiten - Eine Einführung für Wirtschaftswissenschaftler",
+        "Manfred Schwaiger / Anton Meyer (Hrsg.): Theorien und Methoden der Betriebswirtschaft - Handbuch für Wissenschaftler und Studierende"
+      ],
+      "sonstige_informationen": "Basisliteratur (jeweils die aktuelle Auflage)",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Angewandte Mathematik in der Data Science",
+      "seite": 7,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Sehlhorst",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Sehlhorst",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Selbststudium, seminaristischer Unterricht, Übungen am PC",
+      "lehr_und_lernform": "Selbststudium, seminaristischer Unterricht, Übungen am PC",
+      "qualifikationsziele": "In diesem Modul sollen die mathematischen Grundlagen, welche typischerweise in technischen Studiengängen gelehrt werden, aufgefrischt und vertieft werden. Durch die Auffrischung hat das Modul einen Synchronisationscharakter. Bei der Vertiefung soll die Mathematik als Werkzeug zur Lösung anwendungsorientierter Fragestellungen aus dem Bereich Data Science genutzt werden, wodurch die Studierenden in die Lage versetzt werden, theoretisch Gelerntes in die Praxis zu transferieren. Hierbei soll auch die Fähigkeit erworben werden, mathematische Probleme algorithmisch zu erfassen, zu implementieren und somit effizient zu lösen.",
+      "inhalte": "Grundlagen zur Wiederholung im reinen Selbststudium: Logarithmus- und Exponentialfunktion; Reihen, Summen, Ungleichungen; Koordinatensysteme (kartesische Koordinaten, Polarkoordinaten); Differentialrechnung (Differentialquotient, Ableitungsregeln); Regel nach de l'Hospital; Taylorreihen; Integralrechnung (Riemann-Integral, Substitution, partielle Integration, Partialbruchzerlegung und Integration rationaler Funktionen). Basisthemen: Lineare Gleichungssysteme (Lösungsmengen, Gaußsches Eliminationsverfahren); Vektorräume, Eigenwerte, Eigenvektoren, lineare Unabhängigkeit, Basis, Skalarprodukt, lineare Abbildungen; Matrizen (Koeffizientenmatrizen linearer Gleichungssysteme, Matrizenoperationen, Determinanten, orthogonale und diagonale Matrizen, Inverse und Moore-Penrose Pseudoinverse, Singulärwertzerlegung); Ausgleichsprobleme, Hauptkomponentenanalyse; Grundlagen der Optimierung am Beispiel des CG-Verfahrens, Konditionszahl; Numerik von Differentialgleichungen, Stabilität von Lösungen. Mögliche Zusatzthemen (Auswahl): Binärsuche in großen Datenmengen, Zeitreihenanalyse (periodische Funktionen, exponentielles Wachstum bzw. exponentieller Verfall); Wachstum von Funktionen, Konzept der O(n) Notation.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: keine. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "Keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur, mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Selbststudium, seminaristischer Unterricht, Übungen am PC",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Papula, Mathematik für Ingenieure und Naturwissenschaftler Band 1: Ein Lehr- und Arbeitsbuch für das Grundstudium, Springer Vieweg, 2018, 15. Aufl.",
+        "Burg, Haf, Wille und Meister, Höhere Mathematik für Ingenieure - Band II - Lineare Algebra, Springer Vieweg, 2012, 7. Aufl.",
+        "Handl und Kuhlenkasper, Multivariate Analysemethoden Theorie und Praxis mit R, Springer Vieweg, 2017, 3. Aufl.",
+        "Scholz, Numerik interaktiv, Springer Spektrum, 2016"
+      ],
+      "sonstige_informationen": "Im Modul kann Moodle eingesetzt werden; bei Portfolioprüfung können prüfungsrechtlich relevante Daten innerhalb des Kurses in Moodle erhoben werden.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datenanalyse in Big Data",
+      "seite": 9,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Bearbeitung von Fallstudien (Umsetzung von beispielhaften Analyseanwendungen und deren Deployment in einer einzurichtenden Infrastruktur)",
+      "qualifikationsziele": "Die Studierenden sind nach dem erfolgreichen Bearbeiten des Moduls in der Lage, Anwendungen zur Verarbeitung einer großen Menge von unstrukturierten Daten auf der Grundlage von Technologien zur verteilten Berechnung und den dazugehörigen Programmierparadigmen zu konzipieren und umzusetzen. Im Einzelnen ist der Studierende befähigt: die Grundlagen verteilter Anwendungen zu beschreiben sowie die Funktionsweise der Koordinationsmechanismen aufzuzeigen und anhand konkreter Technologien (z.B. YARN) anzuwenden; das Programmiermodell Map-Reduce zu erläutern und auf konkrete Problemstellungen unter Verwendung einer Technologie (Hadoop) anzuwenden; Mechanismen zur Anbindung von Datenquellen und zur Erzeugung von spezifischen Ausgabeformaten zu entwerfen und in die Architektur einer Map-Reduce-Anwendung zu integrieren; die Anbindung von entfernten Datenquellen auf der Basis von standardisierten Schnittstellentechnologien zu konzipieren und umzusetzen; die Prinzipien der Stream-Programmierung zu erläutern und zur Lösung von konkreten Problemstellungen unter Verwendung einer Technologie (Apache Spark Streaming) anzuwenden; die Eignung einer konkreten Analyseaufgabe zur verteilten Verarbeitung zu bewerten und eine geeignete Umsetzungsform (Map-Reduce, Stream-Programmierung) auszuwählen; die zum Betrieb einer verteilten Anwendung erforderliche Infrastruktur zu konzipieren und Ansätze (z.B. cloudbasierte Lösungen, Container-Virtualisierung, Infrastructure as Code) zu deren Verwaltung anzuwenden; geeignete Visualisierungsformen zur Darstellung von großen Datenmengen auszuwählen und Technologien zur Generierung entsprechender Diagramme anzuwenden.",
+      "inhalte": "Organisationen sehen sich zunehmend mit der Verarbeitung großer Datenmengen bestehend aus vornehmlich unstrukturierten Daten konfrontiert, die aus unterschiedlichen Quellen zu integrieren sind. Das Modul führt in das Programmierparadigma Map-Reduce ein und zeigt dessen praktische Anwendung am Beispiel des Hadoop-Frameworks. Anhand praxisnaher Beispiele wird die effiziente Umsetzung von Analyseanwendungen unter Verwendung des Map-Reduce-Programmierparadigmas nachvollzogen, einschließlich Einlesen von Daten aus unterschiedlichen Quellen und Erzeugung spezifischer Ausgabeformate sowie Anbindung externer Datenquellen mittels Schnittstellentechnologien wie REST und Web-Services und Datenformaten wie JSON und XML. Vermittelt werden Komponenten des Hadoop-Frameworks (u.a. verteiltes Dateisystem, Clustermanagement) als Bausteine verteilter Anwendungen und General Purpose Data Processing Engines. Aufbauend hierauf wird in das Apache-Spark-Framework und das darin verwendete Programmierparadigma auf Basis verteilter Datenstrukturen (RDDs, Data Frames, Data Sets) sowie in die Stream-Programmierung eingeführt. Zusätzlich werden Aspekte der Container-Virtualisierung, Infrastructure as Code und Cloud-Angebote zur skalierbaren Umsetzung von Datenanalyseanwendungen sowie Technologien zur Visualisierung großer Datenmengen behandelt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Einschreibung in den entsprechenden Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Bearbeitung von Fallstudien (Umsetzung von beispielhaften Analyseanwendungen und deren Deployment in einer einzurichtenden Infrastruktur)",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datenbanken für Big Data",
+      "seite": 11,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminar; Übung; Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden verstehen, entwerfen und verwalten verschiedene Arten von Datenbanken effektiv. Das Modul umfasst relationale Datenbanken, NoSQL-Datenbanken, Graph-Datenbanken und Vector-Datenbanken.",
+      "inhalte": "Relationale Datenbanken: Datenbankmodelle, Entity-Relationship-Modell, Normalisierungstechniken, SQL-Programmierung, Joins, Gruppierung, Aggregation, Indexierung, Trigger, Stored Procedures. NoSQL-Datenbanken: Definition und Charakteristika, Vergleich zu relationalen Datenbanken, dokumentenorientierte, Key-Value-, spaltenorientierte und Graph-Datenbanken, praktische Implementierung z. B. mit MongoDB und Cassandra, Datenmodellierung, Konsistenzmodelle. Graph-Datenbanken: Knoten, Kanten, Eigenschaften, Traversierungsalgorithmen, Modellierung von Graphdaten, Graphalgorithmen, Optimierung von Abfragen, Integration mit anderen Datenbanktypen. Vector-Datenbanken: Definition, Einsatzgebiete, Vergleich zu anderen Datenbanktypen, Merkmalsvektoren, Ähnlichkeitsmaße, Verarbeitung vektorbasierter Daten, Anwendung im maschinellen Lernen, Implementierung von Anfragen. Allgemeine Ziele: kritisches Denken und Problemlösungsfähigkeiten, praktische Erfahrung, aktuelle Trends und Entwicklungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Keine; ggf. Einschreibung in Moodle erforderlich.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Database Systems: The Complete Book – Hector Garcia-Molina, Jeffrey D. Ullman, Jennifer Widom",
+        "NoSQL Distilled: A Brief Guide to the Emerging World of Polyglot Persistence – Pramod J. Sadalage, Martin Fowler",
+        "Graph Databases: New Opportunities for Connected Data – Ian Robinson, Jim Webber, Emil Eifrem",
+        "Mastering Machine Learning with Python in Six Steps: A Practical Implementation Guide to Predictive Data Analytics Using Python – Manohar Swamynathan"
+      ],
+      "sonstige_informationen": "Im Modul kann Moodle zum Einsatz kommen. Sonstige Informationen enthalten Literaturempfehlungen.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datensicherheit",
+      "seite": 13,
+      "modulverantwortung": {
+        "full_name": "René Ramacher",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "René Ramacher",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminaristischer Unterricht, Vorlesung, Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht, Vorlesung, Übung",
+      "qualifikationsziele": "Nach der Bearbeitung des Moduls sind die Studierenden für mögliche Gefährdungen der Datensicherheit sensibilisiert, können mögliche Angriffe auf IT-Infrastrukturen beschreiben und technische sowie organisatorische Maßnahmen zur angemessenen Behandlung erkannter Gefährdungen ableiten. Hierzu können die Studierenden die grundsätzlichen Ansätze kryptografischer Methoden darstellen und voneinander abgrenzen sowie deren Vor- und Nachteile diskutieren. Sie sind mit der Funktionsweise aktueller kryptografischer Verfahren vertraut und können diese beschreiben. Darüber hinaus können Anwendungen der kryptografischen Verfahren in ausgewählten Standardprotokollen (z.B. TLS) beschrieben werden. Hinsichtlich des Schutzes vor netzwerkbasierten Angriffen können die Studierenden die Prinzipien von Firewalls beschreiben und unterschiedliche Arten von Firewalls voneinander abgrenzen und hinsichtlich des erreichten Sicherheitsniveaus bewerten. Ebenso können Ansätze zur Sicherung von Daten vor Datenverlust dargestellt und deren jeweiligen Einschränkungen diskutiert werden. Der Einsatz und die Bedeutung von digitalen Signaturen zur Gewährleistung der Authentizität gesendeter Daten sowie die damit einhergehenden digitalen Zertifikate und PKIs zur Ausstellung von Zertifikaten können von den Studierenden beschrieben werden. Die Studierenden können die gemäß ausgewählter Standards zu etablierenden Prozesse zur langfristigen Sicherstellung und kontinuierlichen Verbesserung der Datensicherheit beschreiben und kennen wichtige Standards aus dem Bereich der Einrichtung und Zertifizierung von Informationssicherheitsmanagementsystemen.",
+      "inhalte": "Es werden die Grundlagen aktueller kryptografischer Verfahren behandelt und hierauf aufbauend gezeigt, wie diese zur Sicherstellung der Vertraulichkeit und der Integrität von übertragenen und gespeicherten Daten eingesetzt werden. Außerdem wird auf die Anwendung kryptografischer Verfahren im Rahmen der Authentisierung von Personen und Kommunikationsendpunkten eingegangen und in diesem Kontext die Funktionsweise und Bedeutung von digitalen Zertifikaten und Public Key Infrastrukturen (PKI) dargestellt. Da die Sicherheit von Daten und IT-Systemen einem ständigen Wandel unterliegt (bspw. aufgrund von organisatorischen Anpassungen, neuen Sicherheitslücken oder neuen Angriffsvektoren) kann diese nicht als Zustand angesehen werden. Vielmehr sind Prozesse zu etablieren, die den Fortbestand eines Sicherheitsniveaus gewährleisten und auch auf die kontinuierliche Verbesserung der Sicherheit abzielen. Abschließend wird daher im Modul auf die Ziele, die Einrichtung und den Betrieb von Informationssicherheitsmanagementsystemen (ISMS) eingegangen und Standards wie der BSI Grundschutz sowie der ISO 27000 behandelt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Vorlesung, Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "seite": 15,
+      "modulverantwortung": {
+        "full_name": "Professorin oder Professor des Standorts Meschede der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Professorin oder Professor des Standorts Meschede der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 120,
+      "credits": 4,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 0 h",
+      "selbststudium": "120 h",
+      "lehrformen": "Eigenständige Literaturstudien, persönliche Beratung durch den/die beteiligte(n) Professor(in).",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind befähigt, die Ergebnisse der Masterarbeit, ihre fachlichen Grundlagen, ihre fachübergreifenden Zusammenhänge und ihre außerfachlichen Bezüge mündlich darzustellen und selbstständig zu begründen sowie ihre Bedeutung für die Praxis einzuschätzen. Dabei ist auch die Art und Weise der Bearbeitung des Themas der MasterArbeit zu erörtern. Ferner sind sie in der Lage, kritische Nachfragen im Umfeld der Arbeit fachkundig zu beantworten. Im Kolloquium stellen die Studierenden ihre Fähigkeit unter Beweis, die Lösung einer technisch-wissenschaftlichen Fragestellung kompetent und überzeugend zu präsentieren und zu verteidigen zu können",
+      "inhalte": "Themenkomplex und Umfeld der Master-Arbeit, Vortrags- und Präsentationstechniken",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: absolvierte Master-Arbeit",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene mündliche Prüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": "Eigenständige Literaturstudien, persönliche Beratung durch den/die beteiligte(n) Professor(in).",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Maschinelles Lernen",
+      "seite": 16,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Vorlesung vermittelt die grundlegenden Methoden und Konzepte des Maschinellen Lernens. Die Studierenden sind in der Lage, für eine Problemstellung aus einer Reihe von Werkzeugen den vielversprechendsten Ansatz zu wählen und umzusetzen. Mittels den in der Vorlesung weitergegebenen theoretischen Konzepten setzen die Studierenden diese in den Übungen um und wenden Verfahren des Maschinellen Lernens auf bekannten Problemstellungen und öffentlichen Datensätzen an und validieren die Ergebnisse.",
+      "inhalte": "Überwachtes/Unüberwachtes Lernen; Künstliche Neuronale Netze; Kernel Methods/Support Vector Machines; Decision Tree Learning; k-nearest neighbors; Clustering; Deep Learning; Regressionsverfahren, Regressionsanalyse; Umgang mit fehlenden Daten/kategorischen Datensätzen; PCA: Dimensionsreduktion; Parameteroptimierung; Kombination von Modellen, Modellvalidierung; K-fold cross-validation; Bias-variance dilemma, over-/underfitting; Parameter grid-search; Confusion matrices; Precision and Recall, ROC-curves etc.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Programmierung für Data Science; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Programmierung für Data Science",
+      "seite": 18,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden lernen den Umgang mit der Programmiersprache Python mit Fokus auf Datenverarbeitung und -analyse. Aufbauend auf den vermittelten Grundlagen sind sie in der Lage, komplexe Programmroutinen zu implementieren, welche die Grundlage für die Informationsextraktion bilden. Ergänzend realisieren sie objektorientierte Konzepte und können sowohl objektorientiert als auch funktional programmieren. Die Abbildung großer Datenmengen in Data Frames und die Verwendung der Standardbibliotheken zur Analyse werden als Standardrüstwerkzeuge vermittelt.",
+      "inhalte": "Grundlegende Konzepte, Bedienung von Python in der Shell und durch Skripte; Variablen, Datentypen, Indexierung, Operatoren; Strings, Indexierung, Slicing, String Eigenschaften; print Funktion, Formattierung; Listen, Einfügen und Löschen von Listenelementen; Iteratoren, ranges; Dictionary, Tuple, Set; Regular Expressions; Schleifen, Statements, List Comprehension; Funktionen, Pakete, Module, Klassen, Instanzen; Lambda Ausdrücke, Map, Filterfunktionen, Reduce; verschachtelte Ausdrücke, Skopus; Objekt-orientiertes Programmieren: Einführung, Attribute, Klassenobjekte, Attribute und Methoden, Vererbung und Polymorphie; Module und Pakete: pip, SciPy, NumPy, Pandas, Matplotlib; Fehler und Ausnahmebehandlung; Jupyter Notebook",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Programmierung für stat. Datenanalyse",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Benjamin Buchwitz",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Benjamin Buchwitz",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Bearbeitung von Fallstudien",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden verfügen über profunde R-Programmierkenntnisse und können die grundlegenden Datenstrukturen anwendungsgerecht und effizient einsetzen. Sie können weiterhin inhomogene mehrdimensionale Datenbestände auswerten und visualisieren. Sie sind außerdem sowohl mit 'Tidyverse' als auch mit weiterführenden objektorientierten und funktionalen Konzepten der Programmiersprache R vertraut.",
+      "inhalte": "Ausführliche Einführung in die open-source Programmierumgebung R und die Skriptsprache R für statistische Berechnungen und Datenvisualisierung; grundlegende Datenstrukturen der Kernsprache wie Vektor, Matrix, Array, List und Data Frame; Einführung in Tidyverse zur systematischen Lösung von Problemstellungen der Datenaufbereitung und Datenanalyse; Visualisierung multidimensionaler Datenbestände; weiterführende Sprachkonzepte in R, insbesondere objektorientierte und funktionale Ansätze.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: englische Fachtexte verstehen und solide Kenntnisse in einer imperativen Programmiersprache wie C. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur (60 - 120 Minuten)",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Matloff, Norman: The Art of R Programming: A Tour of Statistical Software Design, Starch Press",
+        "Wickham, Hadley und Grolemund, Garrett: R für Data Science: Daten importieren, bereinigen, umformen, modellieren und visualisieren, O'Reilly",
+        "Wickham, Hadley: Advanced R, CRC Press",
+        "Lehrunterlagen einschließlich weiterer Literaturangaben werden über die E-Learning-Plattform des Fachbereichs zur Verfügung gestellt."
+      ],
+      "sonstige_informationen": "",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Statistik für Data Science",
+      "seite": 22,
+      "modulverantwortung": {
+        "full_name": "Benjamin Buchwitz",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Benjamin Buchwitz",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminaristischer Unterricht, Labor",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Verständnis der in diesem Modul behandelten ausgewählten Methoden der Wahrscheinlichkeitsrechnung und Statistik ist fundamental für den Studiengang Data Science. Die Studierenden sollen sich der Bedeutung dieser Methoden bewusst werden und in der Lage sein, sie eigenständig einzusetzen. Zur Unterstützung des Verständnisses werden im Labor Anwendungen in den geeigneten Programmiersprachen Python, R und Matlab entwickelt.",
+      "inhalte": "1) Grundlagen: Explorative Datenanalyse, Wahrscheinlichkeitstheorie, Zufallsvariablen, Verteilungen und Dichte, Zentraler Grenzwertsatz, Gesetz der großen Zahlen; 2) Schätztheorie: Grundlagen (Bias, Varianz, MSE), Momentenmethode, Maximum-Likelihood, Bayesche Inferenz, MCMC-Verfahren; 3) Unsicherheit: Konfidenzintervalle, p-Werte, Bootstrapping-Verfahren (parametrisch und nichtparametrisch); 4) Hypothesentest: Likelihood ratio Test, Neyman-Pearson, A/B Test, Chi-Quadrat Test, Kolmogorow-Smirnow Test, t-Test; 5) Diverses: Sampling, ANOVA, Regression, Robuste Schätzung, Robuste Regression; 6) Geeignete Software für Statistik: Python, R, Matlab",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Kenntnisse der Ingenieurmathematik, wie sie im Bachelorstudium vermittelt werden. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "P. Bruce, A. Bruce: Practical Statistics for Data Science, O'Reilly",
+        "L. Fahrmeier, Ch. Heumann, R. Künstler, I. Pigeot, G. Tutz: Statistik: Der Weg zur Datenanalyse, Springer Verlag",
+        "M. Fisz: Wahrscheinlichkeitsrechnung und mathematische Statistik, VEB",
+        "A. Papoulis: Probability, Random Variables, and Stochastic Processes, McGraw-Hill",
+        "H.L. van Trees: Detection, Estimation and Modulation Theory, Wiley",
+        "H. Weber: Einführung in die Wahrscheinlichkeitsrechnung für Ingenieure, Teubner"
+      ],
+      "sonstige_informationen": "Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Wird die Modulprüfung in Form einer Portfolioprüfung durchgeführt, können prüfungsrechtlich relevante Daten innerhalb des Kurses in Moodle erhoben werden.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Optimierung und Algorithmen",
+      "seite": 25,
+      "modulverantwortung": {
+        "full_name": "René Ramacher",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "René Ramacher",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Jürgen Willms",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Bearbeitung von Fallstudien",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden erwerben umfassende Kenntnisse im Themenbereich diskreter komplexer Optimierungsalgorithmen und sind mit den Grundprinzipien lokaler Suchverfahren, Evolutionärer Algorithmen und multikriterieller Optimierung vertraut. Sie sind fähig: konkrete diskrete Optimierungsprobleme zu analysieren und Ansätze zu deren Lösung zu konzipieren; Vor- und Nachteile alternativer Optimierungsansätze abzuwägen; Prinzipien und Verfahren der multikriteriellen Optimierung zu beschreiben und von denen der Optimierung mit skalarer Zielfunktion abzugrenzen; metaheuristische und problemspezifische Lösungsansätze voneinander abzugrenzen und diese zur Verbesserung der Leistungsfähigkeit geeignet miteinander in sogenannten hybriden Optimierungsverfahren zu kombinieren; das Laufzeitverhalten unterschiedlicher Optimierungsalgorithmen realistisch abzuschätzen; für konkrete diskrete Optimierungsprobleme problemspezifische Heuristiken anzugeben, praktische Lösungsvorschläge zu erarbeiten und diese programmtechnisch effizient umzusetzen.",
+      "inhalte": "Optimierungsprobleme entstehen an vielen Stellen des alltäglichen Lebens, in denen es darum geht, Entscheidungen zu treffen, um mit möglichst geringem Ressourceneinsatz ein bestmögliches Ergebnis zu erzielen. Das Modul behandelt Lösungsansätze zur Lösung von diskreten Optimierungsproblemen. Ausgehend von exakten Lösungsverfahren, wie der linearen Optimierung, werden probabilistische Metaheuristiken vorgestellt, die zur praktischen Lösung von komplexen Problemstellungen geeignet sind. Es wird auf die Optimierung unter Berücksichtigung einer skalaren Zielfunktion sowie auf die Optimierung von Problemen unter Beachtung von multiplen konfliktionären Zielen eingegangen. Als probabilistische Lösungsverfahren werden lokale Suchverfahren und populationsbasierte Verfahren (u.a. Evolutionäre Algorithmen) behandelt. Hierbei wird auf die Kombination der Metaheuristiken mit problemspezifischen Heuristiken zur Verbesserung der Leistungsfähigkeit des jeweiligen Verfahrens eingegangen. Als Anwendungsbeispiele werden beispielsweise Problemstellungen aus der Domäne der Maschinenbelegungsplanung betrachtet und hierfür basierend auf den vermittelten Grundlagen systematische Lösungsansätze erarbeitet und umgesetzt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Prädiktive Analytik",
+      "seite": 27,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden lernen anhand praktischer Aufgabenstellungen den Data Science Prozess der prädiktiven Analytik zu verstehen und mittels geeigneter Tools effiziente Lösungen zu implementieren. Ein Teilgebiet dieser Disziplin ist die Prädiktive Wartung (Predictive Maintenance), welche darauf beruht, Ausfälle von (Maschinen-)Komponenten innerhalb eines Systems frühzeitig vorherzusehen. Entsprechend genau können in einem frühen Stadium Maßnahmen eingeleitet werden, welche die Ausfallzeiten minimieren, helfen, Wartungsarbeiten effektiv zu planen und letztlich Kosten einsparen. Diese Disziplin fußt darauf, die richtigen Daten auszuwählen und zusammenzuführen, die Problemstellung und die anzusetzende Lösung richtig einzugrenzen und letztlich die Prädiktionen korrekt zu evaluieren.",
+      "inhalte": "Korrelation von Variablen; Bayessche Statistik, Bayessche Inferenz; Feature-Engineering und Selektion; Datenvisualisierung; Regression, Klassifikation, Zeitreihenanalyse, Modellvalidierung; Anomaliererkennung; Outlierdetektion, Outlierbehandlung; Benutzung von state-of-the-art Tools zur Prädiktiven Analyse",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Maschinelles Lernen, Programmierung für Data Science; ggf. Einschreibung in Moodle-Kurs erforderlich.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Web Mining",
+      "seite": 28,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "seminaristischer Unterricht, Vorlesung, Übung (semesterbegleitendes Projekt)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Nach der erfolgreichen Bearbeitung des Moduls ist der Studierende mit den grundlegenden Ansätzen des Text-Minings vertraut und kann auf dieser Basis konkrete Analyseanwendungen konzipieren und diese unter Verwendung aktueller Technologien umsetzen. Er ist somit in der Lage Web-Content-Analysen durchzuführen. Darüber hinaus kann er die Prinzipien des Web-Structure- und des Web-Usage-Mining erläutern und diese in Analyseprojekten anwenden. Der Studierende kann ferner die Ansätze des semantischen Webs wiedergeben, unter Verwendung konkreter Repräsentationssprachen Texte semantisch anreichern und Inferenzmechanismen zur Gewinnung von neuem Wissen auf der Basis existierender Abfragesprache konzipieren und umsetzen.",
+      "inhalte": "Die im World-Wide-Web gespeicherten Informationen wachsen kontinuierlich an und stellen somit eine unentbehrliche Quelle diverser Analysevorhaben dar. Im Vordergrund steht hierbei die Analyse der gespeicherten Webseiteninhalte (Web-Content-Mining), die vorwiegend aus schwach- oder unstrukturierten Texten bestehen. Zur Analyse des Web-Contents werden u.a. Ansätze des Text-Minings angewendet. Unter dem Schlagwort 'semantisches Web' bestehen darüber hinaus seit einigen Jahren Bestrebungen, die unstrukturierten Daten mit semantischen Informationen anzureichern, so dass diese effizient durch Maschinen verarbeitet werden können. Die Grundlage hierfür stellen Ontologien zur Verfügung, auf deren Basis Repräsentationssprachen definiert werden, mit denen die semantische Anreicherung erfolgt. Aufbauend auf den Repräsentationssprachen existieren Inferenzmechanismen und Abfragesprachen, die aus den gespeicherten Informationen (implizites) Wissen ableiten können. Zusätzlich zum WebContent-Mining können weitere Informationen aus der Verlinkungsstruktur der HTML-Seiten (Web-Structure-Mining) und aus der Nutzung der Webseiten (Web-Usage-Mining) gewonnen werden.\n\nDas Modul führt in die Grundlagen des Text-Minings ein und zeigt deren Anwendung zur Analyse von textuellen Webseiteninhalten. Außerdem werden die Grundlagen des semantischen Webs behandelt und die Prinzipien der Wissensrepräsentation durch Ontologien sowie die dazugehörigen Inferenzmechanismen eingeführt, wobei diese anhand von konkreten Repräsentationssprachen nachvollzogen werden. Es werden Ansätze zum Web-Structure- und Web-Usage-Mining behandelt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Einschreibung in den Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Angewandtes In-Memory Computing",
+      "seite": 31,
+      "modulverantwortung": {
+        "full_name": "Ali Reza Samanpour",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ali Reza Samanpour",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung; Übung",
+      "lehr_und_lernform": "Vorlesung: Vermittlung der Grundlagen und Reflexionen im Plenum; Übung: Praktische Anwendung und Vertiefung der Inhalte in Einzel- und Gruppenarbeit",
+      "qualifikationsziele": "Im Wahlpflichtmodul Angewandtes In-Memory Computing wird durch verschiedene Softwarelösungen und Systeme verdeutlicht, wie In-Memory Computing in der Praxis eingesetzt wird. Zunächst erfolgt eine theoretische Einführung, sodass die wesentlichen Begriffe erläutert werden. Weiterhin erfolgt eine Untersuchung der Funktionsweise und der Performanz des In-Memory Computings. Wesentliche Umsetzungen aus der Praxis werden herangezogen und der Stand der Wissenschaft betrachtet. Es wird zudem die praktische Relevanz dieses Themas dargestellt, sowohl hinsichtlich technischer-, als auch kaufmännischer Aspekte. Durch die praktischen Arbeiten der Studierenden am System werden die vermittelten Inhalte vertieft.",
+      "inhalte": "Theoretische Einführung: Begriffsklärung, Relevanz, Funktionsweise und Stand der Wissenschaft; Betrachtung gängiger Software und Systeme aus der Praxis im Kontext des In-Memory-Computings; Einführung und anschließend praktisches Arbeiten in Software, welche die In-Memory-Technologie verwendet",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Inhalte aus dem Modul Business Intelligence sollten bekannt sein. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekanntgegeben. Wird die Modulprüfung in Form einer Portfolioprüfung durchgeführt, können prüfungsrechtlich relevante Daten innerhalb des Kurses in Moodle erhoben werden.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Big Data Anwendungsfälle",
+      "seite": 32,
+      "modulverantwortung": {
+        "full_name": "Ali Reza Samanpour",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ali Reza Samanpour",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "seminaristischer Unterricht, Gruppenarbeiten",
+      "lehr_und_lernform": "seminaristischer Unterricht, Gruppenarbeiten",
+      "qualifikationsziele": "Im Rahmen des Moduls Big Data Anwendungsfälle werden verschiedene kleinere Projekte im Kontext von Data Science, Big Data ausgearbeitet. Diese Projekte sind zum Teil aktuelle Projekte aus dem Forschungsgebiet Wirtschaftsinformatik, Business Intelligence und Data Science. In den einzelnen Projekten erfolgen sowohl Konzeptionen, als auch konkrete Umsetzungen am System.",
+      "inhalte": "Projektarbeit aus dem Bereich Data Science und Big Data; Umsetzung von praktischen Aufgabenstellungen anhand von Software im Umfeld von Big Data (u.a. Apache Spark); Konzeptionierung und Umsetzung von Projekten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Kenntnis der Inhalte der Module Datenanalyse in Big Data sowie Angewandtes In-Memory Computing wünschenswert. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, schriftliche Ausarbeitung mit anschließender Präsentation",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "seminaristischer Unterricht, Gruppenarbeiten",
+      "ist_pflichtmodul": true,
+      "vertiefungen": [],
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datenanalyse in Unternehmen",
+      "seite": 33,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, semesterbegleitendes Projekt",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind mit dem typischen Ablauf von Data Science Prozessen, von der Datenakquise bis hin zur Informationsextraktion, und deren Umsetzung in Projekten vertraut. Die Studierenden wenden ihre im Laufe des Studiums erworbenen Kenntnisse an und sind in der Lage, Problemstellungen aus der Industrie zu bearbeiten, eine Problemlösung zu planen und umzusetzen sowie das entworfene Lösungskonzept im Rahmen einer Präsentation darzustellen.",
+      "inhalte": "Skizzierung der Problemstellung; Datenanforderung und -akquise; Datenverständnis und Data Wrangling; Datenaufbereitung; Modellierung; Modellevaluation, Feedback und Remodellierung; Integration in Gesamtprozesse",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Programmier- und Mathematikmodule erfolgreich absolviert, Datenbanken in Big Data, Data Analysis in Big Data. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "3D-Datenverarbeitung",
+      "seite": 35,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Selbststudium der Unterlagen",
+      "lehr_und_lernform": "Vorlesung, seminaristischer Unterricht, Selbststudium der Unterlagen",
+      "qualifikationsziele": "Die Studierenden lernen den Umgang mit moderner 3D-Sensorik zum Erfassen der Umgebung. Sie entwickeln Softwaremodule in C++ um Millionen von Datenpunkten in Echtzeit effizient verarbeiten zu können. Mittels ausgewählter Datenanalysemethoden und Machine Learning Tools werden Module implementiert, welche es erlauben, Objektdatenbanken aufzubauen und darauf mathematische Modelle zu trainieren. Diese Modelle werden in Offline- und Onlineverfahren evaluiert und mittels Parametersuche optimiert.",
+      "inhalte": "Umgang mit moderner Time-of-Flight Sensorik; Aufbau von Datenbanken verschiedener Objektklassen; Implementierung von 3D-Erfassung der Nahumgebung; Tracking von Objekten; Training Neuronaler Netze; Einsatz von NN Modellen zur Mehrklassenklassifikation; Parameteroptimierung; Cropping, Featuregenerierung, Optimierung von Modellen; Echtzeitdatenanalyse und -erkennung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Maschinelles Lernen; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Advanced Natural Language Processing",
+      "seite": 36,
+      "modulverantwortung": {
+        "full_name": "T. Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "T. Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "qualifikationsziele": "Dieser Kurs führt in die grundlegenden Konzepte und Ideen der natürlichen Sprachverarbeitung (NLP), auch bekannt als Computerlinguistik, wie Google Translate funktioniert oder wie Unternehmen die automatisierte Verarbeitung von Lebensläufen durchführen um eine Software zu bauen, der Sprache versteht. Es entwickelt ein tiefes Verständnis sowohl der Algorithmen zur Verarbeitung linguistischer Informationen als auch der zugrunde liegenden Recheneigenschaften natürlicher Sprachen. Die Verarbeitung auf Wortebene wird betrachtet, die syntaktische und die semantische Verarbeitung sowohl aus linguistischer als auch aus algorithmischer Sicht, um mit der aktuellen Forschung auf diesem Gebiet Schritt zu halten. Der Kurs konzentriert sich auf moderne quantitative Techniken im NLP - mit großen Korpora, statistischen Modellen für Erfassung, Begriffsklärung und Parsing - und die Konstruktion repräsentativer Systeme.",
+      "inhalte": "Regular Expressions, Text Normalization, Edit Distance; N-Gramm-Sprachmodelle; Naive Bayes und Sentiment Klassifizierung; Generative und diskriminative Klassifikatoren; Wortbedeutung & Vektorsemantik; Neuronale Netze und neuronale Sprachmodelle; Deep Learning Architekturen für die Sequenzverarbeitung; RNN & Long short-term memory (LSTM) networks; Attention; Selbstaufmerksamkeitsnetzwerke; Modelle für maschinelle Übersetzung und Encoder-Decoder; KI Fairness",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gemäß RPO und FPO; Inhaltlich: Programmierung & Vektoralgebra; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio, Klausur, Hausarbeit",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/ FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Speech and Language Processing (3rd ed. draft) Dan Jurafsky and James H. Martin",
+        "Introduction to Natural Language Processing Book by Jacob Eisenstein",
+        "Michael A. Nielsen. Neural Networks and Deep Learning",
+        "Deep Learning An MIT Press book: Ian Goodfellow and Yoshua Bengio and Aaron Courville"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Angewandtes In-Memory Computing",
+      "seite": 38,
+      "modulverantwortung": {
+        "full_name": "Ali Reza Samanpour",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ali Reza Samanpour",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung; Übung",
+      "lehr_und_lernform": "Vorlesung: Vermittlung der Grundlagen und Reflexionen im Plenum; Übung: Praktische Anwendung und Vertiefung der Inhalte in Einzel- und Gruppenarbeit",
+      "qualifikationsziele": "Im Wahlpflichtmodul Angewandtes In-Memory Computing wird durch verschiedene Softwarelösungen und Systeme verdeutlicht, wie In-Memory Computing in der Praxis eingesetzt wird. Zunächst erfolgt eine theoretische Einführung, sodass die wesentlichen Begriffe erläutert werden. Weiterhin erfolgt eine Untersuchung der Funktionsweise und der Performanz des In-Memory Computings. Wesentliche Umsetzungen aus der Praxis werden herangezogen und der Stand der Wissenschaft betrachtet. Es wird zudem die praktische Relevanz dieses Themas dargestellt, sowohl hinsichtlich technischer-, als auch kaufmännischer Aspekte. Durch die praktischen Arbeiten der Studierenden am System werden die vermittelten Inhalte vertieft.",
+      "inhalte": "Theoretische Einführung: Begriffsklärung, Relevanz, Funktionsweise und Stand der Wissenschaft; Betrachtung gängiger Software und Systeme aus der Praxis im Kontext des In-Memory-Computings; Einführung und anschließend praktisches Arbeiten in Software, welche die In-Memory-Technologie verwendet",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Inhalte aus dem Modul Business Intelligence sollten bekannt sein. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Vorlesung: Vermittlung der Grundlagen und Reflexionen im Plenum; Übung: Praktische Anwendung und Vertiefung der Inhalte in Einzel- und Gruppenarbeit",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [],
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekanntgegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Big Data Anwendungsfälle",
+      "seite": 39,
+      "modulverantwortung": {
+        "full_name": "Ali Reza Samanpour",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ali Reza Samanpour",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": "seminaristischer Unterricht, Gruppenarbeiten",
+      "qualifikationsziele": "Im Rahmen des Moduls Big Data Anwendungsfälle werden verschiedene kleinere Projekte im Kontext von Data Science, Big Data ausgearbeitet. Diese Projekte sind zum Teil aktuelle Projekte aus dem Forschungsgebiet Wirtschaftsinformatik, Business Intelligence und Data Science. In den einzelnen Projekten erfolgen sowohl Konzeptionen, als auch konkrete Umsetzungen am System.",
+      "inhalte": "Projektarbeit aus dem Bereich Data Science und Big Data; Umsetzung von praktischen Aufgabenstellungen anhand von Software im Umfeld von Big Data (u.a. Apache Spark); Konzeptionierung und Umsetzung von Projekten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Kenntnis der Inhalte der Module Datenanalyse in Big Data sowie Angewandtes In-Memory Computing wünschenswert. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, schriftliche Ausarbeitung mit anschließender Präsentation",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Business Intelligence 1",
+      "seite": 40,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3/W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung; Übung",
+      "lehr_und_lernform": "Vorlesung: Vermittlung der Grundlagen und Reflexionen im Plenum; Übung: Praktische Anwendung und Vertiefung der Inhalte in Einzel- und Gruppenarbeit; Hinweis: Die Lehrveranstaltung kann gegebenenfalls auch in englischer Sprache durchgeführt werden.",
+      "qualifikationsziele": "Business Intelligence wird zur Aufbereitung operativer, durch die Geschäftsprozesse im Unternehmen erzeugter Daten genutzt. Diese werden als Grundlage zur weiteren Analyse durch und für die Entscheider verwertet. Das primäre Ziel liegt in der Analyse der Daten zur Optimierung der mittel- und langfristigen strategischen Ausrichtung eines Unternehmens. Die Vorverarbeitung und Sammlung der Daten finden wie bei allen Warenwirtschaftssystemen auf der transaktionalen Ebene statt. Diese werden durch bestimmte Methoden und Werkzeuge von Business Intelligence in der Form aufbereitet, so dass diese zur weiteren Analyse und Berichterstellung in einer wirtschaftlich relevanten und strategischen Sichtweise visualisiert werden können. Die Studierenden beherrschen nach Abschluss des Moduls die grundlegenden Begriffe und können die Relevanz für die Unternehmenspraxis einschätzen. Des Weiteren kennen sie den technischen Hintergrund des Business Intelligence und sind in der Lage, geeignete Datenmodelle zu konzipieren. Die Studierenden sind mit den theoretischen Hintergründen der Konzepte und Methoden vertraut und können die Eignung der Methoden für verschiedene Situationen der betrieblichen Praxis einschätzen.",
+      "inhalte": "Begriffsabgrenzung; Datenbereitstellung und -modellierung; Data Warehouse und Data Mart; OLAP; Data Mining; Analysemethoden, -verfahren; Einführung einer Softwarelösung: Vertiefung der vermittelten Theorie anhand einer Business Intelligence-Plattform",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Allgemeine Betriebswirtschaftslehre, Data Science, International Management, Wirtschaft, Wirtschaftsinformatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Wirtschaftsinformatik 1 und 2; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung; Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Business Intelligence 2",
+      "seite": 42,
+      "modulverantwortung": {
+        "full_name": "Ali-Reza Samanpour",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ali-Reza Samanpour",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Wahlpflichtmodul Business Intelligence 2 wird anhand von verschiedenen Softwarelösungen gezeigt, wie BI in der Praxis mit entsprechender Software eingesetzt wird. Die Studierenden lernen anhand von Fallbeispielen die theoretischen Grundlagen und vertiefen die Kenntnisse im Rahmen eines Praxisprojektes. Nach Abschluss des Moduls können die Studierenden sowohl in proprietären als auch in offenen BI-Systemen arbeiten und Analysen durchführen. Die Visualisierung großer Datenmengen, die Auswertung und Abschätzung zu Managemententscheidungen können von den Studierenden erläutert und dargestellt werden. Neue Entwicklungen und Anwendungsbeispiele der Business Intelligence können von den Studierenden diskutiert und analysiert werden.",
+      "inhalte": "Architektur; Konzeption; Implementierung; Methoden und Instrumente; Big Data; Mustererkennung und Prädiktive Analysis; Fallstudie: Anwendung der theoretischen Inhalte aus Business Intelligence 1 und 2 in einer eingeführten Softwarelösung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Allgemeine Betriebswirtschaftslehre, Data Science, International Management, Wirtschaft, Wirtschaftsinformatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Business Intelligence 1; Einschreibung in Moodle-Kurs kann Voraussetzung für die Teilnahme sein.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung; Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Business Process Management für Fortgeschrittene",
+      "seite": 43,
+      "modulverantwortung": {
+        "full_name": "Holschbach",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Holschbach",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": "Die Lehrveranstaltung findet als Seminar statt. Geeignete Themenbereiche und Fragestellungen werden in Kleingruppen ausgearbeitet, vorgetragen und anschließend im Plenum diskutiert. Ergänzend können Fallstudien und Planspiele zum Einsatz kommen. Sofern möglich, werden externe Referenten eingeladen.",
+      "qualifikationsziele": "Nach erfolgreichem Abschluss sind die Studierenden auf dem neuesten Stand des Wissens und verfügen im zugehörigen Fachgebiet über ein breites, detailliertes und kritisches Fachverständnis. Sie können insbesondere ihre wesentlich erweiterte und vertiefte Kompetenz sowie auch ihre Fähigkeit zur Problemlösung in neuen und unvertrauten Situationen anwenden. Die Studierenden sind in der Lage, komplexe Fragestellungen mit Fachvertretern und Vorgesetzten auf aktuellem wissenschaftlichem Niveau sachkundig zu erörtern. Am Ende der Veranstaltung haben die Studierenden vertiefende Kenntnisse im Geschäftsprozessmanagement. Sie können Prozessmanagementsysteme unter Berücksichtigung wesentlicher Anforderungen einführen, aufrechterhalten und optimieren, die Unternehmensprozesse analysieren und verbessern, interne Prozesse planen, implementieren und begleiten und die gängigsten Werkzeuge und Systeme des Prozessmanagements anwenden. Das Modul \"Business Process Management\" bereitet auf die Prüfung zur Erlangung des Zertifikates \"Business Process Management Associate\" der Deutschen Gesellschaft für Organisation e. V. (gfo) vor.",
+      "inhalte": "Business Process Management; Prozessmodellierung; Prozessanalyse; Prozessdesign; Prozessleistungsmessung; Prozesstransformation; Prozessmanagement-Organisation; Unternehmensprozessmanagement; Prozessmanagement-Technologien",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gemäß RPO/ FPO; Inhaltlich: Keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur oder Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/ FPO",
+      "lehr_und_lernformen": "Die Lehrveranstaltung findet als Seminar statt. Geeignete Themenbereiche und Fragestellungen werden in Kleingruppen ausgearbeitet, vorgetragen und anschließend im Plenum diskutiert. Ergänzend können Fallstudien und Planspiele zum Einsatz kommen. Sofern möglich, werden externe Referenten eingeladen.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [],
+      "literatur": [],
+      "sonstige_informationen": "Literaturempfehlungen und Hintergrundmaterialien werden in der Veranstaltung bekannt gegeben sowie bei Bedarf im Semesterapparat der Bibliothek und/oder im Download-Bereich zur Verfügung gestellt.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Data Science Anwendungsfälle",
+      "seite": 45,
+      "modulverantwortung": {
+        "full_name": "Benjamin Buchwitz",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Benjamin Buchwitz",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "seminaristischer Unterricht, Projektarbeiten, Gruppenarbeiten",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Rahmen des Moduls Data Science Anwendungsfälle erarbeiten die Studierenden Lösungen für anwendungsorientierte Probleme an der Schnittstelle zwischen Data Science und Informatik. Die Studierenden sind nach Abschluss des Moduls in der Lage spezifische Anforderungen aus der Praxissituation abzuleiten, diese zu formulieren, Lösungen zu skizzieren und in einer geeigneten Umgebung mit fachgerecht und problemadäquat ausgewählten Werkzeugen prototypisch zu implementieren. Die Teilnehmer bringen sich entsprechend ihres gegenwärtigen Studienschwerpunktes in die Gestaltung eines Softwaresystemen und der zugehörigen Infrastrukturen mit dem Ziel der automatisierten Datensammlung, Datenvorverarbeitung, Datenanalyse und Ergebniskommunikation im Back- bzw. Frontend ein. Die Konzeption, Implementierung und Umsetzung erfolgt analog zu Praxisprojekten entsprechend der individuellen Fähigkeits- und Interessenschwerpunkte.",
+      "inhalte": "Projektarbeit aus dem Bereich Data Science und Big Data; Umsetzung von praktischen Aufgabenstellungen im Schnittstellenbereich von Data Science und Informatik; Konzeptionierung und Umsetzung von prototypischen Lösungen; Gestaltung und Implementierung von verteilten Softwaresystemen; Anwendung datenanalytischer Verfahren",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gemäß RPO und FPO. Inhaltlich: Kenntnisse in mindestens einer Programmiersprache (z.B. Python, C, C++, R). Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/ FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datenanalyse in Big Data",
+      "seite": 46,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Bearbeitung von Fallstudien (Umsetzung von beispielhaften Analyseanwendungen und deren Deployment in einer einzurichtenden Infrastruktur)",
+      "qualifikationsziele": "Die Studierenden sind nach dem erfolgreichen Bearbeiten des Moduls in der Lage, Anwendungen zur Verarbeitung einer großen Menge von unstrukturierten Daten auf der Grundlage von Technologien zur verteilten Berechnung und den dazugehörigen Programmierparadigmen zu konzipieren und umzusetzen. Im Einzelnen ist der Studierende befähigt: die Grundlagen verteilter Anwendungen zu beschreiben sowie die Funktionsweise der Koordinationsmechanismen aufzuzeigen und anhand konkreter Technologien (z.B. YARN) anzuwenden; das Programmiermodell Map-Reduce zu erläutern und auf konkrete Problemstellungen unter Verwendung einer Technologie (Hadoop) anzuwenden; Mechanismen zur Anbindung von Datenquellen und zur Erzeugung von spezifischen Ausgabeformaten zu entwerfen und in die Architektur einer Map-Reduce-Anwendung zu integrieren; die Anbindung von entfernten Datenquellen auf der Basis von standardisierten Schnittstellentechnologien zu konzipieren und umzusetzen; die Prinzipien der Stream-Programmierung zu erläutern und zur Lösung von konkreten Problemstellungen unter Verwendung einer Technologie (Apache Spark Streaming) anzuwenden; die Eignung einer konkreten Analyseaufgabe zur verteilten Verarbeitung zu bewerten und eine geeignete Umsetzungsform (Map-Reduce, Stream-Programmierung) auszuwählen; die zum Betrieb einer verteilten Anwendung erforderliche Infrastruktur zu konzipieren und Ansätze (z.B. cloudbasierte Lösungen, Container-Virtualisierung, Infrastructure as Code) zu deren Verwaltung anzuwenden; geeignete Visualisierungsformen zur Darstellung von großen Datenmengen auszuwählen und Technologien zur Generierung entsprechender Diagramme anzuwenden.",
+      "inhalte": "Organisationen sehen sich zunehmend mit der Verarbeitung großer Datenmengen bestehend aus vornehmlich unstrukturierten Daten konfrontiert, die aus unterschiedlichen Quellen (Dokumente aus der Marktforschung, Beiträge aus Social-Media-Plattformen, etc.) zu integrieren sind. In den vergangenen Jahren wurden Technologien entwickelt, die die Verarbeitung einer großen Menge von unstrukturierten Daten durch Verteilung auf sogenannte Commodity-Hardware unterstützen. Die Technologien ermöglichen hierbei eine nahezu unbegrenzte Skalierung der Ressourcen (insb. CPU, RAM, IO-Operationen), wobei die Entwicklung entsprechender Analyseanwendungen allerdings an bestimmte Programmierparadigmen auszurichten ist, damit die entwickelten Anwendungen der Skalierung durch Verteilung zugänglich sind. Das Modul führt zunächst in das Programmierparadigma Map-Reduce ein und zeigt dessen praktische Anwendung am Beispiel des Hadoop-Frameworks. Anhand von praxisnahen Beispielen wird die effiziente Umsetzung von Analyseanwendungen unter Verwendung des Map-Reduce-Programmierparadigmas nachvollzogen, wobei auch darauf eingegangen wird, wie Daten aus unterschiedlichen Quellen eingelesen und in spezifische Ausgabeformate transformiert werden. Hierbei wird auch auf die Anbindung externer Datenquellen mittels Schnittstellentechnologien wie REST und Web-Services sowie der zur Übertragung eingesetzten Datenformate (JSON, XML) eingegangen. Die Komponenten des Hadoop-Frameworks (u.a. verteiltes Dateisystem, Clustermanagement) dienen heutzutage als Bausteine für selbstentwickelte verteilte Anwendungen und sogenannte General Purpose Data Processing Engines, weshalb ein grundlegendes Verständnis hiervon vermittelt wird. Aufbauend hierauf wird in das Apache-Spark-Framework und das darin verwendete Programmierparadigma, das auf verteilten Datenstrukturen (RDDs, Data Frames und Data Sets) basiert, sowie in die Stream-Programmierung eingeführt. Die verteilte Verarbeitung von Daten geht einher mit der Bereitstellung einer geeigneten Infrastruktur, in der möglichst flexibel bei Bedarf weitere Ressourcen bereitgestellt werden können. Im Rahmen des Moduls wird daher auch auf Aspekte der Container-Virtualisierung eingegangen und gezeigt, wie ein effizientes Management der Ressourcen durch Ansätze wie Infrastructure as Code erfolgen kann. Ergänzend hierzu werden auch existierende Cloud-Angebote betrachtet, die eine schnelle und hochgradig skalierbare Umsetzung von Datenanalyseanwendungen ermöglichen. Abschließend wird dem Studierenden ein Überblick über die im Umfeld der betrachteten Frameworks existierenden Technologien (insb. zur Visualisierung von großen Datenmengen) gegeben.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: keine. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datenkompression",
+      "seite": 48,
+      "modulverantwortung": {
+        "full_name": "NN",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "NN",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Labor",
+      "lehr_und_lernform": "Vorlesung, Labor",
+      "qualifikationsziele": "Die Studierenden kennen die grundlegenden Verfahren für verlustfreie und verlustbehaftete Datenkompression. Sie können Verfahren zur Datenkompression analysieren, bewerten und selbstständig weitere Verfahren entwickeln. Sie beherrschen den Umgang mit der MATLAB-Software zur selbstständigen Bearbeitung der Laborversuche.",
+      "inhalte": "Nach einer Übersicht wird der grundlegende Begriff der Entropie behandelt. Danach folgen klassische verlustfreie Verfahren zur Datenkompression, wie Huffman-Kode, arithmetische Kodierung und die lexikalischen Verfahren (ZLW) etc., mit Anwendungen z.B. für Telefax, Textkompression und Kompression von Binärbildern und verlustfreie Audiokompression. Dann folgen nicht-verlustfreie Verfahren zur Sprach- und Bildkompression, insbesondere die Teilband-Kodierung von Sprachsignalen und eine Einführung in die MPEG-Audio Kodierung (Stichwort MP3) und verwandte Verfahren. Das grundlegende Verfahren der Bilddatenkompression JPEG wird sehr ausführlich behandelt, und Waveletkompression und die Grundlagen von JPEG 2000 werden kurz dargestellt; das neue Verfahren JPEG XR wird erläutert. Zum Abschluss wird auf spezielle Aspekte und Neuentwicklungen der Kompression sehr großer Datenmengen eingegangen ('Big Data Compression').",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik, Wirtschaftsingenieurwesen",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, mündl. Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Vorlesung, Labor",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Strutz, 'Bilddatenkompression', Vieweg",
+        "Nelson, Gailly, 'The Data Compression Book', M&T Books",
+        "Sayood, 'Introduction to Data Compression', Morgan Kaufmann Publishers",
+        "Salomon, 'Data Compression: The Complete Reference', Springer",
+        "Witten, Moffat, Bell, 'Managing Gigabytes', Morgan Kaufmann Publishers",
+        "Pohlmann, 'Principles of Digital Audio', McGraw-Hill"
+      ],
+      "sonstige_informationen": "Wird die Modulprüfung in Form einer Portfolioprüfung durchgeführt, können prüfungsrechtlich relevante Daten innerhalb des Kurses in Moodle erhoben werden.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Datenvisualisierung",
+      "seite": 50,
+      "modulverantwortung": {
+        "full_name": "T. Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "T. Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Zeitalter der Daten wird es zunehmend wichtiger, gute Daten zu sammeln, vorzuverarbeiten und zu modellieren. Die Interpretation von Daten ist hingegen der wichtigste Teil und die Datenvisualisierung hilft uns, dieses zu bewerkstelligen. Die Studierenden erlernen im Rahmen dieses Kurses verschiedene Visualisierungsmethodiken und setzen diese ein, um ungesehene Informationen aus Daten zu extrahieren und Erkenntnisse zu gewinnen.",
+      "inhalte": "Einführung in Datenvisualisierung; Bar Charts, Pie Charts, Stacked Area Charts; Line Charts; Histogramme; Scatter Plots (mit Trendlinien); Explorative Datenanalyse; Datenvisualisierung mit Python, Tableau und Excel; Deskriptive Statistik: Univariate vs. Multivariate Analysen; Zeitreihendaten; Hochdimensionale Daten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Programmierung; Einschreibung in den Moodle-Kurs ist ggf. Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Wird in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Digitale Bildverarbeitung",
+      "seite": 51,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminaristischer Unterricht, Labor",
+      "lehr_und_lernform": "Seminaristischer Unterricht, Labor",
+      "qualifikationsziele": "Die Studierenden kennen die Grundlagen der Digitalen Bildverarbeitung und haben vertiefte Kenntnisse einiger ausgewählter Spezialgebiete. Sie haben einen sicheren Umgang mit der MATLAB-Software zur Entwicklung und Simulation von Bildverarbeitungsalgorithmen in den Laborversuchen eingeübt. Sie können anspruchsvolle Algorithmen verstehen und auch selbstständig entwickeln und implementieren.",
+      "inhalte": "1) Grundlagen: Menschliches Sehen, Fouriertransformation, Abtastung, lineare Systeme, Rauschen, Bildaufnahme; 2) Diskrete Transformationen der Bildverarbeitung: Fourier-, Kosinus- und Wavelettransformation, Gauss- und Laplacepyramide, Anwendung Bildkompression (JPEG, JPEG2000, JPEG XR); 3) Bildanalyse und Bildverbesserung durch Punktoperationen, lineare und nichtlineare Filter; 4) Morphologische Operationen und Bildsegmentierung; 5) Anwendungen: Hochqualitative Bildvergrößerung, Kontrastanhebung, Rauschverminderung mit Wavelet-Verfahren, neue Möglichkeiten durch GPU-Programmierung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Kenntnisse der Fouriertransformation; Einschreibung in Moodle-Kurs erforderlich, falls Moodle eingesetzt wird.",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, mündl. Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Labor",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Demirkaya, Omer; Asyali, Musa Hakan und Sahoo, Prasanna, Image Processing with MATLAB: Applications in Medicine and Biologie, CRC Press.",
+        "Gonzalez, Rafael C.; Woods, Richard E., Digital Image Processing, Pearson International Edition.",
+        "B. Jähne, Digitale Bildverarbeitung und Bildgewinnung, Springer Vieweg.",
+        "B. Jähne, Practical Handbook on Image Processing for Scientific and Technical Applications, CRC Press.",
+        "J. C. Russ; J. Ch. Russ, Introduction to Image Processing and Analysis, CRC Press.",
+        "D. S. Taubman; M. W. Marcellin, JPEG2000: Image Compression Fundamentals, Standards and Practice, Kluwer Academic Publishers.",
+        "Tönnies, Klaus D., Grundlagen der Bildverarbeitung, Pearson Studium.",
+        "http://www.mathworks.de/products/image/"
+      ],
+      "sonstige_informationen": "Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Nähere Informationen werden in der Veranstaltung bekannt gegeben. Modulbeauftragter: N.N.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Einführung in MLOps",
+      "seite": 53,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden sind in der Lage, Machine Learning Modelle in die Produktion zu überführen und zu beobachten. Insbesondere werden hierbei Methoden betrachtet, um die Modelle zu beobachten und die Entsheidungen dieser zu monitoren sowie ggf. Fehlentscheidungen vorzubeugen. Darüber lernen die Studierenden, die Skalierung der Modelle auf viele Anwendungsfälle bzw. User zu ermöglichen. Hier betrachten die Studierenden den kompletten MLOps Lifecycle und wenden best practices Lösungen an.",
+      "inhalte": "Die Lehrveranstaltung \"Einführung in MLOps: Von der Modellentwicklung bis zur Skalierung\" bietet einen umfassenden Überblick über das aufstrebende Gebiet von MLOps (Machine Learning Operations). Studierende werden in die Welt der effizienten und skalierbaren Implementierung von Machine Learning-Modellen eingeführt und lernen, wie sie den gesamten ML-Lifecycle optimieren können. Kursinhalte: Definition und Überblick von MLOps; Einführung in die Grundlagen und Konzepte von MLOps; Verständnis der Notwendigkeit von MLOps in der heutigen datengetriebenen Welt; ML-Lifecycle: Detaillierte Untersuchung der Phasen des ML-Lifecycles; Herausforderungen und bewährte Praktiken in jeder Phase; MLOps Motivation: Erläuterung der Vorteile und Nutzen von MLOps; Identifikation der verschiedenen Herausforderungen, die MLOps adressiert; Model Deployment: Strategien und Methoden für das Deployment von Machine Learning-Modellen; Fallstudien und Best Practices im Bereich der Modellbereitstellung; Model Monitoring: Untersuchung der zu überwachenden Parameter während des Modellbetriebs; Einführung in Tools und Techniken für das effektive Monitoring von Modellen; Skalierung von ML-Modellen: Überblick über Strategien und Techniken zur Skalierung von Machine Learning-Modellen; Anforderungen an die Infrastruktur und Skalierbarkeit; Tools & Infrastruktur: Vorstellung von aktuellen Tools für MLOps, einschließlich Version Control, CICD-Pipelines und Orchestration; Cluster-Technologien wie Apache Spark und das Framework MLflow; ML Demo Part 1 & 2: Praktische Demonstration in zwei Sessions, die den gesamten ML-Lifecycle abdeckt; in der ersten Session werden Daten Vorbereitung, Model Training & Tuning und Evaluation behandelt; die zweite Session konzentriert sich auf Deployment, Monitoring und Skalierung; Ziel des Kurses ist es, den Studierenden praktische Fähigkeiten im Bereich MLOps zu vermitteln, indem sie nicht nur die Theorie verstehen, sondern auch durch die Durchführung von Demos die Möglichkeit haben, die erworbenen Kenntnisse anzuwenden und zu vertiefen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science M.Sc.",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Entwicklung sicherer Anwendungssysteme",
+      "seite": 55,
+      "modulverantwortung": {
+        "full_name": "René Ramacher",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "René Ramacher",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung; Übung",
+      "lehr_und_lernform": "Vorlesung, seminaristischer Unterricht, Übung, Bearbeitung von Fallstudien",
+      "qualifikationsziele": "Die Studierenden sind nach der erfolgreichen Bearbeitung des Moduls in der Lage, neue Fachanwendungen hinsichtlich sicherheitsrelevanter Designkriterien zu konzipieren und umzusetzen bzw. bestehende Anwendungen anhand dieser Kriterien zu bewerten. Im Einzelnen besitzen die Absolventen die Fähigkeiten: die Prinzipien aktueller Ansätze zur Authentifizierung von Benutzern zu beschreiben und deren Umsetzung innerhalb von Fachanwendungen zu konzipieren und durchzuführen; die Bedeutung von Single-Sign-On-Infrastrukturen einzuordnen, die Funktionsweise von konkreten Single-Sign-On-Ansätzen zu beschreiben und die Integration von neuen oder bestehenden Fachanwendungen in eine Single-Sign-On-Infrastruktur zu planen; unterschiedliche Ansätze von Sicherheitsmodellen zur Autorisierung innerhalb von Fachanwendungen zu charakterisieren und deren Eignung für konkrete Anwendungsfälle abzuwägen; die Sicherheitsgrundfunktionen von Anwendungen zu beschreiben und die Bewertung des Grades bzw. der Qualität der Umsetzung dieser Funktionen innerhalb einer konkreten Anwendung durch internationale Standards nachzuvollziehen; Herausforderungen und Ziele des Security-Development-Lifecycles zu erläutern und den Prozessrahmen auf konkrete Entwicklungsvorhaben anzuwenden; den Einsatz von kryptografischen Verfahren innerhalb der zu konstruierenden Fachanwendung zur Gewährleistung der Vertraulichkeit und der Integrität der verarbeiteten Daten abzuwägen; typische Schwachstellen von Web-Anwendungen zu identifizieren und Maßnahmen zur Eliminierung oder Minderung der Schwachstellen zu konzipieren.",
+      "inhalte": "Sicherheit spezialisierter Fachanwendungen und Individualsoftware; aktuelle Authentifikationsverfahren (z. B. Smart-Card-Authentifikation, Zero-Knowledge-Protokolle, Mehr-Faktor-Authentifikation); Bedeutung und Integration von Single-Sign-On-Infrastrukturen; Sicherheitsmodelle zur Autorisierung von Subjekten innerhalb von Anwendungen; Sicherheitsgrundfunktionen wie Auditing, Ausfallsicherheit und Wiederanlauffähigkeit; Bewertung der Qualität der Umsetzung durch internationale Standards; Security-Development-Lifecycle (SDL); Bedrohungs- und Risikoanalyse und deren Auswirkungen auf Softwarearchitektur und Entwicklungsprozess; kryptografische Verfahren zum Schutz von Vertraulichkeit und Integrität auf Transport- und Applikationsebene; typische Schwachstellen von Web-Anwendungen wie Cross-Site-Scripting und Cross-Site-Request-Forgery sowie Maßnahmen zu deren Eliminierung oder Minderung; softwaretechnische Umsetzung der wesentlichen Elemente des Moduls anhand einer beispielhaften Fachanwendung in der Übung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Datensicherheit; ggf. Einschreibung in den Moodle-Kurs erforderlich.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Fallbeispiele zum Maschinellen Lernen",
+      "seite": 57,
+      "modulverantwortung": {
+        "full_name": "Alexander Gepperth",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Alexander Gepperth",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": "Vorlesung vermittelt Praxisbeispiele und Referenzlösungen; Übungen zur Umsetzung der Konzepte, Anwendung von Verfahren des Maschinellen Lernens auf anspruchsvolle Problemstellungen und Validierung der Ergebnisse.",
+      "qualifikationsziele": "Die Vorlesung vermittelt Praxisbeispiele und Referenzlösungen für die Anwendung maschinellen Lernens. Anhand einer Auswahl repräsentativer Problemstellungen wird die generelle Vorgehensweise bei der Durchführung eines Projekts im Bereich Machine Learning oder Data Science exemplarisch verdeutlicht. Fokus ist die geeignete Vorverarbeitung der Daten, die Auswahl geeigneter Algorithmen sowie die Umsetzung in Software unter Verwendung von etablierten Standardbibliotheken. Die Studierenden setzen die vermittelten Konzepte in den Übungen um, wenden Verfahren des Maschinellen Lernens auf verschiedene anspruchsvolle Problemstellungen an und validieren die Ergebnisse.",
+      "inhalte": "Vorstellung wichtiger Benchmarks im Bereich des maschinellen Lernens; Datenvorverarbeitung; Modellwahl; Modellvalidierung und Selektion von Hyperparametern; Implementierung und Deployment; Probleme: Bilderkennung: Cats-vs-Dogs, Erkennung handgeschriebener Ziffern, Textklassifikation, Spracherkennung, predictive maintenance, Handgestenerkennung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Prüfung: Programmierung für Data Science, Empfohlen: Prüfung Maschinelles Lernen. Einschreibung in den entsprechenden Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Forensische Datenanalyse",
+      "seite": 59,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": "Seminar mit Fallstudien und Gruppenarbeit sowie einer Exkursion zu PricewaterhouesCoopers (PwC) - Forensic Services mit Fachvorträgen",
+      "qualifikationsziele": "Die Studierenden können Ziele und Arten von Datenanalysen sowie die materiellen Zusammenhänge von Datenschutz und Compliance inhaltlich erklären. Sie sind mit den technischen Voraussetzungen und Werkzeugen der forensischen Datenanalyse praktisch und theoretisch vertraut und in der Lage, für konkrete Anwendungen Datenstrukuren und Datenzusammenhänge zu identifizieren. Durch den Einsatz vertiefender Analysetechniken können sie dolose Handlungsmuster und Verschleierungstechniken im Unternehmen erkennen und weitergehend verfolgen.",
+      "inhalte": "Spektrum der Datenanalysen / Sollprozess und technische Werkzeuge für die Forensische Datenanalyse / Umgang mit personenbezogenen Daten / Datenzugang und Aufbereitung der Daten / Datenstrukturen in ausgewählten Unternehmensbereichen / Durchführung und Dokumentation von forensischen Datenanalysen / Verwendung von Fraud-Indikatoren / empirische Erkenntnisse zur Wirtschaftskriminalität und maßgeblicher Rechtsrahmen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Einschreibung in Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Meyer, Jörg: Forensische Datenanalyse. Dolose Handlungen im Unternehmen erkennen und aufdecken, Erich Schmidt Verlag, Berlin.",
+        "PricewaterhouseCoopers / Martin-Luther-Universität Halle-Wittenberg, Studienreihe zur Wirtschaftskriminalität, Frankfurt (Main).",
+        "Comply. Fachmagazin für Compliance-Verantwortliche, Herausgeber: bundesanzeiger Verlag, Köln.",
+        "ZFRG. Risk, Fraud & Compliance, Herausgeber: Steinbeis-Hochschule Berlin, Berlin."
+      ],
+      "sonstige_informationen": "Für das Lehrmodul wird insbesondere auf die jeweils aktuelle Auflage der nachfolgend zusammengestellten Fachliteratur hingewiesen.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Forschungsmethoden in Logistik und Supply Chain Management für Fortgeschrittene",
+      "seite": 61,
+      "modulverantwortung": {
+        "full_name": "Stefan Lier",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Stefan Lier",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "120 h",
+      "lehrformen": "seminaristischer Unterricht, Projektarbeit, Präsentationen (Selbststudium und Gruppenarbeit)",
+      "lehr_und_lernform": "seminaristischer Unterricht, Projektarbeit, Präsentationen (Selbststudium und Gruppenarbeit)",
+      "qualifikationsziele": "Die Studierenden sind in der Lage, eigenständig eine wissenschaftliche Fragestellung im Bereich Logistik und Supply Chain Management zu entwickeln und zu bearbeiten, geeignete Forschungsmethoden anzuwenden, Forschungsprozesse strukturiert zu planen und umzusetzen, Ergebnisse wissenschaftlich aufzubereiten und zu reflektieren.",
+      "inhalte": "Überblick grundsätzlicher Forschungsmethoden; Methoden in der Logistik- und Supply Chain-Forschung: Systematic Literature Review (SLR), Erarbeitung der Forschungslücke; Mathematische Optimierungsmethoden; Heuristiken; Simulationsmethoden; Methoden der künstlichen Intelligenz, insbesondere des maschinellen Lernens (z.B. Reinforcement Learning); Empirische Forschungsansätze der qualitativen und quantitativen Forschung; Erarbeitung von Forschungsfragen, Anwendung der Methoden, Ergebnispräsentation, kritische Reflexion. Das Modul richtet sich ausschließlich an Studierende (Bachelor, Master und Promotion), die im jeweiligen Semester eine Forschungsarbeit im Fachgebiet Logistik und Supply Chain Management durchführen. Die Teilnahme erfolgt nach vorheriger Absprache mit Prof. Lier.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "MA Strategisches Management, MA Wirtschaftspsychologie",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Einschreibung in den entsprechenden Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Fortgeschrittene Zeitreihenanalyse und Prognose",
+      "seite": 62,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "N.N.",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden vertiefen ihr methodisches Wissen zur Erstellung zuverlässiger Prognosen (Forecasts) und entwickeln ein tieferes Verständnis, das es ihnen erlaubt, Modelleigenschaften und Daten präzise aufeinander abzustimmen und die Eignung von Verfahren zur Abbildung statistischer Dateneigenschaften zu bewerten. Sie können komplexe zeitreihenanalytische Verfahren erläutern, implementieren und auf Praxisprobleme anwenden und so die Akkuratesse von Punkt- und Intervallprognosen erhöhen. Ergänzend sind sie in der Lage, die Rolle moderner Verfahren des maschinellen Lernens und der künstlichen Intelligenz im Forecasting zu charakterisieren und entsprechende Verfahren selbstständig nachzuvollziehen.",
+      "inhalte": "Dynamische Regressionsmodelle; ARIMA und SARIMA Modelle (mit exogenen Variablen); Ausreißeranalyse und Handhabung; Prognosekombination; Komplexe Saisonstrukturen; Volatilitätsprognosen (EWMA, ARCH, GARCH); Feature-basierte Modellselektion, Artificial Intelligence und Deep Learning für Zeitreihendaten, Ensembleverfahren",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Angewandte Mathematik in der Data Science, Programmierung für Data Science, Prädiktive Analytik, Maschinelles Lernen. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "MA Data Science"
+    },
+    {
+      "modulbezeichnung": "Fortgeschrittenes Maschinelles Lernen",
+      "seite": 64,
+      "modulverantwortung": {
+        "full_name": "Alexander Gepperth",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Alexander Gepperth",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Vorlesung vermittelt fortgeschrittene und hochaktuelle Methoden und Konzepte des Maschinellen Lernens. Die Studierenden sind in der Lage, für eine komplexe und u.U. nicht-standardgemäße Problemstellung aus einer Reihe von Werkzeugen den vielversprechendsten Ansatz zu wählen und umzusetzen. Die Studierenden setzen die vermittelten Konzepte in den Übungen um, wenden Verfahren des Maschinellen Lernens auf verschiedene anspruchsvolle Problemstellungen an und validieren die Ergebnisse.",
+      "inhalte": "DNN-Referenzarchitekturen und wichtige Benchmarks; Generative Adversarial networks; DNN-basierte Objektdetektektionsarchitekturen; Reinforcement learning und Deep Q-Learning; Clustering, Gaussian Mixture Modeling und Outlier Detection; Visualisierung; Self-organizing maps; Generative Topographic Mapping; t-stochastic nearest neighbour embedding (t-SNE)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Prüfung: Programmierung für Data Science, Empfohlen: Prüfung Maschinelles Lernen. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Informationssysteme für die Industrie 4.0",
+      "seite": 65,
+      "modulverantwortung": {
+        "full_name": "NN",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "NN",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Selbststudium: angeleitete Wissensvermittlung; Wissenvermittlung und -einübung (Vorlesung und Übung); ergänzende Angebote z. B. Moodle. Selbständige Wissensvertiefung durch Lektüre ergänzender Literatur, Fallstudien, Diskussion in Lerngruppen. Kontaktzeit: Präsenzübungen; Klärung von Fragen aus der Selbststudienphase, Bearbeiten von Fallstudien und Übungen; Aufbau, Einrichtung und praktische Erprobung der Fishertechnik-Anlage mit SAP Leonardo; Rückfragen per Telefon, E-Mail oder Moodle; zusätzliche Lehrangebote in Kleingruppen, Prüfung.",
+      "qualifikationsziele": "Studierende kennen die wesentlichen Ideen und Konzepte der Industrie 4.0 und können diese auf neue und unbekannte Aufgabenstellungen übertragen. Erforderliche Informationssysteme können benannt und in bestehende Systemlandschaften und IT-Architekturen eingeordnet werden. Die Möglichkeiten und die Verwendung von SAP Leonardo als Werkzeug für die vorhersagende Instandhaltung sind bekannt und die erforderlichen Einflussfaktoren für den erfolgreichen Einsatz können identifiziert und zielgerichtet angepasst werden.",
+      "inhalte": "Studierende lernen die Ideen und Konzepte kennen, die mit dem Begriff Industrie 4.0 in Verbindung gebracht werden: virtuelle Abbilder von Produktionsanlagen (digital twin), Internet of Things (IoT) sowie dezentrale Entscheidungsfindungen durch kognitive Systeme und maschinelles Lernen. Anschließend wird die Rolle von Informationssystemen bei der Umsetzung und erfolgreichen Gestaltung von Industrie 4.0 beleuchtet und eine ganzheitliche Einordnung in bestehende Informationssystem-Architekturen (z. B. Anbindung bestehender ERP- und MES-Systeme) vorgenommen. Am praktischen Beispiel der vorhersagenden Instandhaltung (predictive maintenance) wird mit Hilfe einer Fishertechnik-Modellanlage die Anbindung an ein SAP Leonardo System sowie ein SAP ERP-System veranschaulicht und praktisch erprobt. Darüber hinaus werden weitere IoT-Praxisbeispiele mit einer SAP HANA-Datenbank erarbeitet.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Machine Learning Verfahren, Netzwerke. Einschreibung in den Moodle-Kurs kann Voraussetzung für die Teilnahme sein.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Machine Learning mit TensorFlow",
+      "seite": 67,
+      "modulverantwortung": {
+        "full_name": "Christian Leubner",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Leubner",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Selbststudium mit angeleiteter Wissensvermittlung durch Lernbriefe, ergänzende Moodle-Angebote, selbständige Wissensvertiefung durch Literatur/Fallstudien/Lerngruppen; Kontaktzeit mit Präsenzübungen, Klärung von Fragen, Bearbeitung von Fallstudien und Übungen sowie Rückfragen per Telefon, E-Mail oder Moodle.",
+      "qualifikationsziele": "Studierende können geeignete Verfahren und Methoden einsetzen, um maschinelles Lernen in Data Science Projekten mit Hilfe von TensorFlow anzuwenden und umzusetzen. Sie sind in der Lage, potentielle Einsatzbereiche zu identifizieren und zu beurteilen, welche konkrete Methode erfolgreich eingesetzt werden kann und wie die Qualität des eingesetzten Verfahrens zu beurteilen ist. TensorFlow wird für unbekannte Aufgabenstellungen beherrscht und kann erfolgreich eingesetzt werden.",
+      "inhalte": "Verschiedene Verfahren und Methoden des maschinellen Lernens sowie deren theoretischer Hintergrund; wesentliche Merkmale, Vor- und Nachteile sowie Rahmenbedingungen für den erfolgreichen Einsatz in Data Science Projekten; praktische Einführung in TensorFlow als in der Praxis weit verbreitetes Werkzeug; Aufbau einer TensorFlow-Anwendung und Umsetzung konkreter Aufgaben damit.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Programmierung in Python. Einschreibung in den entsprechenden Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Hausarbeit",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Selbststudium mit angeleiteter Wissensvermittlung durch Lernbriefe, ergänzende Moodle-Angebote, selbständige Wissensvertiefung durch Literatur/Fallstudien/Lerngruppen; Kontaktzeit mit Präsenzübungen, Klärung von Fragen, Bearbeitung von Fallstudien und Übungen sowie Rückfragen per Telefon, E-Mail oder Moodle.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Methoden des Projektmanagements für Fortgeschrittene",
+      "seite": 69,
+      "modulverantwortung": {
+        "full_name": "Holschbach",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Holschbach",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Nach erfolgreichem Abschluss sind die Studierenden auf dem neuesten Stand des Wissens und verfügen im zugehörigen Fachgebiet über ein breites, detailliertes und kritisches Fachverständnis. Sie können insbesondere ihre wesentlich erweiterte und vertiefte Kompetenz sowie auch ihre Fähigkeit zur Problemlösung in neuen und unvertrauten Situationen anwenden. Die Studierenden sind in der Lage, komplexe Fragestellungen mit Fachvertretern und Vorgesetzten auf aktuellem wissenschaftlichem Niveau sachkundig zu erörtern. Die Studierenden erlangen vertiefende Kenntnisse und Fähigkeiten vor allem die methodischen Kompetenzen, die Anforderungen verschiedener Interessengruppen innerhalb eines Projektes zu ermitteln und zu erfüllen, Aufgaben in eine befristete Projekt-, Programm- oder Portfolioorganisation einzugliedern, einzelne Lieferobjekte des Projektmanagements zu produzieren sowie den Fortschritt in allen Projektphasen, Programmstufen und Zeitabschnitten zu steuern. Das Modul \"Methoden des Projektmanagements für Fortgeschrittene\" bereitet auf die Prüfung zur Erlangung des Zertifikates \"Basiszertifikat im Projektmanagement\" der Deutschen Gesellschaft für Projektmanagement e. V. (GPM) vor.",
+      "inhalte": "Folgende Themenschwerpunkte werden u. a. im Seminar vertiefend behandelt: Grundlage; Projektstart und Projekterfolg; Stakeholder und Projektziele; Leistungsumfang, Risiken und Chancen; Projektorganisation und Projektphasen; Projektstrukturen, Ablauf und Termine; Ressourcen; Konfiguration; Projektcontrolling; Projektabschluss.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Strategisches Management",
+      "besondere_teilnahmevoraussetzungen": "Formal: gemäß RPO/ FPO. Inhaltlich: Keine. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur oder Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/ FPO",
+      "lehr_und_lernformen": "Die Lehrveranstaltung findet als Seminar statt. Geeignete Themenbereiche und Fragestellungen werden in Kleingruppen ausgearbeitet, vorgetragen und anschließend im Plenum diskutiert. Ergänzend können Fallstudien und Planspiele zum Einsatz kommen. Sofern möglich, werden externe Referenten eingeladen, um ausgewählte Einzelaspekte inhaltlich zu vertiefen und den Praxisbezug des Seminares im besonderem Maße zu gewährleisten.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Literaturempfehlungen und Hintergrundmaterialien werden in der Veranstaltung bekannt gegeben sowie bei Bedarf im Semesterapparat der Bibliothek und/oder im Download-Bereich zur Verfügung gestellt.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Mixed Reality in Engineering and Production",
+      "seite": 71,
+      "modulverantwortung": {
+        "full_name": "Gerrit Pohlmann",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gerrit Pohlmann",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Vorlesung 50%, Übung / Labor 25%; Bearbeitung einer praktischen Aufgabenstellung 25%; Ergänzende Angebote, z. B. Moodle (Übungsmaterial, multimediale Angebote)",
+      "qualifikationsziele": "Die Studierenden sind nach dem erfolgreichen Abschluss des Moduls in der Lage die Anbindung von automatisierten Produktionsanlagen über Datenschnittstellen mit netzwerk-basierten Services zu konzipieren und umzusetzen. Für Mixed Reality Anwendungen werden Produktionshardware, -eigenschaften und -funktionen modelliert sowie simuliert. Zudem wird die Verknüpfung verschiedener aufeinander aufbauender Anwendungen im Entwicklungsablauf von Maschinen erarbeitet, wozu insbesondere die datentechnische Kompatibilität vorbereitet werden muss. Im Einzelnen ist der Studierende befähigt: die steuerungstechnische Anbindung von Anlagen an IT-Systeme und Web-Services über standardisierte Schnittstellen und Mechanismen zu konzipieren und umzusetzen (OPC, MQTT, u.a.); Datenstrukturen der Produktionstechnik (OT) auf Web-/IT-Services zu mappen und somit Data-Science Algorithmen für die produktionstechnischen Optimierung zu generieren; Begriffe und Anwendungen der Mixed Reality (Digitaler Zwilling, Digitaler Schatten, HIL, SIL, Augmented Reality, Virtual Reality) einzuordnen; die Grundlagen der Simulationen von Prozessen und Anlagen zu beschreiben sowie notwendige Mechanismen, Kommunikationswege und Datenstrukturen zu identifizieren; Vorgehensweisen der konventionellen und virtuellen Inbetriebnahme gemäß Bedarf sinnvoll auszuwählen und ggf. miteinander zu kombinieren; die Datenflüsse im Engineeringablauf sowie eine durchgängige Engineering-Toolkette gewerkeübergreifend zu modellieren (Model based Engineering / Systems Engineering mit Automation ML und SysML); die unterschiedlichen Simulationsbereiche der Produktionstechnik zu verstehen und die jeweiligen Zielstellungen, Eingangsdaten und Ausgangsinformationen darzustellen (Robotik, manuelle und automatisierte Anlagenprozesse, physikalische Prozesse, Konstruktion und Kinematik, Regelung, Werksablaufsimulation); die Fähigkeiten und Schwerpunkte verschiedener Simulationstools (z.B. Ciros, Process Simulate, Fastcurve, Robotstudio) zielgerichtet einzusetzen sowie die datentechnische Kopplung von zwei oder mehreren Simulationssystemen vorzunehmen.",
+      "inhalte": "Virtual Reality und Mixed Reality ist im Privaten durch Computerspiele wie Pokemon Go oder Filme wie z.B. Tron seit langem bekannt. Mit Leichtigkeit und Kreativität lassen sich durch eine Simulation neue Welten erschaffen oder virtuelle Elemente in realen Umgebungen (Mixed Reality, Augmented Reality) interaktiv benutzen. Für den Produktentstehungsprozess wie z.B. der Entwicklung einer neuen Maschine (Engineering) oder Erweiterung einer bestehenden Maschine um neue Funktionen ermöglicht 'Mixed Reality' die entwickelte Lösung am virtuellen Modell zu einem sehr frühen Zeitpunkt zu erleben. Insbesondere lassen sich mehrere verschiedene Lösungswege schneller und besser darstellen und gegeneinander benchmarken, so dass ein agiler und qualitativ hochwertiger Entwicklungsprozess entsteht. Realität in der industriellen Anwendung ist allerdings, dass virtuelle Modelle und Visualisierungen erst mit realen Daten synchronisiert und abgeglichen werden müssen, um eine ausreichende Qualität zu erreichen. Methoden des Data-Science wie z.B. Big Data und statistische Analysen werden daher häufig noch nicht genutzt. Viele Anwendungen erfordern zudem die Online-Kopplung von Datenbanken, Web-Services, realen Automationssystemen und einer virtuellen Simulation zur Laufzeit, d.h. es werden performante Datenschnittstellen und -strukturen benötigt (Augmented Reality, Digitaler Zwilling). Mit den Methoden der Data-Science gilt es den Übergang zwischen realer und virtueller Umgebung möglichst aufwandsarm zu gestalten, so dass die Vorteile beider Umgebungen optimal kombiniert werden können (Mixed Reality). Beispielsweise können über Mixed-Reality Anwendungen auf einer intelligenten Brille oder einem Smartphone per App zusätzliche für die Produktion wichtige Informationen eingeblendet werden. Im Modul lernen die Studenten mit welchen Werkzeugen und Wegen sich heutige automatisierte Maschinen mit digitalen Strukturen und Data-Science Anwendungen verbinden lassen. Wie verändern diese davon ausgehend produktionstechnische Abläufe, d.h. verbessern oder ersetzen diese gar vollständig. Angefangen mit der Anforderungsliste, hin zur Skizzierung erster Ideen und Konzepte über die Auslegung und Berechnung verschiedener Designs und Funktionen werden in Kleingruppen neue Maschinenfunktionen oder unterstützende Services umgesetzt. Ziel ist es eine neue virtuelle Maschine oder Mixed-Reality Funktion zu entwickeln. Das notwendige Hintergrundwissen wird in einem begleiteten Prozess in Essays mit den Themen wie Modellgenerierung und Simulation, Digitaler Zwilling, Model based Engineering, Virtuelle Inbetriebnahme, HardwareIn-The-Loop (HIL) sowie Software-In-The-Loop (SIL) vermittelt. Jede Gruppe kann am Anfang einen Schwerpunkt für Ihre Portfolie-Aufgabe aussuchen, den es zu realisieren gilt, z.B. die Entwicklung einer Maschinenfunktion, die Kopplung einer virtuellen Maschine mit einer realen SPS oder die Entwicklung einer industriellen Mixed-Reality-Anwendung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Programmierung für Data Science, Datenbanken für Big Data. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "Abgeschlossene praktische Aufgabe",
+      "pruefungsformen": "Klausur, mündl. Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Mobile Application Development",
+      "seite": 73,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, teilw. seminaristischer Unterricht, Selbststudium der Unterlagen",
+      "lehr_und_lernform": "Vorlesung, teilw. seminaristischer Unterricht, Selbststudium der Unterlagen",
+      "qualifikationsziele": "Die Studierenden beherrschen die Planung, Design und Programmierung eigener nativer iOS-Applikationen. Das Entwickeln nativer Apps erlaubt elegante Benutzerführung und vollen Zugriff auf alle Sensoren (GPS, Accelerometre, Kamera) des Gerätes, was spannende Anwendungen möglich macht.",
+      "inhalte": "Design von mobilen Applikationen anhand mobiler HMI-Konzepte; GUI Entwicklung für iPhone- und iPad-Applikationen; Programmierung und Rapid Prototyping; Sensordatenfusion; Storyboarding; Developertools: XCode; Programmiersprachen: Objective-C, Swift",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik, Data Science, Wirtschaftsingenieurwesen, Wirtschaftsinformatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "SL",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Vorlesungsfolien als PDF"
+      ],
+      "sonstige_informationen": "Das Modul kann ggf. in englischer Sprache durchgeführt werden.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Neuronale Netze und Deep Learning",
+      "seite": 74,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Selbststudium: angeleitete Wissensvermittlung; Wissensvermittlung und -einübung (Vorlesung und Übung); ergänzende Angebote, z. B. Moodle (Übungsmaterial, multimediale Angebote); selbständige Wissensvertiefung durch Lektüre ergänzender Literatur, Fallstudien, Diskussion in Lerngruppen. Kontaktzeit: Präsenzübungen; Klärung von Fragen aus der Selbststudienphase, Bearbeiten von Fallstudien und Übungen; Rückfragen bei Lehrenden und/oder Mitarbeitern per Telefon, E-Mail oder Moodle; zusätzliche Lehrangebote in Kleingruppen, Prüfung.",
+      "qualifikationsziele": "Studierende können nach Abschluss des Moduls geeignete Verfahren und Methoden einsetzen, um Neuronale Netze und Deep Learning in Data Science Projekten mit Hilfe eines Frameworks wie z. B. TensorFlow anzuwenden und umzusetzen. Sie sind in der Lage, potentielle Einsatzbereiche zu identifizieren und können aufgrund ihres theoretischen Hintergrundwissens beurteilen und entscheiden, welche Rahmenbedingungen erfüllt sein müssen. Sie kennen verschiedene Gestaltungsmöglichkeiten für den Aufbau und die Architektur eines Neuronalen Netzes und können die Qualität Ergebnisse beurteilen. TensorFlow als weit verbreitetes Werkzeug wird für die Nutzung in unbekannten Aufgabenstellungen beherrscht und kann erfolgreich eingesetzt werden.",
+      "inhalte": "Studierende erlernen die Grundlagen von Neuronalen Netzen: Aufbau, Training und Anwendung. Für den zielgerichteten Einsatz im Rahmen von Data Science Projekten werden die wesentlichen Merkmale, Vor- und Nachteile sowie Rahmenbedingungen für den erfolgreichen Einsatz von Neuronalen Netzen und Deep Learning erarbeitet. In der Anwendung wird TensorFlow als Beispiel für ein in der Praxis weit verbreitetes Werkzeug eingeführt. Studierende erlernen den Aufbau einer TensorFlow Anwendung und wie konkrete Aufgaben damit umgesetzt werden können. Der Einsatz und die Anwendung erfolgt schwerpunktmäßig an Beispielen aus den Bereichen digitale Bildverarbeitung und der Schwingungsanalyse von z. B. Schalldaten, die auch in Industrie 4.0 Szenarien (z. B. Predictive Maintenance) von praktischer Relevanz sind.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Prüfung: Programmierung für Data Science, Empfohlen: Prüfung Maschinelles Lernen. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "Selbststudium: angeleitete Wissensvermittlung; Wissensvermittlung und -einübung (Vorlesung und Übung); ergänzende Angebote, z. B. Moodle (Übungsmaterial, multimediale Angebote); selbständige Wissensvertiefung durch Lektüre ergänzender Literatur, Fallstudien, Diskussion in Lerngruppen. Kontaktzeit: Präsenzübungen; Klärung von Fragen aus der Selbststudienphase, Bearbeiten von Fallstudien und Übungen; Rückfragen bei Lehrenden und/oder Mitarbeitern per Telefon, E-Mail oder Moodle; zusätzliche Lehrangebote in Kleingruppen, Prüfung.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Optimierung und Algorithmen",
+      "seite": 76,
+      "modulverantwortung": {
+        "full_name": "René Ramacher",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "René Ramacher",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Jürgen Willms",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Vorlesung, seminaristischer Unterricht, Übung, Bearbeitung von Fallstudien",
+      "qualifikationsziele": "Die Studierenden erwerben umfassende Kenntnisse im Themenbereich diskreter komplexer Optimierungsalgorithmen und sind mit den Grundprinzipien lokaler Suchverfahren, Evolutionärer Algorithmen und multikriterieller Optimierung vertraut. Sie sind fähig, konkrete diskrete Optimierungsprobleme zu analysieren und Ansätze zu deren Lösung zu konzipieren, Vor- und Nachteile alternativer Optimierungsansätze abzuwägen, Prinzipien und Verfahren der multikriteriellen Optimierung zu beschreiben und von denen der Optimierung mit skalarer Zielfunktion abzugrenzen, metaheuristische und problemspezifische Lösungsansätze voneinander abzugrenzen und diese zur Verbesserung der Leistungsfähigkeit geeignet miteinander in hybriden Optimierungsverfahren zu kombinieren, das Laufzeitverhalten unterschiedlicher Optimierungsalgorithmen realistisch abzuschätzen sowie für konkrete diskrete Optimierungsprobleme, wie sie z. B. im Bereich der Maschinenbelegungsplanung auftreten, problemspezifische Heuristiken anzugeben, praktische Lösungsvorschläge zu erarbeiten und diese programmtechnisch effizient umzusetzen.",
+      "inhalte": "Optimierungsprobleme entstehen an vielen Stellen des alltäglichen Lebens, in denen es darum geht, Entscheidungen zu treffen, um mit möglichst geringem Ressourceneinsatz ein bestmögliches Ergebnis zu erzielen. Das Aufkommen immer leistungsfähigerer Rechner und die fortwährende Entwicklung von effizienten Lösungsansätzen sowie konkreten Werkzeugen ermöglicht die immer umfangreichere Betrachtung von Optimierungsproblemen und die Entwicklung geeigneter Lösungsverfahren. Das Modul behandelt Lösungsansätze zur Lösung von diskreten Optimierungsproblemen. Ausgehend von exakten Lösungsverfahren, wie der linearen Optimierung, werden probabilistische Metaheuristiken vorgestellt, die zur praktischen Lösung von komplexen Problemstellungen geeignet sind. Es wird auf die Optimierung unter Berücksichtigung einer skalaren Zielfunktion sowie auf die Optimierung von Problemen unter Beachtung multipler konfligierender Ziele eingegangen. Als probabilistische Lösungsverfahren werden lokale Suchverfahren und populationsbasierte Verfahren, u. a. Evolutionäre Algorithmen, behandelt. Hierbei wird auf die Kombination der Metaheuristiken mit problemspezifischen Heuristiken zur Verbesserung der Leistungsfähigkeit des jeweiligen Verfahrens eingegangen. Als Anwendungsbeispiele werden beispielsweise Problemstellungen aus der Domäne der Maschinenbelegungsplanung betrachtet und hierfür basierend auf den vermittelten Grundlagen systematische Lösungsansätze erarbeitet und umgesetzt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: keine. Im Modul kann die Lernplattform Moodle zum Einsatz kommen; die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Prädiktive Analytik",
+      "seite": 78,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden lernen anhand praktischer Aufgabenstellungen den Data Science Prozess der prädiktiven Analytik zu verstehen und mittels geeigneter Tools effiziente Lösungen zu implementieren. Ein Teilgebiet dieser Disziplin ist die Prädiktive Wartung (Predictive Maintenance), welche darauf beruht, Ausfälle von (Maschinen-)Komponenten innerhalb eines Systems frühzeitig vorherzusehen. Entsprechend genau können in einem frühen Stadium Maßnahmen eingeleitet werden, welche die Ausfallzeiten minimieren, helfen, Wartungsarbeiten effektiv zu planen und letztlich Kosten einsparen. Diese Disziplin fußt darauf, die richtigen Daten auszuwählen und zusammenzuführen, die Problemstellung und die anzusetzende Lösung richtig einzugrenzen und letztlich die Prädiktionen korrekt zu evaluieren.",
+      "inhalte": "Korrelation von Variablen; Bayessche Statistik, Bayessche Inferenz; Feature-Engineering und Selektion; Datenvisualisierung; Regression, Klassifikation, Zeitreihenanalyse, Modellvalidierung; Anomaliererkennung; Outlierdetektion, Outlierbehandlung; Benutzung von state-of-the-art Tools zur Prädiktiven Analyse",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Maschinelles Lernen, Programmierung für Data Science; Einschreibung in den Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Qualitätsmanagement 1 für Fortgeschrittene",
+      "seite": 79,
+      "modulverantwortung": {
+        "full_name": "Elmar Holschbach",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Elmar Holschbach",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Fallstudien, Gruppenarbeiten",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Veranstaltung gibt den Studierenden einen vertieften Einblick das Qualitätsmanagement (QM), insbesondere in die ISO Managementsystem-Standards (speziell QM-, aber auch Umwelt-, Sicherheits-, Energie-Management u. a.) und die Gestaltung interner Audits. Ziel des Moduls ist es, die Teilnehmer in die Lage zu versetzen, ein Qualitätsmanagementsystem einzuführen aufrechtzuerhalten, zu optimieren sowie Unternehmensprozesse zu analysieren und zu verbessern.",
+      "inhalte": "Die Vorlesungen und Seminare geben einen vertieften Einblick in das Qualitätsmanagement, insbesondere in die ISO 9000-Normenfamilie und die Gestaltung interner Qualitätsaudits. Sie haben zum Ziel, die Teilnehmer in den Regelkreis der Qualitätslenkung, Qualitätssicherung und Qualitätsverbesserung einzuführen. Einbezogen werden die Themen 'Kundenanforderungen' sowie 'Prozessmanagement'. Das hierüber und über die ISO 9000-Familie vermittelte Wissen unterstützt den Teilnehmer bei der Gestaltung und Einführung eines unternehmensspezifischen QM-Systems und bei einer angemessenen Nachweisführung. Weiterhin sind Planung, Durchführung und Nachbereitung von internen Audits Gegenstand der Veranstaltung. Die Interdisziplinarität des QM verbindet beispielhaft technische und betriebswirtschaftliche Fachrichtungen. Die vermittelten Kenntnisse und Fertigkeiten sind Voraussetzungen für das Verständnis der weiteren Vorlesungsangebote zum Thema 'Qualitätsmanagement'. In Verbindung mit dem Modul Qualitätsmanagement 2 bereitet Qualitätsmanagement 1 auf die Zertifikatsprüfung zum 'DGQ Qualitätsbeauftragten und internen Auditor' vor.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Strategisches Management",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Technische und Betriebswirtschaftliche Grundkenntnisse. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung oder Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden in der Veranstaltung bekanntgegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Qualitätsmanagement 2 für Fortgeschrittene",
+      "seite": 80,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Fallstudien, Gruppenarbeiten",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden erwerben vertiefte Kenntnisse zur Gestaltung und Einführung eines unternehmensspezifischen QM-Systems, dessen Weiterentwicklung und einiger Werkzeuge und Methoden zum QM.",
+      "inhalte": "Für die erfolgreiche Verwirklichung eines QM-Systems ist es unerlässlich, sich vertiefend mit der ISO 9000-Normenfamilie und deren Interpretation auseinanderzusetzen sowie weiterführendes Wissen über die Anwendung von Methoden und Werkzeugen des Qualitätsmanagements zu erwerben. Aufbauend auf den Anforderungen und Hinweisen der ISO 9000er-Familie und den Vertiefungen zum Prozessmanagement wird die Umsetzung in die Praxis behandelt. Maßnahmen zur Kundenzufriedenheit, zu deren Messung sowie zum Beschwerdemanagement ergänzen die Themen zur Realisierung eines QM-Systems in einem Unternehmen. Weiterhin wird Basiswissen zur Strukturierung von Qualitätsinformationen und Qualitätskennzahlen und -kosten vermittelt. Der kontinuierliche Verbesserungsprozess sowie Kenntnisse der Anwendung von Qualitätswerkzeugen und -methoden werden vertieft. Auch QM 2 für Fortgeschrittene führt durch das System eines prozessorientierten QM betriebswirtschaftliche und ingenieurmäßige Aspekte zusammen. In Verbindung mit dem Modul Qualitätsmanagement 1 für Fortgeschrittene bereitet Qualitätsmanagement 2 für Fortgeschrittene auf die Zertifikatsprüfung zum DGQ Qualitätsbeauftragten und internen Auditor vor.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Strategisches Management",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Technische und betriebswirtschaftliche Grundkenntnisse sowie erworbene Kenntnisse und Fähigkeiten aus Qualitätsmanagement 1 für Fortgeschrittene. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung oder Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden in der Veranstaltung bekanntgegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Sensorik und Automatisierung",
+      "seite": 81,
+      "modulverantwortung": {
+        "full_name": "Christian Kutzera",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Kutzera",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Labor",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Modul 'Sensorik und Automatisierung' ist ein seminaristisches Wahlpflichtmodul und dient zum einen der Vertiefung der spezifischen Kenntnisse der Studierenden in diesem Fachgebiet und zum anderen der Anwendung der erworbenen Fachkompetenz auf komplexe Problemstellungen der Ingenieurpraxis.",
+      "inhalte": "Für dieses Wahlpflichtmodul kann kein bestimmter Modulinhalt angegeben werden, da sich die zu behandelnden Themenstellungen durch regelmäßige Aktualisierungen von Semester zu Semester ändern.\n\nBei der Auswahl der einzelnen Lehrinhalte werden dabei gleichermaßen die jeweiligen Interessen der Studierenden, konkrete Problemstellungen aus der Industriepraxis sowie die aktuelle Diskussion in Fachzeitschriften berücksichtigt. Diese inhaltliche Flexibilität ist insbesondere notwendig, um die erforderliche Aktualität der Lehre im Hinblick auf den jeweiligen Stand von Wissenschaft und Technik zu gewährleisten.\n\nDer Inhalt des Lehrmoduls wird sich im Wesentlichen aus den folgenden Bereichen der Sensorsysteme zusammensetzen:\n- Messung (nicht)elektrischer Größen\n- Aufbau und Funktionsweise verschiedener Sensoren\n- Vernetzung einzelner Sensoren und zentrale Steuerung\n- Open Source Softwarelösungen\n- Anwendungen in verschiedenen Bereichen wie z.B.\n- Automatisierung / Hausautomatisierung / Gebäudetechnik\n- Internet of Things (IoT)\n\nund regelmäßig einen deutlichen Bezug zur Praxis aufweisen. Komplexe Projektarbeiten sind möglich.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Elektrotechnik, International Management, Maschinenbau, Wirtschaftsingenieurwesen",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO\nInhaltlich: keine\nIm Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.\nSensorik und Signalverarbeitung von Vorteil aber nicht notwendig",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Die verbindliche Ausgabe der semesterspezifischen Literatur erfolgt gegen Ende des Semesters, das dem Semester, in dem diese Lehrveranstaltung angeboten wird, unmittelbar vorausgeht.",
+        "Die Bekanntgabe erfolgt durch separaten Aushang und es wird - sofern möglich - ein Semesterapparat in der Bibliothek zur Verfügung gestellt."
+      ],
+      "sonstige_informationen": "Literatur und Lernunterlagen: Die verbindliche Ausgabe der semesterspezifischen Literatur erfolgt gegen Ende des Semesters, das dem Semester, in dem diese Lehrveranstaltung angeboten wird, unmittelbar vorausgeht. Die Bekanntgabe erfolgt durch separaten Aushang und es wird - sofern möglich - ein Semesterapparat in der Bibliothek zur Verfügung gestellt.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Sensorik und Signalverarbeitung",
+      "seite": 83,
+      "modulverantwortung": {
+        "full_name": "Christian Kutzera",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Kutzera",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4/W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, Übung, Labor",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende erlangt ausbaufähige Grundkenntnisse und praktische Erfahrungen über Sensoren zum Messen elektrischer und nichtelektrischer Messgrößen sowie im Bereich der analogen und digitalen Signalaufbereitung/verarbeitung. Die Studierenden können wissenschaftliche Zusammenhänge anhand von Fachliteratur erarbeiten und adressatengerecht präsentieren.",
+      "inhalte": "Grundlagen wichtiger Basissensorprinzipien und Überblick über Sensoren zur Messung elektrischer Größen (Strom, Spannung, Frequenz), magnetischer Größen und nichtelektrischer Größen (z. B. Weg, Position, Winkel, Kraft, Druck, Drehzahl, Drehmoment, Temperatur), analoge Sensorelektronik (Signalvorverarbeitung), Messverstärker, digitale Messelektronik, Analog-/Digitalwandler und Digital/Analogwandler, Messsystembeschreibung und erste Grundlagen der Messsignalverarbeitung sowie Sensor-Bussysteme. Praktische Umsetzung im Rahmen von Laborprojekten. Im Signalverarbeitungsteil: diskrete Signale und Systeme, Z-Transformation, rationale Systemfunktionen, Abtasttheoreme, Modulation/Demodulation, A/D-Wandlung und Quantisierungsrauschen, Entwurf von FIR-Filtern, Diskrete Fourier Transformation und FFT, digitale Interpolation und Abtastratenwandlung, Filterbänke und Wavelets, nicht-parametrische Spektralanalyse sowie Überblick über Signalprozessoren und Entwicklungssysteme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science, Elektrotechnik, Wirtschaftsingenieurwesen",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Einschreibung in Moodle erforderlich, sofern die Lernplattform eingesetzt wird.",
+      "pruefungsvoraussetzungen": "SL für Labor",
+      "pruefungsformen": "Klausur, mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Vorlesungsskript inkl. Übungsaufgaben",
+        "Laborunterlagen",
+        "Literaturangaben (verfügbar im 'Download'-Bereich, passwortgeschützt)"
+      ],
+      "sonstige_informationen": "Im Modul kann Moodle eingesetzt werden. Wird die Modulprüfung in Form einer Portfolioprüfung durchgeführt, können prüfungsrechtlich relevante Daten innerhalb des Kurses in Moodle erhoben werden.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Software Engineering und reproduzierbare Data Science Forschung",
+      "seite": 84,
+      "modulverantwortung": {
+        "full_name": "NN",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "NN",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "R als statistische Programmierumgebung ist ein fester Bestandteil vieler moderner Datenanalyseprozesse, erhebt dabei aber nicht den Anspruch eine General-Purpose-Programmiersprache zu sein. Dennoch werden viele moderne Data Science Werkzeuge oder neue Analyseverfahren für praktische Anwendungen oder im Rahmen von Forschungsprojekten in R entwickelt. Das R-Ökosystem stellt dafür eine Vielzahl von Werkzeugen und Hilfsmitteln bereit die es Nutzern erlauben die entwickelten Analyseaufgaben schneller, effizienter, skalierbarer und reproduzierbar durchzuführen. Dieser Kurs hilft Studierenden ihre Kenntnisse in R zu vertiefen und den Sprung vom reinen R Nutzer zum Programmierer zu machen. Studierende mit entsprechender Vorerfahrung lernen nicht nur Besonderheiten bei der Softwareentwicklung mit R kennen, sondern erlernen und nutzen neue Strategien, um verschiedenartige Entwicklungsprobleme zu lösen sowie Algorithmen effizient und skalierbar zu implementieren. Studierende sind nach erfolgreichem Besuch des Kurses in der Lage die Qualität vorliegender Programme evidenzbasiert zu bewerten und Empfehlungen abzugeben wie diese konkret verbessert werden können. Zudem sind Sie in der Lage ausgewählte Programmbestandteile zu parallelisieren, sodass diese u.a. auf Compute Clustern lauffähig sind und modernen verteilte Recheninfrastrukturen voll auslasten können. Um wissenschaftlichen und praktischen Anforderungen an Datenanalyse gerecht werden zu können sind die Studierenden zudem in der Lage Programmcode in R-Paketen mitsamt der Datengrundlagen und Dokumentationen in veröffentlichungswürdiger Qualität und Form zu bündeln. Die Veranstaltung bietet die Möglichkeit ein konkretes bestehendes oder neues Entwicklungsprojekt umzusetzen und zu verbessern und stellt zahlreiche Beispiele und Praxisprojekte vor.",
+      "inhalte": "Objektorientierte Programmierparadigmen (S3, R6, S4 Klassen); Debugging, Error- und Exception-Handling; Performancemessung und Programmcode Optimierung; Hochgeschwindigkeitsfunktionen mit Rcpp; Parallelisierung und Cluster-Computing; R-Pakete, Unit-Testing und Dokumentation; Versionsverwaltung und Veröffentlichung von Forschungsergebnissen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Programmierung für Data Science; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Special Topics on Data Science",
+      "seite": 86,
+      "modulverantwortung": {
+        "full_name": "NN",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "NN",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden verstehen die grundlegenden Methoden des Natural Language Processing (NLP) und sind in der Lage, adäquate Tools im Bereich von Data Engineering, Natural Language Processing und der Datenvisualisierung auszuwählen, anzuwenden und an praktischen Beispielen zu evaluieren.",
+      "inhalte": "In Zeiten von Big Data und fortschreitender Digitalisierung steigt die Menge an unstrukturierten Daten und damit die Anforderung, diese effizient zu analysieren. Die Studierenden lernen, sich mit stark heterogenen Datenformen auseinanderzusetzen und unterschiedliche Problemstellungen zu lösen. Sie lernen, Daten in eine strukturierte Form zu bringen. Sie können state-of-the-art Technologien im Bereich des NLP anzuwenden, um Informationen aus textbasierten Dokumenten zu analysieren. Mittels Datenvisualisierung werden Prozesse geplant, Lösungsansätze ausgewählt und evaluiert. Darüber hinaus werden typische Problemstellungen wie z.B. Outlierdetektion und -behandlung vorgestellt und behandelt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verwendung in folgenden Studiengängen: Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Einschreibung in den entsprechenden Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Stream und Echtzeitdatenverarbeitung",
+      "seite": 87,
+      "modulverantwortung": {
+        "full_name": "NN",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "NN",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Übung; Vorlesung",
+      "lehr_und_lernform": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "qualifikationsziele": "Insbesondere Datenbestände in den Bereichen Wirtschaft, Industrie und IT wachsen schneller und stärker als diese gespeichert werden können und benötigen daher neue Systeme und Ansätze zur Wissens- und Erkenntnisgewinnung. Während die ersten Big Data Streaming und (near) Real-time Processing Systeme noch nach dem MapReduce Programmierparadigma arbeiten, existieren mittlerweile ausgereifte, spezialisierte Systeme zur Echtzeitdatenverarbeitung. Diese erlauben es nahezu latenzfrei auf Ereignisse und neue Datensituationen zu reagieren und sind so speziell auf die Verarbeitung von unbegrenzten (unbounded) Datensätzen zugeschnitten. In diesem Kurs lernen Studierende die Prinzipien und zentralen Data Engineering Konzepte, zentrale Softwarekomponenten und erfolgreiche Architekturmuster der Stream- und Echtzeitdatenverarbeitung kennen, verstehen wie diese sich in moderne Unternehmens-IT-Architekturen verwenden und integrieren lassen und können selbstständig Data-Streaming-Applikationen mithilfe der kennengelernten Werkzeuge und Verfahren implementieren. Erfolgreiche Absolventinnen und Absolventen des Kurses sind zudem in der Lage Anforderungen an Streamingapplikationen präzise zu charakterisieren und zu kommunizieren und Mechanismen und Praxisanforderungen anforderungsgerecht und zielorientiert auszuwählen und in Kombination mit spezifischen analytischen Verfahren umzusetzen. Im Rahmen der Veranstaltung wird ein exemplarisches Streamingsystem zur Datenanalyse implementiert; dafür sind Kenntnisse in Python oder einer anderen General-Purpose-Programmiersprache, z.B. Java oder Scala, notwendig.",
+      "inhalte": "Abgrenzung von Batch- und Streaming-Systemen und -Architekturen; Topologie und Deployment von Architekturen für Echtzeit-Datenverarbeitung; Prinzipien und Strategien zur Verarbeitung von Stream-Daten (exactly-once processing, watermarks etc.); Softwarekomponenten für Stream-Applikationen (Storm, Kafka, Flume etc.); Stream Processing und SQL; Stream Analytics (z.B. Histogramme, Change Detection, Clustering)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Statistik für Data Science, Programmierung für Data Science, Prädiktive Analytik; Einschreibung in den Moodle-Kurs ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": "Vorlesung, seminaristischer Unterricht, Übung, Selbststudium der Unterlagen",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Systemhärtung und Penetration-Testing",
+      "seite": 89,
+      "modulverantwortung": {
+        "full_name": "René Ramacher",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "René Ramacher",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "seminaristischer Unterricht, Vorlesung, Übung, Bearbeitung von Fallstudien",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind nach der erfolgreichen Bearbeitung des Moduls in der Lage, die wesentlichen Schritte zur Härtung von Server und Netzwerkinfrastrukturen vorzunehmen und die aktuelle Sicherheitslage einer IT-Infrastruktur mithilfe von Verfahren des Penetration-Testings zu analysieren. Im Einzelnen sind die Studierenden in der Lage: typische Schwachstellen von Servern und Clientsystemen zu erkennen und abzustellen; Maßnahmen zur Absicherung von Netzwerkinfrastrukturen zu konzipieren und Mechanismen zur Erkennung von Angriffen in ein Netzwerk zu integrieren; die Basisabsicherung gemäß den Vorgaben des BSI-Grundschutzkatalogs vorzunehmen bzw. eine existierende Infrastruktur hinsichtlich der Anforderungen des BSI-Grundschutzkatalogs zu bewerten; die Herausforderungen und Ziele eines Penetration-Testing-Projekts zu beschreiben und dessen Durchführung auf die jeweiligen Anforderungen der zu überprüfenden IT-Infrastruktur abzustellen; die durch ein Penetration-Testing-Projekt überprüfbaren Sicherheitsmerkmale einer IT-Infrastruktur zu identifizieren und die Durchführung eines konkreten Penetration-Testing-Projekts zu planen; Ergebnisse eines Penetration-Testing-Projekts zu bewerten und evtl. geeignete Folgemaßnahmen abzuleiten; konkrete Penetration-Testing-Werkzeuge anzuwenden.",
+      "inhalte": "Überblick über die wesentlichen Schritte der Systemhärtung zur Absicherung von vernetzten Geräten, insbesondere Clientsystemen und Servern, sowie Netzwerkinfrastrukturen. Bezug auf die Methodik des BSI-Grundschutzkatalogs und Maßnahmen zum Erreichen eines Basisschutzes. Behandlung von Intrusion-Detection- und Intrusion-Prevention-Systemen zur Erkennung und Abwehr möglicher Angriffe. Penetration-Testing zum Aufdecken kombinierbarer Sicherheitslücken und Bewertung ihrer Relevanz anhand des maximal hervorzurufenden Schadens. Phasen eines Penetration-Testing-Projektes und deren Anpassung an Projektanforderungen und -ziele. Besonderer Fokus auf Schwachstellen in Web-Anwendungen, u.a. Cross-Site-Scripting und Cross-Site-Request-Forgery. In den Übungen wird ein konkretes Penetration-Testing-Werkzeug in einer Labor-Umgebung eingesetzt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verwendung in folgenden Studiengängen: Data Science, Wirtschaftsinformatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Datensicherheit. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Verteilte Systeme und Cloud Computing",
+      "seite": 91,
+      "modulverantwortung": {
+        "full_name": "René Ramacher",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "René Ramacher",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Seminaristischer Unterricht, Vorlesung, Übung, Bearbeitung von Fallstudien",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind mit den Prinzipien von verteilten Systemen und Cloud-basierten Lösungen vertraut und können deren Einsatz innerhalb von konkreten Anwendungsszenarien abwägen. Im Einzelnen sind die Studierenden in der Lage: die Grundlagen zur Umsetzung von verteilten Systemen zu beschreiben und alternative Umsetzungsformen hinsichtlich ihrer Eignung für einen gegebenen Anwendungsfall zu diskutieren; Ansätze zum Betrieb und Management von Cloud-Umgebungen zu beschreiben und auf deren Basis den Aufbau von ggf. privaten Cloud-Umgebungen zu entwickeln; die Klassifikation von Cloud-Angeboten nachzuvollziehen und die daraus resultierenden Implikationen auf den konkreten Einsatzzweck abzuwägen; Technologien zur Anbindung von Cloud-Lösungen an IoT-Infrastrukturen zu beschreiben und Konzepte zur Umsetzung von gegebenen Anforderungen zu entwickeln; Funktionen konkreter Cloud-Angebote zur Umsetzung von gegebenen Anforderungen zu identifizieren und deren Integration in eine Anwendung zu konzipieren; Integrationspotential von Cloud-Angeboten zu beurteilen und Möglichkeiten zur Umsetzung einer Integration in bestehende (On-Premise)-Anwendungen zu entwickeln; Geschäfts- und Abrechnungsmodelle von Cloudanbietern zu erläutern und geeignete Vertragsformen vor dem Hintergrund gegebener Anforderungen auszuwählen.",
+      "inhalte": "Cloud-basierte Dienste nehmen in den letzten Jahren kontinuierlich an Bedeutung zu. Zunehmend wird Standardsoftware im Rahmen einer Cloud-Lösung angeboten und auch das Angebot an differenzierten Funktionalitäten, die als Dienste in der Cloud verfügbar sind, nimmt stetig zu. Cloud-Lösungen bieten zudem neue Möglichkeiten der Integration von Anwendungen zur unternehmensübergreifenden Kooperation sowie gute Möglichkeiten, kurzfristige Lastspitzen durch das temporäre Hinzufügen weiterer Ressourcen zu überbrücken. Das Modul führt zunächst in die Grundlagen von verteilten Systemen ein, indem aktuelle Technologien (u.a. WebServices) zur netzwerkbasierten Kopplung von IT-Systemen und deren Funktionsweise vorgestellt werden. Außerdem werden die für die Realisierung von Cloud-Umgebungen relevanten Technologien (Virtualisierung mittels Hypervisor und Container-basierter Virtualisierung) behandelt und auf Ansätze (u.a. Infrastructure as Code) bzw. Werkzeuge (u.a. Openstack) zum Betrieb und Management von Cloudumgebungen eingegangen. Ein besonderer Fokus liegt auf Technologien zur Integration von IoT-Infrastrukturen in Cloud-Umgebungen und deren Einsatz zur Umsetzung konkreter Analyseanwendungen. Ergänzend dazu werden aktuelle Cloud-Angebote unterschiedlicher Anbieter hinsichtlich Funktionalität und Geschäftsmodellen analysiert. In der Übung erfolgt die praktische Umsetzung von Cloud-basierten Anwendungen auf der Basis von Fallstudien.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Web Mining",
+      "seite": 93,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "seminaristischer Unterricht, Vorlesung, Übung (semesterbegleitendes Projekt)",
+      "lehr_und_lernform": "seminaristischer Unterricht, Vorlesung, Übung (semesterbegleitendes Projekt)",
+      "qualifikationsziele": "Nach der erfolgreichen Bearbeitung des Moduls ist der Studierende mit den grundlegenden Ansätzen des Text-Minings vertraut und kann auf dieser Basis konkrete Analyseanwendungen konzipieren und diese unter Verwendung aktueller Technologien umsetzen. Er ist somit in der Lage Web-Content-Analysen durchzuführen. Darüber hinaus kann er die Prinzipien des Web-Structure- und des Web-Usage-Mining erläutern und diese in Analyseprojekten anwenden. Der Studierende kann ferner die Ansätze des semantischen Webs wiedergeben, unter Verwendung konkreter Repräsentationssprachen Texte semantisch anreichern und Inferenzmechanismen zur Gewinnung von neuem Wissen auf der Basis existierender Abfragesprache konzipieren und umsetzen.",
+      "inhalte": "Die im World-Wide-Web gespeicherten Informationen wachsen kontinuierlich an und stellen somit eine unentbehrliche Quelle diverser Analysevorhaben dar. Im Vordergrund steht hierbei die Analyse der gespeicherten Webseiteninhalte (Web-Content-Mining), die vorwiegend aus schwach- oder unstrukturierten Texten bestehen. Zur Analyse des Web-Contents werden u.a. Ansätze des Text-Minings angewendet. Unter dem Schlagwort 'semantisches Web' bestehen darüber hinaus seit einigen Jahren Bestrebungen, die unstrukturierten Daten mit semantischen Informationen anzureichern, so dass diese effizient durch Maschinen verarbeitet werden können. Die Grundlage hierfür stellen Ontologien zur Verfügung, auf deren Basis Repräsentationssprachen definiert werden, mit denen die semantische Anreicherung erfolgt. Aufbauend auf den Repräsentationssprachen existieren Inferenzmechanismen und Abfragesprachen, die aus den gespeicherten Informationen (implizites) Wissen ableiten können. Zusätzlich zum WebContent-Mining können weitere Informationen aus der Verlinkungsstruktur der HTML-Seiten (Web-Structure-Mining) und aus der Nutzung der Webseiten (Web-Usage-Mining) gewonnen werden.\n\nDas Modul führt in die Grundlagen des Text-Minings ein und zeigt deren Anwendung zur Analyse von textuellen Webseiteninhalten. Außerdem werden die Grundlagen des semantischen Webs behandelt und die Prinzipien der Wissensrepräsentation durch Ontologien sowie die dazugehörigen Inferenzmechanismen eingeführt, wobei diese anhand von konkreten Repräsentationssprachen nachvollzogen werden. Es werden Ansätze zum Web-Structure- und Web-Usage-Mining behandelt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung, mündliche Prüfung, Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO",
+      "lehr_und_lernformen": "seminaristischer Unterricht, Vorlesung, Übung (semesterbegleitendes Projekt)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Wirtschaft, Politik und Kultur in anderen Ländern für Fortgeschrittene",
+      "seite": 95,
+      "modulverantwortung": {
+        "full_name": "Elmar Holschbach",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Elmar Holschbach",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "Exkursion",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Ausgeschriebenes Lernziel der Exkursion ist es, die interkulturelle Kompetenz der Studierenden zu fördern und weiterzuentwickeln. Im Rahmen einer Exkursion lernen die Teilnehmer*innen die thailändische Partnerhochschule kennen. Durch den gegenseitigen Austausch mit Studierenden vor Ort werden insbesondere englische Sprachkenntnisse vertieft. Die Studierenden sind nach Abschluss des Moduls in der Lage wirtschaftliche, politische und kulturelle Unterschiede zwischen Deutschland und Südostasien (im Besonderen Thailand) zu diskutieren und zu bewerten. Die Studierenden können die geschichtliche Entwicklung Thailands wiedergeben und aktuelle politische Gegebenheiten darstellen und einschätzen. Des Weiteren sind die Studierenden in der Lage, Unterschiede zwischen produzierenden Unternehmen in Deutschland und Thailand herauszuarbeiten.",
+      "inhalte": "Wirtschaftliche Entwicklungen und Strukturen in Südostasien; Deutsche Unternehmen in Thailand; Entwicklung der ASEAN (Association of South-East-Asian Nations) und des Freihandels in Südostasien im Vergleich zur Europäischen Union; Konkurrierende politische Systeme in Südostasien; Aktuelle politische Entwicklungen in Thailand; Geschichte Thailands; Kultur und Werte Thailands (im Vergleich zu westlichen Werten)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung oder Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": "Die Veranstaltung findet in Form einer Exkursion zu unserer thailändischen Partnerhochschule statt. Teile des Moduls können auch in Englischer Sprache durchgeführt werden.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Literaturempfehlungen werden in der Veranstaltung bekanntgegeben."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Data Science"
+    },
+    {
+      "modulbezeichnung": "Writing for Data Science and Engineering",
+      "seite": 97,
+      "modulverantwortung": {
+        "full_name": "Benjamin Buchwitz",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Benjamin Buchwitz",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "W",
+      "dauer": "1",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "1 SWS / 15 h",
+      "selbststudium": "165 h",
+      "lehrformen": "seminaristischer Unterricht, Projektarbeiten, Gruppenarbeiten",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Rahmen des Moduls lernen die Studierenden eigene Ideen zu wissenschaftlichen Fragestellungen zu entwickeln. Dafür werden Sie die für die Beantwortung dieser Fragen notwendige Literatur recherchieren und strukturiert für die Verwendung in Literaturstudien aufarbeiten. Mit Hilfe dieses Literaturkorpus werden anschließend gezielt Forschungslücken herausgearbeitet und für die Eignung der Bearbeitung im Rahmen einer wissenschaftlichen Arbeit beurteilt. Vorschläge werden dabei explizit mit Hinblick auf die Einreichung in Journalen und auf wissenschaftlichen Konferenzen hin weiterentwickelt. Die Studierenden lernen zudem wissenschaftliche Literatur im Rahmen von Peer Review Prozessen zu beurteilen und wissenschaftliche Gutachten zu verfassen. Nach Abschluss des Moduls haben die Teilnehmer:innen einen vertieften Einblick in die für sie relevante Data Science Literatur gewonnen, diese Literatur strukturiert gesichtet, Forschungslücken identifiziert und eine Themenstellung für eigene Arbeiten erarbeitet und ausformuliert. In Kombination mit den Grundlagen des wissenschaftlichen Schreibens und dem Kennenlernen der technischen Werkzeuge für die Erstellung von wissenschaftlichen Aufsätzen bildet das Modul die Grundlage für wissenschaftliche Arbeiten im Studium oder die Abschlussarbeit.",
+      "inhalte": "- Erkenntnistheoretische Grundlagen\n- Darstellung mathematischer und algorithmischer Verfahren\n- Entwicklung von ersten eigenen Ideen zu Forschungsfragen\n- Durchführung strukturierter Literaturstudien\n- Technische Werkzeuge für reproduzierbare wissenschaftliche Arbeiten\n- Forschungs- und Publikationsprozesse\n- Peer Review Prozess und Verfassen wissenschaftlicher Gutachten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Data Science",
+      "besondere_teilnahmevoraussetzungen": "Formal: gemäß RPO und FPO; Inhaltlich: keine; Im Modul kann die Lernplattform Moodle zum Einsatz kommen. Die Einschreibung in den entsprechenden Kurs auf der Lernplattform ist in diesen Fällen Voraussetzung für die Teilnahme.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/ FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Werden ggf. in der Veranstaltung bekannt gegeben."
+      ],
+      "sonstige_informationen": "Werden ggf. in der Veranstaltung bekannt gegeben.",
+      "studiengang": "Master Data Science"
+    }
+  ],
+  "modules_not_found": []
+}

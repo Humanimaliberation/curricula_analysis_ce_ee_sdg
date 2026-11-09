@@ -1,0 +1,2394 @@
+{
+  "studiengang": "Automotive",
+  "modules": [
+    {
+      "modulbezeichnung": "Grundlagen der Informatik",
+      "seite": 4,
+      "modulverantwortung": {
+        "full_name": "Wolfgang Jacobi",
+        "title": "Prof. Dr.-Ing. Dipl.-Math."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wolfgang Jacobi",
+          "title": "Prof. Dr.-Ing. Dipl.-Math."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitender Übung und Praktikum.",
+      "lehr_und_lernform": "In der Vorlesung werden die theoretischen Inhalte über eine Projektion sofort in einem objektorientierten Programmiersystem veranschaulicht. In der Übung werden gemeinsam komplexe Fragestellungen erarbeitet. Im Praktikum üben die Studenten die grundlegenden Objektmodellierungs- und Programmierungstechniken an Einzelarbeitsplätzen.",
+      "qualifikationsziele": "Der Studierende ist nach erfolgreichem Besuch der Lehrveranstaltung in der Lage, die behandelten Themen des Pflichtmoduls Grundlagen der Informatik anzuwenden. Des Weiteren ist er fähig, die ihm vermittelten Erkenntnisse im praktisch orientierten ingenieurwissenschaftlichen Bereich einzusetzen. Darüber hinaus ist der Studierende durch das Absolvieren der Lehrveranstaltung in der Lage, auftretende Problemstellungen mit Hilfe der Grundlagen der Informatik zu lösen.",
+      "inhalte": "Was ist Informatik?; Information; Daten; Maschinelle Datenverarbeitung; Informationsdarstellung, Datentypen, Operatoren und Ausdrücke; Bits und Bytes; Elementare Datentypen; Darstellungsgenauigkeit; Rechengenauigkeit; Datenfelder; Selbstdefinierte Datentypen; BOOLE'sche Algebra; arithmetische, Vergleichs- und logische Operatoren; arithmetische, Vergleichs- und logische Ausdrücke; Verzweigungen; Schleifen; Prozeduren; Objektorientierte Programmierung; Klassen und Objekte; Attribute und Datenkapselung; Methoden; Ereignisse.",
+      "fachbereich": "Fachbereich Maschinenbau in Iserlohn",
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Bachelor Automotive"
+    },
+    {
+      "modulbezeichnung": "Mathematik 1",
+      "seite": 6,
+      "modulverantwortung": {
+        "full_name": "Michael Teusner",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Teusner",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "6 SWS / 90 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung mit begleitender Übung.",
+      "lehr_und_lernform": "Die Vorlesung findet im seminaristischen Stil unter Verwendung von Tafel und Projektor statt. Als Begleit- und Arbeitsmaterial wird ein Skript zur Verfügung gestellt. In den Übungen wird die Lösung exemplarischer Aufgaben durch die Studierenden unter Anleitung erarbeitet und diskutiert. Ergänzend werden Hausübungsaufgaben mit Musterlösungen ausgegeben.",
+      "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Besuch der Lehrveranstaltung in der Lage: Eigenschaften und Verlauf von reellen Funktionen zu untersuchen, reelle Funktionen zu differenzieren, eine Kurvendiskussion durchzuführen, Extremwertprobleme zu lösen, reelle Funktionen mit Hilfe der behandelten Techniken zu integrieren, mehrdimensionale Funktionen abzuleiten, die Techniken der Differential- und Integralrechnung bei der Lösung ingenieurwissenschaftlicher Probleme anzuwenden.",
+      "inhalte": "Reelle Funktionen: Funktionen und ihre Darstellung, allgemeine Funktionseigenschaften, Koordinatentransformationen, Grenzwerte von Folgen und Funktionen, Stetigkeit einer Funktion. Spezielle Funktionen: Ganzrationale Funktionen, gebrochenrationale Funktionen, Potenzfunktionen, algebraische Funktionen, trigonometrische Funktionen, Arkusfunktionen, Exponentialfunktionen, Logarithmusfunktionen. Differentialrechnung: Differenzierbarkeit von Funktionen, Ableitungsregeln, Differentiation nach Logarithmieren, Ableitung der Umkehrfunktion, Anwendungen der Differentialrechnung, Tangente, Normale, Linearisierung von Funktionen, charakteristische Kurvenpunkte, Kurvendiskussion, Extremwertprobleme. Integralrechnung: Integration als Umkehrung der Differentiation, das bestimmte Integral als Flächeninhalt, allgemeine Integrationsregeln, unbestimmte Integrale, Hauptsatz der Differential- und Integralrechnung, Grund- oder Stammintegrale, Integrationsmethoden, partielle Integration, Integration durch Substitution, Integration durch Partialbruchzerlegung. Differentialrechnung für Funktionen von mehreren Variablen: Funktionen von mehreren Variablen, Grenzwert und Stetigkeit, partielle Ableitungen, vollständiges Differential, Bestimmung von Extremwerten.",
+      "fachbereich": "Fachbereich Maschinenbau in Iserlohn",
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in allen in Präsenzform angebotenen Bachelorstudiengängen des Fachbereichs Maschinenbau in Iserlohn angeboten: Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion.",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Physik",
+      "seite": 8,
+      "modulverantwortung": {
+        "full_name": "Ulrich Ackermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ulrich Ackermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitendem Praktikum und Übungen.",
+      "lehr_und_lernform": "Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Das Modul vermittelt Kompetenzen in den Grundlagen der Physik. Dabei stehen die Disziplinen im Vordergrund, die nicht in den weiteren ingenieurwissenschaftlichen Modulen des Studiums ausführlich behandelt werden. Der Studierende kann nach erfolgreicher Teilnahme an der Lehrveranstaltung die Grundlagen der Physik, wie diese in den Inhalten der nachfolgenden Beschreibung aufgelistet sind, auf praktische Beispiele im Maschinenbau anwenden. Dabei kennt er sich in den Schwerpunkten der Maßnahmen zur Lärmbekämpfung aus. Er verfügt über Wissen und Methoden zur Lärmreduzierung von Anlagen und Geräten im Maschinenbau. Darüber hinaus verfügt der Studierende über die Grundkenntnisse der technischen Optik. Der Aufbau und der Umgang mit den wichtigsten Instrumenten wie Mikroskop oder Fernrohr sind ihm geläufig.",
+      "inhalte": "Physikalische Mechanik: Kinematik, Dynamik. Schwingungslehre: harmonische Schwingungen; ungedämpfte und gedämpfte freie Schwingung; ungedämpfte und gedämpfte erzwungene Schwingung. Technische Akustik: Grundlagen; Sprache und Gehör; A-Bewertung; Lärm am Arbeitsplatz; Schallreflexion; Schallabsorption; Schallschutzkapseln; Schalldämpfer; Schallausbreitung; Lärmmeßtechnik. Technische Optik: Geometrische Optik; Reflexion; Brechung; Auge; optische Instrumente; Dispersion; Laser. Praktikum: 10 Versuche mit Versuchsbericht.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "A4-Technische Mechanik-Teilgebiet Statik",
+      "seite": 10,
+      "modulverantwortung": {
+        "full_name": "Werner Möllers",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Werner Möllers",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitender Übung",
+      "lehr_und_lernform": "Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Die Studierenden beherrschen nach erfolgreichem Besuch der Lehrveranstaltung die grundlegenden Zusammenhänge der Statik als der Lehre vom Gleichgewicht der Kräfte in und an unbewegten mechanischen Strukturen. Sie können aus realen Maschinen und Bauteilen aussagefähige physikalische Ersatzmodelle ableiten, diese mit Gewichtskräften und äußeren Betriebslasten beaufschlagen und unter Anwendung des Schnittprinzips Lagerreaktionen sowie innere Kräfte und Momente sichtbar machen. Sie sind in der Lage, Gleichgewichtsbedingungen zu formulieren und hieraus sowohl die Lagerreaktionen als auch die inneren Kräfte und Momente zu berechnen.",
+      "inhalte": "Grundlagen: Kraft, Axiome der Statik, Schnittprinzip. Ebenes zentrales Kraftsystem: Resultierende Kraft, Gleichgewicht. Allgemeines ebenes Kraftsystem: Resultierende Kraft, parallele Kräfte, Kräftepaar, Culmann-Verfahren, Moment einer Kraft, Versetzungsmoment. Schwerpunkte: Körperschwerpunkt, Flächenschwerpunkt, Linienschwerpunkt, Flächen- und Linienlasten. Gleichgewicht des ebenen Kraftsystems: Gleichgewichtsbedingungen, Lagerreaktionen (statisch bestimmt). Ebene Systeme starrer Körper: Statische Bestimmtheit, Stäbe und Seile als Verbindungselemente, Fachwerke. Schnittgrößen: Definitionen, differentielle Zusammenhänge. Haftung: Coulombsches Haftungsgesetz, Seilhaftung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,777% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Das Beherrschen dieses Stoffes ist für das Verständnis der hierauf aufbauenden Veranstaltungen (Festigkeitslehre im 2. sowie Kinematik und Kinetik im 3. Semester) von großer Wichtigkeit.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Elektrotechnik - Teilgebiet Elektrotechnik 1",
+      "seite": 12,
+      "modulverantwortung": {
+        "full_name": "Scambraks",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Scambraks",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 120,
+      "credits": 4,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung mit begleitendem Praktikum und Übungen.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Pflichtmodul Elektrotechnik 1 wird im Grundstudium für die Studiengänge Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik und Produktentwicklung/Konstruktion angeboten. Der Studierende verfügt nach erfolgreichem Besuch der Lehrveranstaltung über grundlegende und vertiefende Kenntnisse über Inhalte, Zusammenhänge und technische Anwendungen der Elektrotechnik in den Bereichen Gleichstromtechnik, elektrisches und magnetisches Feld. Die Modulinhalte dienen als Basis zum Verständnis, der Anwendung und der Entwicklung elektrotechnischer Systeme in den Ingenieurtätigkeitsfeldern.",
+      "inhalte": "Größengleichungen und Maßsysteme; Grundgesetze des Gleichstromkreises; Grundgesetze im einfachen Gleichstromkreis, elektrische Ladung, Leitfähigkeit, Stromstärke; Elektrische Arbeit, Leistung, Wirkungsgrad; Strömungsgesetze im verzweigten Stromkreis, Kirchhoffsche Gesetze, Gleichstromschaltungen; Wirbelströme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung (Klausur)",
+      "voraussetzungen_credits": "Teilnahme an Vorlesung und Übung sowie Testat für Praktikum und das Bestehen der Klausur",
+      "stellenwert_note": "4/180 = 2,222% (4 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Elektrotechnik - Teilgebiet Elektrotechnik 2",
+      "seite": 14,
+      "modulverantwortung": {
+        "full_name": "Skambraks",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Skambraks",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 120,
+      "credits": 4,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung, Praktikum, Übungen",
+      "lehr_und_lernform": "Vorlesung mit begleitendem Praktikum und Übungen. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Das Pflichtmodul Elektrotechnik 2 wird im Grundstudium für die Studiengänge Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik und Produktentwicklung/Konstruktion angeboten. Der Studierende verfügt nach erfolgreichem Besuch der Lehrveranstaltung über grundlegende und vertiefende Kenntnisse über Inhalte, Zusammenhänge und technische Anwendungen der Elektrotechnik in den Bereichen Wechselstromtechnik, Drehstromtechnik, Elektrische Maschinen und Antriebe. Die Modulinhalte dienten als Basis zum Verständnis, der Anwendung und der Entwicklung elektrotechnischer Systeme in den Ingenieurtätigkeitsfeldern.",
+      "inhalte": "Im vorliegenden Dokumentausschnitt ist unter „Inhalte“ für Elektrotechnik 2 kein weiterer Inhaltstext erkennbar; lediglich die Überschrift „Inhalte“ ist vorhanden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "Keine, aber Kenntnisse aus dem Modul Elektrotechnik 1 werden vorausgesetzt",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung (Klausur)",
+      "voraussetzungen_credits": "Teilnahme an Vorlesung und Übung sowie Testat für Praktikum und das Bestehen der Klausur",
+      "stellenwert_note": "4/180 = 2,222% (entsprechend dem Anteil der Semesterwochenstunden) (4 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Konstruktionselemente 1 - Teilgebiet Technische Dokumentation",
+      "seite": 16,
+      "modulverantwortung": {
+        "full_name": "Wolfgang Schütte",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wolfgang Schütte",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 90,
+      "credits": 3,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung und Praktikum, persönliche Beratung in Sprechstunden und nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kennt nach erfolgreichem Besuch der Lehrveranstaltung Sinn und Zweck sowie die Grundlagen des technischen Zeichnens. Er ist in der Lage technische Bauteile, Baugruppen und Gesamtkonstruktionen inklusive Stücklisten normgerecht darzustellen und entsprechende technische Zeichnungen zu lesen. Er kennt die Notwendigkeit und Grundlagen der vollständigen Maß-, Form- und Lagetolerierung sowie der Tolerierung von Werkstückkanten und Oberflächen.",
+      "inhalte": "1. Einführung / zeichnungstechnische Grundlagen: Normung, Blattformate, Schriftfeld, Maßstäbe, Linienarten und Anwendung der Linien in technischen Zeichnungen, Zeichnungsarten (Entwurf-, Einzelteil-, Gruppen-, Gesamtzeichnung und Stücklisten). 2. Ansichten: Ansichten (Projektionsmethoden), allgemeine Grundlagen der Darstellung. 3. Schnitte: Schnittarten, Schnittdarstellungen, Kennzeichnung der Schnittverläufe. 4. Bemaßung: Grundlagen und Leitregeln der Bemaßung, Darstellung und Bemaßung spezieller Konstruktionsfeatures (Gewinde, Freistiche, Zentrierbohrungen usw.). 5. Geometrische Produktspezifikationen (GPS): Toleranzen (Grundlagen und Grundbegriffe, Passungen, ISO-Passungssystem Einheitswelle und Einheitsbohrung, Überblick Form- und Lagetoleranzen, Allgemeintoleranzen), Angabe der Oberflächenbeschaffenheit (Oberflächentoleranzen, Rauheitsangaben, graphische Symbole), Darstellung, Bemaßung und Tolerierung von Werkstückkanten. 6. Darstellung typischer Konstruktionselemente (inklusive symbolischer Darstellung), z. B. Zahnräder, Federn, Wälzlager, Dichtungen usw.; Darstellung und Bemaßung geschweißter Bauteile.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Alle Maschinenbaustudiengänge",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung, Voraussetzung für die Teilnahme sind Studienleistungen gem. §20 BPO",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "1,7% (3/180 ECTS)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "A7-Werkstoffkunde - Teilgebiet Werkstoffkunde 1",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Franz Wendl",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Franz Wendl",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 90,
+      "credits": 3,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende ist nach erfolgreichem Besuch der Lehrveranstaltung Grundlagen der Chemie in der Lage, die vermittelten Kompetenzen über den Aufbau der Materie, die Nomenklatur und die Wechselwirkung von wichtigen Stoffgruppen anzuwenden. Weiter wurden dem Studierenden im Pflichtmodul Werkstoffkunde 1 Grundlagen über die wichtigsten metallischen und nichtmetallischen Werkstoffe vermittelt, sowie deren Eigenschaften und Betriebsverhalten. Die Studierenden erwerben Kompetenzen im grundlegenden Aufbau metallischer Werkstoffe sowie deren Verhalten bei der Wärmebehandlung.",
+      "inhalte": "Grundlagen der Chemie; Aufbau metallischer Werkstoffe: Grundlagen, Atommodelle, Gitteraufbau, Gefüge; Phasenumwandlungen: Erstarrung einer Metallschmelze, Zustandsdiagramme; Verhalten der Metalle bei thermischer Aktivierung und mechanischer Beanspruchung: thermisch aktivierte Reaktionen, Verhalten der Metalle bei mechanischer Beanspruchung; Ur- und Umformen metallischer Werkstoffe: Urformen, Umformen; Wärmebehandlung von Metallen (I): grundlegende Betrachtungen, Wärmebehandlung von Eisenbasisstoffen; Übung: Besprechung von ausgewählten Aufgaben.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Erfolgreiche Teilnahme am Praktikum und Bestehen der Klausur.",
+      "stellenwert_note": "3/180 = 1,7%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "A7-Werkstoffkunde - Teilgebiet Werkstoffkunde 2",
+      "seite": 22,
+      "modulverantwortung": {
+        "full_name": "Franz Wendl",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Franz Wendl",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 90,
+      "credits": 3,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung mit begleitender Übung und Praktikum.",
+      "lehr_und_lernform": "Die Vorlesung erfolgt mittels Power-Point-Projektionen im Frontalunterricht. Die Übungen und Praktika werden in seminaristischer Form mittels Tafelanschrieb/Tageslichtprojektor durchgeführt.",
+      "qualifikationsziele": "Durch die erfolgreiche Teilnahme an der Lehrveranstaltung Werkstoffkunde 2 ist der Studierende in der Lage, sein Wissen über die wichtigsten metallischen und nichtmetallischen Werkstoffe, deren Eigenschaften und Betriebsverhalten anzuwenden. Es wurde die Kompetenz vermittelt, diese Elemente in der Lösung ingenieurwissenschaftlicher Themenstellungen einzubringen. Die Studierenden haben Kompetenzen erhalten in der Wärmebehandlung und Herstellung metallischer Eisenwerkstoffe, sowie der wichtigsten Nichteisen-Werkstoffe und deren Einsatz im Ingenieurbereich.",
+      "inhalte": "Wärmebehandlung von Metallen (II): Eisenmetalle (Fortsetzung von Werkstoffkunde 1), Nichteisenmetalle; Herstellung metallischer Werkstoffe: Stahlherstellung, Stahlbezeichnungen, Aluminiumherstellung, Verarbeitung Aluminium, Bezeichnung von Aluminiumwerkstoffen, Kupferherstellung; Metallische Werkstoffe: Stähle, Kupferwerkstoffe, Aluminiumwerkstoffe; Übung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Erfolgreiche Teilnahme am Praktikum und Bestehen der Klausur",
+      "stellenwert_note": "3/180 = 1,7% (entsprechend dem Anteil der Semesterwochenstunden) (3 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Werkstoffkunde - Teilgebiet Werkstoffkunde der Kunststoffe",
+      "seite": 24,
+      "modulverantwortung": {
+        "full_name": "Joachim Lutterbeck",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Joachim Lutterbeck",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 60,
+      "credits": 2,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "2 SWS / 30 h",
+      "selbststudium": null,
+      "lehrformen": "Vorlesung mit begleitender Übung und Seminar.",
+      "lehr_und_lernform": "Die Veranstaltung findet im seminaristischen Stil statt, mit Projektion.",
+      "qualifikationsziele": "Das Modul soll die Grundlagen der Werkstoffkunde um die der Kunststoffe erweitern. Im Vordergrund stehen den Vermittlung von Kompetenzen im Bereich der Kunststoffeigenschaften, der Einsatzgebiete von Kunststoffen sowie der Kunststoffchemie. Im Rahmen der Kunststoffeigenschaften sollen insbesondere diejenigen Kompetenzen vermittelt werden, welche die Studierenden in die Lage versetzen, den Werkstoff Kunststoff ingenieurgerecht einzusetzen.",
+      "inhalte": "1. Entwicklungsgeschichte der Kunststoffe 2. Überblick über die Kunststoffeigenschaften im Vergleich zu Metallen 3. Kunststoffchemie 3.1. Grundaufbau 3.2. Polyreaktionen 3.2.1. Polymerisation 3.2.2. Polykondensation 3.2.3. Polyaddition 3.3. Copolymerisationen 3.4. Kautschukchemie 3.5. Kunststoffadditive 4. Übergang von der Schmelze in den festen Zustand 4.1. Morphologie der Kunststoffe 4.2. Nebenvalenzbindungskräfte 4.2.1. Dispersionskräfte, Induktionskräfte, Dipolkräfte, Wasserstoffbrückenbindungskräfte 5. Eigenschaften von Kunststoffen 5.1. Verarbeitungseigenschaften 5.2. Rheologie der Kunststoffschmelzen 5.3. mechanische Eigenschaften 5.3.1. E-Modul 5.3.2. Langzeitverhalten, Kriechkurven, Zeitstandkurven 5.3.3. Kurzzeitverhalten, Schlagfestigkeiten 5.3.4. weitere mechanische Eigenschaften 5.3.5. Dimensionierungsverfahren 5.4. Thermische Eigenschaften 5.4.1. Wärmeleitfähigkeit 5.4.2. Wärmeausdehnung 5.4.3. spezifische Wärmekapazität 5.7. Alterungsverhalten 5.8. akustische Eigenschaften 5.9. optische Eigenschaften 5.9.1. Lichtdurchlässigkeit 5.9.2. Glanz, Trübung 5.9.3. Farbe 6. Literaturverzeichnis In den Übungen und Seminare sollen anhand von Rechenbeispielen die Vorlesungsinhalte vertieft werden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Produktentwicklung/Konstruktion, Mechatronik, Automotive und Fertigungstechnik",
+      "besondere_teilnahmevoraussetzungen": "Werkstoffkunde 1 und Chemie",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "2/180 = 1,1%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "CAD 1",
+      "seite": 26,
+      "modulverantwortung": {
+        "full_name": "Wolfgang Jacobi",
+        "title": "Prof. Dr.-Ing. Dipl.-Math."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wolfgang Jacobi",
+          "title": "Prof. Dr.-Ing. Dipl.-Math."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "Vorlesung mit begleitender Übung und Praktikum. In der Vorlesung werden die theoretischen Inhalte über eine Projektion mit einem 3D CAD System veranschaulicht. In der Übung werden gemeinsam komplexe Modellierungen erarbeitet. Im Praktikum üben die Studenten die grundlegenden Modellierungsmethoden an Einzelarbeitsplätzen.",
+      "qualifikationsziele": "Durch das erfolgreiche Absolvieren des Pflichtmoduls CAD 1 ist der Studierende in der Lage, die Methoden und Systematiken zur Modellierung von dreidimensionalen Einzelteilen und einfachen Baugruppen aus geometrischer, topologischer und datentechnischer Sicht anzuwenden. Die Darstellung erfolgt so, dass jeder Teilnehmer auf dieser Grundlage ein marktübliches, assoziatives und parametrisches 3D-CAD System vom Leistungsumfang her beurteilen und in der Praxis einsetzen kann.",
+      "inhalte": "Volumenmodellierung; globale und lokale Koordinatensysteme, Skizzen, Skelett- und Hilfsgeometrie; freie, relative oder assoziative Positionierung; CSG-Modelle und BREP-Modelle; Generierungstechniken für Grundkörper; assoziative und freie Boolesche Operationen; Aufbau und Bearbeitung eines Booleschen Baumes; hybride Volumenmodelle und zugehöriger History Tree; parametrisierte Features; Knowledge Based Engineering (KBE); Einführung in die Baugruppenmodellierung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "Grundlagen der Informatik",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Mathematik 2",
+      "seite": 28,
+      "modulverantwortung": {
+        "full_name": "Michael Teusner",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Teusner",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "6 SWS / 90 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitender Übung",
+      "lehr_und_lernform": "Die Vorlesung findet im seminaristischen Stil unter Verwendung von Tafel und Projektor statt. Als Begleit- und Arbeitsmaterial wird ein Skript zur Verfügung gestellt. In den Übungen wird die exemplarische Lösung von Aufgaben durch die Studierenden unter Anleitung erarbeitet und diskutiert. Ergänzend werden Hausübungsaufgaben mit Musterlösungen ausgegeben.",
+      "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Besuch der Lehrveranstaltung in der Lage, mit komplexen Zahlen zu rechnen, die Eigenschaften linearer Gleichungssysteme zu analysieren und diese mit Hilfe des Gauß-Jordan-Algorithmus oder der inversen Matrix zu lösen, mit Vektoren und Matrizen umzugehen, insbesondere bei Anwendungen in der analytischen Geometrie, nichtlineare Gleichungen mit iterativen Verfahren zu lösen und hierüber Konvergenz- und Fehleraussagen zu machen, das Konvergenzverhalten unendlicher Reihen zu untersuchen, Potenzreihen von reellen Funktionen zu berechnen und bei der Approximation sowie der Integration zu benutzen, sowie verschiedene einfache Typen von Differentialgleichungen zu lösen.",
+      "inhalte": "Komplexe Zahlen: Gaußsche Zahlenebene, Polar- und Exponentialform einer komplexen Zahl, Umrechnung der Darstellungsformen, Rechnen mit komplexen Zahlen, Potenzieren und Radizieren von komplexen Zahlen, Logarithmus einer komplexen Zahl, komplexwertige Funktionen, Anwendungen. Vektorrechnung: Skalare und vektorielle Größen, der dreidimensionale und der n-dimensionale Vektorraum, Vektoraddition, Multiplikation mit einem Skalar, Skalarprodukt, Vektorprodukt, Spatprodukt, lineare Abhängigkeit und Unabhängigkeit, Anwendungen in der analytischen Geometrie. Matrizen und lineare Gleichungssysteme: Definition einer Matrix, Rechnen mit Matrizen, Matrizen als lineare Abbildungen, lineare Gleichungssysteme, Koeffizientenmatrix eines linearen Gleichungssystems, Zeilennormalform einer Matrix, Gauß-Jordan-Verfahren, Lösbarkeit linearer Gleichungssysteme, Berechnung der inversen Matrix, Determinanten. Nichtlineare Gleichungen: Iterationsverfahren zur Lösung nichtlinearer Gleichungen, Bisektionsverfahren, Verfahren nach Newton-Raphson, Konvergenzbedingungen, Fehlerabschätzungen. Unendliche Reihen und Potenzreihenentwicklungen: Unendliche Reihen, Konvergenz einer Reihe, Potenzreihen, Konvergenz von Potenzreihen, Eigenschaften von Potenzreihen, Taylorreihen, Potenzreihenentwicklung einer Funktion, Differentiation und Integration über Potenzreihenentwicklungen, Approximation. Gewöhnliche Differentialgleichungen: Einführung und Definitionen, Differentialgleichungen 1. Ordnung, geometrische Deutung, separable Differentialgleichungen, Integration einer Differentialgleichung durch Substitution, lineare Differentialgleichungen 1. Ordnung, Variation der Konstanten, lineare Differentialgleichungen n-ter Ordnung mit konstanten Koeffizienten.",
+      "fachbereich": "Fachbereich Maschinenbau in Iserlohn",
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in allen in Präsenzform angebotenen Bachelorstudiengängen des Fachbereichs Maschinenbau in Iserlohn angeboten: Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion.",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,333% (entsprechend dem Anteil der Semesterwochenstunden) (6 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "A10-Technische Mechanik 2 - Teilgebiet Festigkeitslehre",
+      "seite": 30,
+      "modulverantwortung": {
+        "full_name": "Werner Möllers",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Werner Möllers",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitender Übung. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden können nach erfolgreichem Besuch der Lehrveranstaltung ausgehend von inneren und äußeren Kräften (siehe Statik) Spannungen in und Verformungen von Bauteilen berechnen. Sie können diese mit zulässigen Werten vergleichen und hieraus Aussagen über die statische Tragfähigkeit einer Konstruktion herleiten.",
+      "inhalte": "Grundlagen: Beanspruchungsarten; Spannungen und Verzerrungen; Zugversuch; Hookesches Gesetz, Querkontraktion. Festigkeitsnachweis: Belastungsarten; Dauerfestigkeit; Gestaltfestigkeit; zulässige Spannungen. Zug und Druck: Spannung, Dehnung. Biegung: Biegemoment und Biegespannung; Flächenträgheitsmomente; Widerstandsmomente; schiefe Biegung. Verformungen durch Biegemomente: Integration der Differentialgleichung der Biegelinie; Rand- und Übergangsbedingungen; Superposition. Querkraftschub: Schubspannungen; Schubmittelpunkt; Schubspannungen in Verbindungsmitteln. Torsion: Kreis- und Kreisringquerschnitte; St.-Venantsche Torsion beliebiger Querschnitte. Zusammengesetzte Beanspruchung: einachsiger Spannungszustand; ebener Spannungszustand; Festigkeitshypothesen. Knickung: Eulersche Knickung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,8% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Das Beherrschen des Stoffes aus dem 1. Semester (Statik) ist für das Verständnis dieser Lehrveranstaltung von großer Wichtigkeit.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Technische Mechanik 2 - Teilgebiet Kinematik und Kinetik",
+      "seite": 32,
+      "modulverantwortung": {
+        "full_name": "Werner Möllers",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Werner Möllers",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitender Übung",
+      "lehr_und_lernform": "Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Nach erfolgreichem Besuch der Lehrveranstaltung sind die Studierenden in der Lage, geometrische und zeitliche Abläufe von Bewegungen und ihre Wechselwirkungen mit Kräften und Momenten in und an mechanischen Strukturen zu analysieren. Sie besitzen Kenntnisse über die wesentlichen dynamischen Grundgesetze und sind in der Lage, das kinematische und kinetische Verhalten von Punkten und starren Körpern in der Ebene zu beurteilen.",
+      "inhalte": "Kinematik des Punktes: kinematische Größen, kinematische Diagramme, geradlinige Bewegung des Punktes, allgemeine Bewegung des Punktes. Ebene Bewegung starrer Körper: Translation und Rotation, Momentanpol, Geschwindigkeit und Beschleunigung, Relativbewegung eines Punktes, Systeme starrer Körper. Kinetik des Massenpunktes: Dynamisches Grundgesetz, Kräfte am Massenpunkt, geschwindigkeitsabhängige Bewegungswiderstände, Massenkraft, Prinzip von d'Alembert, Impulssatz, Arbeit, Energie, Leistung, Energiesatz. Kinetik starrer Körper: Translation und Rotation, Massenträgheitsmomente, Satz von Steiner, Deviationsmomente, Hauptachsen, Schwerpunktsatz, Drallsatz, Prinzip von d'Alembert, Energiesatz. Kinetik des Massenpunktsystems: Schwerpunktsatz, Impulssatz, Drallsatz, gerader zentrischer Stoß.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine Angaben",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Das Beherrschen des Stoffes aus dem 1. Semester (Statik) ist für das Verständnis dieser Lehrveranstaltung von großer Wichtigkeit.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+      "seite": 34,
+      "modulverantwortung": {
+        "full_name": "Rainer Herbertz",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rainer Herbertz",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Joachim Lutterbeck",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Rudolf Vits",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "8 SWS / 120 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung und Vorbesprechung von Praktika sowie Unterstützung bei den Versuchsauswertungen und Diskussion der Versuchsergebnisse. Persönliche Betreuung nach Absprache.",
+      "qualifikationsziele": "Das Modul Fertigungsverfahren Grundlagen ist für Studierende der Fachrichtung Produktentwicklung/Konstruktion entwickelt. Den Studierenden wurden die notwendigen Kompetenzen vermittelt, die Verfahren der Fertigungstechnik bei der Gestaltung von Produkten einzubeziehen. Darüber hinaus wurden ihnen die Grundlagen der Maschinen/Anlagen für die Fertigungstechnik vermittelt. Neben den metallverarbeitenden Fertigungsverfahren haben die Studierenden auch die Fertigungsverfahren der Kunststoffe kennengelernt.",
+      "inhalte": "1. Einleitung und Motivation 2. Fertigungsverfahren Kunststoffe 3. Fertigungsverfahren Spanen 4. Fertigungsverfahren Urformen 5. Fertigungsverfahren Umformen 6. Fertigungsverfahren Fügen 7. Maschinen und Anlagen für die Fertigungstechnik In den Praktika sollen einige ausgewählte,",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in gleicher Form als Pflichtmodul in den Studiengängen Produktentwicklung/Konstruktion und Automobiltechnik angeboten",
+      "besondere_teilnahmevoraussetzungen": "Werkstoffkunde 1 und 2, Werkstoffkunde der Kunststoffe",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung und erfolgreiche Durchführung der Praktika und Abgabe schriftlicher Versuchsberichte.",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "A11-Fertigungsverfahren Grundlagen - Teilgebiet Umformen",
+      "seite": 34,
+      "modulverantwortung": {
+        "full_name": "Rainer Herbertz",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rainer Herbertz",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Joachim Lutterbeck",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Rudolf Vits",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "8 SWS / 120 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung und Vorbesprechung von Praktika sowie Unterstützung bei den Versuchsauswertungen und Diskussion der Versuchsergebnisse. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Modul Fertigungsverfahren Grundlagen ist für Studierende der Fachrichtung Produktentwicklung/Konstruktion entwickelt. Den Studierenden wurden die notwendigen Kompetenzen vermittelt, die Verfahren der Fertigungstechnik bei der Gestaltung von Produkten einzubeziehen. Darüber hinaus wurden ihnen die Grundlagen der Maschinen/Anlagen für die Fertigungstechnik vermittelt. Neben den metallverarbeitenden Fertigungsverfahren haben die Studierenden auch die Fertigungsverfahren der Kunststoffe kennengelernt.",
+      "inhalte": "1. Einleitung und Motivation 2. Fertigungsverfahren Kunststoffe 3. Fertigungsverfahren Spanen 4. Fertigungsverfahren Urformen 5. Fertigungsverfahren Umformen 6. Fertigungsverfahren Fügen 7. Maschinen und Anlagen für die Fertigungstechnik In den Praktika sollen einige ausgewählte,",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in gleicher Form als Pflichtmodul in den Studiengängen Produktentwicklung/Konstruktion und Automobiltechnik angeboten",
+      "besondere_teilnahmevoraussetzungen": "Werkstoffkunde 1 und 2, Werkstoffkunde der Kunststoffe",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung und erfolgreiche Durchführung der Praktika und Abgabe schriftlicher Versuchsberichte.",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+      "seite": 34,
+      "modulverantwortung": {
+        "full_name": "Rainer Herbertz",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rainer Herbertz",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Joachim Lutterbeck",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Rudolf Vits",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "8 SWS / 120 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung und Praktikum; Vorbesprechung von Praktika sowie Unterstützung bei den Versuchsauswertungen und Diskussion der Versuchsergebnisse. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Modul Fertigungsverfahren Grundlagen ist für Studierende der Fachrichtung Produktentwicklung/Konstruktion entwickelt. Den Studierenden wurden die notwendigen Kompetenzen vermittelt, die Verfahren der Fertigungstechnik bei der Gestaltung von Produkten einzubeziehen. Darüber hinaus wurden ihnen die Grundlagen der Maschinen/Anlagen für die Fertigungstechnik vermittelt. Neben den metallverarbeitenden Fertigungsverfahren haben die Studierenden auch die Fertigungsverfahren der Kunststoffe kennengelernt.",
+      "inhalte": "1. Einleitung und Motivation 2. Fertigungsverfahren Kunststoffe 3. Fertigungsverfahren Spanen 4. Fertigungsverfahren Urformen 5. Fertigungsverfahren Umformen 6. Fertigungsverfahren Fügen 7. Maschinen und Anlagen für die Fertigungstechnik In den Praktika sollen einige ausgewählte ...",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in gleicher Form als Pflichtmodul in den Studiengängen Produktentwicklung/Konstruktion und Automobiltechnik angeboten",
+      "besondere_teilnahmevoraussetzungen": "Werkstoffkunde 1 und 2, Werkstoffkunde der Kunststoffe",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung und erfolgreiche Durchführung der Praktika und Abgabe schriftlicher Versuchsberichte.",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Konstruktionselemente 2",
+      "seite": 36,
+      "modulverantwortung": {
+        "full_name": "Wilhelm Hannibal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wilhelm Hannibal",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitender Übung. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung die Gestaltung und Auslegung von Wellen und Achsen eigenständig durchführen. Dabei sind ihm die unterschiedlichen Methoden der Auslegung und technischen Berechnung von Achsen und Wellen bekannt. Dem Studierenden sind die unterschiedlichen Bauformen von Gleit- und Wälzlagern geläufig. Mit der Berechnung der Wälzlager sind dem Studierenden praxisnahe Methoden der Berechnung der Lager vermittelt worden, die er insbesondere mit Kenndaten auslegen kann. Die unterschiedlichen Bauformen von nichtschaltbaren und schaltbaren Kupplungen sind derart geläufig, dass der Studierende in der Regel die Kupplungen nach Herstellerangaben auslegen kann. Die komplette Auslegung und Konstruktion einer mechanisch betätigten Lamellenkupplung kann eigenständig erfolgen. Die Grundauslegung von Stirnradgetrieben kann der Studierende anhand von Anhaltswerten zur Berechnung von Getrieben vornehmen. Ihm ist klar, dass hierzu das Wissen aufgrund von Erfahrungswerten aus der Praxis erfolgt, die er vermittelt bekommen hat. Ferner ist der Studierende in der Lage, Kegelradgetriebe und Stirnradgetriebe mit und ohne Profilverschiebung zu berechnen und zu konstruieren.",
+      "inhalte": "Auslegung und Konstruktion von Wellen: Grundlagen der Dimensionierung; verschiedene Berechnungsverfahren; Einsatz von EDV-gestützten Verfahren. Lager: Gleitlager, Wälzlager. Kupplungen: starre Kupplungen, schaltbare Kupplungen, Grundlagen der Kupplungsberechnung, Berechnung einer Reibungskupplung. Verzahnungen: Verzahnungsarten, Grundlagen der Dimensionierung von Evolventenverzahnungen, Zahnradgetriebe, Berechnung von Stirnradstufen. Übung: Es wird eine Welle nach unterschiedlichen Auslegungsgrundlagen berechnet. Ferner werden Konstruktionsentwürfe besprochen. Es werden Lager, Kupplungen, Verzahnungen und einfache Getriebe berechnet.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "A13-Strömungslehre",
+      "seite": 38,
+      "modulverantwortung": {
+        "full_name": "Fred Schäfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Fred Schäfer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung mit begleitendem Praktikum und Übungen. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Pflichtmodul vermittelt grundlegende Inhalte der Strömungsmechanik, wobei aufgrund der mathematischen Vorbildung bestimmte Bereiche ausgeblendet werden müssen. Die Vorlesung soll den Studierenden einen Überblick über die in der Praxis des Ingenieurs häufig auftretenden strömungsmechanischen Vorgänge geben. Danach kann der Studierende nach erfolgreichem Besuch der Lehrveranstaltung die Grundbegriffe und deren Bedeutung der Strömungslehre auf Beispiel in der Praxis des Maschinenbaus anwenden. Er ist in der Lage, unterschiedlichen Druckmessungen eigenständig durchzuführen und zu interpretieren. Ferner ist der Studierenden in der Lage, stationäre und instationäre Strömungsberechnungen von Fluiden durchzuführen. Die turbulenten und laminaren Strömungskriterien sind bekannt. Durch den Besuch des Praktikums erfährt der Studierende ausreichend Praxis und Erfahrungen in der Durchführung von weiteren Messungen zur Geschwindigkeit, Durchfluss und Drücken. Die vermittelten grundlegenden Zusammenhänge versetzen den Studierenden in die Lage, Probleme der Strömungsmechanik zu analysieren und einer Lösung zuzuführen.",
+      "inhalte": "Grundbegriffe Hydrostatik: Hydrostatischer Druck; Druckkräfte bei Wirkung des Schweredrucks. Elementare Verfahren zur Berechnung von Strömungen (Hydrodynamik): Stationäre reibungsfreie Strömung (Bernoulli/Euler); Anwendung der Bernoulli-Gleichung; Gesamtdruck, statischer Druck und Staudruck; Kontinuitätsgleichung; Mengenmessung; Instationäre Strömungsvorgänge; Impulsgleichung. Strömungen realer Fluide: Newtonsche Fluide; Ähnlichkeitsbeziehungen; Druckabfall in Rohrleitungen; Laminare/turbulente Rohrströmung. Kraftwirkungen von Strömungen. Anwendung Impulssatz: Strahlstoßkräfte. Kompressible Strömungen: Drosselung; Ausströmvorgänge; Lavaldüse. Praktikum: Versuche, welche die Grundlagen der Strömungsmesstechnik (Geschwindigkeit, Durchfluss, Drücke) widerspiegeln.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,777% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Thermodynamik 1",
+      "seite": 40,
+      "modulverantwortung": {
+        "full_name": "Bettina Dummersdorf",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bettina Dummersdorf",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung, persönliche Beratung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Student kann am Ende der Lehrveranstaltung die wichtigsten thermodynamischen Grundlagen anwenden. Das sind Berechnungen des Zustandsverhaltens idealer und realer Stoffe, idealer Gasgemische und feuchter Luft. Desweiteren können über den ersten und zweiten Hauptsatz Systeme energetisch bilanziert und mittels der Entropie Prozesse bewertet werden. Die Grundlagen des Wärmetransportes ermöglichen erste wärmetechnische Problemstellungen zu lösen.",
+      "inhalte": "Es werden die Hauptsätze der Technischen Thermodynamik, die mathematische Beschreibung der Energieträger (ideales Gas, reales Gas, Gasgemische) in Form von thermischen und kalorischen Zustandsgleichungen vermittelt. Auch die Grundlagen des Wärmetransportes werden besprochen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "Zum besseren Verstehen des Stoffes sind Mathematik I und II sinnvoll",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AA1-Automobilaufbau/ Karosserie",
+      "seite": 42,
+      "modulverantwortung": {
+        "full_name": "Wilhelm Hannibal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wilhelm Hannibal",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung. Vorbesprechung Praktikum sowie Diskussion und Besprechung Versuchsberichte. Persönliche Betreuung nach Absprache. Durchführung einer Exkursion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung den Entstehungsprozess der unterschiedlichen Karosseriebauweisen nachvollziehen. Er ist in der Lage, in der Karosserieentwicklung als Ingenieur im komplexen Entwicklungsprozess von der Entstehung des Karosseriedesigns bis zum Herstellen der unterschiedlichen Karosseriebauweisen Stahl-, Aluminium- und Sonderkarosseriebauweisen tätig zu sein. Er verfügt hierzu über ein umfangreiches Grundlagenwissen. Ferner kennt der Studierende die Methoden, die in der Designentwicklung in der Automobilindustrie angewandt werden. Durch das selbstständige Mitwirken in einer Übung, in der Karosseriebauteile mit einem Laserscanner abgetastet werden, sind modernste Methoden des Scannens vertraut. Die Einbindung der Scanndaten in den nachverarbeitenden CAx-Methoden sind dem Studierenden bekannt. Der Stellenwert der virtuellen Produktentwicklung ist ebenfalls in den Grundlagen als Grundwissensstand verfügbar. Ferner ist der Studierende in der Lage, den Stellenwert der Simulationstechnik in der Automobilindustrie in der Fahrzeugentwicklung abzuschätzen. Anhand einer Übung zur Fahrzeugcrashsimulation sind ihm darüber hinaus die Komplexität und Umfang für die Durchführung von Simulationen einschätzbar.",
+      "inhalte": "Anforderungen an die Automobilentwicklung; Definitionen und Begriffe in der Fahrzeugentwicklung; Entwicklungsmethodik in der Karosserieentwicklung; Meilensteine der Karosseriebauweisen; Karosseriebauweisen: selbst tragende Karosserie, Space-Frame/Beplankung, Stahlleichtbau, Aluminium-Karosserie, Cabriolet, Mischbauweise; Karosseriedesignentwicklung; Scannen von Bauteilen; Tape Drawing; Claw-Modellierung; Rechnergestützte Designentwicklung; Packagesituation; Fahrzeugsicherheit; KTL-Oberflächenschutz; Virtuelle Fahrzeugentwicklung; Gestaltung Fahrzeuginnenraum.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Nicht vorgesehen",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Im Rahmen der Lehrveranstaltung wird eine Exkursion zu einem Betrieb durchgeführt, der in der Blechumformung in der Automobilindustrie tätig ist.",
+      "studiengang": "Studiengang Automotive, Studienrichtung Automobiltechnik"
+    },
+    {
+      "modulbezeichnung": "AA2-Getriebetechnik",
+      "seite": 44,
+      "modulverantwortung": {
+        "full_name": "Werner Möllers",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Werner Möllers",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "6 SWS",
+      "selbststudium": null,
+      "lehrformen": "Vorlesung mit begleitender Übung",
+      "lehr_und_lernform": "Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Die Studierenden besitzen nach erfolgreichem Besuch der Lehrveranstaltung grundlegende Kenntnisse über Aufbau, Wirkungsweise und Auslegung gebräuchlicher Getriebe und Antriebsstränge vorwiegend von Personenkraftwagen. Sie sind in der Lage, Getriebe und Antriebsstränge für unterschiedliche Anforderungen zu konzipieren und auszulegen.",
+      "inhalte": "Grundlagen; Aufbau Antriebsstrang; Aufgabe des Getriebes im Antriebsstrang; Drehrichtung, Drehmoment, Übersetzung, Leistung, Wirkungsgrad; Zusammenwirken Motor-Getriebe-Fahrzeug; Zugkraftbedarf und Leistungsbedarf; Fahrwiderstände; Kennlinien von Verbrennungsmotoren; Verbrauchskennfeld; Einfluss des Getriebes auf den Verbrauch; Übersetzungen: Mindestübersetzung, Getriebespreizung, Endübersetzung, Innenübersetzungen, Getriebestufungen (geometrisch, progressiv, stufenlos); Antriebsstrang-Konzepte: Frontantrieb (Quer-/Längseinbau), Heckantrieb (Transaxle, Standard), Allradantrieb (kupplungsgesteuert, differentialgesteuert); Systematik der PKW-Getriebe: Vorgelegegetriebe (Handschaltung, teil- und vollautomatisierte Schaltung, Doppelkupplungsgetriebe), Automatikgetriebe in Planetenbauweise (Simpson, Wilson, Ravigneau), stufenlose Getriebe; Verteilergetriebe; Achsdifferentiale; Mittendifferentiale; Differentialsperren/Sperrdifferentiale; Anfahr- und Schaltelemente: Kupplungen, hydrodynamische Wandler; Synchronisierungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": "Vorlesung mit begleitender Übung. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Industriebetriebslehre/Kostenrechnung",
+      "seite": 46,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes Wintersem.",
+      "kontaktzeit": "8 SWS / 120 h",
+      "selbststudium": "30 h",
+      "lehrformen": "Vorlesung; Übung",
+      "lehr_und_lernform": "Der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "qualifikationsziele": "Den Studierenden wurden sowohl die betriebswirtschaftliche Denkweise als auch grundlegende Kenntnisse aus den relevanten Teilgebieten, wie z.B. aus der Kostenrechnung, vermittelt. Die Studierenden wurden in die Lage versetzt, betriebswirtschaftliche Zusammenhänge auf der Grundlage eines Industriebetriebs zu erkennen und sind darüber hinaus befähigt, entsprechend der betrieblichen Ziele unter Einhaltung gesetzlicher und vertraglicher Nebenbedingungen rationale Entscheidungen zur Problemlösung zu treffen und nachzuvollziehen. Somit haben die Studierenden die Kompetenz, wirtschaftliche Gegebenheiten in Unternehmen besser verstehen und beurteilen zu können.",
+      "inhalte": "1. Grundlagen: Grundbegriffe, Unternehmensziele. 2. Organisation: Aufbau- und Ablauforganisation, Leitungssysteme. 3. Rechtsformen: Einzelunternehmung, Personen- und Kapitalgesellschaften. 4. Jahresabschluss: Bilanz, Gewinn- und Verlustrechnung, Anhang und Lagebericht. 5. Kostenrechnung: Aufgaben und Grundbegriffe, Systeme der Kostenrechnung, Kostenrechnung auf Vollkostenbasis: a) Kostenartenrechnung b) Kostenstellenrechnung c) Kostenträgerrechnung. 6. Beschaffung: RSU- und ABC-Analyse, Bestellmengenplanung, Beurteilung von Investitionen. 7. Marketing: Markt, Preisbildung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Schierenbeck, H./Wöhle, C.B.: Grundzüge der Betriebswirtschaftslehre, 17. Aufl., München/Wien 2008",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht, 6. Aufl., Wiesbaden 2009",
+        "Weber, W./Kabst, R.: Einführung in die Betriebswirtschaftslehre, 7. Aufl., Wiesbaden 2009",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, 23. Aufl., München 2008"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: a) 60, b) 30",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Mess-, Steuer- und Regelungstechnik",
+      "seite": 48,
+      "modulverantwortung": {
+        "full_name": "Erwin Schwab",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erwin Schwab",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersem.",
+      "kontaktzeit": "90 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "Vorlesung mit begleitendem Praktikum und Übungen. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Der Studierende verfügt nach erfolgreichem Besuch der Lehrveranstaltung über grundlegende und vertiefende Kenntnisse über Inhalte, Zusammenhänge und technische Anwendungen der Mess-, Steuerungs- und Regelungstechnik. Die Modulinhalte dienen als Basis zum Verständnis, der Anwendung und der Entwicklung messtechnischer, steuerungstechnischer und regelungstechnischer Systeme in den Ingenieurtätigkeitsfeldern.",
+      "inhalte": "Messtechnik: Grundbegriffe der Messtechnik, Fehler, Maß- und Einheitensysteme, Messung mechanischer Größen, Durchflussmessung, Messung thermischer Größen, Messung elektrischer Größen. Steuerungstechnik: Einführung zur Steuerungstechnik, Grundlagen der Informationsverarbeitung, Logische Funktionen, Speicherprogrammierbare Steuerungen (SPS), Numerische Steuerungen (NC), Robotersteuerungen. Regelungstechnik: Grundbegriffe der Regelungstechnik, Die Regelstrecke, Stationäres Verhalten von Regelstrecken, Regelstrecken mit und ohne Ausgleich, Stetige Regler, P-, I-, PI- und PID-Regler, Regelkreise mit stetigen Reglern, Arbeitsweise und Verhalten des Regelkreises, Reglerauswahl, Optimale Reglereinstellung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Teilnahme an Vorlesung und Übung sowie Testat für Praktikum und das Bestehen der Klausur",
+      "stellenwert_note": "5/180 = 2,77% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Thermodynamik 2",
+      "seite": 50,
+      "modulverantwortung": {
+        "full_name": "Bettina Dummersdorf",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bettina Dummersdorf",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung, persönliche Beratung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung Vergleichsprozesse für Verbrennungsmotoren, Gasturbinenanlagen und Dampfkraftanlagen anwenden. Desweiteren hat der Studierende die Voraussetzungen zur Berechnung von Kaltluftanlagen, Kaltdampfanlagen und Wärmepumpen. Er kann Apparate zum Heizen und Kühlen berechnen und dimensionieren und für entsprechende Problemstellungen auswählen.",
+      "inhalte": "Es werden die Vergleichsprozesse für thermische Maschinen behandelt, unterschieden nach dem Charakter des Arbeitsmittels (ideales Gas und reales Gas). Der zweite Schwerpunkt beinhaltet die Apparate zur Wärmeübertragung einschließlich der technisch wichtigen Strömungsformen, die Apparatetypen (Bauformen) und die Auslegung der Apparate.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "Thermodynamik I",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Automobil Physik",
+      "seite": 52,
+      "modulverantwortung": {
+        "full_name": "Ulrich Ackermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ulrich Ackermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": "Vorlesung und Übung. Vorbesprechung Praktikum sowie Diskussion und Besprechung Versuchsberichte. Persönliche Betreuung nach Absprache.",
+      "qualifikationsziele": "Der Studierende beherrscht bei positivem Lernerfolg grundlegende Inhalte der Automobilphysik. Er verfügt über Kompetenz hinsichtlich Aerodynamik, Wärmemanagement, Fahrzeugakustik und Fahrzeugsicherheit. Die Messmethoden in der Fahrzeugaerodynamik sind ihm bekannt. Beispielsweise kennt er auch die Prüfbedingungen einer Akustikmessung bei einer PKW-Vorbeifahrt, die im Rahmen des Praktikums durchgeführt wird.",
+      "inhalte": "Grundlagen; Antrieb; Widerstände; dynamische Kräfte; Bewegung; Fahrzeugaufbau. Aerodynamik: Grundlagen, Luftwiderstand (cw-Wert), Fahrwiderstand, Verschmutzung, Kühlung, Seitenwind. Wärmemanagement: Kühlung Motor, Innenraumklima. Fahrzeugakustik: Grundlagen der technischen Akustik, Schallübertragungswege, Umströmungsgeräusch, Innengeräusch, aktive Lärmbekämpfung, Lärmemission. Fahrzeugsicherheit: Anforderungen, dynamische Kollision, Rückhaltesysteme. Praktikum: Ausgewählte Versuche an Verbrennungskraftmaschinen/Pkw mit Versuchsbericht (Innengeräusch, Vorbeifahrt, Auspuffgeräusch, Rollgeräusch, Kraftstoffverbrauch).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+      "seite": 54,
+      "modulverantwortung": {
+        "full_name": "Christoph Wagener",
+        "title": "Dipl.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christoph Wagener",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung, persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Pflichtmodul vermittelt grundlegende Inhalte zum Ablauf der Produktentstehung eines Fahrzeugs mit Ausnahme der Produktion. Über diese Grundkenntnisse verfügt der Studierende nach erfolgreicher Ablegung des Fachs. Er kann weiter insbesondere die Phase von der Konzeption über Elemente des 'Simultaneous Engineering' der Simulation, bis hin zum Package, der ständigen Verfeinerung des Grundkonzeptes unter Einbeziehung aller Baugruppen und Anforderungen beurteilen und die Grundkenntnisse aus diesen Themenstellungen in der Praxis anwenden.",
+      "inhalte": "Produktentstehungs- und Packageprozess; simultanes Engineering; simultaner Entwicklungsprozess; Vorentwicklung; Serienentwicklung; frühe Entwicklungsphase (von der Idee zum Lastenheft); Berechnung/Simulation; Organisation; Methoden und Verfahren; Mess- und Versuchstechnik. Fahrzeugkonzepte: Einführung und Definitionen; Gestaltung von Fahrzeugkonzepten; Einflussfaktoren; Gesetze und Vorschriften; Sicherheitsaspekte (aktiv, passiv); Entwicklung der Fahrzeugkonzepte; konzeptbeeinflussende Maßketten; Beispiele ausgewählter Konzepte. Virtuelle Verfahren in der Fahrzeugentstehung: Simulationsverfahren; ausgewählte Beispiele.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,777% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Dipl.-Ing. Christian Wagener ist Entwicklungsleiter der Fa. Kirchhoff Automotive in Attendorn und promoviert derzeit an der Universität Siegen auf dem Gebiet der Umformtechnik im Automobilbau bei Prof. Dr. Engel. Er hat für das Lehrgebiet einen Lehrauftrag.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AA8-Automobil Elektrik/ Elektronik",
+      "seite": 56,
+      "modulverantwortung": {
+        "full_name": "Bernhard Stanski",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bernhard Stanski",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "7 SWS / 105 h",
+      "selbststudium": "45 h",
+      "lehrformen": "Vorlesung und Übung. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Pflichtmodul vermittelt grundlegende Inhalte der Automobilelektrik/Elektronik. Der Studierende ist mit den wesentlichen Komponenten und deren Funktionsweisen vertraut. Durch die Vorlesung hat er auch Schnittstellen zu anderen Systemen im Fahrzeug kennen gelernt und ist in der Lage, deren Funktion einzuschätzen.",
+      "inhalte": "Im Dokumentchunk nur mit der Überschrift „Inhalte“ angegeben; keine weiteren inhaltlichen Details vorhanden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/180 = 3,333% (entsprechend dem Anteil der Semesterwochenstunden) (6 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AA9-Verbrennungskraftmaschinen/ Antriebssysteme",
+      "seite": 58,
+      "modulverantwortung": {
+        "full_name": "Fred Schäfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Fred Schäfer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "6 SWS / 90 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung und Übung. Vorbesprechung Praktikum sowie Diskussion und Besprechung Versuchsberichte. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Pflichtmodul vermittelt grundlegende Inhalte der Verbrennungskraftmaschinen. Es bietet einen Einblick in Funktion, Betriebsverhalten, Auslegung und Einsatz der Verbrennungskraftmaschinen in modernen Pkw. Der Studierende kennt nach erfolgreichem Besuch der Lehrveranstaltung die unterschiedlichen Arten der Verbrennungskraftmaschinen. Die Brennverfahren moderner Diesel- und Ottomotoren sind ihm bekannt. Aufgrund der praktischen Versuchsdurchführungen verfügt der Studierende über das Verständnis und das Zusammenwirken der Hauptkennwerte von Verbrennungskraftmaschinen. Insbesondere die Abgaszusammensetzung und deren Entstehungsursachen sind bekannt. Alle wesentlichen Komponenten von Verbrennungskraftmaschine sind geläufig. Der Studierende verfügt damit über Kompetenzen, in der Automobilindustrie als Entwicklungsingenieur im Bereich der Verbrennungsmotoren Fuß zu fassen.",
+      "inhalte": "Grundlagen/Definitionen/Kennwerte: Einteilung Verbrennungskraftmaschinen; Thermodynamische Grundlagen/Prozessverläufe/Verbrennung; Konzepte. Verbrennung/Verbrennungsablauf: Dieselmotor/Ottomotor; Gemischbildungssysteme; Gemischbildungsverfahren. Aufladung: Abgasverhalten; Abgasturboaufladung; Mechanische Aufladung. Gaswechsel: Gaswechseleinrichtungen; Ventiltrieb/Ventilsteuerzeiten. Triebwerk: Kurbeltrieb; Kräfte und Momente; Massenausgleich. Hauptbauelemente der Verbrennungskraftmaschine: Zylinderkopf; Kurbelgehäuse; Kurbelwelle; Ventiltrieb; Nebenaggregate; Öl-/Kühlkreislauf. Alternative Antriebssysteme. Praktikum: Sechs ausgewählte Versuche an Verbrennungskraftmaschinen/Pkw mit Versuchsbericht.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AA10-Fahrwerk 1",
+      "seite": 60,
+      "modulverantwortung": {
+        "full_name": "Andreas Nevoigt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Übung und Praktikum",
+      "lehr_und_lernform": "Vorlesung, Übung und Praktikum. Vorbesprechung zum Praktikum sowie Diskussion und Besprechung der Versuchsberichte. Persönliche Betreuung nach Absprache.",
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung die Fahrdynamik eines Fahrzeugs mit Hilfe von linearen Modellen berechnen, darauf aufbauend das Fahrverhalten eines Fahrzeugs beurteilen und durch die Auswahl geeigneter Abstimmungsparameter gezielt beeinflussen; den Aufbau und die Funktionsweise eines Reifens erläutern sowie Kennfelder zum Kraftübertragungsverhalten eines Reifens verstehen und interpretieren; die Wirkungskette einer hydraulischen Bremsanlage erläutern und die Bremsenkomponenten sowie die Bremskraftverteilung rechnerisch auslegen; die Funktionsweise und den Aufbau der unterschiedlichen geregelten Bremssysteme erläutern.",
+      "inhalte": "Einführung in die Fahrwerktechnik; Fahrdynamik: Längsdynamik, Vertikaldynamik (Federungsmodelle sowie Federung und Dämpfung), Querdynamik (statische Lenkungsauslegung, lineares Einspurmodell und Eigenlenkverhalten); Reifen: Reifenaufbau und Reifenabmessungen, Übertragung von Längs- und Seitenkräften, Radwiderstände, Bremskraftverteilung und Auslegung von Bremsanlagen; Bremsen: Komponenten in hydraulischen Bremsanlagen, geregelte Bremssysteme, Fahrdynamikregelung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Wahlpflichtmodul in Produktentwicklung/Konstruktion und Fertigungstechnik",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Testat für das Praktikum und bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Fahrwerk 2",
+      "seite": 62,
+      "modulverantwortung": {
+        "full_name": "Andreas Nevoigt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Übung und Praktikum. Vorbesprechung zum Praktikum sowie Diskussion und Besprechung der Versuchsberichte. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung den Aufbau und die Funktionsweise der unterschiedlichen Radaufhängungskonzepte erläutern sowie geeignete Konzepte für unterschiedliche Anforderungen auswählen und gestalten; den Aufbau und die Funktionsweise der unterschiedlichen Federungs- und Dämpfungssysteme in Fahrzeugen erläutern, geeignete Konzepte für entsprechende Anforderungen auswählen sowie die Komponenten rechnerisch auslegen; geregelte Federungs- und Dämpfungssysteme bewerten; Lenkungen hinsichtlich ihres Aufbaus und ihrer Funktion erläutern; das Zusammenwirken und die gegenseitige Beeinflussung der verschiedenen Fahrwerkselemente kritisch bewerten sowie geeignete Konzepte für die unterschiedlichen Fahrzeuganwendungen auswählen und auslegen.",
+      "inhalte": "Radaufhängungen: Komponenten in Radaufhängungen, Achssysteme, Achskinematik, Elastokinematik. Federung und Dämpfung: Schwingungsdämpfer, Aufbaufedern und Stabilisatoren, geregelte Federungs- und Dämpfungssysteme. Lenkung: Lenkungskomponenten und Lenkungsauslegung, Hilfskraftlenkungen, geregelte Lenksysteme. Praktikum mit Prüfstandsversuchen, Simulationen und Messungen im Fahrzeug.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Wahlpflichtmodul in Produktentwicklung/Konstruktion und Fertigungstechnik",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Test für das Praktikum und bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Projektmanagement",
+      "seite": 64,
+      "modulverantwortung": {
+        "full_name": "Eva Schönfelder",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Schönfelder",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übungen. Vorbesprechung Übungen sowie Diskussion und Besprechung der Ergebnisse. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die/der Studierende hat nach erfolgreichem Besuch der Lehrveranstaltung die Grundlagen des Projektmanagements kennen gelernt und kann sie umsetzen. Sie/er ist in der Lage, die Planungssystematik anzuwenden und kann die Kenntnisse bei der Projektvorbereitung, der Projektplanung, der Projektdurchführung und bei dem Projektabschluss bei praxisüblichen Aufgabenstellungen einsetzen. Die Werkzeuge des Projektmanagements und deren Einsatz als Führungsinstrument in der Aufbauorganisation werden mit Hilfe von Übungen erarbeitet und kennen gelernt. Schwerpunktmäßig wird der Aufbau und die Anwendung der Netzplantechnik vermittelt. Die Netzplantechnik kann am Ende des Moduls praxisorientiert von den Studierenden eingesetzt werden.",
+      "inhalte": "Projektmanagement Grundlagen: Begriffe und Definitionen; Aspekte von Problemlöse- und Entscheidungsprozessen; Projektorganisation und Projektmanagement. Projektmanagement als Methodik: Planungssystematik; Projektvorbereitung; Projektplanung; Projektdurchführung; Projektabschluss; Projektmanagement als Führungsinstrument; Projektmanagement in der Aufbauorganisation; Werkzeuge des Projektmanagements. Netzplantechnik: Einführung; Aufbau von Netzplänen; Standardprogramm Netzplantechnik; Anwendung der Netzplantechnik auf konkrete Problemstellungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Tribologie",
+      "seite": 66,
+      "modulverantwortung": {
+        "full_name": "W. Hannibal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "W. Hannibal",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "A. Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "60 h / 4 SWS",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der/die Studierende verfügt nach erfolgreichem Besuch der Lehrveranstaltungen über vertiefte Kenntnisse über die Reibungs- und Verschleißmechanismen, die in den oberflächennahen Bereichen von Maschinenteilen aus unterschiedlichen Anwendungen ablaufen. Der/die Studierende ist in der Lage, tribologische Problemstellungen messtechnisch zu untersuchen und Schädigungen an tribologisch beanspruchten Bauteilen zu bewerten. Er/Sie ist in der Lage die durch Reibung und Verschleiß beanspruchten Maschinenelemente konstruktiv günstig zu gestalten und auszulegen.",
+      "inhalte": "Einführung; Definition von Reibungszuständen an Maschinenteilen; Hydrodynamische Schmierung; Tribologisches System; Verschleißarten und Verschleißmechanismen; Schmierstoffe; Reibung und Verschleiß in gleitgelagerten Systemen für rotatorische und für translatorische Bewegungen; konstruktiver Aufbau der Systeme; Reibungszustände in den Systemen; Berechnungsgrundlagen der Systeme; Reibung und Verschleiß in Dichtsystemen; konstruktiver Aufbau und Auslegung von Dichtsystemen; Reibungszustände und Verschleißmechanismen; Möglichkeiten zur konstruktiven Optimierung tribologisch beanspruchter Systeme; Praktikum: Analyse von geschädigten Bauteilen, Durchführung von Versuchen zur Reibungs- und Verschleißmessung, konstruktive Gestaltung und Auslegung von Tribosystemen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Pflichtmodul im Studiengang Automotive (Automobiltechnik), Wahlpflichtmodul im Studiengang Produktentwicklung/Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "Keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5 / 180 = 2,78%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AP1-Mess-, Steuer- und Regelungstechnik",
+      "seite": 68,
+      "modulverantwortung": {
+        "full_name": "Erwin Schwab",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erwin Schwab",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": null,
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersem.",
+      "kontaktzeit": "90 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung mit begleitendem Praktikum und Übungen",
+      "lehr_und_lernform": "Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "qualifikationsziele": "Der Studierende verfügt nach erfolgreichem Besuch der Lehrveranstaltung über grundlegende und vertiefende Kenntnisse über Inhalte, Zusammenhänge und technische Anwendungen der Mess-, Steuerungs- und Regelungstechnik. Die Modulinhalte dienen als Basis zum Verständnis, der Anwendung und der Entwicklung messtechnischer, steuerungstechnischer und regelungstechnischer Systeme in den Ingenieurtätigkeitsfeldern.",
+      "inhalte": "Messtechnik: Grundbegriffe der Messtechnik; Fehler; Maß- und Einheitensysteme; Messung mechanischer Größen; Durchflussmessung; Messung thermischer Größen; Messung elektrischer Größen. Steuerungstechnik: Einführung zur Steuerungstechnik; Grundlagen der Informationsverarbeitung; Logische Funktionen; Speicherprogrammierbare Steuerungen (SPS); Numerische Steuerungen (NC); Robotersteuerungen. Regelungstechnik: Grundbegriffe der Regelungstechnik; Die Regelstrecke; Stationäres Verhalten von Regelstrecken; Regelstrecken mit und ohne Ausgleich; Stetige Regler; P-, I-, PI- und PID-Regler; Regelkreise mit stetigen Reglern; Arbeitsweise und Verhalten des Regelkreises; Reglerauswahl; Optimale Reglereinstellung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Automotive, Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": "Teilnahme an Vorlesung und Übung sowie Testat für Praktikum",
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Teilnahme an Vorlesung und Übung sowie Testat für Praktikum und das Bestehen der Klausur",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": "Vorlesung mit begleitendem Praktikum und Übungen. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": [
+        "Produktionstechnik"
+      ],
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Industriebetriebslehre/Kostenrechnung",
+      "seite": 70,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes Wintersem.",
+      "kontaktzeit": "8 SWS / 120 h",
+      "selbststudium": "30 h",
+      "lehrformen": "seminaristische Form, u.a. anhand von Fallbeispielen",
+      "lehr_und_lernform": "Der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "qualifikationsziele": "Den Studierenden wurden sowohl die betriebswirtschaftliche Denkweise als auch grundlegende Kenntnisse aus den relevanten Teilgebieten, wie z.B. aus der Kostenrechnung, vermittelt. Die Studierenden wurden in die Lage versetzt, betriebswirtschaftliche Zusammenhänge auf der Grundlage eines Industriebetriebs zu erkennen und sind darüber hinaus befähigt, entsprechend der betrieblichen Ziele unter Einhaltung gesetzlicher und vertraglicher Nebenbedingungen rationale Entscheidungen zur Problemlösung zu treffen und nachzuvollziehen. Somit haben die Studierenden die Kompetenz, wirtschaftliche Gegebenheiten in Unternehmen besser verstehen und beurteilen zu können.",
+      "inhalte": "1. Grundlagen: Grundbegriffe, Unternehmensziele. 2. Organisation: Aufbau- und Ablauforganisation, Leitungssysteme. 3. Rechtsformen: Einzelunternehmung, Personen- und Kapitalgesellschaften. 4. Jahresabschluss: Bilanz, Gewinn- und Verlustrechnung, Anhang und Lagebericht. 5. Kostenrechnung: Aufgaben und Grundbegriffe, Systeme der Kostenrechnung, Kostenrechnung auf Vollkostenbasis, Kostenartenrechnung, Kostenstellenrechnung, Kostenträgerrechnung. 6. Beschaffung: RSU- und ABC-Analyse, Bestellmengenplanung, Beurteilung von Investitionen. 7. Marketing: Markt, Preisbildung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Schierenbeck, H./Wöhle, C.B.: Grundzüge der Betriebswirtschaftslehre, 17. Aufl., München/Wien 2008",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht, 6. Aufl., Wiesbaden 2009",
+        "Weber, W./Kabst, R.: Einführung in die Betriebswirtschaftslehre, 7. Aufl., Wiesbaden 2009",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, 23. Aufl., München 2008"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: a) 60, b) 30",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AP3-Angewandte Statistik Automotive",
+      "seite": 72,
+      "modulverantwortung": {
+        "full_name": "Werner Edgar Tschuschke",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Werner Edgar Tschuschke",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 210,
+      "credits": 7,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "90 h",
+      "selbststudium": "120 h",
+      "lehrformen": "Vorlesung und Übung, persönliche Beratung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende beherrscht bei positivem Lernerfolg grundlegende Inhalte der beschreibenden Statistik und der Wahrscheinlichkeitslehre, die in anderen Modulen genutzt bzw. angewendet werden. Ebenso ist das Verständnis für statistische Daten und die Möglichkeiten der Anwendung der Statistik u.a. in der Qualitätssicherung, bei Versuchsauswertungen und Risikobetrachtungen geschärft worden.",
+      "inhalte": "Einleitung; Einsatzgebiete; statistische Versuche; Begriffe, Merkmale und Skalen; empirische Vertiefung; Häufigkeitsverteilung; Summenhäufigkeitsfunktion; Häufigkeitsverteilung klassifizierter Daten; Summenhäufigkeitsfunktion klassifizierter Daten; Mittelwerte; arithmetisches Mittel; Verschiebungssatz; Transformation; Teilgesamtheiten; Median; Modus; geometrisches Mittel; Streuungsmaße; Varianz und Standardabweichung; Standardisierung; mittlere absolute Abweichung; Spannweite; Quartilabweichung; Fehler bei der Darstellung statistischer Daten; Grundbegriffe der Wahrscheinlichkeitsrechnung; Zufallsexperiment; Mengen; Wahrscheinlichkeitsbegriffe; Wahrscheinlichkeitsaxiome; Additionssatz; Vierfeldtafel; bedingte Wahrscheinlichkeiten; Unabhängigkeit von Ereignissen; Multiplikationssatz; Baumdiagramm; Theorem der totalen Wahrscheinlichkeit; Zuverlässigkeit von Bauteilen; Kombinatorik.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik",
+      "besondere_teilnahmevoraussetzungen": "Mathematik 1, 2 und 3",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "7/180 = 3,8%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Fertigungsverfahren Urformen",
+      "seite": 74,
+      "modulverantwortung": {
+        "full_name": "Rainer Herbertz",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rainer Herbertz",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Vorbesprechung von Praktika sowie Unterstützung bei den Versuchsauswertungen und Diskussion der Versuchsergebnisse. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Bei positivem Lernerfolg ist der Studierende vertraut mit grundlegenden Verfahren der urformenden Fertigungsverfahren. Es hat umfassende Einblicke in die metallkundlichen Grundlagen und Voraussetzungen, in die wesentlichen Verfahren sowie die Anwendungsmöglichkeiten und Grenzen. Der Studierende hat die Kompetenz, den fertigungsgerechten Einsatz von Urformverfahren mit Bezug zu den herstellbaren Produkten zu beurteilen und auszuwählen.",
+      "inhalte": "1. Einleitung und Motivation 2. Gießverfahren 3. Pulvertechnologie/Sintern 4. Thixotechnologie",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in gleicher Form als Pflichtmodul in den Studiengängen Automotive/Produktionstechnik und Maschinenbau/Fertigungstechnik angeboten. Darüber hinaus wird das Modul in allen anderen Studiengängen als Wahlpflichtmodul angeboten.",
+      "besondere_teilnahmevoraussetzungen": "Werkstoffkunde 1 und 2.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung und erfolgreiche Durchführung der Praktika und Abgabe schriftlicher Versuchsberichte.",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Fertigungsverfahren Kunststoffe",
+      "seite": 80,
+      "modulverantwortung": {
+        "full_name": "Joachim Lutterbeck",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Joachim Lutterbeck",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Semester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung, Vorbesprechung von Praktika sowie Unterstützung bei den Versuchsauswertungen und Diskussion der Versuchsergebnisse. Persönliche Betreuung nach Absprache.",
+      "qualifikationsziele": "Das Modul vermittelt einen Überblick über die wesentlichen Fertigungstechniken zur Herstellung von Kunststoffhalbzeugen und -fertigteilen. Der Studierende hat insbesondere Kenntnisse im Extrudieren und Spritzgießen. Er wurde in die Lage versetzt, die wesentlichen Verfahren der Kunststoffverarbeitung auch in der Praxis zu beurteilen und anwendungsbezogen einzusetzen.",
+      "inhalte": "Aufbereiten; Extrudieren; Rohrextrusion; Profilextrusion; Blasfolienextrusion; Blasfoliencoextrusion; Extrusion von Flachfolien; Coextrusion von Flachfolien; Extrusion Tafeln und Platten; Verstrecken von Extrusionsfolien; Extrusion von Folienbändchen; Extrusion von Monofilen; Spritzgießen; Spritzgießmaschinen; Plastifiziereinheiten; Schließeinheiten; Spritzgießwerkzeuge; Formfüllung und Abformung; Anfahren von Spritzgießmaschinen; Hohlkörperblasformen; Tiefziehen; Beschichten und Kaschieren; Vernetzen von PE; Schweißen von Kunststoffen; Gießen von reaktiven Flüssigharzen; im Praktikum Versuche mit wesentlichen Extrusions-, Tiefzieh- und Spritzgießmaschinen sowie Schweiß-, Schäum- und ...",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik und Automotive",
+      "besondere_teilnahmevoraussetzungen": "Werkstoffkunde der Kunststoffe",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung und erfolgreiche Durchführung der Praktika und Abgabe schriftlicher Versuchsberichte.",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AP8-Automation in der Fertigung und Montage",
+      "seite": 84,
+      "modulverantwortung": {
+        "full_name": "Heinrich Reents",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heinrich Reents",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übungen. Vorbesprechung Übungen sowie Diskussion und Besprechung der Ergebnisse. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung Automatisierungssysteme planen, entwickeln und realisieren in den Bereichen Fertigung und Montage. Er lernt sowohl eine Systemübersicht über Automatisierungssysteme als auch deren Komponenten kennen. Die Fragen der Wirtschaftlichkeit kann er ebenso beantworten wie die Fragen des Lasten- und Pflichtenheftes.",
+      "inhalte": "Grundlagen der Automatisierungstechnik; Abgrenzung der Begriffe Mechanisierung und Automatisierung; Gründe für die Automatisierung der Fertigung und Montage; Begriffe zur Automatisierung (Prozessführungsanlagen, Real-Time Systeme etc.); der Regelkreis als das zentrale Element; Abgrenzung der Begriffe Steuerung und Regelung; Komponenten des Regelkreises: Sensoren, Regler, Regelfunktionen, Leistungsteile, Aktoren; der Mikropozessor und Microcontroller als das Herz eines Reglers: Aufbau, Programmiersprachen, Assembler, Makroassembler, Hochsprachen; Bedeutung der Sensortechnik im Rahmen der Automatisierung; relevante Sensorsysteme; smarte Sensorsysteme; sichere und störungsfreie Datenübertragung vom Sensor zur Regeleinheit; Konstruktion und Gestaltung von Leistungsteilen: Thyristoren, Triacs; Darstellung der Aktoren: Motoren, Schütze; Zusammenfassung der einzelnen Automatisierungskomponenten zu Automatisierungssystemen in der Fertigung und Montage: Werkzeugmaschinen, Bearbeitungszentren, flexible Fertigungszellen, Förder- und Transportsysteme, Lagersysteme, Robotersysteme, Oberflächenbearbeitungs- und -veredlungssysteme, integrierte Qualitätsüberwachungssysteme; Integration der Automatisierungssysteme in bestehende Anlagen und Systeme: Mensch (Motivation, Teach-In etc.), Maschine; Erstellen von Lasten- und Pflichtenheften für Beschaffung, Betrieb und Wartung von Automatisierungssystemen in der Fertigung; Projektmanagement; Investitionskontrolle.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Arbeitsvorbereitung",
+      "seite": 86,
+      "modulverantwortung": {
+        "full_name": "Eva Schönfelder",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Schönfelder",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung und Praktika. Vorbesprechung, Übungen sowie Diskussion und Besprechung der Ergebnisse. Persönliche Betreuung nach Absprache.",
+      "qualifikationsziele": "Das Pflichtmodul vermittelt grundlegende Kenntnisse der Betriebs-, Produktions- und Fertigungsorganisation. Die/der Studierende hat nach erfolgreichem Besuch der Lehrveranstaltung die Grundlagen der Arbeitsplatzgestaltung, der Datenermittlung, der Erzeugnisgliederung, der Fertigungsunterlagen, der Durchlaufzeiten und der Terminermittlung kennen gelernt. Mit diesem Modulinhalt können nach erfolgreicher Teilnahme praxisrelevante Organisationsvorgänge in der Arbeitsvorbereitung verstanden, analysiert und optimiert werden.",
+      "inhalte": "Arbeitsplatzgestaltung: ergonomische Gestaltung, informationstechnische Gestaltung, Gestaltung der Arbeitsumgebung. Datenermittlung: Analyse und Synthese von Ablaufarten, Vorgabezeitermittlung, Techniken der Datenermittlung. Erzeugnisse und Fertigungsunterlagen: Erzeugnisgliederung, Stücklisten und Verwendungsnachweise, Arbeitspläne. Durchlaufzeit und Terminermittlung: Ermittlung von Durchlaufzeiten, Verkürzung von Durchlaufzeiten, Fristenplan, Terminermittlung. Kapazitätswirtschaft: Programme und Aufträge, Kapazitätswirtschaft in der Fertigung, Personalorganisation, Betriebsmittelorganisation.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Projektmanagement",
+      "seite": 90,
+      "modulverantwortung": {
+        "full_name": "Eva Schönfelder",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Schönfelder",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übungen. Vorbesprechung Übungen sowie Diskussion und Besprechung der Ergebnisse. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die / der Studierende hat nach erfolgreichem Besuch der Lehrveranstaltung die Grundlagen des Projektmanagements kennen gelernt und kann sie umsetzen. Sie / er ist in der Lage, die Planungssystematik anzuwenden und kann die Kenntnisse bei der Projektvorbereitung, der Projektplanung, der Projektdurchführung und bei dem Projektabschluss bei praxisüblichen Aufgabenstellungen einsetzen. Die Werkzeuge des Projektmanagements und deren Einsatz als Führungsinstrument in der Aufbauorganisation werden mit Hilfe von Übungen erarbeitet und kennen gelernt. Schwerpunktmäßig wird der Aufbau und die Anwendung der Netzplantechnik vermittelt. Die Netzplantechnik kann am Ende des Moduls praxisorientiert von den Studierenden eingesetzt werden.",
+      "inhalte": "Projektmanagement Grundlagen: Begriffe und Definitionen; Aspekte von Problemlöse- und Entscheidungsprozessen; Projektorganisation und Projektmanagement. Projektmanagement als Methodik: Planungssystematik; Projektvorbereitung; Projektplanung; Projektdurchführung; Projektabschluss; Projektmanagement als Führungsinstrument; Projektmanagement in der Aufbauorganisation; Werkzeuge des Projektmanagements. Netzplantechnik: Einführung; Aufbau von Netzplänen; Standardprogramm Netzplantechnik; Anwendung Netzplantechnik auf konkrete Problemstellungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWA1-Elektrische Antriebe/ Aktorik",
+      "seite": 92,
+      "modulverantwortung": {
+        "full_name": "Frank Müller",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Müller",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "6 SWS / 90 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden werden befähigt, sowohl konventionelle elektrische Motoren als auch die auf Festkörpereffekten basierenden so genannten 'neuen Aktoren' im Zusammenhang mit den zugehörigen Steuerungen hinsichtlich ihrer Betriebseigenschaften und Einsatzmöglichkeiten in technischen Anlagen und Produkten zielgerichtet beurteilen, auswählen und in Betrieb nehmen zu können. Die Studierenden erlangen einen Überblick zu den wichtigsten Antriebstypen sowie ausbaufähige Grundkenntnisse und praktische Erfahrungen zu Wirkprinzipien, typischen Bauformen, Betriebseigenschaften und -parameterbereichen, üblichen Ansteuerungen und Drehzahlstellmöglichkeiten, zu Entwurf und Dimensionierung, zu Entwicklungstrends und typischen Applikationsbeispielen.",
+      "inhalte": "Übersicht (Aktorik und Sensorik als Bindeglied zwischen Informationsverarbeitung und Prozess, Hauptverarbeitungsfunktionen, typische Bewegungsformen und -abläufe, charakteristische Antriebs- und Lastkenngrößen, Grundstrukturen von Antriebssystemen, Systematik der Motortypen). Konventionelle Motoren mit kontinuierlicher und diskontinuierlicher Drehbewegung (Dreh- und Wechselfeldmotoren, Gleichstrom-, Universal- und elektronisch kommutierte Motoren, Schrittantriebe). Kontinuierlich und diskontinuierlich arbeitende Lineardirektantriebe (elektrodynamische Tauch- und Flachspulsysteme, elektromagneto-mechanische Linearschrittmotoren, gleichstrom- und wanderfeldbasierte Lösungen), piezoelektrische, magnetostriktive, shape-memory-, elektro- und magnetorheologische sowie chemomechanische Aktorik. Leistungssteuerungen und Regelstrukturen für drehzahlveränderliche und Servo-Antriebsaufgaben (moderne Frequenzumrichter, Pulssteller, …). Vergleich problemneutraler rotatorischer Motoren mit Bewegungswandlern und linear direkt arbeitender Antriebe für Linear-Positioniersysteme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "erfolgreiche Teilnahme am Praktikum, bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77 % (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Kostenmanagement",
+      "seite": 94,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes 2. Semester",
+      "kontaktzeit": "60 h / 4 SWS",
+      "selbststudium": "90 h einschließlich Prüfungsvorbereitung",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "qualifikationsziele": "Die Studierenden haben im Rahmen der Vollkostenrechnung weitere Kostenarten und Kalkulationsverfahren sowie Verfahren der gegenseitigen innerbetrieblichen Leistungsverrechnung kennengelernt. Sie erfuhren, dass mit Hilfe neuerer Kostenrechnungsverfahren Wirtschaftlichkeitskontrollen besser möglich sind und unternehmerische Entscheidungen auf einer solideren Basis getroffen werden können. Sie erhalten die Kompetenz, wann welche Kostenrechnungssysteme für welche Zielsetzungen im Unternehmen einzusetzen sind und wo deren Grenzen liegen.",
+      "inhalte": "Vertiefung der Istkostenrechnung auf Vollkostenbasis: weitere Kostenarten, weitere Verfahren der innerbetrieblichen Leistungsverrechnung. Deckungsbeitragsrechnung: Grundbegriffe und Aufbau, Programmplanung ohne und mit Engpässen, Eigenfertigung oder Fremdbezug. Plankostenrechnung: starre Plankostenrechnung, flexible Plankostenrechnung. Neuere Instrumente: Prozesskostenrechnung, Target Costing.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Haberstock, L.: Kostenrechnung I, 13. Aufl., Berlin 2008",
+        "Haberstock, L.: Kostenrechnung II, 10. Aufl., Berlin 2008",
+        "Kilger, W.: Flexible Plankostenrechnung und Deckungsbeitragsrechnung, 12. Aufl., Wiesbaden 2007",
+        "Schierenbeck, H./Wöhle, C.B.: Grundzüge der Betriebswirtschaftslehre, 17. Aufl., München/Wien 2008",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht, 6. Auflage, Wiesbaden 2009",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, 23. Aufl., München 2008"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: a) 60, b) 30",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWA3-Technisches Englisch",
+      "seite": 96,
+      "modulverantwortung": {
+        "full_name": "Lohmann-MacKenzie",
+        "title": "Frau"
+      },
+      "lehrende": [
+        {
+          "full_name": "Lohmann-MacKenzie",
+          "title": "Frau"
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Seminar in kleiner Gruppe. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Veranstaltung vermittelt Grundlagen zur Erarbeitung technischer englischsprachiger Texte. Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung Diskussionen über technische, umweltrelevante und interkulturelle Themen führen. Er ist in der Lage, technische Präsentationen in englischer Sprache erstellen. Ferner verfügt der Studierende über Kenntnisse, wie er sich auf internationalen Messen und Meetings in der englischen Sprache bewegen kann.",
+      "inhalte": "Die Veranstaltung findet in englischer Sprache statt. Durch Diskussion und Erklären technischer Problemstellungen und Abläufe wird die englische Sprache geübt und verbessert. Englische Schulbuchtexte, aber auch Originaltexte werden gelesen und erarbeitet. Das sinnerfassende Hören wird durch Hörtexte und Videoclips in britischem und amerikanischem Englisch, aber auch in nicht muttersprachlichem Englisch erprobt und verfeinert. Eigene Texte werden verfasst und präsentiert unter Zuhilfenahme visueller Medien. Auf interkulturelle Probleme wird aufmerksam gemacht (z.B. bei internationalen Meetings, auf Kongressen).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Frau Lohmann-MacKenzie ist Lehrbeauftragte im Fachbereich Maschinenbau.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWA4-Anwendung CAD/CAM",
+      "seite": 97,
+      "modulverantwortung": {
+        "full_name": "W. Hannibal",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "W. Hannibal",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersem.",
+      "kontaktzeit": "60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Praktikum. Vorbesprechung Praktikum sowie Diskussion und Besprechung der CAD-Konstruktionsübungen. Persönliche Betreuung nach Absprache",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben nach erfolgreichem Besuch der Lehrveranstaltung umfangreiche Kenntnisse über grundlegende Inhalte des rechnergestützten Konstruierens, unterstützt durch Anwendung von praktischen Übungen mittels eines modernen 3D-CAD-Systems. Sie kennen die Bausteine einer CAD-Prozesskette und deren einzelne Funktionen. Die Studierenden haben einen Überblick über die in der Praxis des Ingenieurs häufig auftretenden Anwendungen des Einsatzes von kompletten CAD-Prozessketten. Sie beherrschen damit die Zusammenhänge des damit stattfindenden Datentransfers.",
+      "inhalte": "Grundbegriffe des CAD-Konstruierens; CAD-Prozessketten; CAD-Modelltypen; Hard- und Softwareeinsatz; 3D-Bauteilmodellierung; Erstellung praktischer Übungen mit einem 3D-CAD-System; Baugruppenkonstruktion; Skelettierung von Baugruppen; Flächenkonstruktion mittels CAD; einfache Befehle zum Konstruieren mit Flächen; Reverse Engineering; Digitalisierung von Bauteilen; Flächen- und Volumenmodellierung aus Punktewolken; CAM-Prozesse; Simulation einer Fräsbearbeitung; Herstellen eines Bauteils mittels Fräsoperation; Rapid-Prototyping-Verfahren; Darstellung der verschiedenen Verfahren; Erstellung eines Bauteils; Datentransfer zu anderen CAD-Systemen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in den Studiengängen Produktentwicklung/Konstruktion, Mechatronik, Automotive und Fertigungstechnik angeboten",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Konstruktives Gestalten",
+      "seite": 99,
+      "modulverantwortung": {
+        "full_name": "Wolfgang Schütte",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wolfgang Schütte",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Übung und Praktikum",
+      "lehr_und_lernform": "Vorlesung, Übung und Praktikum, persönliche Beratung in Sprechstunden und nach Absprache.",
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung die Entwurfsphase der methodischen Konstruktion in den Konstruktionsprozess einordnen und kennt die wesentlichen inhaltlichen Schwerpunkte des Entwurfs. Er ist in der Lage auf der Basis vorgegebener Prinziplösungen einen Entwurf grundsätzlich unter Beachtung von Grundregeln, Gestaltungsprinzipien und -richtlinien zu erarbeiten, zu dimensionieren und normgerecht mit technischen Zeichnungen und Stücklisten darzustellen.",
+      "inhalte": "Vorlesung/Übung: Gestaltungslehre - Grundlagen/Definitionen; Grundregeln zur Gestaltung: Eindeutigkeit, Einfachheit, Sicherheit; Gestaltungsprinzipien: Kraftleitung, Aufgabenteilung, Selbsthilfe, Stabilität und Bistabilität; Gestaltungsrichtlinien (anforderungsgerechtes Gestalten): beanspruchungsgerecht, funktionsgerecht, fertigungsgerecht, montagegerecht usw.; GPS - Geometrische Produktspezifikationen (Grundlagen), Grundlagen der Maß-, Form- und Lagetolerierung. Praktikum: Bearbeitung verschiedener vorgegebener Entwurfsaufgaben (Entwurfsphase im Konstruktionsprozess) zur Umsetzung und Vertiefung der Lehrinhalte aus der Vorlesung und Übung; Methoden zum Entwerfen/Arbeitsschritte beim Entwerfen; gestaltungsbestimmende Anforderungen, räumliche Bedingungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Pflicht im Studiengang Produktentwicklung/Konstruktion; sonst Wahlpflichtmodul",
+      "besondere_teilnahmevoraussetzungen": "Technische Dokumentation (KE 1), Konstruktionselemente 1 und 2",
+      "pruefungsvoraussetzungen": "Voraussetzung für die Teilnahme sind Studienleistungen gem. §20 BPO",
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "2,8% (5/180 ECTS)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Marketing",
+      "seite": 101,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes Sommersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "qualifikationsziele": "Die Studierenden wurden handlungsorientiert in das Fach Marketing bzw. Industriegütermarketing eingeführt. Sie sind mit Fachtermini vertraut und haben gelernt, wie die Absatzsituation eines Industrieunternehmens ermittelt und beurteilt werden kann, und lernten, welche Möglichkeiten (Absatzpolitiken) ein Unternehmen hat, seine Absatzsituation hinsichtlich eines vorgegebenen Unternehmensziels zu verbessern. Die Studierenden haben somit die Kompetenz, absatzwirtschaftliche Gegebenheiten im Unternehmen besser zu verstehen und zu beurteilen.",
+      "inhalte": "Marketingbegriff; Besonderheiten im Industriegütermarketing; Nachfrageanalyse; Konkurrenzanalyse; Marketingpolitiken; Marketingstrategien",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Backhaus, K./Voeth, M.: Industriegütermarketing, 8. Aufl., München 2007",
+        "Bruhn, M.: Marketing. Grundlagen für Studium und Praxis, 9. Aufl., Wiesbaden 2009",
+        "Schierenbeck, H./Wöhle, C.B.: Grundzüge der Betriebswirtschaftslehre, 17. Aufl., München/Wien 2008",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, 23. Aufl., München 2008"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Prototypenfertigung",
+      "seite": 103,
+      "modulverantwortung": {
+        "full_name": "Rudolf Vits",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rudolf Vits",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung. Vorbesprechung zum Praktikum sowie Diskussion und Besprechung Versuchsberichte. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Nach erfolgreicher Teilnahme an der Lehrveranstaltung kennt der Studierende die Aufgaben, Möglichkeiten und Grenzen des Rapid Prototyping in den unterschiedlichen Einsatzgebieten (Produktentwicklung, Fertigung, Tooling) im Vergleich zu den herkömmlichen Fertigungsverfahren. Der Studierende hat die technisch/wirtschaftlichen Vor- und Nachteile der verschiedenen Rapid-Prototyping-Verfahren kennen gelernt und kann das für die jeweilige Aufgabe am besten geeignete Verfahren auswählen. Er hat somit die Entscheidungskompetenz erworben über den nutzbringenden Einsatz des Rapid-Prototyping als Ergänzung/Substitution zu/von herkömmlichen Fertigungsverfahren.",
+      "inhalte": "Einleitung/Motivation; Aufgaben, Möglichkeiten und Grenzen der Rapid Prototyping-Verfahren; Einteilung der Rapid Prototyping-Verfahren; Prototypen in der Produktentwicklung; Das Grundprinzip des Rapid Prototyping; Die Rapid Prototyping-Prozesskette: 3D-CAD-Modellierung, STL-Schnittstelle, Rapid Prototyping-Datenaufbereitung, Rapid Prototyping-Bauprozesse, Finishbearbeitung und Folgeverfahren; Industrielle Rapid Prototyping-Verfahren: Polymerisations-Verfahren, Laser-Sinter-Verfahren, Laminate-Verfahren, Extrusionsverfahren, 3D-Drucken (3D-Printing-3DP) jeweils mit Anwendungsmöglichkeiten, Voraussetzungen und Grenzen sowie beispielhaften Anwendungen; Eigenschaften von Rapid Prototyping-Modellen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "CAD wird empfohlen",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,8% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Qualitätsmanagement",
+      "seite": 105,
+      "modulverantwortung": {
+        "full_name": "Werner Edgar Tschuschke",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Werner Edgar Tschuschke",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung, persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Dem Studierenden wurde die Bedeutung des Qualitätsmanagements eines Unternehmens für die Kundenzufriedenheit und damit für das Betriebsergebnis und Grundlagen des Qualitätsmanagements vermittelt. Der Studierende hat die Kompetenz die verschiednen Verfahren zu bewerten und im Einsatz zu beurteilen. Insbesondere lernte der Studierende auch die Bedeutung von QM in firmeninternen Prozessen sowie im Zusammenhang mit Kostenminimierung kennen.",
+      "inhalte": "Einleitung; Begriffe; Systemgrenzen und Schnittstellen; Qualitätsnormen; Gesetzliche Rahmenbedingungen; QM-Prozessmodell; Ausgewählte Elemente der ISO 9001:2000; Dokumentation; QM-Handbuch; Lenkung von Dokumenten; Lenkung von Aufzeichnungen; Verantwortung der Leitung; Management von Ressourcen; Produktrealisierung; Kundenbezogene Prozesse; Entwicklung; Beschaffung; Produktion und Dienstleistungserbringung; Messung, Analyse von Verbesserungen; Einführung eines QM-Systems; Auditierungs- und Zertifizierungsvorgang; Qualitätskosten; Elementare Werkzeuge des QM; Quality Function Deployment (QFD); Fehlermöglichkeiten und Einflussanalyse (FMEA); Statistische Prozesskontrolle (SPC); Maschinenfähigkeit; Prozessfähigkeit; Quality Gates.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik",
+      "besondere_teilnahmevoraussetzungen": "Angewandte Statistik wird empfohlen",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Toleranzmanagement",
+      "seite": 107,
+      "modulverantwortung": {
+        "full_name": "Wolfgang Schütte",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wolfgang Schütte",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung, persönliche Beratung in Sprechstunden und nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kennt nach erfolgreichem Besuch der Lehrveranstaltung die Notwendigkeit sowie Sinn und Zweck einer eindeutigen und vollständigen Tolerierung von Maß-, Form- und Lageabweichungen technischer Werkstücke auf der Basis internationaler Normen (ISO). Er ist in der Lage geometrische Produktspezifikationen in technischen Zeichnungen anzuwenden, zu lesen und zu verstehen, Lücken, Mehrdeutigkeiten und Unklarheiten zu erkennen und diese gezielt zu vermeiden. Der Studierende kennt die Grundlagen der Toleranzkettenrechnung, die Grenzen der arithmetischen Toleranzkettenrechnung sowie die Vorteile und Einsatzmöglichkeiten der statistischen Toleranzabschätzung und -rechnung. Bei komplexen Toleranzverknüpfungen kann er die Maximum-Material-Bedingung für die Optimierung der Tolerierung anwenden. Allgemeine Leitregeln zur toleranzgerechten Produktgestaltung sind dem Studierenden bekannt.",
+      "inhalte": "Vorlesung: Grundlagen des Tolerierens (Geometrische Produktspezifikationen GPS); Tolerierungsgrundsätze (Unabhängigkeitsprinzip, Hüllprinzip); Aufbau der Form- und Lagetolerierung, Toleranzzone und Abweichung; Regeln zur Zeichnungseintragung; Bedeutung der Toleranzarten; Bilden von Bezügen und Bezugssystemen; Anwendung von Form- und Lagetoleranzen (Vorgehensweise und Leitregeln); Methodische Tolerierung komplexer Bauteile und Systeme; Allgemeintoleranzen für Form und Lage (Aufgabe und Bedeutung, Lücken in den Allgemeintoleranznormen); Toleranzverknüpfungen und Toleranzketten; Toleranzkettenrechnung und Statistisches Tolerieren; Maximum-Material-Bedingung (DIN EN ISO 2692); Minimum-Material-Bedingung und Reziprozitätsbedingung (DIN EN ISO 2692); Zusammenhänge mit Oberflächentoleranzen (kurz), Kenngrößen zur Oberflächenbeschreibung; Zusammenhänge zwischen Funktion, Toleranzen und Kosten, Ermittlung von Kostensprüngen; toleranzbewusste Produktgestaltung (Leitregeln); Übung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Automotive; Produktentwicklung/Konstruktion; Mechatronik",
+      "besondere_teilnahmevoraussetzungen": "Technische Dokumentation (KE 1)",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "2,8% (5/180 ECTS)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Vortragstechnik (Rhetorik und Präsentation)",
+      "seite": 109,
+      "modulverantwortung": {
+        "full_name": "Eva Schönfelder",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Schönfelder",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": "Interaktive Übungen und Videoaufzeichnungen, die eine unmittelbare Bewertung und Selbstreflexion ermöglichen; Seminar.",
+      "qualifikationsziele": "Das Wahlpflichtfach vermittelt die theoretischen Grundlagen der Kommunikation. Die Studierenden können einen Vortrag inhaltlich und strukturell aufbauen und bewerten, eine Diskussion führen und Argumente zielgerecht einsetzen. Darüber hinaus kennen die Studierenden rhetorische Gestaltungsmittel sowie den bewussten Einsatz von Mimik, Gestik und Körpersprache. Die Unterstützung von Vortragsinhalten durch Visualisierung und den geeigneten Einsatz von Medien wurde behandelt.",
+      "inhalte": "Grundlagen der Kommunikation: Kommunikationsmodelle, Transaktionsanalyse, verbale und nonverbale Kommunikation, schriftliche Kommunikation. Vortrag: Vorbereitung des Vortrags, Vortragsaufbau, Zeitmanagement, psychologische Wirkung, Visualisierung. Diskussion und Argumentation: Diskussionsführung, Argumentation in Vortrag und Gespräch. Übungen: Körpersprache, Sprechdenken, Medieneinsatz, Redestrukturen, Kurzvortrag, Videovortrag.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden)",
+      "lehr_und_lernformen": "Seminar; interaktive Übungen und Videoaufzeichnungen mit unmittelbarer Bewertung und Selbstreflexion.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWP1-Elektrische Antriebe/ Aktorik",
+      "seite": 111,
+      "modulverantwortung": {
+        "full_name": "Frank Müller",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Müller",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "6 SWS / 90 h",
+      "selbststudium": "60 h",
+      "lehrformen": "Vorlesung, Praktikum; Besprechung der erarbeiteten Lösungen im Praktikum; Betreuung außerhalb der Präsensveranstaltungen nach Absprache",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden werden befähigt, sowohl konventionelle elektrische Motoren als auch die auf Festkörpereffekten basierenden sogenannten neuen Aktoren im Zusammenhang mit den zugehörigen Steuerungen hinsichtlich ihrer Betriebseigenschaften und Einsatzmöglichkeiten in technischen Anlagen und Produkten zielgerichtet beurteilen, auswählen und in Betrieb nehmen zu können. Die Studierenden erlangen einen Überblick zu den wichtigsten Antriebstypen sowie ausbaufähige Grundkenntnisse und praktische Erfahrungen zu Wirkprinzipien, typischen Bauformen, Betriebseigenschaften und -parameterbereichen, üblichen Ansteuerungen und Drehzahlstellmöglichkeiten, zu Entwurf und Dimensionierung, zu Entwicklungstrends und typischen Applikationsbeispielen.",
+      "inhalte": "Übersicht: Aktorik und Sensorik als Bindeglied zwischen Informationsverarbeitung und Prozess, Hauptverarbeitungsfunktionen, typische Bewegungsformen und -abläufe, charakteristische Antriebs- und Lastkenngrößen, Grundstrukturen von Antriebssystemen, Systematik der Motortypen. Konventionelle Motoren mit kontinuierlicher und diskontinuierlicher Drehbewegung: Dreh- und Wechselfeldmotoren, Gleichstrom-, Universal- und elektronisch kommutierte Motoren, Schrittantriebe. Kontinuierlich und diskontinuierlich arbeitende Lineardirektantriebe: elektrodynamische Tauch- und Flachspulsysteme, elektromagneto-mechanische Linearschrittmotoren, gleichstrom- und wanderfeldbasierte Lösungen; piezoelektrische, magnetostriktive, shape-memory-, elektro- und magnetorheologische sowie chemomechanische Aktorik. Leistungssteuerungen und Regelstrukturen für drehzahlveränderliche und Servo-Antriebsaufgaben (moderne Frequenzumrichter, Pulssteller, …). Vergleich problemneutraler rotatorischer Motoren mit Bewegungswandlern und linear direkt arbeitender Antriebe für Linear-Positioniersysteme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "erfolgreiche Teilnahme am Praktikum, bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77 % (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWP2-Kostenmanagement",
+      "seite": 113,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes 2. Semester",
+      "kontaktzeit": "60 h / 4 SWS",
+      "selbststudium": "90 h einschließlich Prüfungsvorbereitung",
+      "lehrformen": "Vorlesung, Übung; der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "lehr_und_lernform": "Der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "qualifikationsziele": "Zunächst haben die Studierenden im Rahmen der Vollkostenrechnung noch weitere Kostenarten und Kalkulationsverfahren sowie Verfahren der gegenseitigen innerbetrieblichen Leistungsverrechnung kennen gelernt. Ferner erfuhren die Studierenden, dass mit Hilfe neuerer Kostenrechnungsverfahren Wirtschaftlichkeitskontrollen besser möglich sind und zugleich unternehmerische Entscheidungen auf einer solideren Basis zu treffen sind. Somit erhielten die Studierenden die Kompetenz, wann welche Kostenrechnungssysteme für welche Zielsetzungen im Unternehmen einzusetzen sind und wo deren Grenzen liegen.",
+      "inhalte": "Vertiefung der Istkostenrechnung auf Vollkostenbasis: weitere Kostenarten; weitere Verfahren der innerbetrieblichen Leistungsverrechnung. Deckungsbeitragsrechnung: Grundbegriffe und Aufbau; Programmplanung ohne und mit Engpässen; Eigenfertigung oder Fremdbezug. Plankostenrechnung: starre Plankostenrechnung; flexible Plankostenrechnung. Neuere Instrumente: Prozesskostenrechnung; Target Costing.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77 % (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Haberstock, L.: Kostenrechnung I, 13. Aufl., Berlin 2008",
+        "Haberstock, L.: Kostenrechnung II, 10. Aufl., Berlin 2008",
+        "Kilger, W.: Flexible Plankostenrechnung und Deckungsbeitragsrechnung, 12. Aufl., Wiesbaden 2007",
+        "Schierenbeck, H./Wöhle, C.B.: Grundzüge der Betriebswirtschaftslehre, 17. Aufl., München/Wien 2008",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht, 6. Auflage, Wiesbaden 2009",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, 23. Aufl., München 2008"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: a) 60, b) 30",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Technisches Englisch",
+      "seite": 115,
+      "modulverantwortung": {
+        "full_name": "Lohmann-MacKenzie",
+        "title": "Frau"
+      },
+      "lehrende": [
+        {
+          "full_name": "Lohmann-MacKenzie",
+          "title": "Frau"
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Seminar in kleiner Gruppe. Die Veranstaltung findet im seminaristischen Stil statt, mit Tafelanschrieb und Projektion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Veranstaltung vermittelt Grundlagen zur Erarbeitung technischer englischsprachiger Texte. Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung Diskussionen über technische, umweltrelevante und interkulturelle Themen führen. Er ist in der Lage, technische Präsentationen in englischer Sprache erstellen. Ferner verfügt der Studierende über Kenntnisse, wie er sich auf internationalen Messen und Meetings in der englischen Sprache bewegen kann.",
+      "inhalte": "Die Veranstaltung findet in englischer Sprache statt. Durch Diskussion und Erklären technischer Problemstellungen und Abläufe wird die englische Sprache geübt und verbessert. Englische Schulbuchtexte, aber auch Originaltexte werden gelesen und erarbeitet. Das sinnerfassende Hören wird durch Hörtexte und Videoclips in britischem und amerikanischem Englisch, aber auch in nicht muttersprachlichem Englisch erprobt und verfeinert. Eigene Texte werden verfasst und präsentiert unter Zuhilfenahme visueller Medien. Auf interkulturelle Probleme wird aufmerksam gemacht. (z.B. bei internationalen Meetings, auf Kongressen).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Frau Lohmann-MacKenzie ist Lehrbeauftragte im Fachbereich Maschinenbau.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWP4-Anwendung CAD/CAM",
+      "seite": 116,
+      "modulverantwortung": {
+        "full_name": "W. Hannibal",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "W. Hannibal",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersem.",
+      "kontaktzeit": "60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Praktikum",
+      "lehr_und_lernform": "Vorlesung und Praktikum. Vorbesprechung Praktikum sowie Diskussion und Besprechung der CAD-Konstruktionsübungen. Persönliche Betreuung nach Absprache",
+      "qualifikationsziele": "Die Studierenden haben nach erfolgreichem Besuch der Lehrveranstaltung umfangreiche Kenntnisse über grundlegende Inhalte des rechnergestützten Konstruierens, unterstützt durch Anwendung von praktischen Übungen mittels eines modernen 3D-CAD-Systems. Sie kennen die Bausteine einer CAD-Prozesskette und deren einzelne Funktionen. Die Studierenden haben einen Überblick über die in der Praxis des Ingenieurs häufig auftretenden Anwendungen des Einsatzes von kompletten CAD-Prozessketten. Sie beherrschen damit die Zusammenhänge des damit stattfindenden Datentransfers.",
+      "inhalte": "Grundbegriffe des CAD-Konstruierens; CAD-Prozessketten; CAD-Modelltypen; Hard- und Softwareeinsatz; 3D-Bauteilmodellierung; Erstellung praktischer Übungen mit einem 3D-CAD-System; Baugruppenkonstruktion; Skelettierung von Baugruppen; Flächenkonstruktion mittels CAD; einfache Befehle zum Konstruieren mit Flächen; Reverse Engineering; Digitalisierung von Bauteilen; Flächen- und Volumenmodellierung aus Punktewolken; CAM-Prozesse; Simulation einer Fräsbearbeitung; Herstellen eines Bauteils mittels Fräsoperation; Rapid-Prototyping-Verfahren; Darstellung der verschiedenen Verfahren; Erstellung eines Bauteils; Datentransfer zu anderen CAD-Systemen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in den Studiengängen Produktentwicklung/Konstruktion, Mechatronik, Automotive und Fertigungstechnik angeboten",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Automobilaufbau/Karosserie",
+      "seite": 118,
+      "modulverantwortung": {
+        "full_name": "Wilhelm Hannibal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wilhelm Hannibal",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung. Vorbesprechung Praktikum sowie Diskussion und Besprechung Versuchsberichte. Persönliche Betreuung nach Absprache. Durchführung einer Exkursion.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Der Studierende kann nach erfolgreichem Besuch der Lehrveranstaltung den Entstehungsprozess der unterschiedlichen Karosseriebauweisen nachvollziehen. Er ist in der Lage, in der Karosserieentwicklung als Ingenieur im komplexen Entwicklungsprozess von der Entstehung des Karosseriedesigns bis zum Herstellen der unterschiedlichen Karosseriebauweisen Stahl-, Aluminium- und Sonderkarosseriebauweisen tätig zu sein. Er verfügt hierzu über ein umfangreiches Grundlagenwissen. Ferner kennt der Studierende die Methoden, die in der Designentwicklung in der Automobilindustrie angewandt werden. Durch das selbstständige Mitwirken in einer Übung, in der Karosseriebauteile mit einem Laserscanner abgetastet werden, sind modernste Methoden des Scannens vertraut. Die Einbindung der Scanndaten in den nachverarbeitenden CAx-Methoden sind dem Studierenden bekannt. Der Stellenwert der virtuellen Produktentwicklung ist ebenfalls in den Grundlagen als Grundwissensstand verfügbar. Ferner ist der Studierende in der Lage, den Stellenwert der Simulationstechnik in der Automobilindustrie in der Fahrzeugentwicklung abzuschätzen. Anhand einer Übung zur Fahrzeugcrashsimulation sind ihm darüber hinaus die Entwicklungsschritte zur Durchführung der Simulation bekannt. Begriffe wie Pre-Processing, Processing und Post-Processing sind geläufig und anhand einer durchgeführten Übung in Komplexität und Umfang für die Durchführung von Simulationen einschätzbar. Der Studierende verfügt über Kenntnisse des komplexen Ablaufs der Entwicklung eines Pkws vom Designentstehungsprozess bis zur Fertigstellung, welches in einem Film vermittelt wird.",
+      "inhalte": "Anforderungen an die Automobilentwicklung; Definitionen und Begriffe in der Fahrzeugentwicklung; Entwicklungsmethodik in der Karosserieentwicklung; Meilensteine der Karosseriebauweisen; Karosseriebauweisen: selbst tragende Karosserie, Space-Frame/Beplankung, Stahlleichtbau, Aluminium-Karosserie, Cabriolet, Mischbauweise; Karosseriedesignentwicklung; Scannen von Bauteilen; Tape Drawing; Claw-Modellierung; Rechnergestützte Designentwicklung; Packagesituation; Fahrzeugsicherheit; KTL-Oberflächenschutz; Virtuelle Fahrzeugentwicklung; Gestaltung Fahrzeuginnenraum",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Nicht vorgesehen",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Im Rahmen der Lehrveranstaltung wird eine Exkursion zu einem Betrieb durchgeführt, der in der Blechumformung in der Automobilindustrie tätig ist.",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Fügetechnik",
+      "seite": 120,
+      "modulverantwortung": {
+        "full_name": "N.N.",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "N.N.",
+          "title": null
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht und Projektarbeiten. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Bei positivem Lernerfolg ist der Studierende vertraut mit den grundlegenden Verfahren der Fügetechnik. Er hat umfassende Einblicke in die metallkundlichen Grundlagen und in die wesentlichen Fügeverfahren sowie deren Anwendungsmöglichkeiten und Grenzen. Der Studierende hat die Kompetenz, den fertigungsgerechten Einsatz von Fügeverfahren mit Bezug zu den herstellbaren Produkten zu beurteilen und auszuwählen.",
+      "inhalte": "1. Charakterisierung und Einteilung der Fügeverfahren 2. Lichtbogenschweißen 3. Strahlschweißen 4. Widerstandspressschweißen 5. Gasschmelzschweißen 6. Verhalten metallischer Werkstoffe beim Schweißen 6. Löten 7. Kleben",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Dieses Modul wird in gleicher Form als Wahlpflichtmodul im Studiengang Automotive, Studienrichtung Produktionstechnik angeboten.",
+      "besondere_teilnahmevoraussetzungen": "Erfolgreiche Teilnahme an den Modulen Werkstoffkunde, Konstruktionselemente und Elektrotechnik.",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung und Abgabe schriftlicher Seminarberichte.",
+      "voraussetzungen_credits": "Regelmäßige und erfolgreiche Teilnahme am seminaristischen Unterricht.",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Marketing",
+      "seite": 122,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes Sommersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung",
+      "lehr_und_lernform": "Der Lehrstoff wird in seminaristischer Form, u.a. anhand von Fallbeispielen, vermittelt.",
+      "qualifikationsziele": "Die Studierenden wurden handlungsorientiert in das Fach Marketing bzw. Industriegütermarketing eingeführt. Sie sind mit Fachtermini vertraut und haben gelernt, wie die Absatzsituation eines Industrieunternehmens ermittelt und beurteilt werden kann, und lernten, welche Möglichkeiten (Absatzpolitiken) ein Unternehmen hat, seine Absatzsituation hinsichtlich eines vorgegebenen Unternehmensziels zu verbessern. Die Studierenden haben somit die Kompetenz, absatzwirtschaftliche Gegebenheiten im Unternehmen besser zu verstehen und zu beurteilen.",
+      "inhalte": "Marketingbegriff; Besonderheiten im Industriegütermarketing; Nachfrageanalyse; Konkurrenzanalyse; Marketingpolitiken; Marketingstrategien",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Backhaus, K./Voeth, M.: Industriegütermarketing, 8. Aufl., München 2007",
+        "Bruhn, M.: Marketing. Grundlagen für Studium und Praxis, 9. Aufl., Wiesbaden 2009",
+        "Schierenbeck, H./Wöhle, C.B.: Grundzüge der Betriebswirtschaftslehre, 17. Aufl., München/Wien 2008",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, 23. Aufl., München 2008"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: a) 60, b) 30",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "AWP8-Prototypenfertigung",
+      "seite": 124,
+      "modulverantwortung": {
+        "full_name": "Rudolf Vits",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rudolf Vits",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung. Vorbesprechung zum Praktikum sowie Diskussion und Besprechung Versuchsberichte. Persönliche Betreuung nach Absprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Nach erfolgreicher Teilnahme an der Lehrveranstaltung kennt der Studierende die Aufgaben, Möglichkeiten und Grenzen des Rapid Prototyping in den unterschiedlichen Einsatzgebieten (Produktentwicklung, Fertigung, Tooling) im Vergleich zu den herkömmlichen Fertigungsverfahren. Der Studierende hat die technisch/wirtschaftlichen Vor- und Nachteile der verschiedenen Rapid-Prototyping-Verfahren kennen gelernt und kann das für die jeweilige Aufgabe am besten geeignete Verfahren auswählen. Er hat somit die Entscheidungskompetenz erworben über den nutzbringenden Einsatz des Rapid-Prototyping als Ergänzung/Substitution zu/von herkömmlichen Fertigungsverfahren.",
+      "inhalte": "Einleitung/Motivation; Aufgaben, Möglichkeiten und Grenzen der Rapid Prototyping-Verfahren; Einteilung der Rapid Prototyping-Verfahren; Prototypen in der Produktentwicklung; Das Grundprinzip des Rapid Prototyping; Die Rapid Prototyping-Prozesskette: 3D-CAD-Modellierung, STL-Schnittstelle, Rapid Prototyping-Datenaufbereitung, Rapid Prototyping-Bauprozesse, Finishbearbeitung und Folgeverfahren; Industrielle Rapid Prototyping-Verfahren: Polymerisations-Verfahren, Laser-Sinter-Verfahren, Laminate-Verfahren, Extrusionsverfahren, 3D-Drucken (3D-Printing-3DP) jeweils mit Anwendungsmöglichkeiten, Voraussetzungen und Grenzen sowie beispielhaften Anwendungen; Eigenschaften von Rapid Prototyping-Modellen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "CAD wird empfohlen",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,8% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Sicherheitstechnik",
+      "seite": 126,
+      "modulverantwortung": {
+        "full_name": "Eva Schönfelder",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Schönfelder",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Praktika",
+      "lehr_und_lernform": "Vorbesprechung Praktika und Übungen sowie Diskussion und Besprechung der Ergebnisse. Persönliche Betreuung nach Absprache.",
+      "qualifikationsziele": "Die Studierenden kennen grundlegende Inhalte der Sicherheitstechnik. Sie haben einen Überblick zu Arbeitsschutz und Arbeitssicherheit und deren Anwendung in vielen Bereichen der Konstruktion, Produktion und Arbeitsgestaltung.",
+      "inhalte": "Organisation des Arbeitsschutzes (Organisation des Arbeitsschutz in Deutschland; innerbetriebliche Organisation der Arbeitssicherheit; Arbeitsschutzmanagement); Rechtliche Grundlagen (Rechtssystematik; europäische und nationale rechtliche Grundlagen); Gefährdungen im Arbeitssystem (Modell des Arbeitssystems; Klassifizierung von Gefährdungen; Gefährdungsbeurteilung; Umsetzung des Arbeitsschutzes; Umgebungseinflüsse; Beurteilung Arbeitsplatzgestaltung; Belastung und Beanspruchung); Arbeitsunfälle und Berufskrankheiten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "Keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Kombinations-Prüfung: schriftlich und mündlich",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,8% (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Automotive"
+    },
+    {
+      "modulbezeichnung": "Vortragstechnik (Rhetorik und Präsentation)",
+      "seite": 127,
+      "modulverantwortung": {
+        "full_name": "Eva Schönfelder",
+        "title": "Prof. Dr. rer. pol."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Schönfelder",
+          "title": "Prof. Dr. rer. pol."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Jedes Wintersem.",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übung",
+      "lehr_und_lernform": "Vorlesung und Übung. Vorbesprechung Übungen sowie Diskussion und Besprechung.",
+      "qualifikationsziele": "Das Wahlpflichtfach vermittelt die theoretischen Grundlagen der Kommunikation. Die Studierenden können einen Vortrag inhaltlich und strukturell aufbauen und bewerten, eine Diskussion führen und Argumente zielgerecht einsetzen. Darüber hinaus kennen die Studierenden rhetorische Gestaltungsmittel sowie den bewussten Einsatz von Mimik, Gestik und Körpersprache. Die Unterstützung von Vortragsinhalten durch Visualisierung und den geeigneten Einsatz von Medien wurde behandelt. Interaktive Übungen und Videoaufzeichnungen, die eine unmittelbare Bewertung und Selbstreflexion ermöglichen, sind wesentlicher Bestandteil des Wahlpflichtfaches.",
+      "inhalte": "",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Fertigungstechnik, Kunststofftechnik, Mechatronik, Produktentwicklung / Konstruktion",
+      "besondere_teilnahmevoraussetzungen": "keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Schriftliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "5/180 = 2,77% (entsprechend dem Anteil der Semesterwochenstunden) (5 ECTS-Punkte von insgesamt 180 ECTS-Punkten)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Automotive"
+    }
+  ],
+  "modules_not_found": [
+    {
+      "studiengang": "Automotive",
+      "modulbezeichnung": "A6-Konstruktionselemente 1 - Teilgebiet Konstruktionselemente",
+      "reason": "Im Dokumentchunk ist für Kennnummer A6 nur das Modul 'Konstruktionselemente 1 - Teilgebiet Technische Dokumentation' (Seiten 16–17) sowie ein weiterer A6-Eintrag 'Konstruktionselemente 1 - Teilgebiet' ohne den expliziten Zusatz 'Konstruktionselemente' (Seiten 18–19) enthalten. Die exakte Modulbezeichnung 'A6-Konstruktionselemente 1 - Teilgebiet Konstruktionselemente' kommt im Text nicht vor."
+    }
+  ]
+}

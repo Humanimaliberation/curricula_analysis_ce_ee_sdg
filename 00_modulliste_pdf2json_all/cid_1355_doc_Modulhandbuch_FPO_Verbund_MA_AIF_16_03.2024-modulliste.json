@@ -1,0 +1,846 @@
+{
+  "studiengang": "Master Verbund-Studiengang Angewandte Informatik",
+  "modules": [
+    {
+      "modulbezeichnung": "Kryptographie",
+      "seite": 5,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen (Die Studierenden erarbeiten die Lerninhalte auf Grundlage des Lehrbriefes mit integrierten Übungen und Musterlösungen. Um das Verständnis kryptographischer Verfahren zu erleichtern wird das Programm CrypTool begleitend als Lernsoftware eingesetzt.); Präsenzlehre als Übung (In den Übungen werden Aufgaben zu kryptographischen Verfahren besprochen.)",
+      "qualifikationsziele": "Die Lehrveranstaltung vermittelt Kenntnisse über häufig eingesetzte moderne kryptographische Verfahren und über deren mathematische Grundlagen. Auf der Basis dieser Kenntnisse sind die Studierenden in der Lage geeignete kryptographische Verfahren auszuwählen, um IT-Schutzziele wie Vertraulichkeit, Authentizität und Integrität in IT-Systemen umzusetzen.",
+      "inhalte": "Einführung: Schutzziele; historische Verfahren (Cäsar, Substitutionschiffren, Skytale, …); Modulo-Arithmetik. Symmetrische Chiffren: Stromchiffren am Beispiel des A5/1; Blockchiffren am Beispiel des DES, 3DES und AES; Betriebsmodi von Blockchiffren (u.a. ECB, CBC, OFB, CFB, …). Asymmetrische Chiffren: Diskrete Logarithmus Problem; Public Key Kryptographie, RSA. Digitale Signatur (RSA, DSA). Elliptische Kurven: mathematische Grundlagen (Verknüpfungen in R und Z/nZ); Kryptoverfahren (ECDLP, ECDH, ECDSA). Hashverfahren: mathematische Grundlagen (Einwegfunktion); Kryptoverfahren (SHA-1, MD5, …). Message Authentication Code. Schlüsselvereinbarung und Authentifizierung (Diffie Hellmann, Man in the Middle, Zertifikat, …).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: -",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Paar, Christof; Pelzl, Jan; Understanding Cryptography, Springer 2010",
+        "Schmeh, Klaus; Kryptografie; dpunkt-Verlag; 2009; 4. Aufl.",
+        "Schneider, Bruce; Angewandte Kryptographie: Protokolle, Algorithmen und Sourcecode in C; Pearson Studium; 2006",
+        "Schneider, Bruce; Secrets and Lies; Wiley; 2001",
+        "Mitnick, Kevin; Die Kunst der Täuschung; mitp; 2003",
+        "Singh, Simon; Geheime Botschaften; dtv; 2012; 11. Aufl.",
+        "Eckert, Claudia; IT-Sicherheit Oldenburg Verlag, 8.Aufl.",
+        "www.cryptool.org/de/",
+        "www.BSI.de",
+        "www.rsalabs.com"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 30 Studierende. Literaturauswahl und Weblinks siehe Modulbeschreibung.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "IT-Vertragsrecht",
+      "seite": 7,
+      "modulverantwortung": {
+        "full_name": "Andreas Göbel",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Göbel",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Vorlesung zielt auf den praktischen Umgang mit IT-rechtsrelevanten Sachverhalten. Die Studierenden werden mit den Gesetzesgrundlagen und der vertragsrechtlichen Situation im Bereich des IT-Rechts und des Online-Rechts vertraut gemacht. Besonders wird auf den für die Wirtschaft relevanten Vertragsbereich des IT-Rechts eingegangen. Aus Sicht der Anbieter wie auch der nachfragenden Wirtschaft werden rechtliche Probleme, Fallstricke und Strukturen erläutert. Die Teilnehmer sollen nach Abschluss des Lehrgangs in der Lage sein, die verschiedenen rechtlichen Möglichkeiten zur Beschaffung und zum Betrieb von Hardware und Software zu unterscheiden.",
+      "inhalte": "Die Veranstaltung orientiert sich in erster Linie an dem Rechts- und Vertragsbedarf der Wirtschaft. Immer wiederkehrende Fälle, Probleme und Fallstricke, mit denen sich Unternehmen konfrontiert sehen, werden zum Gegenstand der Vorlesung gemacht und rechtlich erörtert und analysiert.\n\nI. IT-Recht:\n- Beschaffung von Software, Systemen (Kauf, Leasing, ASP, SAS, Cloudlösungen)\n- Projektverträge inkl. Projektordnung und Escrow-Verträgen\n- Pflegeverträge inkl. Service Level Agreement\n- Schnittstellen zu anderen Rechtsbereichen, nämlich:\n  - Urheberrecht (insbesondere Lizenzmodelle, GPL, Nutzungsverträge)\n  - Arbeitsrecht (insbesondere Besonderheiten des Arbeitsrechtes im IT-Recht)\n  - Markenrecht (Schutz von Software-Produkten)\n  - Patentrecht (Software als Gegenstand des Patentschutzes)\n  - Vertriebsrecht (vertriebsrechtliche Systeme und kartellrechtliche Fragestellungen)\n\nII. Onlinerecht:\n- Handelsplattformen\n- Recht der Provider\n- Domainrecht (insbesondere mit Schnittstellen zum Markenrecht)\n- Website-Betreuung, Linking-Vertrag\n- Musik-Homepagevertrag, Video-Film-Onlinelizenzverträge und Animations-Onlinelizenzverträge\n- Kundenbindungs- und Werbeverträge\n- Suchmaschinenmarketing (SEM)\n- Fernabsatz, b2b/b2c, inkl. komplexen Plattformlösungen\n- Social Media (inkl. Schnittstelle Arbeitsrecht, Markenrecht und Allgemeines Zivilrecht)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: -",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Spezielle Algorithmen",
+      "seite": 9,
+      "modulverantwortung": {
+        "full_name": "Robert Rettinger",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Robert Rettinger",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Teilnehmer der Veranstaltung können komplexe Algorithmen verstehen, diese in Programme umsetzen und die Ergebnisse bewerten.",
+      "inhalte": "Grundlagen der Mustererkennung; Klassifikationsalgorithmen: Nachbarschaftsklassifikation, Diskriminante, Clusteralgorithmen, Statische Klassifikation; Algorithmen zur Spracherkennung; Grundlagen der Sprachverarbeitung; DTW (Dynamic Time Warping); HMM (Hidden Markoff Model).",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: -",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Engelbrecht, Andries P.: Computational Intelligence, John Wiley and Sons, New York, 2002.",
+        "Marques de Sa. J.P.: Pattern Recognition, Concepts, Methods and Applications, Springer-Verlag, Berlin Heidelberg, 2001.",
+        "Paulus, Dietrich W.R.; Hornegger, Joachim: Applied Pattern Recognition, Vieweg-Verlag, Braunschweg/Wiesbaden, 2003.",
+        "Susen, Axel: Spracherkennung, Vde-Verlag, Düsseldorf, 1999."
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 30 Studierende.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Modellgetriebene Softwareentwicklung",
+      "seite": 11,
+      "modulverantwortung": {
+        "full_name": "Doga Arinir",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Doga Arinir",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben einen umfassenden Überblick über die Techniken der modellgetriebenen Softwareentwicklung erhalten. Sie sind in die Lage versetzt worden, die Techniken der MDSD in eigenen Projekten einzusetzen.",
+      "inhalte": "Modellierung mit der UML, domänenspezifische Sprachen (DSLs), MDSD-taugliche Zielarchitekturen, Codegeneratoren und Interpreter, Testen, aktuelle MDSD-Tools.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Softwaretechnische Grundkenntnisse (UML, Java Standard und Enterprise Edition), wie sie in einem Bachelor- oder Diplomstudiengang der (Angewandten) Informatik vermittelt werden.",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Stahl Thomas, Völter Markus, Efftinge Sven, Haase Arno (2007): Modellgetriebene Softwareentwicklung. dpunkt.verlag, Heidelberg"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Vertiefung Software Engineering",
+      "seite": 12,
+      "modulverantwortung": {
+        "full_name": "Doga Arinir",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Doga Arinir",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben fortgeschrittene Techniken des Softwareengineering kennen gelernt und können diese anwenden. Sie sind in der Lage, bekannte Techniken wie z.B. Softwaretests von einem übergeordneten Standpunkt aus zu betrachten und sie in den Entwicklungsprozess neu einzuordnen (z.B. Softwarewartung).",
+      "inhalte": "Es werden zentrale Themen des Software Engineerings aufgegriffen und detailliert bearbeitet. Dabei erhält der Studierende einen vertieften Einblick in die Themenbereiche: Konfigurationsmanagement; Softwaremetriken; Softwaretest und Integration; Softwareentwurfsmodelle (funktions-/daten-/objektorientiert); Architektur- und Entwurfsmuster.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Das Modul setzt Kenntnisse des Moduls 'Softwareengineering' voraus.",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Helmut Balzert: Lehrbuch der Software Technik; Bd. 1+2, Spektrum Verlag; 3. bzw. 1. Auflage, 2009 bzw. 1995",
+        "J. Goll, M. Dausmann: Architektur- und Entwurfsmuster in der Softwaretechnik; Springer Verlag 2013; ISBN 978-3-8348-2431-8",
+        "J. Goll: Methoden des Software Engineering",
+        "G. Starke: Effektive Software-Architekturen; Hanser Verlag 2008; ISBN 978-3-446-41215-6"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Effiziente Algorithmen",
+      "seite": 14,
+      "modulverantwortung": {
+        "full_name": "Robert Rettinger",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Robert Rettinger",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung; Lernteamcoaching (Selbststudium in Kleingruppen à 6 TN, Behandlung verbliebener offener Fragen in der Präsenzübung)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Teilnehmer lernen fortgeschrittene Methoden für den Entwurf und die Analyse effizienter Algorithmen kennen und können diese anwenden. Sie sind in der Lage, effiziente Algorithmen für typische Einsatzszenarien auszuwählen, zu implementieren und ihre Leistungsfähigkeit abzuschätzen. Kompetenzen: Vertiefung zum algorithmischen Denken, Methodenkompetenz, Analysefähigkeit, Synthesefähigkeit.",
+      "inhalte": "Dynamische Programmierung; Greedy Algorithmen; Vertiefung zu Graphalgorithmen (Kürzeste Wege, Flussalgorithmen); Effiziente zahlentheoretische Algorithmen (mit Anwendungen auf Kryptographie / Anschluss an Modul \"Kryptographie\"); Approximationsalgorithmen für komplexe Probleme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: grundlegendes Wissen über einfache Datenstrukturen (wie Stack/Queue, verkettete Liste, Baum, Hashtabelle o.ä.), inkl. deren Eigenschaften und Fähigkeit, diese selbständig zu implementien; Grundkenntnisse in Analysemethoden für Algorithmen (Laufzeit einfacher Algorithmen exakt und in O-Notation abschätzen können); Basiswissen zu mathematischen Grundlagen der Kryptografie (z.B. aus Modul \"Kryptografie\").",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Cormen, Leiserson, Rivest, Stein, Algorithmen - Eine Einführung, Oldenbourg Verlag, 4. Auflage 2013. (Ausgewählte Abschnitte ab Teil \"Fortgeschrittene Entwurfs- und Analysetechniken\")"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "NoSQL Datenbanken",
+      "seite": 16,
+      "modulverantwortung": {
+        "full_name": "Uwe Klug",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Uwe Klug",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben unterschiedliche Konzepte nicht relationaler Datenbanken kennen gelernt und können diese anwenden. Sie sind in der Lage, die dort eingesetzten Techniken, z.B. das MVCC Protokoll, von einem übergeordneten Standpunkt aus zu betrachten und sie in den Entwicklungsprozess neu einzuordnen (z.B. Softwarewartung).",
+      "inhalte": "Einführung in die theoretischen Grundlagen; CAP Theorem, BASE-Konzept, MVCC Protokoll, Map/Reduce-Technik; Kategorien für NoSQL Datenbanksysteme; Wide Column Stores, Document Stores, Key/Value-Stores; Anwendungen an Beispielsystemen, etwa CouchDB; HADOOP Technik; optional Einführung in spezielle Programmiersprachen für diese Systeme, z.B. JavaScript.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Das Modul setzt ausgewiesene Kenntnisse in relationalen Datenbanken voraus.",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Edlich/Friedland/Hampe/Brauer/Brückner: NoSQL; Hanser Verlag 2011",
+        "Joe Lennon: Beginning CouchDB, Apress, 2009",
+        "Marc Boeker: MongoDB, entwickler.press, 2010",
+        "Clemes Gull: Web-Applikatonen entwickeln mit NoSQL; Franzis Verlag, 2011"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 30 Studierende.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "IT-Management",
+      "seite": 18,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden können aus der Unternehmensstrategie und den Geschäftsanforderungen sowie aus den Geschäftsprozessen in einem kontinuierlichen Prozess die Anforderungen an eine IT-Organisation bestimmen. Hieraus leiten die Studierenden die Ziele einer IT-Organisation ab und entwickeln die IT-Strategie eines Unternehmens. Die Studierenden besitzen die Kompetenz, aus der IT-Strategie die strategische Planung der IT-Architektur für ein Unternehmen durchzuführen. Sie sind in der Lage, ein auf Kennzahlen basierendes Controllingsystem für ein Unternehmen aufzubauen und können eine IT-Organisation damit strategisch und operativ steuern. Im zweiten Teil der Lehrveranstaltung steht das operative Management der IT-Landschaft sowie die Organisation und Führung der IT-Organisation eines Unternehmens im Vordergrund. Die Studierenden kennen die grundlegenden Strukturen und Prozesse zum operativen Management der IT-Services. Die Studierenden sind in der Lage, unterschiedliche Rollen im IT-Service Management einzunehmen und können eine IT-Infrastruktur effektiv und effizient betreiben. In diesem Zusammenhang berücksichtigen sie auch die Grundlagen des IT-Risikomanagements und des IT-Sicherheitsmanagements. Darüber hinaus wissen die Studierenden, wie die IT-Service-Management-Zertifizierung eines Unternehmens durchgeführt werden kann.",
+      "inhalte": "Analyse und Dokumentation von Geschäftsprozessen; Von der Geschäftsstrategie zur IT-Strategie (Business Alignment); Enterprise Architecture Management; Wirtschaftlichkeitsbeurteilung von IT-Investitionen, IT-Projekten und IT-Einsatz; IT-Controlling (Kennzahlensysteme und Scorecards sowie deren Messgrößen); IT-Service-Management Frameworks am Beispiel von ITIL und CobiT (inkl. Risiko- und Sicherheitsmanagement); Prozessreifegrad am Beispiel von CMMI; IT-Service-Management Zertifizierung gemäß ISO/IEC 20000; IT-Sicherheits-Zertifizierung gemäß ISO/IEC 27001",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Tietmeyer, Ernst: Handbuch IT-Management; 2. Auflage; Hanser, 2007",
+        "Bernhard, M.G.; Blomer, R.; Bonn, L.: Strategisches IT-Management, Band 1; symposion, 2003",
+        "Bernhard, M.G.; Blomer, R.; Bonn, L.: Strategisches IT-Management, Band 2; symposion, 2003",
+        "Brenner, Walter; Witte, Christoph: Erfolgsrezepte für CIOs; Hanser, 2007"
+      ],
+      "sonstige_informationen": "Literaturauswahl",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Netzökonomie",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Andreas de Vries",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas de Vries",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studenten können den Betrieb von Software aus verschiedenen Blickwinkeln heraus in einem unternehmensnahen, stark vernetzten Umfeld unter betriebswirtschaftlichen Aspekten einzuschätzen und angemessene Schlußfolgerungen für den praktischen Einsatz daraus ziehen.",
+      "inhalte": "Netzwerktheorie: Mathematik und Algorithmik (Graphentheorie, Netzwerkstukturen und Small-World-Phänomen); Netzwerkeffekte (Externalitäten und Braess-Paradoxon, Diffusion in Netzwerken, Kaskaden und Viralität); Geschäftsmodelle der digitalen Wirtschaft (Big Data und Information als Ware, Social Media und Soziale Netzwerke, Online-Marketing); Statistische Analyseverfahren und Data Mining; Cybersicherheit",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Gute Programmierkenntnisse in C++, Grundlagenkenntnisse in Kryptographie",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Diestel, R.: Graph Theory. Berlin Heidelberg: Springer-Verlag, 2010",
+        "Easley, D.; Kleinberg, J.: Networks, Crowds, and Markets. Reasoning about a Highly Connected World. Cambridge New York: Cambridge University Press, 2010",
+        "Kaderali, F.; Poguntke, W.: Graphen, Algorithmen, Netze. Grundlagen und Anwendungen in der Nachrichtentechnik. Braunschweig Wiesbaden: Vieweg, 1995",
+        "Knieps, G.: Netzökonomie: Grundlagen - Strategien - Wettbewerbspolitik. Wiesbaden: Gabler Verlag, 2007",
+        "Newman, M. E. J.: Networks. An Introduction. Oxford New York: Oxford University Press, 2010"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Projekt",
+      "seite": 22,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "Dozenten der Angewandten Informatik",
+          "title": null
+        }
+      ],
+      "workload_stunden": 450,
+      "credits": 18,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester und Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "405 h",
+      "lehrformen": "Seminar: 4 SWS / 45 h; Bestandteile des Ablaufes können, je nach Art und Ziel der jeweiligen Veranstaltung, folgende Elemente sein: Festlegung der Aufgabenstellung durch Aufgabenbeschreibung, Pflichtenheft und Literaturliste; Auftaktveranstaltung für die Teilnehmer eines Projektes oder alle Teilnehmer aller Projekte des laufenden Semesters; Zwischenpräsentation / Abschlusspräsentation; Schriftliche Ausarbeitung (bei Software-Erstellung zusätzlich Programmquellen, Nutzer- und Entwicklungsdokumentation)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Erweiterung und Vertiefung der Inhalte einzelner Veranstaltungen; Erarbeitung eigene Beiträge zu laufenden Forschungs- und Entwicklungsarbeiten; Lösung komplexer Aufgabenstellungen im Team oder in Einzelarbeit; Heranführung an selbständiges und forschungsbezogenes Arbeiten",
+      "inhalte": "Durchführung von Einzel- oder Gruppenprojekten; Die Aufgabenstellungen kommen aus den Bereichen der Lehrgegenstände des Master-Studienganges und den laufenden Forschungs- und Entwicklungsarbeiten des Fachbereiches.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: in der Regel Kenntnisse in dem zu vertiefenden Gebiet, die durch den erfolgreichen Besuch der einschlägigen Lehrveranstaltungen nachgewiesen wurden.",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Projektarbeit (§26 MPO)",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "12/120 in 6-semestriger bzw. 12/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Themenspezifisch im Einzelfall festzulegen."
+      ],
+      "sonstige_informationen": "geplante Gruppengröße i.d.R. 1 Studierender",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Funktionale und Logische Programmierung",
+      "seite": 24,
+      "modulverantwortung": {
+        "full_name": "Andreas Steins",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Steins",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben die deklarative Programmierung als Gegenstück zur imperativen Programmierung kennengelernt. Sie sind in die Lage versetzt worden, die Einsetzbarkeit dieser Programmierparadigmen für eigene Projekte einzuschätzen.",
+      "inhalte": "Einführung in die Logische Programmierung mit Prolog, die Funktionale Programmierung mit Clojure, einem modernen Lisp-Dialekt, und funktionale Erweiterungen objektorientierter Programmiersprachen am Beispiel von Scala.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Softwaretechnische Grundkenntnisse (Java Standard Edition), wie sie in einem Bachelor- oder Diplomstudiengang der (Angewandten) Informatik vermittelt werden.",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung"
+      ],
+      "literatur": [
+        "W.F. Clocksin, C.S. Mellish: \"Programming in Prolog\". Springer-Verlag 1994",
+        "Stefan Kamphausen, Tim Oliver Kaiser: \"Clojure - Grundlagen, Concurrent Programming, Java\", dpunkt.verlag 2010",
+        "Dean Wampler: \"Programming Scala\", O'Reilley 2008, Online: http://programming-scala.labs.oreilly.com/"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul Anwendungsentwicklung; geplante Gruppengröße 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Compilerbau und formale Sprachen",
+      "seite": 26,
+      "modulverantwortung": {
+        "full_name": "Robert Rettinger",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Robert Rettinger",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden verstehen die Struktur und Verarbeitung formaler Sprachen. Sie erkennen die theoretischen und praktischen Grenzen der Informatik. Sie sind in der Lage, die Theorie auf den Compilerbau zu übertragen und auf kleine praktische Aufgabenstellungen anzuwenden.",
+      "inhalte": "Kontextfreie Sprachen; Endliche Automaten; Keller-Automaten; Chomsky-Hierarchie; Scanner und Parser (Elemente des Compilerbaus); Grundlagen der Berechenbarkeits- und Komplexitätstheorie",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Mathematische Kenntnisse, wie sie in einem Bachelor- oder Diplomstudiengang der Informatik oder einer Ingenieur- oder Naturwissenschaft erworben werden. Programmierkenntnisse in C/C++ oder einer Skriptsprache.",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Rolf Socher: Theoretische Grundlagen der Informatik, Hanser Verlag, 3. Auflage, 2008.",
+        "M. Sipser: Introduction to the Theory of Computation, Cengage Learning Services, 2. Auflage, 2006.",
+        "Uwe Schöning: Theoretische Informatik kurz gefasst, Spektrum Akademischer Verlag, 5. Auflage, 2008."
+      ],
+      "sonstige_informationen": "geplante Gruppengröße 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Moderne Web-Frameworks",
+      "seite": 28,
+      "modulverantwortung": {
+        "full_name": "Andreas Steins",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Steins",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben fortgeschrittene Kenntnisse zur Erstellung moderner, hoch skalierbarer Web-Anwendungen. Im Vordergrund stehen dabei ereignisgetriebene Architekturen wie node.js oder Play sowie kompenentenbasierte Techniken wie Apache Wicket oder Vaadin.",
+      "inhalte": "Der Inhalt der Lehrbriefe umfasst die Themen: Ereignisgetriebene Architekturen; Hohe Skalierbarkeit; Komponentenorientierte Frameworks; Single Page Anwendungen. Im Praktikum werden darauf abgestimmte Präsenzaufgaben bearbeitet. Dabei wird eine einfache Webanwendung erstellt und an die verschieden Architekturen angepasst.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhalt: Das Modul setzt die Inhalte der Module Grundlagen der Informatik, Java-Programmierung 1, Datenbanken, Internettechnologien voraus.",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Usability Engineering",
+      "seite": 30,
+      "modulverantwortung": {
+        "full_name": "Uwe Klug",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Uwe Klug",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben die Techniken des Usability Engineerings zur Untersuchung kennengelernt und sind in der Lage, sie in praktischen Situationen anzuwenden und in fachlichen Diskussionen fachlich fundierte Beiträge zu erbringen.",
+      "inhalte": "Bei diesem speziellen Vertiefungsgebiet des Softwareengineerings geht es um die systematische Entwicklung von Benutzeroberflächen für klassische Softwareprodukte und auch Web-Applikationen. Besonderes Gewicht besitzt dabei die Gebrauchstauglichkeit der Anwendung. Aufbauend auf die Methoden des Softwareengineerings wird ein Vorgehensmodell für einen benutzerzentrierten Entwurfsprozess vorgestellt, die kritische Analyse von existierenden Benutzeroberflächen insbesondere unter Einsatz eines Usability Labors betrachtet und Hinweise und Regeln zur Gestaltung von Dialogen und Fenstern gegeben.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Das Modul setzt Kenntnisse des Moduls 'Softwareengineering' voraus.",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Usability praktisch umsetzen, 1., Hrsg. Heinsen, Sven Vogt, Petra, München, Carl Hanser Verlag",
+        "Leitfaden Usability, Hrsg. DATech Deutsche Akkreditierungsstelle Technik in der TGA GmbH, Frankfurt, http://www.datech.de.",
+        "Mayhew, Deborah; The Usability Engineering Lifecycle: A Practitioner's Handbook for User Interface Design, Morgan Kaufmann",
+        "Nielsen, Jacob; Usability Engineering, Morgan Kaufmann",
+        "Richter, Michael Flückiger, Markus D.; Usability Engineering kompakt: Benutzbare Software gezielt entwickeln, 1., Spektrum Akademischer Verlag",
+        "Brau, Henning Sarodnick, Florian; Methoden der Usability Evaluation - Wissenschaftliche Grundlagen und praktische Anwendung, Bern, Huber Verlag",
+        "Balzert, Heide Klug, Uwe Pampuch, Anja; Webdesign & Web-Usability; W3L-Verlag"
+      ],
+      "sonstige_informationen": "Literatur siehe Literaturliste.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Microsoftbasierte Serverbetriebssysteme",
+      "seite": 32,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen (Die Umsetzung der Selbstlernphasen soll unter Verwendung der Microsoft IT-Academy, einer E-Learning-Plattform, erfolgen.) Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden verfügen über einen Lernstand, der dem des MCSE Server Infrastructure, MCSE Desktop Infrastructure und MCSE Private Cloud entspricht. Die Studierenden können im Anschluss an das Modul die drei MCSE-Zertifizierungen ablegen.",
+      "inhalte": "Entwurf, Implementierung und Konfiguration einer erweiterten Server-Infrastruktur; Implementierung einer Desktop-Infrastruktur und einer Desktop-Applikationsumgebung; Planung, Konfiguration und Bereitstellung einer Private Cloud; Überwachung und Betrieb einer Private Cloud mit System Center 2012.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: - Inhaltlich: Mathematische Grundkenntnisse, wie sie in einem Bachelor- oder Diplomstudiengang der Informatik, der Ingenieurwissenschaften oder der Naturwissenschaften vermittelt werden.",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Klausur, semesterabschließende schriftliche Ausarbeitung oder mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Unixbasierte Serverbetriebssysteme",
+      "seite": 33,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden lernen die wichtigsten Konzepte der UNIX-/Linux-Systemadministration für Server-Systeme kennen und können sie anschließend in der Praxis anwenden.",
+      "inhalte": "Backups; Syslog, Log-Files, Monitoring; Software-Installation und Software-Verwaltung; Booten und Systeminitialisierung; Kernel, Module und Treiber; Systemsicherheit; Leistungsmessung und Leistungsbeurteilung; E-Mail; Druckdienste",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Mathematische Grundkenntnisse, wie sie in einem Bachelor- oder Diplomstudiengang der Informatik, der Ingenieurwissenschaften oder der Naturwissenschaften vermittelt werden.",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Evi Nemeth; Garth Snyder; Trent Hein; Ben Whaley: UNIX and LINUX System Administration Handbook. Pearson Education Inc, 2011",
+        "Aeleen Frisch: Essential System Administration. O'Reilly Media, 3rd edition, August 15, 2002",
+        "Garfinkel; Gene Spafford; Alan Schwartz: Practical UNIX and Internet Security. O'Reilly Media, 3rd Edition, 2003"
+      ],
+      "sonstige_informationen": "Literatur siehe Angaben im Modulhandbuch auf Seite 34.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Netzwerksicherheit",
+      "seite": 35,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); Selbststudium in Form von Lernbriefen, Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden analysieren die Sicherheit von IP-basierten Kommunikationsnetzen und erkennen Bedrohungen und Schwachstellen der Netzwerksicherheit. Untersucht werden die Risiken und Gefahren, die mit der Ausnutzung von Schwachstellen in Protokollen und Anwendungen sowie fehlender Sicherheits-Policies in Unternehmen einhergehen. An praktischen Beispielen betrachten die Studierenden den Ablauf und die Strategie von Angriffen und leiten daraus Maßnahmen für den sicheren Betrieb von vernetzten IT-Systemen ab. Die praktischen Aspekte der IT-Sicherheit und der (Un-)Sicherheit von konkreten Verfahren und Produkten.",
+      "inhalte": "Einige Grundbegriffe der IT-Sicherheit; Schutzziele (Vertraulichkeit, Integrität, Authentizität, Verfügbarkeit); Bedrohungen, Angreifertypen, Angriffsszenarien, (Un)Sicherheiten; Angriffe auf die Verfügbarkeit von IT-Systemen (Sync-Flooding, DOS, DDOS, Bot-Netze); Abhören und Manipulation von Kommunikationsbeziehungen (ARP-, IP-, DNS-Spoofing); Entwicklung und Umsetzung eines Sicherheitskonzepts, der Security-Policies sowie der Security-Strategy für ein Unternehmen; Schutz der Netzwerkinfrastruktur; Absichern der aktiven Netzwerkkomponenten; AAA; Sicherheit auf der Schicht 2; Sicherheit auf der Schicht 3; Überwachung und Abschwächung von Bedrohungen; Die Überwachungs-Strategie; Absichern der Netzwerkkomponenten; Access Control Lists und Firewall-Architekturen; (Un-)Sicherheit von Anwendungsprotokollen: SMTP, HTTP, FTP; WLAN-Sicherheit: WEP, WPA, WPA2",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Rechnernetze 1, Kryptographie",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Eckert, Claudia; Netzwerksicherheit Konzepte Verfahren Protokolle; Oldenbourg Wissenschaftsverlag; 2013; 8. Aufl.",
+        "Schmeh, Klaus; Kryptografie; dpunkt-Verlag; 2009; 4. Aufl.",
+        "Schneider, Bruce; Angewandte Kryptographie: Protokolle, Algorithmen und Sourcecode in C; Pearson Studium; 2006",
+        "Schneider, Bruce; Secrets and Lies; Wiley; 2001",
+        "Mitnick, Kevin; Die Kunst der Täuschung; mitp; 2003",
+        "Singh, Simon; Geheime Botschaften; dtv; 2012; 11. Aufl.",
+        "Barker, Keith; CCNA Security 640-554 Official Cert Guide; Pearson; 2013",
+        "www.BSI.de",
+        "www.rsalabs.com",
+        "www.ccc.de"
+      ],
+      "sonstige_informationen": "Literaturauswahl und Weblinks siehe Modulbeschreibung.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Cloud Computing",
+      "seite": 37,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 6,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "25 h",
+      "selbststudium": "125 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Ziel ist es, den Studierenden einen Einstieg in das Thema Cloud Computing zu vermitteln. Nach der Veranstaltung kennen sie verschiedene Cloud-System-Ansätze und können sie in der Praxis anwenden.",
+      "inhalte": "Grundlagen Cloud Computing; Private Cloud und Virtual Private Cloud; Implementierung einer Desktop-Infrastruktur und einer Desktop-Applikationsumgebung; Hybrid Cloud und Cloud-Sicherheit; Public Cloud und Community Cloud; direkte Planung und Implementierung von Private Clouds.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: -; Inhaltlich: Vorlesung Serverbetriebssysteme MS für den Themenbereich Private Cloud",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "6/120 in 6-semestriger bzw. 6/90 in 5-semestriger Variante",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Bitkom. (2013). Leitfaden Cloud Computing. Berlin: Bitkom.",
+        "BSI. (2013). Grundlagen Cloud Computing. Abgerufen am 20.11.2013 von https://www.bsi.bund.de/DE/Themen/CloudComputing/Grundlagen/Grundlagen_node.html",
+        "Bundesamt für Sicherheit in der Informationstechnik. (2013). Notfallmanagement mit der Cloud für KMUs. Bonn: BSI.",
+        "Bundesamt für Sicherheit in der Informationstechnik. (2013). Sicherheitsempfehlungen für Cloud Computing Anbieter. Bonn: BSI.",
+        "Farley, M. (2013). Rethinking Enterprise Storage: A Hybrid Cloud Model. Microsoft Press.",
+        "Mehner, P. (2013). Developing Cloud Applications with Windows Azure™ Storage. Microsoft Press.",
+        "Microsoft Learning. (2013). Configuring and Deploying a Private Cloud with System Center 2012. Abgerufen am 17.11.2013 von http://www.microsoft.com/learning/en-us/course.aspx?ID=10751A",
+        "Microsoft Learning. (2013). Monitoring and Operating a Private Cloud with System Center 2012. Abgerufen am 17.11.2013 von http://www.microsoft.com/learning/en-us/course.aspx?ID=10750A",
+        "Rountree, D. (2013). Windows 2012 Server Network Security. Elsevier / Syngress."
+      ],
+      "sonstige_informationen": "Definition (n. BSI (2013) s.o.): Cloud Computing bezeichnet das dynamisch an den Bedarf angepasste Anbieten, Nutzen und Abrechnen von IT-Dienstleistungen über ein Netz. Angebot und Nutzung dieser Dienstleistungen erfolgen dabei ausschließlich über definierte technische Schnittstellen und Protokolle. Die Spannbreite der im Rahmen von Cloud Computing angebotenen Dienstleistungen umfasst das komplette Spektrum der Informationstechnik und beinhaltet unter anderem Infrastruktur (z. B. Rechenleistung, Speicherplatz), Plattformen und Software.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Masterarbeit",
+      "seite": 39,
+      "modulverantwortung": {
+        "full_name": "Ein(e) betreuender(r) Professor(in) der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Ein(e) betreuender(r) Professor(in) der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 500,
+      "credits": 20,
+      "studiensemester": "5. bzw. 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester und Sommersemester",
+      "kontaktzeit": "50 h",
+      "selbststudium": "450 h",
+      "lehrformen": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch den/die beteiligte(n) Professor(in)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Erlangung der Fähigkeit zur eigenständigen erfolgreichen Bearbeitung einer praxisrelevanten wissenschaftlich-technischen Fragestellung. Methodische und inhaltliche Vorbereitung der Abschlussarbeit und damit Erlangung der Fähigkeit, diese erfolgreich zu absolvieren. Ausbildung und Training von überfachlichen Kompetenzen sowie Schlüssel- und Methodenkompetenzen",
+      "inhalte": "Vorzugsweise anwendungsorientierte und damit berufsfeldorientierte Fragestellungen aus dem Gesamtbereich der im Studium vermittelten Wissensgebiete - nach Möglichkeit in Zusammenarbeit mit Industrieunternehmen und inhaltlich die Abschlussarbeit vorbereitend.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "mind. 75 ECTS bei 6- bzw. 45 ECTS bei 5-semestriger Variante",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Masterarbeit (schriftliche Ausarbeitung)",
+      "voraussetzungen_credits": "bestandene Masterarbeit",
+      "stellenwert_note": "20/120",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "-",
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "seite": 40,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "Ein(e) betreuender(r) Professor(in) der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 100,
+      "credits": 4,
+      "studiensemester": "5. bzw. 6. Sem.",
+      "dauer": "-",
+      "haeufigkeit_angebot": "Wintersemester und Sommersemester",
+      "kontaktzeit": "1 h",
+      "selbststudium": "99 h",
+      "lehrformen": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch den/die beteiligte(n) Professor(in)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Fähigkeit zur Darstellung einer Problemlösung aus einer wissenschaftlich-technischen Fragestellung.",
+      "inhalte": "Darstellung einer vorzugsweise anwendungsorientierten und damit berufsfeldorientierten Fragestellungen aus dem Gesamtbereich der im Studium vermittelten Wissensgebiete - nach Möglichkeit in Zusammenarbeit mit Industrieunternehmen und inhaltlich die Abschlussarbeit darstellend.",
+      "fachbereich": "Informatik",
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: Absolvierte Masterarbeit; Inhaltlich: Absolvierte Masterarbeit",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "4/120",
+      "lehr_und_lernformen": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch den/die beteiligte(n) Professor(in)",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Informatik"
+    }
+  ],
+  "modules_not_found": []
+}

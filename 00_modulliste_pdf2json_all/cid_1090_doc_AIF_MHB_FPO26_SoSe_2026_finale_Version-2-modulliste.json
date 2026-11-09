@@ -1,0 +1,2315 @@
+{
+  "studiengang": "Bachelor Studiengang Angewandte Informatik",
+  "modules": [
+    {
+      "modulbezeichnung": "Wissenschaftliches Arbeiten",
+      "seite": 5,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "a) 2 SWS / 22,5 h Vorlesung; b) 2 SWS / 22,5 h Übung",
+      "lehr_und_lernform": "Vorlesung / seminaristischer Unterricht (50%), Anwendung (50%) mit Rechercheübungen in Zusammenarbeit mit der Bibliothek, praktische Übungen (Textsatz / Formelsatz, Quell-/ Literaturdatenbank), Textwerkstatt, Arbeit in Kleingruppen, Einübung von Präsentation wissenschaftlicher Erkenntnisse",
+      "qualifikationsziele": "Die Studierenden erlangen praktische Recherchefähigkeiten. Sie können Quellen auswählen und beurteilen und kennen grundlegende Methoden und Kriterien wissenschaftlichen Arbeitens in der Informatik. Die Studierenden kennen unterschiedliche Textarten und können selbständig einfache Texte mit methodisch-wissenschaftlichem Anspruch schreiben. Zu den hier zu erwerbenden Kompetenzen zählen die selbständige Literaturrecherche, korrektes Zitieren, Erstellen eines Exposé, zielgruppengerechtes Schreiben sowie der Umgang mit dem Textsatzsystem LaTeX.",
+      "inhalte": "Prinzipien wissenschaftlichen Arbeitens, Kriterien für wissenschaftliche Qualität; Vorgehensweise und Zeitplanung beim wissenschaftlichen Arbeiten; Techniken der Bibliotheksrecherche & Quellenbeschaffung, -bewertung, -auswertung, mit Anwendung auf IT-Fragestellungen, Angabe von Fundstellen / Quellen, Zitat / Plagiat; Erstellen und Abstimmen eines Exposés; Textarten, Kriterien zu sprachlicher Qualität von Texten, Schreibprozess / Bearbeitung von Texten; Präsentation, Poster, Bericht / schriftliche Ausarbeitung; Erstellen und Gestalten von Abbildungen und Tabellen; Grundzüge Urheberrecht, Open Access / Open Data; KI & wissenschaftliches Arbeiten: Einsatzmöglichkeiten und Grenzen, verantwortlicher Umgang; Umgang mit Bias",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Prozessorientierte Prüfungsleistung (gemäß FPO)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung / seminaristischer Unterricht (50%), Anwendung (50%) mit Rechercheübungen in Zusammenarbeit mit der Bibliothek, praktische Übungen (Textsatz / Formelsatz, Quell-/ Literaturdatenbank), Textwerkstatt, Arbeit in Kleingruppen, Einübung von Präsentation wissenschaftlicher Erkenntnisse",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Balzert et al., Wissenschaftliches Arbeiten: Ethik, Inhalt & Form wiss. Arbeiten, Handwerkszeug, Quellen, Projektmanagement, Präsentation, Springer Campus, 2017.",
+        "Bänsch et al., Wissenschaftliches Arbeiten, De Gruyter Oldenbourg, 2020."
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: b) 25 Studierende",
+      "studiengang": "Bachelor Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Informatik 1",
+      "seite": 7,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "5 SWS / 56,25 h",
+      "selbststudium": "123,75 h",
+      "lehrformen": "a) 2 SWS / 22,5 h Vorlesung; b) 3 SWS / 33,75 h praktische Übung",
+      "lehr_und_lernform": "Studierenden-zentriertes Lernen mit Arbeit in Kleingruppen (5-6 Studierende: Lernteamcoaching und Gruppenpuzzle), im Plenum sowie in Einzelarbeit. Unter Anleitung der Lehrenden planen und steuern die Studierenden ihren eigenen Lernprozess und können dazu auf ausgewählte Texte aus Lehrbüchern, die mittels Lernteamcoaching gemeinsam erarbeitet werden, sowie auf einen Pool von vorbereiteten strukturierten Lernmaterialien zu den jeweiligen Einzelthemen zurückgreifen. Dazu Aufgaben auf Moodle, Stationenlernen, Lernkartei sowie nachbereitende Vorlesung zur Lernstandssicherung. Der Lernfortschritt wird durch veranstaltungsbegleitende Teilprüfungen gesichert. In Zusammenarbeit mit dem parallel stattfindenden Modul \"Grundlagen der Informatik 3\" wird dabei auch semesterübergreifend gearbeitet. Die fortgeschrittenen Studierenden leiten dabei die Erstsemester an, geben ihnen individuell Wissen zum Stoff von \"Grundlagen der Informatik 1\" weiter, stehen für Rückfragen/Fachgespräche dazu zur Verfügung und begleiten sie bei ihrem Lernprozess. Die drei Module \"Grundlagen der Informatik 1\", \"Grundlagen der Informatik 2\" und \"Grundlagen der Informatik 3\" bilden sowohl inhaltlich als auch vom Kompetenzerwerb her einen zusammenhängenden Zyklus: Im Modul \"Grundlagen der Informatik 1\" wird die Basis für das Folgemodul \"Grundlagen der Informatik 2\" gelegt. Zugleich unterstützen die erfahreneren Studierenden aus \"Grundlagen der Informatik 3\" den Einstieg ins selbständige Lernen.",
+      "qualifikationsziele": "Die Studierenden kennen und können fundamentale Paradigmen, Fakten und Methoden der angewandten Informatik anwenden. Sie kennen und verstehen exemplarische Algorithmen für grundlegende Probleme der Informatik (algorithmisches Denken). Sie kennen und können erste, einfache Methoden für den Entwurf und die Analyse effizienter Algorithmen anwenden (Rekursion, Memoisation). Sie können einfache Aufwandsschätzungen für IT-Systeme durchführen. Kompetenzen: algorithmisches Denken, Methodenkompetenz sowie das Planen, Initiieren und Durchführen von Besprechungen mit Mitstudierenden unter Anleitung und Mitarbeit in bzw. Steuerung von Gruppenprozessen (Moderation beim Lernteamcoaching).",
+      "inhalte": "Informationsdarstellung, Zahldarstellung: Ganz-/Festpunktzahlen inkl. arithmetischer Operationen; Gleitpunktzahlen nach IEEE 754 inkl. arithmetischer Operationen und Genauigkeit der Darstellung; Einführung in algorithmisches Denken am Beispiel vom \"Schnellen Potenzieren\" und einfachen mathematischen/zahlentheoretischen Algorithmen; Darstellung von Geoinformation, einfache Geoalgorithmen; Aufwandsschätzung; Laufzeitmessung auf Basis eigener Implementierungen: Messmethodik, Ergebnisdarstellung; einfache Optimierungsprobleme; Einführung in Graphen; reguläre Ausdrücke, Sprachen, Funktionen und Quantoren.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Prozessorientierte Prüfungsleistung (gemäß FPO)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Cormen, Leiserson, Rivest, Stein: Algorithmen - Eine Einführung, Oldenburg Wissenschaftsverlag",
+        "Gumm, Sommer: Informatik, De Gruyter",
+        "de Lange: Geoinformatik, Springer (Kap. 2, 4.1., 4.2)",
+        "Kopec: Algorithmen in Python, Rheinwerk Computing"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: b) bis 20 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Mathematik 1",
+      "seite": 9,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Uwe Gogolin",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "6 SWS / 67,5 h",
+      "selbststudium": "112,5 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesungen mit begleitenden Übungen in Kleingruppen (< 25 Teilnehmer*innen). Die vorgestellten Verfahren werden an Beispielen angewandt und vertieft. Die Ergebnisse werden in Form von Impulsvorträgen vorgestellt und im Plenum diskutiert.",
+      "qualifikationsziele": "Dieses Modul legt die Grundlagen der Differenzial- und Integralrechnung für Funktionen einer Veränderlichen. Die Studierenden sollen dabei das Verständnis für die grundlegenden Prinzipien der Analysis entwickeln und die Grundbegriffe und -techniken sicher beherrschen können. Darüber hinaus sollen die mathematische Arbeitsweise an konkreten Fragestellungen erlernt, mathematische Intuition entwickelt und die Entwicklung der Analysis exemplarisch an zentralen Begriffen nachvollzogen werden.",
+      "inhalte": "Mengen und Mengenoperationen, Zahlensysteme; Gleichungen und Ungleichungen sowie Binomischer Lehrsatz; Folgen; Funktionen und Kurven; Differenzialrechnung; Integralrechnung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Keine angegeben (Formal: ; Inhaltlich: )",
+      "pruefungsvoraussetzungen": "Studienleistung für Übung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Papula, Lothar; Mathematik für Ingenieure und Naturwissenschaftler Band 1; Vieweg + Teubner, Wiesbaden",
+        "Papula, Lothar; Mathematische Formelsammlung für Ingenieure und Naturwissenschaftler; Vieweg + Teubner, Wiesbaden",
+        "Papula, Lothar; Mathematik für Ingenieure und Naturwissenschaftler Anwendungsbeispiele; Vieweg, Wiesbaden"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 25 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Einführung in die Programmierung",
+      "seite": 10,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "6 SWS / 67,5 h",
+      "selbststudium": "112,5 h",
+      "lehrformen": "Vorlesung, Übung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden erhalten einen umfassenden Einblick in die Grundlagen der Programmierung mit Python. Sie lernen, wie sie die Sprache effektiv für die Lösung realer Probleme einsetzen können, entwickeln durch praktische Beispiele und Übungen ein intuitives Verständnis für den Aufbau und die Funktionsweise einfacher Programme und lernen Python als Multi-Paradigmensprache kennen, die prozedurales, objektorientiertes und in begrenztem Umfang funktionales Programmieren unterstützt. Die Kursstruktur fördert kontinuierliches Lernen und die Anwendung theoretischer Konzepte durch regelmäßige praktische Übungen und Projekte. Am Ende des Kurses sind die Studierenden in der Lage, eigene kleine bis mittelgroße Python-Programme zu schreiben, bestehenden Code zu analysieren und zu verbessern sowie grundlegende Algorithmen und Datenstrukturen zu implementieren. Ziele des Kurses sind insbesondere: Vermittlung der grundlegenden Funktionen der Programmiersprache Python; Ermöglichung des Schreibens prozeduraler sowie grundlegend objektorientierter und funktionaler Programme in Python; Einführung wichtiger Datenstrukturen und Algorithmen anhand von Python-Programmen; Erweiterung des Funktionsumfangs von Programmen durch geeignete Module aus der Python-Standardbibliothek; Unterstützung beim Verständnis der Grundlagen der Programmierung und von Entwurfsmustern; Vermittlung professioneller Programmiertechniken und guten Programmierstils. Nach Abschluss des Kurses können die Studierenden grundlegende Python-Programme entwickeln und debuggen, Konzepte der prozeduralen und objektorientierten Programmierung verstehen und anwenden, verschiedene Datenstrukturen in Python effektiv nutzen, Modularität und wiederverwendbaren Code durch Funktionen und Klassen fördern sowie grundlegende Algorithmen implementieren und deren Anwendung verstehen.",
+      "inhalte": "Einführung in die (Python-) Programmierung: Ausführen von Python-Code (interaktive Sitzungen, Befehlszeile, Jupyter Notebooks), grundlegende Sprachelemente (Datentypen und Operationen, Bezeichner, skalare und sequenzielle Datentypen, Kontrollfluss, String-Manipulation). Funktionen: Argumente, Rückgabewerte, Rekursion. Ein-/Ausgabe: Standardausgabe, Dateien. Modularisierung: Module und Pakete, Standardbibliothek. Nicht-imperative Programmierparadigmen: Grundlagen der Objektorientierung (Klassen und Objekte, Attribute und Methoden, Vererbung), funktionale Programmierung (Lambda-Funktionen, Funktionen höherer Ordnung), aspektorientierte Programmierung (Dekoratoren). Programmierstil: Ausnahmebehandlung, Testen von Programmen, effiziente Programmierung, Laufzeiten messen/Benchmarking. Ausgewählte Pakete der Standardbibliothek: Systemzugriffe (z.B. os, sys, subprocess), Mathematik und Statistik (z.B. math, random), Daten und I/O (z.B. json, csv, pickle, io), Webzugriffe und Web-Services (z.B. http, urllib, socket).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angaben; Inhaltlich: keine Angaben",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung mit begleitenden Übungen und Praktika (in Kleingruppen)",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Charles R. Severance: Python for Everybody: Exploring Data in Python 3",
+        "Eric Matthes: Python Crashkurs, dpunkt Verlag",
+        "Wes McKinney: Datenanalyse mit Python, O'Reilly",
+        "Johannes Ernesti, Peter Kaiser: Python 3 - Das umfassende Handbuch, Rheinwerk"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße im Praktikum: c) 25 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Rechnerarchitektur",
+      "seite": 12,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung und Praktikum",
+      "lehr_und_lernform": "Vorlesung und Praktikum",
+      "qualifikationsziele": "Die Studierenden erhalten einen Einblick in die Technologie und Architektur moderner Computersysteme. Sie können den Aufbau eines Rechners beschreiben und das Zusammenwirken von Hardware und Software erklären. Sie kennen die Grundprinzipien von Befehlssätzen und können kleine Assemblerprogramme für einen bekannten Befehlssatz entwickeln. Die Studierenden können Elemente der Prozessorarchitektur auf Mikroarchitekturebene benennen und Methoden zur Leistungsbewertung von Prozessoren einsetzen.",
+      "inhalte": "Aufbau von Computersystemen; Grundlagen der Digitaltechnik; Befehlssätze; Mikroarchitektur; Speicherhierarchie; Leistungsbewertung; Moderne Prozessorarchitekturen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angaben; Inhaltlich: keine Angaben",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "David A. Patterson und John L. Hennessy: Rechnerorganisation und Rechnerentwurf - Die Hardware/Software-Schnittstelle, De Gruyter, 2016",
+        "David A. Patterson und John L. Hennessy: Computer Organization and Design - The Hardware/Software Interface. MIPS Edition, Morgan Kaufmann, 2013",
+        "John P. Hayes: Computer Architecture and Organization, McGraw-Hill, 1998",
+        "John P. Hayes: Introduction to Digital Logic Design, Addison-Wesley, 1993",
+        "Axel Böttcher: Rechneraufbau und Rechnerarchitektur, Springer, 2006"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße im Praktikum: 20 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Programmierpraktikum (Einführung in das projektorientierte Arbeiten)",
+      "seite": 14,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung und problemorientiertes Lernen in Kleingruppen zu je 4-5 Studierenden",
+      "lehr_und_lernform": "Vorlesung und problemorientiertes Lernen in Kleingruppen zu je 4-5 Studierenden",
+      "qualifikationsziele": "Die Studierenden kennen gängige Werkzeuge der Softwareentwicklung und Versionsverwaltung und können diese für die eigene Programmiertätigkeit und für die projektorientierte Zusammenarbeit in Kleingruppen produktiv einsetzen. Die Studierenden kennen Designprinzipien für Clean Code und wenden diese praktisch an. Für vorgegebene Programmieraufgaben mit moderater Komplexität können sie die Zerlegung in Teilaufgaben vornehmen und die zeitliche und organisatorische Zusammenarbeit in der Kleingruppe selbständig planen sowie mit den Lehrenden abstimmen. Sie können den Fortschritt der Arbeit ihrer Kleingruppe selbständig dokumentieren und berichten / vorstellen; dafür kennen und nutzen sie gängige Methoden und Tools. Die Studierenden können Programme automatisiert testen und aussagekräftige Fehlerberichte erstellen. Sie kennen die Grundlagen zu Continuous Integration / Continuous Delivery sowie grundlegende Werkzeuge dazu.",
+      "inhalte": "Clean Code / Designprinzipien für effizient wartbaren Programmcode, Vermeidung typischer Fallstricke; Versionsverwaltung & Softwareentwicklungsumgebung, Einführung in die Nutzung von Werkzeugen für Entwicklung & Versionsverwaltung; Arbeit an vorgegebenen, strukturierten Programmierprojekten in der Kleingruppe; systematische Fehlersuche, Unittests; Tools für Profiling; Dokumentation / Reporting, inkl. Tools; Einführung in die Prozesse und Tools für Continuous Integration / Continuous Delivery",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe. Inhaltlich: Programmierkenntnisse aus dem 1. Semester",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Prozessorientierte Prüfungsleistung (§ 15 FPO)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung und problemorientiertes Lernen in Kleingruppen zu je 4-5 Studierenden",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Sweigart, Best Practices for Writing Clean Code / Der Weg zum Python-Profi: ein Best-Practice-Buch für sauberes Programmieren, dpunkt.verlag, 2022.",
+        "Scott Chacon, Ben Straub, Pro Git, Apress Publishing, 2020.",
+        "Robert C. Martin, Clean Code - Refactoring, Patterns, Testen und Techniken für sauberen Code, MIT press.",
+        "Anaya, Mariano. Clean Code in Python: Develop maintainable and efficient code, Packt Publishing, 2021.",
+        "Lenz, Moritz. Python Continuous Integration and Delivery: A Concise Guide with Examples, Apress, 2018."
+      ],
+      "sonstige_informationen": "geplante Gruppengröße im Praktikum: bis 16 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Informatik 2",
+      "seite": 16,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "3 SWS / 33,75 h",
+      "selbststudium": "146,25 h",
+      "lehrformen": "praktische Übung",
+      "lehr_und_lernform": "Problembasiertes Lernen, kooperatives Lernen / Lernen durch Lehren, Lernteamcoaching. Die Studierenden arbeiten sich in Kleingruppen per angeleitetem Lernteamcoaching auf Basis vorgegebener Texte selbstständig in Themen der Veranstaltung ein. Sie bereiten dann angeleitet die Wissensweitergabe an Peers vor. Dazu strukturieren sie das erarbeitete Wissen in mehrere einzelne Lerneinheiten und bereiten unterstützende Abbildungen, Programmbeispiele und Übungsaufgaben zur Darstellung ihres erworbenen Wissens vor. Die Zuhörenden erhalten dadurch leichteren Zugang zu den Lehrtexten. Beim Nacharbeiten der Lehrtexte können die erstellten Programmbeispiele genutzt werden und die Peers stehen für Rückfragen bereit.",
+      "qualifikationsziele": "Die Studierenden kennen und können elementare Methoden für den Entwurf und die Analyse von Algorithmen anwenden. Sie können Daten aus unterschiedlichen Quellen einlesen, bereinigen, transformieren und adressatengerecht visualisieren. Sie verstehen reguläre Ausdrücke, können diese selbst erzeugen und für Patternmatching anwenden. Sie können Besprechungen untereinander und mit den Lehrpersonen eigenständig planen, initiieren und durchführen. Kompetenzen: algorithmisches Denken, Methodenkompetenz, Analysefähigkeit, Synthesefähigkeit, effiziente Steuerung und Reflexion des eigenen Lernprozesses, Mitarbeit in und Steuerung von Gruppenprozessen, reflektierter Einsatz von KI-Tools.",
+      "inhalte": "Algorithmen, einfache Analyse von Algorithmen (Terminierung, numerische Stabilität); Einführung in O-Notation, Laufzeitklassen, einfache Abschätzungen; Funktionen erkennen und visualisieren, logisches Schließen; Bäume und Graphen inklusive Graphalgorithmen und -visualisierung in Python; Datenaufbereitung, -analyse und Visualisierung inklusive Geodaten und Zeitreihen; Patternmatching.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: \"Grundlagen der Informatik 1\", Programmierkenntnisse aus dem 1. Semester",
+      "pruefungsvoraussetzungen": "Studienleistung für Übung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Beutelspacher, Zschiegner, Diskrete Mathematik für Einsteiger: Mit Anwendungen in Technik und Informatik, Vieweg und Teubner",
+        "Cormen, Leiserson, Rivest, Stein, Algorithmen - Eine Einführung, Oldenbourg Wissenschaftsverlag",
+        "Al-Taie, Python for Graph and Network Analysis, Springer Nature",
+        "Stubblebine, Reguläre Ausdrücke: kurz & gut, O'Reilly"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: bis 20 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Mathematik 2",
+      "seite": 18,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Uwe Gogolin",
+          "title": null
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "a) 2 SWS / 22,5 h Vorlesung",
+      "lehr_und_lernform": "Vorlesungen mit begleitenden Übungen in Kleingruppen (< 25 Teilnehmer*innen). Die vorgestellten Verfahren werden an Beispielen angewandt und vertieft. Die Ergebnisse werden in Form von Impulsvorträgen vorgestellt und im Plenum diskutiert.",
+      "qualifikationsziele": "Dieses Modul legt die Grundlagen der Linearen Algebra und gibt eine Einführung in die Kombinatorik und die Grundlagen der Statistik. Die Studierenden sollen dabei das Verständnis für die grundlegenden Prinzipien der Linearen Algebra, Wahrscheinlichkeitsrechnung und Statistik entwickeln und die Grundbegriffe und -techniken sicher beherrschen können. Darüber hinaus sollen die mathematische Arbeitsweise an konkreten Fragestellungen erlernt, mathematische Intuition entwickelt und die Entwicklung der Linearen Algebra, Wahrscheinlichkeitsrechnung und Statistik exemplarisch an zentralen Begriffen nachvollzogen werden.",
+      "inhalte": "Vektoren, Verknüpfungen von Vektoren; Vektorrechnung im 2- und 3-dimensionalen Raum; Matrizen und Determinanten; Lösung linearer Gleichungssysteme; Eigenwerte und Eigenvektoren; Wahrscheinlichkeitsrechnung; Grundlagen der Statistik.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung für Übung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesungen mit begleitenden Übungen in Kleingruppen (< 25 Teilnehmer*innen). Die vorgestellten Verfahren werden an Beispielen angewandt und vertieft. Die Ergebnisse werden in Form von Impulsvorträgen vorgestellt und im Plenum diskutiert.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Papula, Lothar: Mathematik für Ingenieure und Naturwissenschaftler Band 1; Vieweg + Teubner, Wiesbaden",
+        "Papula, Lothar: Mathematik für Ingenieure und Naturwissenschaftler Band 2; Vieweg + Teubner, Wiesbaden",
+        "Papula, Lothar: Mathematik für Ingenieure und Naturwissenschaftler Band 3; Vieweg + Teubner, Wiesbaden",
+        "Papula, Lothar: Mathematische Formelsammlung für Ingenieure und Naturwissenschaftler; Vieweg + Teubner, Wiesbaden",
+        "Papula, Lothar: Mathematik für Ingenieure und Naturwissenschaftler Anwendungsbeispiele; Vieweg, Wiesbaden"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 25 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Objektorientierte Programmierung",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Thomas Dorka",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Dorka",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "a) 2 SWS / 22,5 h Vorlesung; b) 2 SWS / 22,5 h Praktikum",
+      "lehr_und_lernform": "Vorlesung mit Praktikum",
+      "qualifikationsziele": "Nach erfolgreichem Abschluss des Moduls sind die Studierenden in der Lage: grundlegende Probleme der Softwareentwicklung zu analysieren und geeignete objektorientierte Lösungsansätze zu entwickeln; Programme in Java strukturiert zu entwerfen, umzusetzen und zu testen; zentrale Konzepte der Objektorientierung sicher anzuwenden und auf neue Problemstellungen zu übertragen; ausgewählte Bibliotheken der Java Standard Edition zielgerichtet einzusetzen; Entwicklungswerkzeuge (IDE, Debugger, Versionsverwaltung) zur Unterstützung des Programmierprozesses kompetent zu nutzen; im Praktikum in Kleingruppen effektiv zusammenzuarbeiten und Feedback in die eigene Lösungsgestaltung zu integrieren.",
+      "inhalte": "Das Modul führt systematisch in die objektorientierte Programmierung mit Java ein und verbindet theoretische Grundlagen mit praktischer Anwendung. Behandelt werden insbesondere: Grundlegende Syntax und Sprachkonstrukte von Java; Variablen, Datentypen, Operatoren, Kontrollstrukturen, Methoden, Sichtbarkeiten; Objektorientierung in Java; Klassen und Objekte, Konstruktoren, Vererbung, Interfaces, Polymorphie, abstrakte Klassen, Packages, Entwurf grundlegender Klassenhierarchien; ausgewählte Bibliotheken der Java-Plattform; Collections Framework, Exception Handling, Ein- und Ausgabe (I/O), grundlegende Utility-Klassen, Einführung in Generics; Grundlagen der Softwareentwicklung; Arbeiten mit einer modernen IDE, Debugging, einfache Tests, Build-Prozesse, grundlegende Prinzipien guter Programmierpraxis; Praktikum: auf die Vorlesung abgestimmte Präsenzaufgaben zur Vertiefung und zum Aufbau praktischer Kompetenzen; Teilnahme am Praktikum ist verpflichtend, Details werden in der ersten Vorlesung bekanntgegeben.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: keine Angabe",
+      "pruefungsvoraussetzungen": "Studienleistung sowie aktive Anwesenheit im Praktikum (verpflichtend) - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Aktive Teilnahme am Praktikum, Erbringung der Prüfungsvorleistung, Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung mit Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Ullenboom, Christian (2024): Java ist auch eine Insel. Einführung, Ausbildung, Praxis. 17., aktualisierte und überarbeitete Auflage. Bonn: Rheinwerk Verlag.",
+        "Kofler, Michael (2022): Java. Der Grundkurs. 4., aktualisierte Auflage. Bonn: Rheinwerk Verlag (Rheinwerk Computing).",
+        "Horstmann, Cay S. (2024): Core Java. Volume I: Fundamentals. 13th edition. Hoboken, New Jersey: Pearson.",
+        "Horstmann, Cay S. (2024): Core Java. Volume II: Advanced features. 13th edition. Hoboken, New Jersey: Pearson.",
+        "Bloch, Joshua (2018): Effective Java. Third edition. Boston: Addison-Wesley.",
+        "Meyer, Bertrand (1997): Object-oriented software construction. 2. ed., 16. print. Upper Saddle River, NJ: Prentice Hall PTR.",
+        "Martin, Robert C. (2009): Clean Code. Refactoring, Patterns, Testen und Techniken für sauberen Code. Deutsche Ausgabe, 1. Auflage. Frechen, Hamburg: MITP (mitp Professional)."
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße im Praktikum: 15 Studierende. Bitte beachten Sie den Prüfungsplan. Details zu Umfang, Anforderungen und Anwesenheitsregelungen des Praktikums werden in der ersten Vorlesung bekanntgegeben.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Datenbanken 1",
+      "seite": 22,
+      "modulverantwortung": {
+        "full_name": "Uwe Klug",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Uwe Klug",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "a) 2 SWS / 22,5 h Vorlesung; b) 2 SWS / 22,5 h seminaristischer Unterricht",
+      "lehr_und_lernform": "Vorlesungen, seminaristischer Unterricht",
+      "qualifikationsziele": "Das Modul Datenbanken 1 soll vertiefte Kenntnisse in der Datenmodellierung, der Nutzung der Structured Query Language (SQL) vorwiegend auf eine Tabelle und dem Zusammenwirken mit Programmiersprachen vermitteln.",
+      "inhalte": "Einführung in die Datenmodellierung; Normalisierung; prinzipieller Aufbau einer relationalen Datenbank; kurze Einführung ins Relationenmodell; Vorgehensmodell zur Herleitung einer Datenbankstruktur; Einführung in SQL, insbesondere Tabellenstrukturanweisungen, Abfragen einzelner Tabellen, einfache Verbundanweisungen, Anzeigeaufbereitungen; Einbindung von SQL in Programmierumgebungen über standardisierte Schnittstellen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: Grundlagen der Informatik 1; Einführung in die Programmierung. Inhaltlich: keine Angabe.",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur und Kombination mit Vorleistung aus dem Praktikum/seminaristischem Unterricht oder prozessorientierte Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesungen, seminaristischer Unterricht",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "R. Elmasri; S. B. Navathe: Grundlagen von Datenbanksystemen, Addison-Wesley",
+        "Heuer; G. Saake: Datenbanken: Konzepte und Sprachen, Internat. Thomson Publ.",
+        "M. Klettke; H. Meyer: XML & Datenbanken, dpunkt.verlag",
+        "U. Klug: SQL Der Einstieg in die deklarative Programmierung, W3L Verlag",
+        "U. Klug: Datenbankanwendungen entwerfen & programmieren, W3L Verlag",
+        "G. Lausen: Datenbanken, Spektrum Akademischer Verlag",
+        "G. Saake; K.-U. Sattler: Datenbanken & Java, dpunkt.Verlag"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 15 Studierende; Prüfungsplan beachten.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Betriebssysteme",
+      "seite": 24,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Nach der Teilnahme an diesem Modul kennen die Studierenden die Kernfunktionen eines Betriebssystems und verstehen, wie Anwendungen durch das Betriebssystem von der Hardware 'ferngehalten' werden. Als wesentliche Mechanismen und Konzepte erkennen sie die Abstraktion und Virtualisierung, die stabiles Multitasking (also die scheinbar parallele Ausführung mehrerer Anwendungen) ermöglichen. Die Studierenden können kleine Anwendungen in C schreiben, mit denen sie Betriebssystem-Features wie parallele Programmausführung (mit mehreren Prozessen oder mehreren Threads) und Synchronisation testen. Durch ein vertieftes Verständnis der Abläufe im Betriebssystem achten die Studierenden auch bei der Software-Entwicklung darauf, keinen Code zu schreiben, der zu einer ungünstigen Nutzung der Rechnerressourcen führt.",
+      "inhalte": "Einführung in C und x86_64-Assembler; Prozesse und Threads; Geräte und Interrupts; Scheduling-Verfahren; Synchronisation und Deadlocks; Speicherverwaltung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Tanenbaum, Andrew S. und Bos, Herbert: Moderne Betriebssysteme, Pearson Studium",
+        "Ehses, Erich; Köhler, Lutz; Riemer, Petra; Stenzel, Horst und Victor, Frank: Systemprogrammierung in UNIX/Linux, Vieweg+Teubner",
+        "Stallings, William: Operating Systems: Internals and Design Principles",
+        "Eßer, Hans-Georg und Freiling, Felix: The Design and Implementation of the ULIX Operating System"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße b) 25 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Informatik 3",
+      "seite": 26,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, praktische Übung",
+      "lehr_und_lernform": "Klassische Vorlesung und Übung werden ergänzt durch semesterübergreifendes 'Lernen durch Lehren', siehe Beschreibung beim parallel stattfindenden Modul \"Grundlagen der Informatik 1\". Veranstaltungsbegleitende Aufgaben auf Moodle, Prozessbegleitung und kontinuierliche Ergebnisdokumentation auf Moodle.",
+      "qualifikationsziele": "• fortgeschrittene Datenstrukturen kennen, einsetzen, und mit ihren Eigenschaften analysieren können • Methoden für Entwurf und Analyse von Algorithmen kennen und anwenden können • exemplarische Algorithmen für grundlegende Probleme der Informatik kennen und verstehen (algorithmisches Denken) • geeignete Datenstrukturen für typische Einsatzszenarien auswählen können, dabei das Zusammenspiel von Algorithmen und Computertechnik verstehen • fachlich Feedback erarbeiten und geben können (am Beispiel von Lösungsansätzen für einfache Aufgaben zum Stoff des ersten Semesters) • Besprechungen mit anderen Studierenden und mit Lehrpersonen eigenständig planen, initiieren und durchführen können Kompetenzen: • algorithmisches Denken • Methodenkompetenz",
+      "inhalte": "• fortgeschrittene Datenstrukturen • balancierte Suchbäume, inkl. Laufzeitanalyse • Hashing / Hashfunktionen • Schneller Multiplikationsalgorithmus nach Karazuba",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: \"Grundlagen der Informatik 1\"; Inhaltlich: \"Grundlagen der Informatik 1\", \"Grundlagen der Informatik 2\", \"Mathematik 2\" (Wahrscheinlichkeitsrechnung), Programmierkenntnisse aus den ersten beiden Semestern",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Prozessorientierte Prüfungsleistung (§ 15 FPO)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Cormen, Leiserson, Rivest, Stein, Algorithmen - Eine Einführung, Oldenbourg Wissenschaftsverlag",
+        "Ottmann, Widmayer, Algorithmen und Datenstrukturen, Springer",
+        "Solymosi, Grude, Grundkurs Algorithmen und Datenstrukturen in JAVA, Springer Vieweg"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße für die praktische Übung: bis 25 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Rechnernetze",
+      "seite": 28,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Dieses Modul vermittelt die theoretischen und praktischen Kompetenzen zur bedarfsgerechten Planung und Weiterentwicklung sowie zum Betrieb der Netzwerkinfrastruktur eines Unternehmens. Hierbei werden insbesondere die praxisrelevanten Techniken und Protokolle zur Realisierung von Rechnernetzen betrachtet, wobei der Focus auf der Internet-Protokoll-Familie liegt. Aufbauend auf den vermittelten Grundlagen werden die Methoden und Protokolle zur Umsetzung der sicheren Kommunikation und der Übermittlung von multimedialen Inhalten über Rechnernetze behandelt. Zur Modellierung des Netzwerks werden das TCP/IP- und das OSI-Modell verwendet.",
+      "inhalte": "Aktive Komponenten, Strukturierte Verkabelung, Analysewerkzeuge; Ethernet: Standards, Topologie, Signalübertragung, Ethernetrahmen; Vermittlungsschicht: IPv4, IPv6, IP-Subnetting, Routing, ARP, RARP, ICMP; Transportschicht: UDP, TCP; Ausgewählte Protokolle und Dienste der Anwendungsschichten: Webserver (HTTP), Filetransfer (FTP), Email (SMTP, POP3, IMAP), Automatische Adressenvergabe (RARP, BootP, DHCP), Namensauflösung (Netbios, DNS, WINS); Firewall: (Architekturen, DMZ, Paketfilter, Content Filter); WLAN (Standards, Komponenten, Protokolle); Multimediaanwendungen am Beispiel von VoIP sowie Audio- und Video-Streaming; Virtuelle Private Netze (L2TP, IPSec, SSL)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine angegeben. Inhaltlich: 'Mathematik 1', 'Mathematik 2'",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesungen mit begleitenden Übungen in Kleingruppen (< 25 Teilnehmer*innen). Die in der Vorlesung vorgestellten Techniken und Protokolle werden im Rahmen des Praktikums in Testumgebungen praktisch aufgesetzt, konfiguriert und in Betrieb genommen. Die Ergebnisse werden protokolliert und in Kurzvorträgen",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Kappes, Martin: Netzwerk- und Datensicherheit; Teubner Verlag",
+        "Badach, Anatol; Hoffman, Erwin: Technik der IP-Netze; Hanser",
+        "Washburn, Kevin; Evans, Jim: TCP/IP; Addison-Wesley",
+        "Barth, Wolfgang: Das Firewall Buch; SuSE Press",
+        "RFCs nach Ankündigung in der Vorlesung"
+      ],
+      "sonstige_informationen": "Literaturauswahl siehe Modulbeschreibung.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Webentwicklung Frontend",
+      "seite": 30,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden können auf der Basis clientseitiger Technologien (HTML, CSS, JavaScript) einfache Webanwendungen erstellen und dabei existierende, einfache REST-APIs einbinden. Sie verstehen die Unterschiede zwischen einer Webanwendung und einer klassischen Anwendung und können die Vor- und Nachteile einer Webanwendung für einen konkreten Anwendungsfall beurteilen, kennen die Funktionsweise von Single-Page-Anwendungen und verstehen das dabei notwendige Zusammenwirken von Front- und Backend, und können Tools für das Testen und das Debugging von Frontendkomponenten verwenden.",
+      "inhalte": "HTML; Cascading Style Sheets; JavaScript; Authentisierungsverfahren im Web (OAuth, OpenID Connect, WebAuthn); Aktuelle Web-APIs (GeoLocation, LocalStorage, IndexedDB u.a.); Frameworks wie z.B. Bootstrap, React, Angular; Anbindung von REST-APIs per HTTP",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Duckett, John, HTML & CSS: Erfolgreich Websites gestalten und programmieren, Weinheim",
+        "P. Bühler, P. Schlaich, D. Sinner: HTML5 und CSS3, Semantik - Design - Responsive Layouts, Berlin",
+        "The Modern JavaScript Tutorial, online unter javascript.info"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße Praktikum: 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "IT-Projektmanagement",
+      "seite": 32,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Seminar",
+      "lehr_und_lernform": "Lehr- und Lernformen",
+      "qualifikationsziele": "Die Studierenden kennen die grundlegenden Aufgaben, Vorgehensmodelle und Methoden des IT-Projektmanagements und können zugehörige Tools zur Projektplanung und Projektüberwachung einsetzen. Sie besitzen die theoretischen und praktischen Kompetenzen, um sich in einem Projekt zu orientieren, können zielorientiert im Projekt mitarbeiten und sind in der Lage, eigene Projekte selbständig zu planen, zu überwachen und zu steuern.",
+      "inhalte": "Grundbegriffe: Projekt/ Projektarten, Projektziele, Projektphasen, Aufgaben des Pjm, Methoden, Instrumente und Werkzeuge des Pjm, Erfolgsfaktoren des Pjm; Besondere Aspekte beim Management von Softwareprojekten; Vorgehensmodelle zur Abwicklung von Softwareprojekten: klassische Modelle, Agile Methoden: Prinzipien, Agile Frameworks und Agile Praktiken; Projektorganisation, Aufgaben und Rollen im IT-Projektmanagement; Werkzeuge für das IT-Projektmanagement; Anforderungsmanagement, Lasten- und Pflichtenheft, Methoden für Aufwandsschätzungen, Projektplanung/Arbeitspakete, Termin- und Zeitplanung; Ressourcenmanagement, Kostenplanung, Projektcontrolling, Projektsteuerung; Qualitätssicherung in Softwareprojekten, Risikoanalyse/ Risikomanagement; Projektkommunikation intern/extern, Projektdokumentation; Teamführung, Dynamik in Teams, Umgang mit Konflikten; Einsatz von KI-Tools in Projekten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung nach § 22 RPO (Klausur und Hausarbeit mit Fachvortrag)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Kuster et al., Handbuch Projektmanagement: agil - klassisch - hybrid, Springer Berlin, 2022.",
+        "Tiemeyer, Handbuch IT-Projektmanagement: Vorgehensmodelle, Managementinstrumente, Good Practices, Hanser 2023.",
+        "weitere Literatur und Quellen zu Einzelthemen"
+      ],
+      "sonstige_informationen": "Literaturauswahl vorhanden.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Webentwicklung Backend",
+      "seite": 34,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden können das Backend einer einfachen Webanwendung erstellen und dabei sowohl die funktionalen Aspekte (Umsetzung von Use-Cases, Datenpersistenz) als auch nicht-funktionale Aspekte (Skalierbarkeit, Schutz vor gängigen Angriffen wie XSS und XSRF) angemessen berücksichtigen. Sie verstehen den Einfluss der Anwendungsarchitektur auf Skalierbarkeit und Sicherheit einer Webanwendung und die Bedeutung eines Zonenmodells, können mithilfe von Werkzeugen wie OpenAPI zu einem gegebenen Anwendungsfall ein API entwerfen, ein solches API implementieren, geeignete Authentisierungsverfahren für eine Webanwendung auswählen und implementieren sowie geeignete Strategien für den Test und das Deployment einer Webanwendung entwickeln.",
+      "inhalte": "Serverseitige Frameworks wie z.B. NodeJS und Express; Anbindung von Datenbanken in Webanwendungen; Spezifikation von REST-APIs; Authentisierungsverfahren in Webanwendungen; Test von REST-APIs; Deployment-Optionen für Webanwendungen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: Webentwicklung Frontend; Inhaltlich: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Springer, Sebastian: Node.js: das Praxisbuch, Bonn 2016",
+        "Bojinov, Valentin: RESTful web API design with Node.js, Birmingham 2016"
+      ],
+      "sonstige_informationen": "Literaturauswahl vorhanden",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Softwareengineering",
+      "seite": 36,
+      "modulverantwortung": {
+        "full_name": "Uwe Klug",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Uwe Klug",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht",
+      "lehr_und_lernform": "Vorlesungen, seminaristischer Unterricht",
+      "qualifikationsziele": "Das Modul Softwareengineering führt auf die systematische Erstellung von Softwareprodukten hin. Es werden die dazu gängigen Techniken in Modellierung, Projektmanagement, Entwicklung vorgestellt und angewandt.",
+      "inhalte": "Überblick über Historie der Softwareentwicklung; Spiralmodell, VModell und Prototyping Ansätze; Vorgehensmodell mit Requirements Engineering; Anforderungsanalyse; iterativ inkrementelle Komponentenentwicklung; Systemtest; Lasten- und Pflichtenheft; Prototyping; Modellierung statischer und dynamischer Softwareaspekte; Erstellung objektorientierter Software; Anwendung der Unified Modelling Software; Patterns; Softwarearchitekturen; Dokumentation; Systematisches Testen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: keine Angabe",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur oder mündliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesungen, seminaristischer Unterricht",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Balzert, Helmut: Lehrbuch der Software-Technik, Entwurf, Implementierung, Installation und Betrieb, Spektrum Akademischer Verlag",
+        "Balzert, Helmut: Lehrbuch des Software-Technik, Basiskonzepte und Requirements Engineering, Spektrum-Verlag",
+        "Helmut Balzert; Heide Balzert: Lehrbuch der Objektmodellierung, Spektrum Verlag",
+        "Joachim Goll: Methoden und Architekturen der Softwaretechnik, Vieweg + Teubner",
+        "Joachim Goll: Architektur- und Entwurfsmuster der Softwaretechnik, Springer Vieweg",
+        "Ian Summerville: Softwareengineering, Pearson Studium",
+        "Chris Rupp: Requirements Engineering, Hanser Fachbuch",
+        "Spillner, A. / Lenz, T.: Basiswissen Softwaretest, dpunkt Verlag"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Projektarbeit",
+      "seite": 38,
+      "modulverantwortung": {
+        "full_name": "Uwe Klug",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Uwe Klug",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 240,
+      "credits": 9,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "225 h",
+      "lehrformen": "seminaristischer Unterricht, Projektarbeit",
+      "lehr_und_lernform": "Seminaristischer Unterricht, Projektarbeit",
+      "qualifikationsziele": "Die Studierenden können Methoden der systematischen Softwareentwicklung innerhalb einer größeren Aufgabenstellung anwenden.",
+      "inhalte": "Es wird ein Projekt bearbeitet, in dem die erlernten Techniken des Softwareengineerings einschließlich Vorgehensmodell und Projektmanagement angewendet werden. Die Aufgaben sollen aus einem praxisnahem Umfeld stammen, z.B. aus dem hochschulinternen Laborbetrieb oder aus einem Industriebetrieb. Bei Interesse kann hier die Einarbeitung in ein Themengebiet für eine Bachelorarbeit erfolgen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: Module Java-Programmierung 1 und 2, Softwareengineering 1 und Datenbanken 1 und 2",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Schriftliche Ausarbeitung mit Präsentation",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "9/180 = 5%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Helmut Balzert: Lehrbuch der Software Technik I+II, Spektrum Verlag",
+        "Helmut Balzert: Lehrbuch Grundlagen der Informatik, Spektrum Verlag",
+        "Heide Balzert: Lehrbuch der Objektmodellierung, Spektrum Verlag",
+        "W. Zuser u.a.: Softwareengineering, Pearson Studium",
+        "Ian Summerville: Softwareengineering, Pearson Studium",
+        "Chris Rupp: Requirements Engineering, Hanser Fachbuch"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Bachelorarbeit",
+      "seite": 39,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 360,
+      "credits": 12,
+      "studiensemester": "6. Sem.",
+      "dauer": "8 Wochen",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": null,
+      "selbststudium": null,
+      "lehrformen": "Angeleitetes, eigenverantwortliches Arbeiten",
+      "lehr_und_lernform": "Angeleitetes, eigenverantwortliches Arbeiten",
+      "qualifikationsziele": "Die Studierenden sind befähigt, innerhalb einer vorgegebenen Frist eine praxisorientierte Aufgabe aus dem Bereich der Anwendungsentwicklung oder Systemintegration selbstständig mit den in der Anwendung erprobten wissenschaftlichen und fachpraktischen Methoden zu bearbeiten und in fachübergreifende Zusammenhänge zu stellen.",
+      "inhalte": "Es soll in der Regel ein praxisorientiertes Problem aus dem Bereich der Anwendungsentwicklung oder Systemintegration mit den im Studium erlernten wissenschaftlichen und fachpraktischen Methoden in begrenzter Zeit unter Anleitung eines erfahrenen Betreuers gelöst werden. Die Bachelorarbeit ist entweder eine eigenständige Ausarbeitung oder betrachtet ein bekanntes Thema unter neuen Aspekten.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "siehe § 20 FPO",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "schriftliche Ausarbeitung mit Präsentation",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "12/180 = 6,67%",
+      "lehr_und_lernformen": "Angeleitetes, eigenverantwortliches Arbeiten",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "seite": 40,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 90,
+      "credits": 3,
+      "studiensemester": "6. Sem.",
+      "dauer": "30-45 Min.",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": null,
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": "",
+      "qualifikationsziele": "Die Studierenden sind befähigt, die Ergebnisse der Bachelorarbeit, ihre fachlichen Grundlagen, ihre fachübergreifenden Zusammenhänge und ihre außerfachlichen Bezüge mündlich darzustellen und selbstständig zu begründen sowie ihre Bedeutung für die Praxis einzuschätzen.",
+      "inhalte": "Zunächst wird der Inhalt der Bachelorarbeit aus dem Bereich der Anwendungsentwicklung oder Systemintegration im Rahmen eines Vortrages präsentiert. Anschließend sollen in einer Diskussion Fragen zum Vortrag und zur Bachelorarbeit beantwortet werden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "siehe § 22 FPO",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Präsentation und mündliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "3/180 = 1,67%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Betriebswirtschaftslehre",
+      "seite": 41,
+      "modulverantwortung": {
+        "full_name": "Lothar Winnen",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Lothar Winnen",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3./5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung, Praktikum",
+      "qualifikationsziele": "Die Studierenden sollen Grundbegriffe (Umsatz, Gewinn, Rentabilitäten, Produktivität etc.) definieren und auf unternehmerische Sachverhalte anwenden können. Ferner sollen die Studierenden Kenntnisse zum organisatorischen Aufbau von Unternehmen (Einlinien-, Stablinien- sowie Spartensystem) und zu den Rechtsformen (OHG, KG, AG, GmbH) erwerben. Darüber hinaus sollen die Studierenden Instrumente und Maßnahmen aus den Funktionsbereichen der Unternehmen kennen lernen, wie z.B. die ABC-Analyse, die Bestellmengenrechnung, Marketingmaßnahmen zur Verbesserung der Verkaufssituation (Werbung, Preisfindung usw.). Die Studierenden erhalten die Kompetenz, wirtschaftliche Gegebenheiten in Unternehmen besser verstehen und beurteilen zu können. Detaillierte Lernziele werden im Rahmen der Veranstaltung bekannt gegeben.",
+      "inhalte": "Grundlagen: Grundbegriffe, Unternehmensziele; Unternehmen: Organisation, Rechtsformen, Sozialpartner; Beschaffung: Beschaffungsplanung, Investitionsrechnung; Marketing: Markt, Preisbildung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "im Fachbereich Maschinenbau",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: keine Angabe",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Jung, H.: Allgemeine Betriebswirtschaftslehre, München/Wien",
+        "Schierenbeck, H.: Grundzüge der Betriebswirtschaftslehre, München/Wien",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht, Wiesbaden",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, München"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodule",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Cloud Computing",
+      "seite": 43,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden verstehen die Prinzipien verteilter Systeme und können Cloud-Computing-Lösungen hinsichtlich ihrer technischen und ökonomischen Vorteile evaluieren. Sie sind befähigt, die Eignung verschiedener Cloud-Modelle für spezifische Anwendungsfälle zu diskutieren und kennen unterschiedliche Serviceangebote. Durch den Umgang mit Web- und API-Schnittstellen können sie Cloud-Dienste effizient nutzen. Die Studierenden sind in der Lage, Konzepte für den Aufbau und das Management von Public-Cloud-Umgebungen zu entwerfen. Die im Rahmen der Praktika erworbenen Erfahrungen mit einem führenden Cloud Provider befähigen die Studierenden dazu, ihr Wissen adaptiv auf diverse andere Cloud-Service-Plattformen anzuwenden.",
+      "inhalte": "Technologische Grundlagen von Cloud Computing (virtuelle Maschinen, Netzwerk-Virtualisierung, Container etc.); Cloud Service Ebenen; Beispiele für Cloud-Dienste; Cloud APIs; Cloud Storage; Entwurf cloud-basierter Anwendungen, Microservices; Serverless Computing.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Betriebssysteme, Virtualisierung. Formal: keine Angabe.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Systemintegration"
+      ],
+      "literatur": [
+        "Ian Foster und Dennis B. Gannon: Cloud Computing for Science and Engineering, MIT Press, 2017",
+        "Thomas Erl, Robert Cope und Amin Naserpour: Cloud Computing Design Patterns, Prentice Hall, 2015",
+        "Oliver Liebel: Skalierbare Container-Infrastrukturen: Das Handbuch für Administratoren und DevOps-Teams, Rheinwerk, 2023",
+        "Dan C. Marinescu: Cloud Computing: Theory and Practice, Morgan Kaufmann, 2017",
+        "Edouard Bugnion, Jason Nieh und Dan Tsafrir: Hardware and Software Support for Virtualization, Morgan & Claypool Publishers, 2017",
+        "John J. Geewax: Google Cloud Platform in Action, Manning, 2018",
+        "Valliappa Lakshmanan: Data Science on the Google Cloud Platform, O'Reilly, 2022",
+        "Dan Sullivan: Google Cloud Certified Associate Cloud Engineer Study Guide, Wiley & Sons, 2023"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Systemintegration; geplante Gruppengröße b) 15 Studierende.",
+      "studiengang": "Bachelor Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Datenbanken 2",
+      "seite": 45,
+      "modulverantwortung": {
+        "full_name": "Uwe Klug",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Uwe Klug",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3./5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht",
+      "lehr_und_lernform": "Vorlesungen, seminaristischer Unterricht",
+      "qualifikationsziele": "Das Modul Datenbanken 2 soll Kenntnisse in der Datenmodellierung ergänzen, detaillierte Kenntnisse über anspruchsvolle, z.B. mengenbasierte, SQL-Anweisungen vermitteln. Ferner soll in die Handhabung Schnittstellen von relationalen Datenbanken zu Programmierumgebungen vertieft werden.",
+      "inhalte": "Modellierung von Datenbanken; mengenalgebraische Grundlagen und Verbundanweisungen; Unterabfragen: skalare Unterabfragen, Listenabfragen, Unterabfragen in Ergebnisspalten, Unterabfragen als Datenquellen, Zusammenhang Unterabfragen und Gruppierungen, Unterabfragen zur Wertebereichseinschränkung; mengenmäßige Weiterverarbeitung von Selektionsergebnissen; Umgang mit Benutzerrechten in Form von Einzelberechtigungen und Benutzerrollen; Benutzersichten auf Datenbestände; Programmierung von DB-Anwendungen: Umgang mit Stored Procedures, Verwendung von Triggern, Einsatz von Transaktionen; Ausblick auf alternative Datenbankkonzepte",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: 'Grundlagen der Informatik 1 und 2', 'Einführung in die Programmierung'; Inhaltlich: grundlegende Kenntnisse relationaler Datenbanken und SQL",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur und Kombination mit Vorleistung aus dem Praktikum/seminaristischem Unterricht oder prozessorientierte Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesungen, seminaristischer Unterricht",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung",
+        "Künstliche Intelligenz"
+      ],
+      "literatur": [
+        "R. Elmasri, S. B. Navathe, Grundlagen von Datenbanksystemen, Addison-Wesley",
+        "Heuer, G. Saake, Datenbanken: Konzepte und Sprachen, Internat. Thomson Publ.",
+        "U. Klug, SQL - Der Einstieg in die deklarative Programmierung, W3L Verlag",
+        "U. Klug, Datenbankanwendungen entwerfen & programmieren, W3L Verlag",
+        "G. Lausen, Datenbanken, Spektrum Akademischer Verlag",
+        "G. Saake, K.-U. Sattler, Datenbanken & Java, dpunkt.Verlag",
+        "St. Edlich, NoSQL: Einstieg in die Welt nichtrelationaler Web 2.0 Datenbanken, Hanser Verlag",
+        "M. Kaufmann, A. Meier, SQL- & NoSQL-Datenbanken, Springer Verlag"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtungen Anwendungsentwicklung und Künstliche Intelligenz; Lehrveranstaltungen: a) 2 SWS / 22,5 h Vorlesung, b) 2 SWS / 22,5 h seminaristischer Unterricht; geplante Gruppengröße b) 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Datenschutz",
+      "seite": 47,
+      "modulverantwortung": {
+        "full_name": "Andreas Göbel",
+        "title": "RA Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Göbel",
+          "title": "RA Prof."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3.-6. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Winter-/Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden lernen, in der gesetzlich vorgeschriebenen Weise mit personenbezogenen Daten umzugehen. Gleichzeitig stellt dies eine Einführung in die IT-Sicherheit dar.",
+      "inhalte": "Der Kurs vermittelt Kenntnisse in allen wesentlichen Bereichen des privaten Datenschutzes und zerfällt in einen rechtlichen und einen technischen Teil. Rechtlicher Teil: einschlägige Gesetze: Bundesdatenschutzgesetz, aber auch Sondergesetze wie zum Beispiel das Telemediengesetz, Telekommunikationsgesetz, Sozialgesetzbuch und verwandte Gesetze; Grundzüge des Datenschutzes: Definitionen, Datensparsamkeit, Datenvermeidung; Übermittlung von Daten zwischen verschiedenen Stellen, Übermittlung von Daten ins Ausland, Umgang mit Daten im Internet; Erlaubnistatbestände der Datenerhebung, -verarbeitung und -nutzung; Grenzen im Bereich des Datenschutzes im Arbeitsverhältnis; betriebliche Datenschutzbeauftragte: Bestellung, Aufgaben, Abberufung und Kündigung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Seminar",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Deep Learning",
+      "seite": 48,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "5. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden kennen die theoretischen Grundlagen künstlicher neuronaler Netze und verstehen, wie man künstliche neuronale Netze in der Praxis verwendet. Sie sind in der Lage, Aufgaben wie die Erkennung von Ziffern oder die Klassifikation von Bildern mithilfe von Deep-Learning-Bibliotheken selbstständig zu lösen.",
+      "inhalte": "Deep Learning und künstliche neuronale Netze (KNN); Trainingsalgorithmen für KNN; Bewertungsverfahren für die Modellgüte; spezielle Typen von KNN: Convolutional Neural Networks, Recurrent Neural Networks; Training von CNNs; Training von RNNs mit LSTM; Werkzeuge für Deep Learning; praktische Beispiele: MNIST-Datensatz, ImageNet.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: Einführung Machine Learning; Inhaltlich: Python-Kenntnisse",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Künstliche Intelligenz"
+      ],
+      "literatur": [
+        "Patterson, Josh; Deep learning: a practitioner's approach, O'Reilly 2017",
+        "Chollet, Francois; Deep Learning with Python, 2018",
+        "Wartala, Ramon; Praxiseinstieg Deep Learning: mit Python",
+        "Caffe, TensorFlow und Spark eigene Deep-Learning-Anwendungen erstellen, O'Reilly 2018"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Künstliche Intelligenz; geplante Gruppengröße b) 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Effiziente Algorithmen",
+      "seite": 50,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4./6. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung / seminaristischer Unterricht (50%), Praktikum (50%)",
+      "qualifikationsziele": "Die Studierenden kennen verschiedene fortgeschrittene Methoden für den Entwurf von Algorithmen und können diese zielgerichtet für die Lösung von Aufgaben aus unterschiedlichen Problembereichen auswählen und einsetzen. Sie kennen die Unterschiede zwischen verschiedenen Entwurfsstrategien und ihre Auswirkungen auf den Zeit- und Platzbedarf des Algorithmus. Die Studierenden können bei Dynamischer Programmierung Speicheroptimierungen vornehmen, um diese auch platzeffizient zu implementieren. Sie kennen das Konzept der NP-Vollständigkeit und können einfache Reduktionen nachvollziehen.",
+      "inhalte": "Entwurf von Algorithmen (Vertiefung / fortgeschrittene Methoden): Dynamische Programmierung, Greedy Algorithmen, Approximationsalgorithmen; fortgeschrittene Analyse von Algorithmen, grundlegende Komplexitätsklassen: Ressourcen / Effizienz, amortisierte Analyse, Einführung in P vs NP, Vollständigkeit/Reduktion; Anwendungen (exemplarisch), z.B. fortgeschrittene Graphalgorithmen, Optimierungsprobleme (Knapsack, TSP, Bin Packing), Algorithmische Geometrie, Matrix-Operationen, randomisierte Algorithmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: Mathematik 1 und 2. Inhaltlich: Mathematik 1 und 2, Programmierkenntnisse aus den ersten beiden Semestern.",
+      "pruefungsvoraussetzungen": "Studienleistung: Bearbeitung von Programmieraufgaben und Aufgaben in Moodle - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung / seminaristischer Unterricht (50%), Praktikum (50%)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung",
+        "Künstliche Intelligenz"
+      ],
+      "literatur": [
+        "Vöcking, Taschenbuch der Algorithmen, Springer",
+        "Cormen, Leiserson, Rivest, Stein, Algorithmen - Eine Einführung, Oldenbourg Wissenschaftsverlag",
+        "Ottmann, Widmayer, Algorithmen und Datenstrukturen, Springer",
+        "Al-Taie, Python for Graph and Network Analysis, Springer Nature"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtungen Anwendungsentwicklung und Künstliche Intelligenz; geplante Gruppengröße: 18 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Einführung in die Theoretische Informatik",
+      "seite": 52,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4./6. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar",
+      "lehr_und_lernform": "Flipped Classroom mit Lernteamcoaching, ergänzt durch Bearbeitung theoretischer und praktischer Aufgaben auf Papier und mit Lernsoftware (Übung/ Praktikum), angeleiteter Projektarbeit in Kleingruppen, Projektpräsentationen",
+      "qualifikationsziele": "Die Studierenden kennen und verstehen wesentliche Konzepte und Methoden zur theoretischen Modellierung von Berechenbarkeit durch verschiedene Automaten-/Maschinenmodelle. Sie kennen die Stärken und Grenzen dieser Modelle sowie deren Beziehungen untereinander. Die Studierenden wenden die Formalisierungen und abstrakten Konzepte sicher an, sind geübt im Anwenden der mathematischen Arbeitsweisen in der theoretischen Informatik. Für konkrete praktische Aufgaben können sie geeignete Modelle auswählen und Werkzeuge/Methoden der theoretischen Informatik darauf anwenden. Die Studierenden sind außerdem dazu befähigt, ihr eigenes Wissen zu Theoretischer Informatik selbstständig mit Hilfe von Lehrbuchtexten zu erweitern.",
+      "inhalte": "Mathematische Grundlagen und Logik, inkl. Einführung in Beweismethoden der Theoretischen Informatik; Formale Sprachen und Chomsky-Hierarchie; Automaten-/Maschinenmodelle unterschiedlicher Komplexität (endliche Automaten, Kellerautomaten, Turing-Maschinen); ausgewählte Kapitel der Berechenbarkeitstheorie und Entscheidbarkeits-/Unentscheidbarkeitsresultate; Einführung in Komplexitätsklassen, P/NP, NP-Vollständigkeit, Approximationsalgorithmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe. Inhaltlich: Mathematik (1 und 2), Einführung in die Programmierung, Objektorientierte Programmierung.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung nach §19 BPO: schriftliche Ausarbeitung (§18) kombiniert mit zusätzlicher Klausur (§15)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Flipped Classroom mit Lernteamcoaching, ergänzt durch Bearbeitung theoretischer und praktischer Aufgaben auf Papier und mit Lernsoftware (Übung/ Praktikum), angeleiteter Projektarbeit in Kleingruppen, Projektpräsentationen",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Dirk W. Hoffmann, Theoretische Informatik, Hanser",
+        "Gottfried Vossen; Kurt-Ulrich Witt, Grundkurs Theoretische Informatik, Springer Verlag",
+        "Michael R. Garey; David S. Johnson, Computers and Intractability: A Guide to the Theory of NP-Completeness, Freeman",
+        "Juraj Hromkovič, Theoretische Informatik, Springer Verlag",
+        "Ingo Wegener, Theoretische Informatik - eine algorithmenorientierte Einführung, Teubner",
+        "Katrin Erk; Lutz Priese, Theoretische Informatik, Springer Verlag"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße: 10–15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Einführung Machine Learning",
+      "seite": 54,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden kennen grundlegenden Machine Learning Methoden zur Regression und Klassifikation und können diese im Gebiet der künstlichen Intelligenz einordnen. Sie kennen Gütekriterien für binäre Klassifikatoren und diese angemessen anwenden. Für einfache Problemstellungen können Sie geeignete Machine Learning Verfahren auswählen, Lösungsansätze entwickeln und diese mithilfe der Programmiersprache Python sowie entsprechender Bibliotheken umsetzen und evaluieren.",
+      "inhalte": "Übersicht über das Themenfeld KI und Einordnung der Methoden des Maschine Learnings; Python Bibliotheken für numerisches Rechnen, Verarbeitung strukturierter Daten, Maschinelles Lernen und Visualisierung; Grundlagen der Statistik; Überblick von Klassifikationsverfahren und Gütekriterien; Lineare Regression; Trainieren von Machine Learning Modellen; Binäre und multinomiale logistische Regression; Entscheidungsbäume; Support Vector Machines; Neuronale Netzwerke",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: grundlegende Programmierkenntnisse in Python",
+      "pruefungsvoraussetzungen": "Studienleistung für Praktikum - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung (50%) und Praktikum (50%)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Ethem Alpaydin: Maschinelles Lernen. De Gruyter Oldenburg, 2. Edition, 2019",
+        "Aurélien Géron: Praxiseinstieg Machine Learning mit Scikit-Learn und TensorFlow. O'Reilly, 2017",
+        "Sebastian Raschka, Vahid Mirjalili: Machine Learning mit Python und Scikit-Learn und TensorFlow. mitp, 2017",
+        "Jörg Frochte: Maschinelles Lernen: Grundlagen und Algorithmen in Python, Hansa 2019"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Anwendungsentwicklung",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Fortgeschrittene Internettechnologien",
+      "seite": 56,
+      "modulverantwortung": {
+        "full_name": "Andreas Steins",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Steins",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung, Praktikum",
+      "qualifikationsziele": "Die Vorlesung vermittelt fortgeschrittene Kenntnisse zur Erstellung professioneller Webanwendungen mit der Jakarta Enterprise Edition. Darüber hinaus wird der Einsatz ausgewählter Frameworks und die Anbindung von Datenbanken und Applikationsservern erlernt.",
+      "inhalte": "Der Inhalt der Vorlesung umfasst die Themen: Servlets; Java Server Pages; Frameworks zur Erstellung von Webapplikationen; Anbindung von Datenbanken und Applikationsservern. Im Praktikum werden auf die Vorlesung abgestimmte Präsenzaufgaben bearbeitet. Dabei wird sukzessive ein einfacher Prototyp einer Webanwendung (Online-Auktion, Bulletin Board etc.) erstellt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Module Grundlagen der Informatik, Objektorientierte Programmierung und Datenbanken. Formal: keine Angabe.",
+      "pruefungsvoraussetzungen": "Studienleistung für Praktikum - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung"
+      ],
+      "literatur": [
+        "Hans Bergsten, JavaServer Faces. Building Web-based User Interfaces, O'Reilly",
+        "Michael C. Daconta et al., More Java Pitfalls: 50 New Time-Saving Solutions and Workarounds, Wiley",
+        "Marty Hall, Core Servlets and Java Server Pages, SUN Microsystems Press, Prentice Hall, Online unter http://pdf.coreservlets.com/",
+        "Marty Hall, More Servlets and Java Server Pages, SUN Microsystems Press, Prentice Hall, Online unter http://pdf.moreservlets.com/",
+        "Jason Hunter, Java Servlet Programming, O'Reilly",
+        "Kito Mann, JavaServer Faces in Action, Manning"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Anwendungsentwicklung; geplante Gruppengröße im Praktikum: 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Funktionale Programmierung",
+      "seite": 58,
+      "modulverantwortung": {
+        "full_name": "Andreas Steins",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Steins",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Vorlesung vermittelt grundlegende Kenntnisse der funktionalen Programmierung mit Hilfe eines modernen Lisp-Dialekts.",
+      "inhalte": "Das Programmierparadigma der funktionalen Programmierung; die Programmiersprache Clojure. Im Praktikum werden auf die Vorlesung abgestimmte Präsenzaufgaben bearbeitet.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine. Inhaltlich: Module Grundlagen der Informatik und Objektorientierte Programmierung.",
+      "pruefungsvoraussetzungen": "Studienleistung für Praktikum - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Im Web: https://clojure.org/guides/getting_started"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Anwendungsentwicklung; geplante Gruppengröße im Praktikum: 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Frontend-Frameworks für Webanwendungen",
+      "seite": 59,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden verstehen die Funktionsweise moderner Single-Page-Applications und kennen deren Vor- und Nachteile in Bezug auf Usability und Sicherheit. Sie kennen aktuelle Frameworks zur Entwicklung solcher Anwendung und können mit deren Hilfe eigene Anwendungen entwickeln. Im Praktikum erwerben die Studierenden die notwendigen Kompetenzen für das Design, die Entwicklung, den Test und das Deployment von Single-Page-Applications.",
+      "inhalte": "JavaScript-basierte Frontend-Frameworks: Vue.js, React, Angular; Tools für den Test von Webanwendungen: Cypress.io; Build- und Deployment von Webanwendungen: Webpack, CI mit GitHub Actions, Deployment mit Docker und traefik.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: keine Angabe.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Hausarbeit",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Oliver Zeigermann / Nils Hartmann: React: Grundlagen, fortgeschrittene Techniken und Praxistipps - mit TypeScript und Redux.",
+        "Steyer, Ralph: Webanwendungen erstellen mit Vue.js: MVVM-Muster für konventionelle und Single-Page-Webseiten.",
+        "Ferdinand Malcher / Johannes Hoppe / Danny Koppenhagen: Angular: Grundlagen, fortgeschrittene Themen und Best Practices - inklusive NativeScript und NgRx."
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße im Praktikum: 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Gender und Diversity in der Informatik",
+      "seite": 61,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung / Seminaristischer Unterricht",
+      "lehr_und_lernform": "Vorlesung / Seminaristischer Unterricht",
+      "qualifikationsziele": "Gender und Diversity finden in der Informatik in Industrie und Hochschule verstärkt Beachtung, denn ohne Vielfalt kann Informatik ihrer Verantwortung im Digitalisierungsprozess nicht gerecht werden. Die Teilnehmenden kennen die grundlegenden Konzepte und empirischen Ergebnisse zu Gender und Diversity in Bezug auf Informatik und Technikgestaltung. Sie können Algorithmen, IT-Systeme und IT-Prozesse in Hinsicht auf Gender und Diversity selbständig analysieren. Sie kennen grundlegende Methoden der Gender- und Diversity-reflektierten Gestaltung von IT und können diese anwenden.",
+      "inhalte": "Grundlagen zu Gender und Diversity in Informatik und Digitalen Technologien: Dimensionen von Diversity, Intersektionalität; aktuelle Situation zu Gender und Diversity in der Informatik; Fachkultur in Studium und Arbeitsleben, Rollenmodelle, Mentoring. Beachtung von Gender und Diversity in der Gestaltung von IT: Praxisbeispiele, empirische Befunde; Methoden für G&D in der Informatik: IT-Design for all / GERD-Modell; Erkennung und Vermeidung von Bias in Algorithmen / IT-Prozessen. Anwendung Gender- und Diversity-reflektierter Methoden auf ein konkretes Projekt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angaben; Inhaltlich: keine Angaben",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Hausarbeit mit Fachvortrag",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung / Seminaristischer Unterricht",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Johnson, Toward Information Justice. Springer, 2018.",
+        "Rudolph et al. (Hrsg.), Geschlechtergerechtigkeit und MINT, Budrich, 2022.",
+        "Benjamin, Race after Technology: Abolitionist Tools for the New Jim Code. Polity, 2019.",
+        "Kerkmann/Lewandowski, Barrierefreie Informationssysteme: Zugänglichkeit für Menschen mit Behinderung in Theorie und Praxis. De Gruyter, 2015.",
+        "Apelt et al. (Hrsg.), Buzzword Digitalisierung - Relevanz von Geschlecht und Vielfalt in digitalen Gesellschaften. Budrich, 2021.",
+        "Browne et al. (Hrsg.), Feminist AI. Critical Perspectives on Algorithms, Data and Intelligent Machines. Oxford, 2023.",
+        "D'Ignazio/Klein, Data Feminism. MIT Press, 2020.",
+        "Umoja Noble et al. (Hrsg.), The Intersectional Internet. Peter Lang, 2018.",
+        "Leicht-Scholten et al. (Hrsg.), Informatikkultur neu denken, Integration von Gender und Diversity in MINT-Studiengängen. Springer, 2014.",
+        "ACM Conference on Gender & IT. Proceedings. ACM Press."
+      ],
+      "sonstige_informationen": "Literaturauswahl wird jeweils um aktuelle Themen ergänzt.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Hardwarenahe Programmierung",
+      "seite": 63,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4./6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung (50%), Praktikum (50%)",
+      "lehr_und_lernform": "Vorlesung, Praktikum",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss des Moduls sind die Studierenden in der Lage, effiziente Programme in der Programmiersprache C zu entwickeln. Sie beherrschen den Umgang mit Zeigern und der dynamischen Speicherverwaltung in C, was ihnen erlaubt, komplexe Datenstrukturen und speicherintensive Anwendungen effizient zu implementieren. Die Studierenden sind mit den Methoden zum Debuggen und Testen von C-Programmen vertraut und können diese anwenden, um robuste und fehlerfreie Software zu erstellen. Sie haben die Verwendung von integrierten Entwicklungsumgebungen (IDEs) speziell für eingebettete Systeme anhand von praktischen Beispielen erprobt. Die Studierenden sind in der Lage, Hardwarekomponenten direkt anzusteuern und zu regeln, indem sie Programme schreiben, die mit verschiedenen Sensoren und Aktoren interagieren.",
+      "inhalte": "Grundlagen der Programmiersprache C: Aufbau und Struktur eines C-Programms, Operatoren und Datentypen, Kontrollstrukturen (Schleifen, Verzweigungen), Funktionen und Modularisierung; Zeiger und dynamische Speicherverwaltung: Speicherallokation und -freigabe; Verwendung von Datenstrukturen: Arrays und Strings, structs, Listen etc.; Umgang mit Debugging-Tools und Testmethoden; Nutzung von IDEs für eingebettete Systeme; Betriebssysteme für eingebettete Systeme; Ein- und Ausgabe mit Sensoren und Aktoren; Praktische Anwendungen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Systemintegration"
+      ],
+      "literatur": [
+        "Brian W. Kernighan; Dennis M. Ritchie: The C Programming Language, 2nd Edition, Prentice Hall, 1988.",
+        "Michael J. Pont: Embedded C (2nd Edition), Addison-Wesley, 2002.",
+        "James W. Grenning: Test-Driven Development for Embedded C, O'Reilly, 2011.",
+        "Patrick Ritschel: Embedded Systems mit RISC-V und ESP32-C3: eine praktische Einführung in Architektur, Peripherie und eingebettete Programmierung, dpunkt.verlag, 2023.",
+        "Zephyr Project Documentation, docs.zephyrproject.org"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Systemintegration; geplante Gruppengröße im Praktikum: 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "IT-Recht",
+      "seite": 65,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden kennen die Rechte und Pflichten bei dem Erwerb von Hardware und Software sowie bei der Betätigung im Internet. Sie wissen, wo die besonderen Gefahren liegen und wie man sie vermeidet.",
+      "inhalte": "Einführung in das Recht von EDV und Internet; typische Probleme beim Kauf von Hardware und Software; typische Probleme bei der Erstellung von Software und der Durchführung von Dienstleistungen; Allgemeine Geschäftsbedingungen: Vereinbarung und zulässige Inhalte; Das EDV-Projekt: typische Probleme und Fallen; Grundzüge des Urheberrechts: Lizenzen; EDV-Recht im Arbeitsverhältnis: Abmahnung, Kündigung, Beweislast; Vertragsschluss im Internet; Typische Verträge im Internet: Versteigerung, Power-shopping u.a.; e-commerce: online-Handel und Verbraucherschutz; Haftung für Inhalte und Links im Internet: Access- und Contentprovider; Internet und Email am Arbeitsplatz; Grundzüge des Rechts der Domains; Datenschutz I: Grundzüge; Datenschutz II: Online-Dienste, Übermittlung ins Ausland",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung für Praktikum - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Marketing",
+      "seite": 66,
+      "modulverantwortung": {
+        "full_name": "Lothar Winnen",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Lothar Winnen",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden sollen handlungsorientiert in das Fach Marketing bzw. Industriegütermarketing eingeführt werden. Sie sollen mit den Fachtermini des Industriegütermarketings vertraut gemacht werden und lernen, wie die Absatzsituation eines Unternehmens ermittelt wird, welche Möglichkeiten (Absatzpolitiken) ein Unternehmen hat, seine Absatzsituation hinsichtlich eines vorgegebenen Unternehmensziels zu verbessern. Detaillierte Lernziele werden im Rahmen der Veranstaltung bekannt gegeben.",
+      "inhalte": "Marketingbegriff; Besonderheiten im Industriegütermarketing; Nachfrageanalyse; Konkurrenzanalyse; Marketingstrategien; Kaufentscheidungstypen; Marketing im Produkt-/Zuliefergeschäft",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Im Studiengang Angewandte Biologie sowie in Studiengängen des Nachbarfachbereichs Maschinenbau",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Backhaus, K./Voeth, M.: Industriegütermarketing, München",
+        "Bruhn, M.: Marketing. Grundlagen für Studium und Praxis, Wiesbaden",
+        "Meffert, H./Burmann, C./Kirchgeorg, M.: Marketing. Grundlagen marktorientierter Unternehmensführung. Konzepte -"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 25 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Mobile Applikationen",
+      "seite": 67,
+      "modulverantwortung": {
+        "full_name": "Doga Arinir",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Doga Arinir",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung, Praktikum",
+      "qualifikationsziele": "Die Studierenden sind in der Lage, mobile Applikationen auf Basis der gängigen vier Entwicklungsparadigmen zu entwickeln: Mobile Web-Apps, hybride Apps, Cross-Plattform-Apps sowie native Apps. Sie haben insbesondere vertiefte Kenntnisse über die Architektur der Android-Plattform erworben, und sie beherrschen den Umgang mit der Entwicklungsumgebung Android Studio. Den Einsatz von Android-App-spezifischen Elementen wie etwa Intents haben sie eingeübt, und sie können bei Konzeption und Implementierung die Besonderheiten von mobilen Anwendungen berücksichtigen. Im Zuge der Arbeit mit Activity Layout Designs haben die Studierenden auch den Umgang mit der Auszeichnungssprache XML vertieft.",
+      "inhalte": "Paradigmen für die Entwicklung mobiler Endgeräte; Mobile Web-Anwendungen auf Basis des Ionos- und Vue.js-Frameworks; Native Entwicklung mobiler Anwendungen mit Android: Architektur der Android-Plattform, Activities und ihr Lebenszyklus, Views und Layouts, Intents, Menüs und Navigation, Maps (Google und Open Street Map), Sensoren, Bar- und QR-Codes.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "im Verbund.B.Sc.-Studiengang Angewandte Informatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe; Inhaltlich: Softwaretechnische Grundkenntnisse (Java Standard Edition, C++)",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, semesterabschließende Abschlussarbeit, Portfolio",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6 / 180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung"
+      ],
+      "literatur": [
+        "Arinir, D.; Mobile Computing, Springer Vieweg, ISBN 978-3-662-67412-3, 2023"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Anwendungsentwicklung",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Natural Language Processing",
+      "seite": 69,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung und Seminar / Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden kennen die Grundlagen des Natural Language Processing (NLP) und die wichtigsten Anwendungsgebiete. Sie können mit großen Textkörpern umgehen, geeignete NLP-Tools auswählen und diese einsetzen. Sie sind in der Lage, NLP-Modelle zu erstellen und deren Resultate quantitativ zu analysieren, zu bewerten und zu interpretieren. Die Studierenden reflektieren die Mehrdeutigkeit und Ungenauigkeit von Text und haben ein Bewusstsein für die Grenzen der Möglichkeiten aktueller NLP-Verfahren (etwa beim Erkennen von Ironie oder rhetorischen Fragen).",
+      "inhalte": "Moderne Computersysteme verarbeiten zunehmend Daten in natürlicher Sprache, etwa bei der Suche nach Texten im Internet, in Dialogsysteme mit virtuellen Agenten, bei der automatischen Übersetzung oder bei der Informationsextraktion aus Nachrichtenmeldungen oder Beiträgen in sozialen Medien. In diesem Modul werden anhand von praktischen Beispielen ausgewählte aktuelle Themen des Natural Language Processing behandelt, insbesondere aus den Bereichen: Textklassifikation, Erkennung von Entitäten, Chatbots, Topic Modelling und Word Embeddings.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe. Inhaltlich: Machine Learning, Deep Learning, Python-Kenntnisse",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Künstliche Intelligenz"
+      ],
+      "literatur": [
+        "Kurdi, Mohamed; Natural language processing and computational linguistics, Wiley",
+        "Goldberg, Yoav; Neural Network Methods in Natural Language Processing, Morgan & Claypool",
+        "Bengfort, Benjamin; Applied Text Analysis with Python, O'Reilly"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Künstliche Intelligenz",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Operations Research",
+      "seite": 71,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4./6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": "Vorlesung, Übung",
+      "qualifikationsziele": "Die Studierenden sollen in die Lage versetzt werden, konkrete Problemstellungen des Operations Research selbständig mathematisch modellieren und mit Hilfe der erlernten Methoden (z.B. Simplex-Verfahren) lösen zu können. Dabei soll auch der Umgang mit einem Tabellenkalkulationsprogramm (z.B. Microsoft Excel) geübt werden.",
+      "inhalte": "In der einsemestrigen Lehrveranstaltung Operations Research werden wichtige Verfahren und Techniken der Unternehmensforschung erläutert und an Hand von Beispielen dargestellt. Es werden insbesondere mathematische Methoden zur Lösung von Produktionsplanungs-, Transport- und Zuordnungsproblemen behandelt. Der Schwerpunkt der Vorlesung liegt in der Besprechung von Verfahren zur Lösung linearer Optimierungsprobleme (z.B. der Varianten des Simplex-Verfahrens, Transporttableau). Es werden zahlreiche konkrete Problemstellungen behandelt, die zum Teil auch mit Hilfe eines Tabellenkalkulationsprogramms (z.B. Microsoft Excel) gelöst werden. Einige der benötigten Grundlagen aus dem Bereich der Mathematik (insbesondere die Lösung linearer Gleichungssysteme) werden zu Beginn der Lehrveranstaltung wiederholt. Die Inhalte im Einzelnen sind: Aufgaben des Operations Research; Mathematische Grundlagen; Lineare Optimierungsprobleme; graphische Lösung; Varianten des Simplex-Verfahrens.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Module Mathematik 1 und 2; Formal: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Ökosysteme",
+      "seite": 72,
+      "modulverantwortung": {
+        "full_name": "Kilian Hennes",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kilian Hennes",
+          "title": "Prof. Dr. rer. nat."
+        },
+        {
+          "full_name": "Eva Eisenbarth",
+          "title": "Prof. Dr. rer. nat."
+        },
+        {
+          "full_name": "Eckhard Rikowski",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "jedes WiSe / jedes SoSe",
+      "kontaktzeit": "45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar, Praktika",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden wissen, wie die Anwendung des Nachhaltigkeitsziels 15 lokal und global terrestrische Ökosysteme erhält. Sie können in der Ökologie Forschungsfragen entwickeln und auf die wissenschaftliche Literaturbearbeitung anwenden. Sie können natürlich und anthropogen geprägte Umwelten beschreiben. Sie kennen die wichtigsten Prinzipien von Interaktionen in terrestrischen Ökosystemen. Sie haben praktische Erfahrungen der Analyse von Umweltbelastungen auf Ökosysteme. Sie kennen die Umsetzung des Nachhaltigkeitsziels 15 der Vereinten Nationen und können die Leistungsfähigkeit von Ökosystemen beschreiben.",
+      "inhalte": "Grundlagen: Systembegriffe, System-Umwelt-Unterscheidung, duale Hierarchien, Individuation, Expression, Disparation. Organismen und Populationen: Arten, Umwelt der Organismen, Fläche und Areal, zeitliche Aspekte, Ökologische Nische, Populationsgleichung, Populationsdynamik, Evolution von Lebenszyklen, Dichteregulation und Populationsschwankungen, Systeme von Populationen. Wechselwirkungen, Lebensgemeinschaften und Ökosysteme: Nahrungserwerb, trophische Ebenen, Prinzipien der Wechselwirkungen, hierarchische Beziehungen, Mutualismus, Struktur von Lebensgemeinschaften, ökologische Prozesse, Dynamik von Lebensgemeinschaften, Biogeographie, Energie-, Stoff- und Informationsfluss, Großlebensräume. Nachhaltige Entwicklung an Land: SPIDER-Framework, Anwendung des Global Indicator Framework, Entwicklung nachhaltiger Handlungsoptionen, Erstellung von Open Source Lernressourcen. Auswahl Gruppenpraktika: Lokale Projekte: nachhaltige Nutzung und Bewirtschaftung, Verlust biologischer Vielfalt bewerten und stoppen, gerechter Zugang zu genetischen Ressourcen, Wilderei bekämpfen, Auswirkungen gebietsfremder Arten verringern. Globale Projekte: Erhaltung der Bergökosysteme, finanzielle Bedingungen für nachhaltiges Leben an Land fördern, Wüstenbildung und Bodenzerstörung bekämpfen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Portfolio erfolgreich bestanden",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Wolfgang Nentwig; Sven Bacher; Roland Brandl: Ökologie kompakt, SpringerSpektrum, 2017"
+      ],
+      "sonstige_informationen": "Literaturauswahl vorhanden.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Partizipatives Design",
+      "seite": 74,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 22,5 h Vorlesung",
+      "selbststudium": null,
+      "lehrformen": "Vorlesung / seminaristischer Unterricht (50%), Praktikum (50%)",
+      "lehr_und_lernform": "Vorlesung / seminaristischer Unterricht (50%), Praktikum (50%)",
+      "qualifikationsziele": "Partizipative Ansätze beziehen die künftigen Nutzer*innen von vorneherein und möglichst gleichberechtigt in den Entwicklungsprozess ein. Das Modul bereitet die Studierenden auf die daraus resultierenden Besonderheiten und Anforderungen an das Vorgehen vor. Die Studierenden lernen den Ansatz des Participatory Design bei der Entwicklung von IT kennen. Sie verfügen über Grundlagenwissen zu den Methoden und Modellen, kennen beispielhaft nach diesem Vorgehensmodell durchgeführte IT-Entwicklungsprojekte und können geeignete Werkzeuge und Techniken des Participatory Design für eigene Entwicklungsprojekte auswählen und selbstständig anwenden.",
+      "inhalte": "Grundlagen der Partizipation: Beteiligte und ihre Kulturen, Grade und Formen der Partizipation, Partizipatorische Designperspektiven, Wissensdomänen, Entscheidungsfindung im PD; Methoden und Prozessmodelle des PD: Software Technology for Evolutionary Participatory Systems Development (STEPS), Methods of initial analysis and design (MUST), Cooperative Experimental System Development (CESD); Werkzeuge und Techniken des PD: Tell-Make-Enact, Informationsgewinnung / -austausch, wechselseitiges Lernen, Gestaltung partizipatorischer Prototypen / Mock-ups, Vorführung von Zukunftsszenarien; Fallbeispiele; Messung und Bewertung von Ergebnisqualität; Entwurf und Durchführung eines exemplarischen Entwurfs nach PD.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Hausarbeit mit Fachvortrag",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung / seminaristischer Unterricht (50%), Praktikum (50%)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Simonsen et al. (eds.), Routledge International Handbook of Participatory Design, Routledge, 2013.",
+        "Bodker et al. (eds.), Participatory IT Design: Designing for Business and Workplace Realities, MIT Press, 2009.",
+        "Conference PDC: Participatory Design / Proceedings of the Conference on Participatory Design, biennial (2018, 2020, 2022, ...), https://dl.acm.org/conference/pdc/proceedings",
+        "Weidekamp-Maicher, Menschen mit Demenz in der partizipativen Entwicklung von Technik, Springer, 2021."
+      ],
+      "sonstige_informationen": "Literaturauswahl siehe Literaturliste.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Praktische Anwendungen von Algorithmen",
+      "seite": 76,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar / Blockveranstaltung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden kennen Strategien zur Lösung komplexer algorithmischer Probleme wie dynamische Programmierung oder die Greedy-Heuristik und können sie in der Praxis anwenden. Basis sind dabei konkrete Problemstellungen aus Wettbewerben wie etwa Google Hashcode.",
+      "inhalte": "Im Seminar erarbeiten die Studierenden in Dreier- oder Vierergruppen Lösungen zu Problemen aus vergangenen Wettbewerben zum Lösen algorithmischer Probleme, etwa Google Hashcode, und stellen ihre Lösungen und die verwendeten Strategien den anderen Studierenden vor. In ihren Gruppen nehmen die Studierenden an einem Wettbewerb wie Google Hashcode teil. Der konkrete Wettbewerb und der Termin wird den Studierenden zu Beginn des Moduls mitgeteilt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Im Verbundstudiengang Angewandte Informatik",
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Grundlagen der Informatik; Formal: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Kombinationsprüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Seminar",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Baka, Benjamin: Python Data Structures and Algorithms",
+        "David Esparza Alba: Algorithms: For Competitive Programming"
+      ],
+      "sonstige_informationen": "Literaturauswahl: Baka, Benjamin Python Data Structures and Algorithms; David Esparza Alba: Algorithms: For Competitive Programming",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Praktische Betriebssysteme 1",
+      "seite": 77,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung mit begleitenden Praktika (in Kleingruppen); die vorgestellten Konzepte werden in der Laborumgebung praktisch umgesetzt und in Betrieb genommen.",
+      "qualifikationsziele": "Dieses Modul vermittelt den Studierenden die Grundlagen und die nötigen Fähigkeiten und Kenntnisse zur Auswahl, Bereitstellung und Verwaltung einer Microsoft-Netzwerklösung für kleine und mittelständische sowie große Unternehmen. Am Ende dieses Moduls sind die Studierenden in der Lage, folgendes auszuführen: Entwerfen einer Netzwerklösung für kleine, mittelständische und große Unternehmen; Auswahl geeigneter Microsoft-Server; Installieren oder Aktualisieren von Microsoft-Servern; Konfigurieren von Microsoft-Servern als Datei- und Druck-Server; Konfigurieren von Microsoft-Servern als Domaincontroller; Verwalten und Überwachen von Microsoft-Servern.",
+      "inhalte": "Umgang mit der MMC; Benutzerverwaltung, Computerverwaltung; DHCP, DNS; ADS, Gruppenrichtlinien; Installation von Microsoft-Servern; Internet- und Remote-Verbindungen; Lizenzverwaltung; Verwalten von Client-Computern, Benutzergruppen und Remote-Arbeitsplätzen; Datei- und Druckserver; Domaincontroller.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Mathematik 1, Mathematik 2, Rechnerarchitektur, Grundlagen der Betriebssysteme, Rechnernetze",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur oder Portfolio oder praktische Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung mit begleitenden Praktika (in Kleingruppen); die vorgestellten Konzepte werden in der Laborumgebung praktisch umgesetzt und in Betrieb genommen.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Systemintegration"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Praktische Betriebssysteme 2",
+      "seite": 79,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung (teilweise als Flipped Classroom) mit begleitenden Praktika (in Kleingruppen)",
+      "qualifikationsziele": "Die Studierenden erwerben praktische Kenntnisse in der Shell-Programmierung (Bash unter Linux) und in der Linux-Systemverwaltung. Sie verinnerlichen die Unix-Philosophie, sich für Problemlösungen des 'Unix-Werkzeugkastens' zu bedienen, also aus einer großen Sammlung einfacher Tools eine geeignete Auswahl zu treffen und diese Tools dann zu einer komplexen Problemlösung zusammenzufügen.",
+      "inhalte": "Kommandozeilenwerkzeuge, Pipes, Ein- und Ausgabe-Umleitung; Shell-Programmierung (Bash): gängige Kontrollstrukturen (Schleifen, Fallunterscheidungen, Funktionen); reguläre Ausdrücke (praktischer Einsatz in Unix-Tools); Prozesse, Prozess-Management; Automatisierung mit Cron; Dateisysteme, Dateirechte.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe. Inhaltlich: keine Angabe.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur oder Portfolio oder praktische Prüfung (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Ehses, Köhler, Riemer, Stenzel u. Victor, Systemprogrammierung in UNIX/Linux",
+        "Friedl, Reguläre Ausdrücke",
+        "Wolf, Shell-Programmierung: Das umfassende Handbuch"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Systemintegration; geplante Gruppengröße im Praktikum: 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Programmierung graphischer Benutzeroberflächen mit Java",
+      "seite": 80,
+      "modulverantwortung": {
+        "full_name": "Andreas Steins",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Steins",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden erhalten die erforderlichen Kenntnisse über die Erstellung von graphischen Benutzeroberflächen der JavaFX-Bibliotheken. Sie kennen darüber hinaus erprobte Utility-Klassen und Frameworks für diesen Problemkreis.",
+      "inhalte": "Der Inhalt der Vorlesung umfasst die Themen: Grundlegende Konzepte von JavaFX; Dynamische Layouts; JavaFX-Komponenten im Überblick; Utility-Klassen und Frameworks zur Steuerung graphischer Oberflächen. Im Praktikum werden auf die Vorlesung abgestimmte Präsenzaufgaben bearbeitet.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angaben; Inhaltlich: Objektorientierte Programmierung",
+      "pruefungsvoraussetzungen": "Studienleistung für Praktikum - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung"
+      ],
+      "literatur": [
+        "Client Technologies: Java Platform, Standard Edition (Java SE) 8 Release 8, http://docs.oracle.com/javase/8/javase-clienttechnologies.htm",
+        "C. Dea, M. Heckler et al., JavaFX 8 - Introduction by Example, Apress",
+        "K. Sharan, Learn JavaFX 8 - Building User Experience and Interfaces with Java 8, Apress",
+        "J. Vos, W. Gao et al., Pro JavaFX 8 - A Definitive Guide to Building Desktop, Mobile, and Embedded Java Clients, Apress"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Anwendungsentwicklung; geplante Gruppengröße b) 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Quantencomputing",
+      "seite": 82,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4-6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommer- und Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesungen mit begleitenden Praktika in Kleingruppen (< 15 Studierende); Die vorgestellten Verfahren werden an Beispielen praktisch angewandt und vertieft.",
+      "qualifikationsziele": "Die Studierenden kennen die mathematischen und physikalischen Grundlagen des Quantencomputing. Sie kennen und können Quantenschaltkreise entwerfen und in anwendungsorientierte Szenarien anwenden.",
+      "inhalte": "Spezielle mathematische Grundlagen des Quantencomputing; Quantenmechanische Prinzipien; Vom Quantenbit zum Quantenschaltkreise; Quantenlogik; Quantencomputer - Stand der Technik; Entwicklungsumgebung für Quantencomputer am Beispiel Qiskit; Anwendungen des Quantencomputing u.a.: Quanten-Fouriertransformation, Quanten-Suchalgorithmen, Quantenkommunikation, Shore Faktorisierungs-Algorithmus, Teleportation, Quantenkryptographie",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "",
+      "besondere_teilnahmevoraussetzungen": "Formal: Grundlagen der Informatik 1 und 2; Mathematik 1 und 2. Inhaltlich: Grundlagen der Programmierung, Grundlagen der Informatik 1 und 2, Mathematik 1 und 2.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur oder eine andere Prüfungsform der RPO oder FPO (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,3%",
+      "lehr_und_lernformen": "Vorlesungen mit begleitenden Praktika in Kleingruppen (< 15 Studierende); Die vorgestellten Verfahren werden an Beispielen praktisch angewandt und vertieft.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Matthias Homeister, Quanten Computing verstehen. Springer Vieweg, 6. Auflage, 2022",
+        "Andreas de Vries, Quantenrechnen - Eine Einführung in Quantum Computation für Ingenieure und Informatiker. Books on Demand, 2012",
+        "Bettina Just, Quantencomputing kompakt - Spukhafte Fernwirkung und Teleportation endlich verständlich. Springer Vieweg, 2020",
+        "Joachim Stolze, Dieter Suter, Quantum Computing - A Short Course from Theory to Experiment. Wiley-VCH, 2008"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße im Praktikum: 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Rechnernetze 2",
+      "seite": 84,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "In dieser Lehrveranstaltung werden aufbauend auf dem Grundlagenmodul Rechnernetze vertiefende Kenntnisse über hoch verfügbare, echtzeitfähige Netzinfrastrukturen vermittelt. Die erworbenen theoretischen Kenntnisse über moderne Netzinfrastrukturen sowie die Fähigkeiten zur Bedarfsanalyse, Planung, Konfiguration, Fehlersuche und zum Betrieb der Netzinfrastrukturen werden in umfangreichen Laborübungen angewandt und vertieft. Im Rahmen dieser Lehrveranstaltung können die Studierenden an den beiden CCNA-Kursen „Networking Fundamentals“ und „Routing Protocols and Concepts“ teilnehmen, die auf die industriezertifizierte CCNA (Cisco Certified Network Associate) Prüfung vorbereiten.",
+      "inhalte": "Verfügbarkeit und Redundanz; Designprinzipien für hoch verfügbare echtzeitfähige Netzwerkinfrastrukturen; VLAN-Konzepte; Spanning Tree; IPv4 und IPv6 Adressen (u.a. VLSM, CIDR, supernetting); Interior Gateway Routing-Protokolle: Distance Vector Protokolle am Beispiel von RIPv1 und RIPv2, Link State Protokolle am Beispiel von OSPF; Exterior Gateway Routing-Protokolle: Path Vector Protokolle am Beispiel von BGP; Quality of Service.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: Rechnernetze 1",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausur (Bitte beachten Sie den Prüfungsplan.)",
+      "voraussetzungen_credits": null,
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Systemintegration"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Systemintegration; geplante Gruppengröße b) 15 Studierende; Prüfungsvorleistung: nicht angegeben; Voraussetzungen für die Vergabe von Kreditpunkten: nicht angegeben.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Rechnungswesen 1",
+      "seite": 86,
+      "modulverantwortung": {
+        "full_name": "Lothar Winnen",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Lothar Winnen",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sollen in der Lage sein, die einzelnen Elemente des Jahresabschlusses zu beschreiben und wichtige Informationen aus dem Jahresabschluss zur Beurteilung der Unternehmenssituation zu entnehmen. Im Bereich der Kostenrechnung sollen die Studierenden grundlegende Begriffe kennen, zwischen verschiedenen Kostenrechnungssystemen unterscheiden können und die Ist-Kostenrechnung auf Vollkostenbasis beherrschen. Detaillierte Lernziele werden im Rahmen der Veranstaltung bekannt gegeben.",
+      "inhalte": "1. Überblick: Begriff und Aufgaben des Rechnungswesens; Teilgebiete des Rechnungswesens. 2. Externes Rechnungswesen (Jahresabschluss): Inventur/Inventar/Bilanz; Gewinn- und Verlustrechnung (GuV); Anhang und Lagebericht. 3. Internes Rechnungswesen (Kostenrechnung): 3.1 Grundlagen – Aufgaben und Grundbegriffe; Systeme der Kostenrechnung. 3.2 Ist-Kostenrechnung auf Vollkostenbasis – Kostenartenrechnung; Kostenstellenrechnung; Kostenträgerstückrechnung (Kalkulation); Kostenträgerzeitrechnung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "In Studiengängen des Nachbarfachbereichs Maschinenbau",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung für Übung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Haberstock, L.: Kostenrechnung I, Berlin",
+        "Kloock, J./Sieben, G./Schildbach, Th.: Kosten- und Leistungsrechnung, Düsseldorf",
+        "Schierenbeck, H.: Grundzüge der Betriebswirtschaftslehre, München/Wien",
+        "Schweitzer, M./Hettich, O./Küpper, H.-U.: Systeme der Kosten- und Leistungsrechnung, München",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht, Wiesbaden",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, München"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße Übung: 25 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Rechnungswesen 2",
+      "seite": 88,
+      "modulverantwortung": {
+        "full_name": "Lothar Winnen",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Lothar Winnen",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Zunächst sollen die Studierenden weitere Kostenarten und Möglichkeiten zur Verrechnung innerbetrieblicher Leistungen kennen lernen. Des Weiteren sollen die Studierenden erfahren, dass nur mit Hilfe neuerer Kostenrechnungsverfahren optimale Wirtschaftlichkeitskontrollen möglich sind sowie entscheidungsrelevante Informationen zur effizienten Gestaltung des Unternehmens zur Verfügung gestellt werden können. Deshalb sollen die Studierenden die Plankosten, die Deckungsbeitrags- und die Prozesskostenrechnung sowie das Target Costing kennen und anwenden lernen können. Detaillierte Lernziele werden im Rahmen der Veranstaltung bekannt gegeben.",
+      "inhalte": "Vertiefung der Istkostenrechnung auf Vollkostenbasis: weitere Kostenarten, weitere Verfahren der innerbetrieblichen Leistungsverrechnung; Deckungsbeitragsrechnung: Programmplanung ohne und mit Engpässen, Eigenfertigung und Fremdbezug; Wahl des optimalen Produktionsverfahrens; Plankostenrechnung: starre Plankostenrechnung, flexible Plankostenrechnung auf Voll- und Teilkostenbasis; Neue Instrumente des Kostenmanagements: Prozesskostenmanagement, Target Costing.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Rechnungswesen 1; Formal: keine Angabe",
+      "pruefungsvoraussetzungen": "Studienleistung für Übung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Haberstock, L.: Kostenrechnung I, Berlin",
+        "Haberstock, L.: Kostenrechnung II, Berlin",
+        "Kilger, W.: Flexible Plankostenrechnung und Deckungsbeitragsrechnung, Wiesbaden",
+        "Kloock, J./Sieben, G./Schildbach, Th.: Kosten- und Leistungsrechnung, Düsseldorf",
+        "Schierenbeck, H.: Grundzüge der Betriebswirtschaftslehre, München/Wien",
+        "Schweitzer, M./Hettich, O./Küpper, H.-U.: Systeme der Kostenrechnung- und Leistungsrechnung, München",
+        "Thommen, J.-P./Achleitner, A.-K.: Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht",
+        "Wöhe, G.: Einführung in die Allgemeine Betriebswirtschaftslehre, München"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße in der Übung: 25 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Statistik",
+      "seite": 90,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Vorlesung und Übungen",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Als fachliche Qualifikation lernen die Studierenden die behandelten statistischen Methoden anzuwenden. Sie gewinnen damit Informationen aus Datenmaterial und können dieses hinsichtlich unterschiedlicher Fragestellungen auswerten. Sie ziehen Schlussfolgerungen aus der Hypothesenüberprüfung, und erlangen als überfachliche Qualifikation die Fähigkeit, Entscheidungen unter ungewissen Bedingungen vorbereiten und technische Prozesse auf ihre Tauglichkeit überprüfen. Sie können die aus statistischen Untersuchungen gewonnenen Ergebnisse darstellen und hinsichtlich Korrektheit sowie Aussagekraft beurteilen. Die wissenschaftlich korrekte Anwendung statistischer Methoden stellt eine Selbstkompetenz und ein überfachliches Qualifikationsziel dar, weil sie eine universelle Bedeutung hat zur Beurteilung verschiedenen Datenmaterials.",
+      "inhalte": "Deskriptive Statistik: Statistische Einheit, Grundgesamtheit und Stichproben, absolute und relative Häufigkeit, graphische Darstellungsmöglichkeiten von Häufigkeiten, Maßzahlen in der Häufigkeitsverteilung z. B. Mittelwerte, Streuungsmaße, Korrelationskoeffizient; Kombinatorik; Grundbegriffe der Wahrscheinlichkeitsrechnung: Ereignisse und Wahrscheinlichkeiten, Laplace-Experiment, bedingte Wahrscheinlichkeiten und der Satz von Bayes, Anwendungsbeispiele; diskrete Wahrscheinlichkeitsverteilungen: Binomialverteilung, Erwartungswert und Varianz, Anwendungsbeispiele; stetige Wahrscheinlichkeitsverteilungen: Dichte- und Verteilungsfunktion, Erwartungswert und Varianz, Normalverteilung, Chi-Quadrat-Verteilung, Anwendungsbeispiele; Analytische Statistik: Schätzen von Parametern, Testen von Hypothesen, Anwendungsbeispiele.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "im Studiengang Life Science Analytics (BSc.)",
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Grundlagen der Differential- und Integralrechnung",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur 90 Minuten",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Monika Reimpell: Studienbuch Statistik, Wissenschaftliche Genossenschaft Südwestfalen"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Künstliche Intelligenz; geplante Gruppengröße Übung: 30 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Systembiologie",
+      "seite": 92,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Eva Eisenbarth",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "3. / 5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden kennen die begrifflichen Grundlagen der Systembiologie und verstehen grundlegende Prinzipien der Übertragung von Phänomenen lebendiger Systeme in mathematische Modelle. Sie haben eine Vorstellung von den Möglichkeiten und Grenzen dieser wissenschaftlichen Strategie. Die Studierenden sind in der Lage, die Grundkonzepte der Signalverarbeitung in Lebewesen zu erklären. Sie können den Begriff Omics einordnen und für verschiedene biologische Regelsysteme anwenden. Sie können dynamische Systeme und deren Eigenschaften analysieren. Sie kennen grundlegende Methoden der Systembiologie / bioinformatischen Algorithmen. Sie kennen die Möglichkeiten cloudbasierter Ansätze der Systembiologie. Sie kennen grundlegende mathematische Modelle biologischer Systeme und können mit ihnen konkrete Systeme modellieren. Sie üben das Arbeiten in interdisziplinären Teams. Die Studierenden vertiefen die Vorlesungsinhalte mit praktischen Übungen zum Heranziehen einfacher mikrobieller Systeme und modellieren das Wachstum durch geeignete Algorithmen.",
+      "inhalte": "Praktikum: Zelluläre Automaten (2D) als Game of Life, Simulation des Wachstums von Bakterienkulturen bei Variation von 2 und 3 Parametern modellieren und mit lebender Kultur abgleichen unter Nutzung automatischer Zellzähler / Photometer.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Eberhard Voit: A first Course in Systems Biology, Garland Science",
+        "Marian Walhout, Marc Vidal, Job Dekker: Handbook of Systems Biology: Concepts and Insights",
+        "Edda Klipp, Wolfram Liebermeister, Christoph Wierling, Axel Kowald: Systems Biology: A Textbook",
+        "Yoram Vodovotz and Gary: Translational Systems Biology, Concepts and Practice for the Future of Biomedical Research"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße Praktikum: 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Umweltinformationssysteme (UIS)",
+      "seite": 94,
+      "modulverantwortung": {
+        "full_name": "RyLee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "RyLee Hühne",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "4. / 6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": null,
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, seminaristischer Unterricht",
+      "lehr_und_lernform": "Vorlesung, seminaristischer Unterricht",
+      "qualifikationsziele": "Die Studierenden kennen die grundlegenden Aufgaben, Konzepte und Methoden umweltbezogener Informationsverarbeitung sowie die Architektur und Services von Umwelt- und Geoinformationssystemen. Sie kennen die Standards und Verfahren für die Erfassung, Aufbereitung, Analyse und Visualisierung von Umweltdaten und die damit zusammenhängenden Problemstellungen für UIS-Anwendungen. Sie können entsprechende Werkzeuge zur Entwicklung von UIS-Anwendungen praktisch einsetzen und selbständig ein einfaches UIS-Projekt planen sowie dieses auf Basis freier (bzw. ggf. kommerzieller) Geoinformationssysteme umsetzen. Sie sind in der Lage in Projekten interdisziplinär und lösungsorientiert zusammen zu arbeiten mit Umweltwissenschaftlern, Biologen, Ingenieuren einerseits und Management/Verwaltung/Informationsnutzenden andererseits.",
+      "inhalte": "Einführung in UIS; Aufgaben und Ziele umweltbezogener Informationsverarbeitung; Anwendungsbereiche für UIS (int./Bund/Land/Kommune, betrieblich, NGO), Berichts-/Management-/Entscheidungsunterstützungssysteme; gesetzlicher Rahmen, Anforderungen/Bewertungskriterien, Evaluation von UIS; Grundlagen Umwelt- und Geoinformation.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine Angabe",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Prozessorientierte Prüfungsleistung, Portfolio oder Kombinationsprüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Freitag et al. (Hrsg.): Umweltinformationssysteme, Springer Verlag",
+        "Fischer-Stabel: Umweltinformationssysteme, Wichmann, Neuauflage im Druck",
+        "de Lange: Geoinformatik in Theorie und Praxis, Springer Verlag, 2020",
+        "Information Resources Management Association (Hrsg.): Environmental Information Systems: Concepts, Methodologies, Tools, and Applications, IGI Global",
+        "QGIS project: QGIS Übungshandbuch, online https://docs.qgis.org"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße b) 15 Studierende.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Virtualisierung",
+      "seite": 96,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "5. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "4 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": "Vorlesung (50%), Praktikum (50%)",
+      "qualifikationsziele": "Den Studierenden sind die verschiedenen Konzepte der Virtualisierung bekannt und Sie können deren Einsatzgebiete sowie die jeweiligen Vor- und Nachteile benennen. Sie kennen die verschiedenen Systemkomponenten einer im Rechenzentrum führenden Virtualisierungslösung, können diese einsetzten, um einfache virtuelle Infrastrukturen aufzubauen und die Konzepte auf vergleichbare Frameworks anderer Hersteller übertragen. Die Studierenden kennen die Grundlagen der Betriebssystem-Virtualisierung und können die Vor- und Nachteile im Vergleich zur Hypervisor-basierten Virtualisierung benennen. Sie können Container Frameworks (z.B. Docker) einsetzen, um Container zu mangen und eigene Container-Images zu erzeugen.",
+      "inhalte": "Motivation und Grundlagen der Virtualisierung; Hypervisor-Technologien; Server-Virtualisierung; Virtualisierung im Rechenzentrum; Hochverfügbarkeit und Fehlertoleranz; Hardwareunterstützung für Virtualisierung; Betriebssystem-Virtualisierung (Container); Virtuelle Maschinen für Programmiersprachen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: ; Inhaltlich:",
+      "pruefungsvoraussetzungen": "Studienleistung für Praktikum - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung (50%), Praktikum (50%)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Systemintegration"
+      ],
+      "literatur": [
+        "Jim Smith und Ravi Nair: Virtual Machines: Versatile Platforms for Systems and Processes. Morgan Kaufmann Publishers, 2005",
+        "Edouard Bugnion, Jason Nieh, und Dan Tsafrir: Hardware and Software Support for Virtualization. Morgan & Claypool Publishers, 2017",
+        "Ralph Göpel: Praxishandbuch VMware vSphere 6.7. O'Reilly, 2019",
+        "VMware, Inc.: vCenter Server und Hostverwaltung. 2018",
+        "VMware, Inc.: vSphere Networking. 2018",
+        "VMware, Inc.: Handbuch zur Verfügbarkeit in vSphere. 2018",
+        "Bernd Öggl, Michael Kofler: Docker - Das Praxisbuch für Entwickler und DevOps-Teams. Rheinwerk, 2018"
+      ],
+      "sonstige_informationen": "Wahlpflichtmodul der Studienrichtung Systemintegration; geplante Gruppengröße Praktikum: 15 Studierende",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Container",
+      "seite": 98,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": null,
+      "credits": null,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": null,
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Folgende Container sind diesem Studiengang zugeordnet: Anwendungsentwicklung, Künstliche Intelligenz, Systemintegration, Querschnittsthemen. Die Module, die den einzelnen Containern zugeordnet sind, finden Sie in den nächsten Abschnitten.",
+      "inhalte": null,
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": null,
+      "voraussetzungen_credits": null,
+      "stellenwert_note": null,
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung",
+        "Künstliche Intelligenz",
+        "Systemintegration",
+        "Querschnittsthemen"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Dies ist keine Modulbeschreibung, sondern eine Übersichtsseite zu Containern im Studiengang.",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    },
+    {
+      "modulbezeichnung": "Cloud-native Software Developement",
+      "seite": 99,
+      "modulverantwortung": {
+        "full_name": "Thomas Dorka",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Dorka",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "5. Semester",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Bedarf im Wintersemester",
+      "kontaktzeit": "4 SWS / 45h",
+      "selbststudium": "135h",
+      "lehrformen": "Vorlesung, Praktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "In diesem Modul erwerben die Studierenden fundierte Kenntnisse zu Technologien wie Docker, Microservices und CI/CD. Sie verstehen die Prinzipien Cloud-nativer Architekturen und deren Vorteile, die Rolle von Docker-Images für Skalierbarkeit sowie die Kommunikationsmöglichkeiten durch API-Designs und Messaging-Systeme. Darüber hinaus werden ihnen verschiedene Deployment-Strategien samt ihrer Einsatzmöglichkeiten vermittelt. Die praktische Anwendung steht im Vordergrund: Studierende entwickeln containerisierte Anwendungen, berücksichtigen Skalierbarkeit und Sicherheitsaspekte und arbeiten in Teams an Projekten. Sie analysieren systematisch die Unterschiede zwischen monolithischen und Cloud-nativen Architekturen sowie Herausforderungen der sicheren und skalierbaren Anwendungsentwicklung. Zudem entwerfen sie eigenständige Konzepte für Cloud-native Anwendungen und bewerten deren Effizienz und Sicherheit. Kritische Reflexion und Präsentation der Ergebnisse runden das Modul ab und bereiten sie darauf vor, praxisnahe Aufgabenstellungen erfolgreich zu meistern.",
+      "inhalte": "Einführung in die Cloud-native Softwareentwicklung; Container-Technologien und Orchestrierung; API-Design und -Integration; Deployment-Strategien; Cloud-native Architekturen und Messaging-Systeme; Sicherheitskonzepte und Resilienz; CI/CD und DevOps; Integration und Skalierung von Services; Praktische Projektarbeiten und Präsentationen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "-",
+      "besondere_teilnahmevoraussetzungen": "Formal: Teilnahme ab dem 5. Fachsemester. Inhaltlich: Softwaretechnische Grundkenntnisse (Java, C++, Python) sowie Umgang mit Linux Shell erforderlich.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "bestandene Modulprüfung",
+      "stellenwert_note": "6/180 = 3,33%",
+      "lehr_und_lernformen": "Vorlesung, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Anwendungsentwicklung"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Bachelor Studiengang Angewandte Informatik"
+    }
+  ],
+  "modules_not_found": []
+}
