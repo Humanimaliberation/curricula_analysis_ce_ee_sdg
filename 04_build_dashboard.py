@@ -5,49 +5,45 @@ eigenständiges HTML-Dashboard und speichert es in `04_grafiken/`.
 Das Dashboard ist eine einzelne HTML-Datei ohne externe Abhängigkeiten
 (kein Server, kein Plotly/Streamlit, kein CDN). Die Moduldaten werden dazu
 in die Vorlage `dashboard_template.html` eingebettet. Diagramme, Suche,
-Filter und alle Kennzahlen (Mittelwert, Median, Anteile) rechnet das
-Dashboard im Browser, weil sie von den gewählten Filtern abhängen.
+Filter und alle Kennzahlen (Mittelwert, Median, Anteile, ECTS-Gewichtung)
+rechnet das Dashboard im Browser, weil sie von den gewählten Filtern abhängen.
+
+Datenformat: Bewertungen nach den Systemprompts ab v0.7
+(`systemprompt_ce_v0_7.md`/`_v0_8.md`, `systemprompt_sdg_v0_7.md`/`_v0_8.md`;
+beide Versionen haben dasselbe Ausgabeformat). Dateien im älteren Format
+(v0.2 mit `anknuepfpotenzial`, `liste`, `eeindustrie`) werden erkannt und
+übersprungen.
 
 Themenbereiche CE/E&E und SDG:
 
-Dieses Skript liest wahlweise CE/E&E-Daten (`ce`, `eeindustrie`), SDG-Daten
-(`sdg`) oder beides, je nachdem, was im gewählten `--dir-input` tatsächlich
-vorkommt (z.B. `03_ergebnisse_ce/`, `03_ergebnisse_sdg/`,
-`03_ergebnisse_ce_sdg/`). Es gibt dafür keinen eigenen Schalter: Welche
-Themenbereiche vorliegen, wird anhand der Daten selbst erkannt (Funktion
-`_erkenne_bereiche`) und über `meta.bereiche` ans Dashboard durchgereicht.
-Die Vorlage zeigt dann nur die dazu passenden Ansichten (z.B. keinen
-SDG-Reiter, wenn keine SDG-Daten vorliegen).
+Welche Themenbereiche vorliegen (`ce`/`ee_industrie`, `sdg` oder beides),
+wird anhand der Daten selbst erkannt (Funktion `_erkenne_bereiche`) und über
+`meta.bereiche` ans Dashboard durchgereicht. Die Vorlage zeigt dann nur die
+dazu passenden Ansichten.
 
 Visualisierungen im Dashboard:
 
 A) Module (einzelner Studiengang oder alle Studiengänge):
-Visualisierung: Punkte-Raster auf XY-Ebene (ein Punkt je Modul, bei den
-mehrwertigen Y-Achsen wie R-Strategien ein Punkt je Modul UND Code)
-X-Achse:
-    `ce.bezug` bzw. `sdg.bezug` (je nach gewähltem Themenbereich)
+Punkte-Raster, ein Punkt je Modul (bei mehrwertigen Y-Achsen je Modul und Code)
+X-Achse: `ce.bezug` bzw. `sdg.bezug`
 Y-Achse (auswählbar):
-    CE: `eeindustrie.bezug` | `ce.liste` (R-Strategien) | `ce.kompetenzfelder`
-    SDG: `sdg.liste` (UN-SDGs) | `sdg.kompetenzfelder`
+    CE: `ee_industrie.bezug` | `ce.r_strategien` | `ce.handlungsfelder`
+    SDG: `sdg.ziele` | `sdg.kompetenzfelder`
 
-B) Anknüpfpotenzial (einzelner Studiengang oder alle Studiengänge):
-Visualisierung: Punkte-Raster auf XY-Ebene + Arbeitsliste der Vorschläge
-X-Achse:
-    `ce.bezug` bzw. `sdg.bezug` (themenoffene Module in eigener Spalte)
-Y-Achse:
-    `ce.anknuepfpotenzial` bzw. `sdg.anknuepfpotenzial`
-Das Anknüpfpotenzial steht auf einer eigenen Achse und wird NICHT mit dem
-Bezug verrechnet (kein `max(bezug, anknuepfpotenzial)`).
+B) Anknüpfung (einzelner Studiengang oder alle Studiengänge):
+- Übergangsmatrix: X = Ist-Bezug, Y = `anknuepfung.ziel_bezug`,
+  Punktfarbe = `anknuepfung.eingriffstiefe`; umschaltbar auf
+  Y = Eingriffstiefe (Punktfarbe = Ziel-Bezug)
+- Felder heute → mit Vorschlägen: je Handlungs-/Kompetenzfeld, R-Strategie
+  bzw. SDG die Zahl der Module heute und nach Umsetzung der Vorschläge
+- Arbeitsliste der Vorschläge, gruppiert nach Eingriffstiefe
 
-C) Für den Vergleich von Studiengängen:
-Visualisierung: Streudiagramm (ein Punkt je Studiengang) + Tabelle
-X-Achse:
-    Mittelwert | Median | Anteil ab Stufe 1/2/3 von `ce.bezug`/`sdg.bezug`
-Y-Achse (auswählbar):
-    CE: dieselben Kennzahlen von `eeindustrie.bezug`, oder Anteil der Module
-    mit mindestens einer R-Strategie/einem CE-Kompetenzfeld
-    SDG: Anteil der Module mit mindestens einem SDG/SDG-Kompetenzfeld
-jeweils von bewertbaren Modulen.
+C) Vergleich von Studiengängen:
+Streudiagramm (ein Punkt je Studiengang) + Tabelle
+X-Achse: Mittelwert | Median | Anteil ab Stufe 1/2/3 des Ist-Bezugs
+Y-Achse: dieselbe Kennzahl für E&E-Bezug bzw. Ziel-Bezug, oder Anteil der
+Module mit mindestens einer R-Strategie/einem Feld/einem SDG.
+Gewichtung umschaltbar: je Modul gleich oder nach ECTS.
 
 ---
 
@@ -55,7 +51,8 @@ Arbeitsschritte:
 
 1. Alle "*_rated.json" aus `03_ergebnisse/` einlesen
    (ein Modulhandbuch = ein Studiengang).
-2. Einstufungen auf Formfehler prüfen und Auffälligkeiten sammeln.
+2. Einstufungen auf Formfehler und auf die Konsistenzregeln der
+   Bewertungsschemata prüfen und Auffälligkeiten sammeln.
 3. Jedes Modul auf die Felder reduzieren, die das Dashboard braucht.
 4. Daten in die Vorlage einbetten und als `04_grafiken/dashboard.html`
    speichern.
@@ -65,14 +62,13 @@ Arbeitsschritte:
 
 Aufruf im Projektordner (dort, wo auch `03_ergebnisse/` liegt):
 
-- `python 04_build_dashboard_v0_5.py`: Dashboard mit den EINSTELLUNGEN
+- `python 04_build_dashboard_v0_6.py`: Dashboard mit den EINSTELLUNGEN
   unten bauen.
-- `python 04_build_dashboard_v0_5.py --dir-input 03_ergebnisse_sdg --dir-output 04_grafiken_sdg`:
-  Eigenes Dashboard nur aus den SDG-Daten bauen (eigener Ausgabeordner, damit
-  es das CE-Dashboard nicht überschreibt).
-- `python 04_build_dashboard_v0_5.py --ohne-texte --ohne-personen`:
+- `python 04_build_dashboard_v0_6.py --dir-input 03_ergebnisse_sdg --dir-output 04_grafiken_sdg`:
+  Eigenes Dashboard nur aus den SDG-Daten bauen.
+- `python 04_build_dashboard_v0_6.py --ohne-texte --ohne-personen`:
   Schlanke Fassung ohne Modultexte und ohne Namen (z.B. zur Veröffentlichung).
-- `python 04_build_dashboard_v0_5.py --help`: Alle Optionen anzeigen.
+- `python 04_build_dashboard_v0_6.py --help`: Alle Optionen anzeigen.
 
 Benötigt nur die Python-Standardbibliothek.
 """
@@ -87,18 +83,24 @@ Benötigt nur die Python-Standardbibliothek.
 # wenn das Modulfeld "studiengang" vom Namen des Modulhandbuchs abweicht.
 #
 # 20.10.26: (Claude) v0.4 - SDG-Datenintegration ins Dashboard
-# Übergeordnete Reiter (bleibt): Module, Anknüpfpotenzial, Vergleich von Studiengängen
-# Neu: Untergeordnete Auswahl, was verglichen werden soll
-#   1. CE-Bezug gegen E&E-Industrie-Bezug | R-Strategien | CE-Kompetenzfelder
-#   2. SDG-Bezug gegen SDGs (UN-SDGs) | SDG-Kompetenzfelder
-# temporäre Note: Umsetzungskonzept zu evaluieren (z.B. Achsen frei auswählen oder Vorauswahl z.B. via Drop-Down Menü oder ganz anders)
 #
-# 20.10.26: (Claude) v0.5 - SDG-Felder werden jetzt tatsächlich eingelesen, und
-# zwar unabhängig von CE/E&E (jedes Modul kann `ce`/`eeindustrie`, `sdg`, beides
-# oder keins von beidem haben; welche Themenbereiche insgesamt vorliegen, wird
-# pro Lauf anhand der Daten erkannt, siehe `_erkenne_bereiche`). Validierung von
-# `sdg.liste` berücksichtigt, dass SDGs 1 bis 17 kodiert sind (kein Code "0").
-# Kontrolltabelle zeigt SDG-Spalten nur, wenn SDG-Daten vorliegen.
+# 20.10.26: (Claude) v0.5 - SDG-Felder werden jetzt tatsächlich eingelesen,
+# unabhängig von CE/E&E; Themenbereiche werden pro Lauf erkannt.
+#
+# 09.11.26: (Claude) v0.6 - Umstellung auf das Bewertungsschema ab v0.7:
+# - Neue Feldnamen: ce.r_strategien (R0-R10), ce.handlungsfelder (1-11),
+#   ee_industrie.fachgebiete (1-13), sdg.ziele (1-17), sdg.kompetenzfelder
+#   (1-8); Code 0 bei den Feldlisten entfällt.
+# - Anknüpfung statt Anknüpfpotenzial: Unterobjekt `anknuepfung` mit
+#   vorschlag, eingriffstiefe, Feldern/Strategien bzw. SDGs, ziel_bezug,
+#   unsicher. ziel_bezug wird gegen die Tabelle im Prompt geprüft und bei
+#   Abweichung durch den Tabellenwert ersetzt.
+# - Themenoffene Module haben jetzt eine Bezugsstufe (bewertet anhand
+#   verbindlicher Vorgaben); die frühere Regel, die diese Stufe verwirft,
+#   entfällt.
+# - Konsistenzregeln aus dem Begleitdokument (Abschnitt 6.7) werden geprüft.
+# - Kontrolltabelle mit Anteil ab Stufe 3 heute und nach den Vorschlägen.
+# - Dateien im Format vor v0.7 werden erkannt und übersprungen.
 
 
 import os
@@ -125,26 +127,36 @@ DATEI_VORLAGE = "dashboard_template.html"  # HTML-Vorlage, liegt im Projektordne
 DATEI_OUTPUT = "dashboard.html"            # Dateiname des Dashboards in DIR_OUTPUT
 
 TITEL = "KreisEL Modulbewertung"           # Überschrift und Seitentitel des Dashboards
-PROMPT_VERSION = "ce v0.2 / sdg v0.2"      # Version(en) des Bewertungsprompts, erscheint in der Fußzeile
+PROMPT_VERSION = "ce v0.8 / sdg v0.8"      # Version(en) des Bewertungsprompts, erscheint in der Fußzeile
 
 PLATZHALTER_DATEN = "__DASHBOARD_DATEN__"  # Stelle in der Vorlage für die Moduldaten (JSON)
 PLATZHALTER_TITEL = "__TITEL__"            # Stelle in der Vorlage für den Seitentitel
 
-# Erlaubte Werte und Codebereiche laut systemprompt_ce_v0_2.md / systemprompt_sdg_v0_2.md
+# Erlaubte Werte und Codebereiche laut systemprompt_ce_v0_8.md / systemprompt_sdg_v0_8.md
 BEWERTBARKEITEN = ["vollstaendig", "eingeschraenkt", "themenoffen"]
-STUFEN_BEREICH = [0, 5]                    # bezug/anknuepfpotenzial liegen laut Schema in 0-5 (CE, E&E und SDG)
-MAX_CODE_R_STRATEGIE = 9                   # ce.liste: R0 bis R9
-MAX_CODE_CE_KOMPETENZFELD = 10             # ce.kompetenzfelder: 0 bis 10
-MAX_CODE_EE_KOMPETENZFELD = 13             # eeindustrie.ekompetenzfelder: 0 bis 13
-MIN_CODE_SDG = 1                           # sdg.liste: 1 bis 17, bewusst OHNE Code "0" (anders als die übrigen Codelisten)
-MAX_CODE_SDG = 17
-MAX_CODE_SDG_KOMPETENZFELD = 7             # sdg.kompetenzfelder: 0 bis 7
+STUFEN_BEREICH = [0, 5]                    # bezug/ziel_bezug: Ganzzahl 0 bis 5
+CODES = {                                  # (kleinster Code, größter Code, Code "Sonstiges" oder None)
+    "ce.r_strategien": (0, 10, None),      # R0 bis R10 (R10 = Energieeffizienz, CE im weiteren Sinne)
+    "ce.handlungsfelder": (1, 11, 11),
+    "ee_industrie.fachgebiete": (1, 13, 13),
+    "sdg.ziele": (1, 17, None),
+    "sdg.kompetenzfelder": (1, 8, 8),
+}
 
-# Schwellen für "leicht erschließbar" in der Kontrolltabelle. Für das Dashboard
-# selbst stehen dieselben Schwellen in dashboard_template.html
-# (BEZUG_GERING, POT_HOCH); bei Änderungen bitte an beiden Stellen anpassen.
-BEZUG_GERING = 1                           # bezug 0 bis 1 gilt als "kaum Bezug"
-POTENZIAL_HOCH = 4                         # anknuepfpotenzial 4 bis 5 gilt als "hoch"
+# Erreichbarer Ziel-Bezug je Ist-Bezug und Eingriffstiefe (Tabelle `ziel_bezug` im Prompt).
+# Zwei Werte bedeuten: 5 nur bei fachübergreifender Anlage, sonst 4.
+ZIEL_TABELLE = {
+    0: {1: (1,), 2: (2,), 3: (3,)},
+    1: {1: (1,), 2: (2,), 3: (3,)},
+    2: {1: (2,), 2: (2,), 3: (3,)},
+    3: {1: (3,), 2: (3,), 3: (3,), 4: (4, 5)},
+    4: {1: (4,), 2: (4,), 3: (4, 5)},
+    5: {1: (5,), 2: (5,), 3: (5,)},
+}
+
+# Schwelle "verbindlicher Bezug" (Stufe 3: in Inhalten UND Qualifikationszielen verankert).
+# Dieselbe Schwelle steht in dashboard_template.html (VERBINDLICH); bei Änderungen an beiden Stellen anpassen.
+VERBINDLICH = 3
 
 
 # ============================================================
@@ -160,6 +172,15 @@ def _text(wert):
     text = str(wert).strip()
 
     return text or None
+
+
+def _texte(werte):
+    """ Liste von Texten bereinigen; leere Einträge entfallen. """
+
+    if not isinstance(werte, list):
+        return []
+
+    return [t for t in (_text(w) for w in werte) if t]
 
 
 def _zahl(wert):
@@ -191,19 +212,17 @@ def _melde(meldungen, fp, text):
 
 def _stufe(wert, feld, modul, fp, meldungen):
     """
-    Eine Stufe ist eine ganze Zahl von 0 bis 5 oder None (nicht bewertbar).
-    Ungültige Werte werden gemeldet und wie fehlende Werte behandelt, damit
-    sie nicht als falsche Nullbefunde in die Kennzahlen eingehen.
+    Eine Stufe ist eine ganze Zahl von 0 bis 5. Ungültige Werte werden
+    gemeldet und wie fehlende Werte behandelt, damit sie nicht als falsche
+    Nullbefunde in die Kennzahlen eingehen.
     """
 
     if wert is None:
         return None
 
-    # Stufen aus CSV-Exporten kommen als Text ("3")
     if isinstance(wert, str) and wert.strip().isdigit():
         wert = int(wert.strip())
 
-    # NaN (z.B. aus pandas-Exporten) bedeutet "kein Wert"
     if isinstance(wert, float) and math.isnan(wert):
         return None
 
@@ -222,19 +241,21 @@ def _stufe(wert, feld, modul, fp, meldungen):
     return int(wert)
 
 
-def _codes(wert, max_code, feld, modul, fp, meldungen, min_code=0):
+def _codes(wert, schluessel, modul, fp, meldungen, praefix=""):
     """
-    Codelisten (R-Strategien, Kompetenzfelder, SDGs): nur gültige, eindeutige
-    Ganzzahlen von min_code bis max_code behalten, aufsteigend sortiert.
-    min_code ist normalerweise 0, für `sdg.liste` aber 1 (kein Code "0").
+    Codelisten (R-Strategien, Felder, SDGs): nur gültige, eindeutige
+    Ganzzahlen im Bereich laut CODES behalten, aufsteigend sortiert.
+    "Sonstiges" darf nicht mit anderen Codes kombiniert werden.
     """
 
     if not wert:
         return []
 
+    feld = praefix + schluessel
+    min_code, max_code, sonstiges = CODES[schluessel]
     codes = []
 
-    for code in wert:
+    for code in (wert if isinstance(wert, list) else [wert]):
 
         if isinstance(code, bool) or not isinstance(code, int) or not min_code <= code <= max_code:
             _melde(meldungen, fp, f"{modul}: {feld} enthält den unbekannten Code {code!r}")
@@ -242,6 +263,9 @@ def _codes(wert, max_code, feld, modul, fp, meldungen, min_code=0):
 
         if code not in codes:
             codes.append(code)
+
+    if sonstiges is not None and sonstiges in codes and len(codes) > 1:
+        _melde(meldungen, fp, f"{modul}: {feld} kombiniert 'Sonstiges' ({sonstiges}) mit anderen Codes")
 
     return sorted(codes)
 
@@ -264,27 +288,151 @@ def _person(wert):
     return _text(wert)
 
 
+# ============================================================
+# BEWERTUNGSOBJEKTE PRÜFEN (ce, ee_industrie, sdg)
+# ============================================================
+
+def _bestand(obj, name, bereich, codefelder, fp, meldungen):
+    """
+    Liest den Ist-Zustand eines Bewertungsobjekts (ce, ee_industrie oder sdg)
+    und prüft die Konsistenzregeln (Begleitdokument, Abschnitt 6.7):
+    - bezug ist genau dann 0, wenn relevante_inhalte leer ist,
+    - Felder (Handlungsfelder/Fachgebiete/Kompetenzfelder) sind genau dann
+      leer, wenn bezug <= 1 ist,
+    - ist die erste Codeliste (R-Strategien bzw. SDGs) leer, ist bezug <= 1,
+    - unsicher ist bei bezug 0 stets false.
+
+    codefelder: Liste der Schlüssel in CODES ohne Präfix, z.B.
+    ["r_strategien", "handlungsfelder"]; der letzte Eintrag ist das Feld,
+    für das die Regel "leer <=> bezug <= 1" gilt.
+    """
+
+    bezug = _stufe(obj.get("bezug"), bereich + ".bezug", name, fp, meldungen)
+    codes = {k: _codes(obj.get(k), bereich + "." + k, name, fp, meldungen) for k in codefelder}
+    inhalte = _texte(obj.get("relevante_inhalte"))
+    unsicher = bool(obj.get("unsicher"))
+
+    if bezug is not None:
+
+        if (bezug == 0) != (not inhalte):
+            _melde(meldungen, fp, f"{name}: {bereich}.bezug {bezug}, aber relevante_inhalte "
+                                  f"{'leer' if not inhalte else 'nicht leer'} (Regel: bezug 0 genau dann, wenn leer)")
+
+        feld = codefelder[-1]
+        if bool(codes[feld]) != (bezug >= 2):
+            _melde(meldungen, fp, f"{name}: {bereich}.{feld} {'leer' if not codes[feld] else 'belegt'} bei bezug {bezug} "
+                                  f"(Regel: leer genau dann, wenn bezug <= 1)")
+
+        if len(codefelder) > 1 and not codes[codefelder[0]] and bezug > 1:
+            _melde(meldungen, fp, f"{name}: {bereich}.{codefelder[0]} leer, aber bezug {bezug} (Regel: dann höchstens 1)")
+
+        if unsicher and bezug == 0:
+            _melde(meldungen, fp, f"{name}: {bereich}.unsicher bei bezug 0 (Regel: stets false)")
+
+    return bezug, (None if bezug is None else unsicher), codes, inhalte, _text(obj.get("begruendung"))
+
+
+def _anknuepfung(obj, bezug, themenoffen, name, bereich, codefelder, fp, meldungen):
+    """
+    Liest das Unterobjekt `anknuepfung` und prüft es gegen die Regeln im Prompt:
+    - Eingriffstiefe 1 bis 4 oder null; null genau dann, wenn kein Vorschlag,
+    - Tiefe 1 => leere Felder, ab Tiefe 2 mindestens ein Feld,
+    - Tiefe 4 nur bei bezug 3 und nicht bei themenoffenen Modulen,
+    - SDG: jeder Vorschlag adressiert mindestens ein SDG,
+    - ziel_bezug passt zur Tabelle (Grenzfall: nächstniedrigere Stufe, nie unter bezug).
+    Weicht ziel_bezug ab, gilt der niedrigste Tabellenwert. Fehlt ziel_bezug,
+    wird er ohne Meldung aus der Tabelle bestimmt.
+
+    Rückgabe: dict mit tiefe, ziel, ziel_unsicher, vorschlag und den Codelisten.
+    """
+
+    a = obj.get("anknuepfung") if isinstance(obj.get("anknuepfung"), dict) else {}
+    pfad = bereich + ".anknuepfung"
+    vorschlag = _text(a.get("vorschlag"))
+    codes = {k: _codes(a.get(k), bereich + "." + k, name, fp, meldungen, praefix="anknuepfung.") for k in codefelder}
+    ziel_unsicher = bool(a.get("unsicher"))
+
+    tiefe = a.get("eingriffstiefe")
+    if tiefe is not None and (isinstance(tiefe, bool) or not isinstance(tiefe, int) or not 1 <= tiefe <= 4):
+        _melde(meldungen, fp, f"{name}: {pfad}.eingriffstiefe = {tiefe!r} ist ungültig und wird als 'kein Vorschlag' behandelt")
+        tiefe = None
+
+    if bezug is None:
+        return {"tiefe": tiefe, "ziel": None, "ziel_unsicher": None, "vorschlag": vorschlag, "codes": codes}
+
+    if (tiefe is None) != (vorschlag is None):
+        _melde(meldungen, fp, f"{name}: {pfad}: " + ("Vorschlag ohne Eingriffstiefe" if tiefe is None else f"Eingriffstiefe {tiefe} ohne Vorschlag"))
+
+    feld = codefelder[-1]
+    if tiefe is None and any(codes.values()):
+        _melde(meldungen, fp, f"{name}: {pfad}: kein Vorschlag, aber Codes angegeben")
+    if tiefe == 1 and codes[feld]:
+        _melde(meldungen, fp, f"{name}: {pfad}.{feld} bei Eingriffstiefe 1 belegt (Regel: leer)")
+    if tiefe is not None and tiefe >= 2 and not codes[feld]:
+        _melde(meldungen, fp, f"{name}: {pfad}.{feld} leer bei Eingriffstiefe {tiefe} (Regel: mindestens ein Feld)")
+    if bereich == "sdg" and tiefe is not None and not codes["ziele"]:
+        _melde(meldungen, fp, f"{name}: {pfad}.ziele leer, obwohl ein Vorschlag vorliegt (Regel: mindestens ein SDG)")
+    if tiefe == 4 and (bezug != 3 or themenoffen):
+        _melde(meldungen, fp, f"{name}: {pfad}: Eingriffstiefe 4 bei bezug {bezug}"
+                              f"{' und themenoffenem Modul' if themenoffen else ''} (nur bei bezug 3, nicht themenoffen)")
+
+    # Ziel-Bezug gegen die Tabelle prüfen
+    if tiefe is None:
+        erlaubt = (bezug,)
+    else:
+        erlaubt = ZIEL_TABELLE.get(bezug, {}).get(tiefe) or (bezug,)
+
+    zulaessig = set(erlaubt)
+    if ziel_unsicher:
+        zulaessig.add(max(bezug, max(erlaubt) - 1))      # Grenzfall: nächstniedrigere Stufe, nie unter bezug
+
+    roh = a.get("ziel_bezug")
+    if roh is None:
+        ziel = min(erlaubt)
+    else:
+        ziel = _stufe(roh, pfad + ".ziel_bezug", name, fp, meldungen)
+        if ziel is None or ziel not in zulaessig:
+            if ziel is not None:
+                _melde(meldungen, fp, f"{name}: {pfad}.ziel_bezug {ziel} passt nicht zu bezug {bezug} und Eingriffstiefe "
+                                      f"{tiefe} (Tabelle: {'/'.join(map(str, erlaubt))}); verwendet wird {min(erlaubt)}")
+            ziel = min(erlaubt)
+
+    if ziel_unsicher and tiefe is None:
+        _melde(meldungen, fp, f"{name}: {pfad}.unsicher ohne Vorschlag (Regel: dann false)")
+
+    return {"tiefe": tiefe, "ziel": ziel, "ziel_unsicher": ziel_unsicher if tiefe is not None else False,
+            "vorschlag": vorschlag, "codes": codes}
+
+
+# ============================================================
+# MODUL REDUZIEREN
+# ============================================================
+
 def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_personen=False, leere_module_behalten=False):
     """
-    Reduziert ein Modul aus "*_rated.json" auf die Felder, die das
-    Dashboard braucht, und prüft dabei die Regeln aus den Bewertungsprompts
-    (systemprompt_ce_v0_2.md, systemprompt_sdg_v0_2.md). sg_index verweist
-    auf den Studiengang in der Liste, die lade_module() zurückgibt.
+    Reduziert ein Modul aus "*_rated.json" auf die Felder, die das Dashboard
+    braucht, und prüft dabei die Regeln aus den Bewertungsprompts.
+    sg_index verweist auf den Studiengang in der Liste von lade_module().
 
-    `bereiche` (dict mit "ce"/"sdg") legt fest, welche Themenbereiche im
-    gesamten Lauf überhaupt vorkommen (siehe `_erkenne_bereiche`); nur dafür
-    werden Felder ausgegeben und auf Vollständigkeit geprüft. Ein Modul ohne
-    CE-Feld fällt also nur dann auf, wenn andere Module im selben Lauf
-    CE-Felder haben.
+    `bereiche` (dict mit "ce"/"sdg") legt fest, welche Themenbereiche im Lauf
+    vorkommen (siehe `_erkenne_bereiche`); nur dafür werden Felder ausgegeben
+    und auf Vollständigkeit geprüft.
+
+    Schlüssel im Dashboard (kurz, weil sie je Modul im HTML stehen):
+    ce, ce_u, ce_r, ce_hf, ce_inh, ce_beg       CE-Ist-Zustand
+    ce_t, ce_z, ce_zu, ce_v, ce_ar, ce_ahf      CE-Anknüpfung (Tiefe, Ziel, Ziel unsicher, Vorschlag, R, Felder)
+    ee, ee_u, ee_fg, ee_inh, ee_beg             E&E-Industrie
+    sdg, sdg_u, sdg_g, sdg_kf, sdg_inh, sdg_beg SDG-Ist-Zustand (sdg_g = SDGs 1-17)
+    sdg_t, sdg_z, sdg_zu, sdg_v, sdg_ag, sdg_akf SDG-Anknüpfung
     """
 
     name = _text(m.get("modulbezeichnung")) or "(ohne Bezeichnung)"
     ce = m.get("ce") if isinstance(m.get("ce"), dict) else {}
-    ee = m.get("eeindustrie") if isinstance(m.get("eeindustrie"), dict) else {}
+    ee = m.get("ee_industrie") if isinstance(m.get("ee_industrie"), dict) else {}
     sdg = m.get("sdg") if isinstance(m.get("sdg"), dict) else {}
 
     if bereiche["ce"] and (not ce or not ee):
-        _melde(meldungen, fp, f"{name}: Feld 'ce' oder 'eeindustrie' fehlt")
+        _melde(meldungen, fp, f"{name}: Feld 'ce' oder 'ee_industrie' fehlt")
 
     if bereiche["sdg"] and not sdg:
         _melde(meldungen, fp, f"{name}: Feld 'sdg' fehlt")
@@ -295,43 +443,18 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
         _melde(meldungen, fp, f"{name}: unbekannte Bewertbarkeit {bewertbarkeit!r}, als 'eingeschraenkt' behandelt")
         bewertbarkeit = "eingeschraenkt"
 
-    ce_bezug = _stufe(ce.get("bezug"), "ce.bezug", name, fp, meldungen) if bereiche["ce"] else None
-    ee_bezug = _stufe(ee.get("bezug"), "eeindustrie.bezug", name, fp, meldungen) if bereiche["ce"] else None
-    ce_potenzial = _stufe(ce.get("anknuepfpotenzial"), "ce.anknuepfpotenzial", name, fp, meldungen) if bereiche["ce"] else None
-    sdg_bezug = _stufe(sdg.get("bezug"), "sdg.bezug", name, fp, meldungen) if bereiche["sdg"] else None
-    sdg_potenzial = _stufe(sdg.get("anknuepfpotenzial"), "sdg.anknuepfpotenzial", name, fp, meldungen) if bereiche["sdg"] else None
+    themenoffen = bewertbarkeit == "themenoffen"
     ziele = _text(m.get("qualifikationsziele"))
     inhalte = _text(m.get("inhalte"))
 
-    # Regeln aus den Bewertungsprompts gegenprüfen, je Themenbereich getrennt
-    if bewertbarkeit == "themenoffen":
-        if bereiche["ce"] and (ce_bezug is not None or ee_bezug is not None):
-            _melde(meldungen, fp, f"{name}: themenoffen, hat aber eine CE- oder E&E-Bezugsstufe; die Stufe wird ignoriert")
-            ce_bezug = ee_bezug = None
-        if bereiche["sdg"] and sdg_bezug is not None:
-            _melde(meldungen, fp, f"{name}: themenoffen, hat aber eine SDG-Bezugsstufe; die Stufe wird ignoriert")
-            sdg_bezug = None
-    else:
-        if bereiche["ce"] and (ce_bezug is None or ee_bezug is None):
-            _melde(meldungen, fp, f"{name}: nicht themenoffen, aber ohne CE- oder E&E-Bezugsstufe")
-        if bereiche["sdg"] and sdg_bezug is None:
-            _melde(meldungen, fp, f"{name}: nicht themenoffen, aber ohne SDG-Bezugsstufe")
+    # Module ganz ohne Beschreibung sind nicht bewertbar. Eine 0 wäre hier ein
+    # falscher Nullbefund. Themenoffene Module werden anhand ihrer verbindlichen
+    # Vorgaben bewertet und bleiben deshalb bewertbar.
+    ohne_beschreibung = not ziele and not inhalte and not themenoffen and not leere_module_behalten
 
-    if ce_potenzial is not None and ce_potenzial >= 3 and not _text(ce.get("anknuepfvorschlag")):
-        _melde(meldungen, fp, f"{name}: CE-Anknüpfpotenzial {ce_potenzial}, aber kein Anknüpfvorschlag")
-
-    if sdg_potenzial is not None and sdg_potenzial >= 3 and not _text(sdg.get("anknuepfvorschlag")):
-        _melde(meldungen, fp, f"{name}: SDG-Anknüpfpotenzial {sdg_potenzial}, aber kein Anknüpfvorschlag")
-
-    # Module ganz ohne Beschreibung sind nicht bewertbar. Eine 0 wäre hier
-    # ein falscher Nullbefund (vgl. Feld `bewertbarkeit` im Systemprompt).
-    ohne_beschreibung = not ziele and not inhalte and bewertbarkeit != "themenoffen"
-
-    if ohne_beschreibung and not leere_module_behalten:
-        _melde(meldungen, fp, f"{name}: weder Qualifikationsziele noch Inhalte vorhanden, gilt als nicht bewertbar "
-                              f"(bewertet war CE {ce_bezug}, E&E {ee_bezug}, SDG {sdg_bezug})")
+    if ohne_beschreibung:
+        _melde(meldungen, fp, f"{name}: weder Qualifikationsziele noch Inhalte vorhanden, gilt als nicht bewertbar")
         bewertbarkeit = "ohne_beschreibung"
-        ce_bezug = ee_bezug = ce_potenzial = sdg_bezug = sdg_potenzial = None
 
     pflicht = m.get("ist_pflichtmodul")
 
@@ -342,38 +465,40 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
         "credits": _zahl(m.get("credits")),
         "semester": _text(m.get("studiensemester")),
         "pflicht": pflicht if isinstance(pflicht, bool) else None,
-        "vertiefungen": [v for v in (_text(v) for v in (m.get("vertiefungen") or [])) if v],
+        "vertiefungen": _texte(m.get("vertiefungen")),
         "bewertbarkeit": bewertbarkeit,
     }
 
     if bereiche["ce"]:
-        eintrag.update({
-            "ce": ce_bezug,
-            "ee": ee_bezug,
-            "pot": ce_potenzial,
-            "ce_unsicher": None if ce_bezug is None else bool(ce.get("unsicher")),
-            "ee_unsicher": None if ee_bezug is None else bool(ee.get("unsicher")),
-            "r": _codes(ce.get("liste"), MAX_CODE_R_STRATEGIE, "ce.liste", name, fp, meldungen),
-            "ce_kf": _codes(ce.get("kompetenzfelder"), MAX_CODE_CE_KOMPETENZFELD, "ce.kompetenzfelder", name, fp, meldungen),
-            "ee_kf": _codes(ee.get("ekompetenzfelder"), MAX_CODE_EE_KOMPETENZFELD, "eeindustrie.ekompetenzfelder", name, fp, meldungen),
-            "ce_inhalte": [t for t in (_text(t) for t in (ce.get("relevante_inhalte") or [])) if t],
-            "ee_inhalte": [t for t in (_text(t) for t in (ee.get("relevante_inhalte") or [])) if t],
-            "ce_begruendung": _text(ce.get("begruendung")),
-            "ee_begruendung": _text(ee.get("begruendung")),
-            "vorschlag": _text(ce.get("anknuepfvorschlag")),
-        })
+        if ohne_beschreibung:
+            eintrag.update({"ce": None, "ce_u": None, "ce_r": [], "ce_hf": [], "ce_inh": [], "ce_beg": None,
+                            "ce_t": None, "ce_z": None, "ce_zu": None, "ce_v": None, "ce_ar": [], "ce_ahf": [],
+                            "ee": None, "ee_u": None, "ee_fg": [], "ee_inh": [], "ee_beg": None})
+        else:
+            bez, uns, codes, inh, beg = _bestand(ce, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
+            ank = _anknuepfung(ce, bez, themenoffen, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
+            ebez, euns, ecodes, einh, ebeg = _bestand(ee, name, "ee_industrie", ["fachgebiete"], fp, meldungen)
+            eintrag.update({
+                "ce": bez, "ce_u": uns, "ce_r": codes["r_strategien"], "ce_hf": codes["handlungsfelder"],
+                "ce_inh": inh, "ce_beg": beg,
+                "ce_t": ank["tiefe"], "ce_z": ank["ziel"], "ce_zu": ank["ziel_unsicher"], "ce_v": ank["vorschlag"],
+                "ce_ar": ank["codes"]["r_strategien"], "ce_ahf": ank["codes"]["handlungsfelder"],
+                "ee": ebez, "ee_u": euns, "ee_fg": ecodes["fachgebiete"], "ee_inh": einh, "ee_beg": ebeg,
+            })
 
     if bereiche["sdg"]:
-        eintrag.update({
-            "sdg": sdg_bezug,
-            "sdg_pot": sdg_potenzial,
-            "sdg_unsicher": None if sdg_bezug is None else bool(sdg.get("unsicher")),
-            "sdg_liste": _codes(sdg.get("liste"), MAX_CODE_SDG, "sdg.liste", name, fp, meldungen, min_code=MIN_CODE_SDG),
-            "sdg_kf": _codes(sdg.get("kompetenzfelder"), MAX_CODE_SDG_KOMPETENZFELD, "sdg.kompetenzfelder", name, fp, meldungen),
-            "sdg_inhalte": [t for t in (_text(t) for t in (sdg.get("relevante_inhalte") or [])) if t],
-            "sdg_begruendung": _text(sdg.get("begruendung")),
-            "sdg_vorschlag": _text(sdg.get("anknuepfvorschlag")),
-        })
+        if ohne_beschreibung:
+            eintrag.update({"sdg": None, "sdg_u": None, "sdg_g": [], "sdg_kf": [], "sdg_inh": [], "sdg_beg": None,
+                            "sdg_t": None, "sdg_z": None, "sdg_zu": None, "sdg_v": None, "sdg_ag": [], "sdg_akf": []})
+        else:
+            bez, uns, codes, inh, beg = _bestand(sdg, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
+            ank = _anknuepfung(sdg, bez, themenoffen, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
+            eintrag.update({
+                "sdg": bez, "sdg_u": uns, "sdg_g": codes["ziele"], "sdg_kf": codes["kompetenzfelder"],
+                "sdg_inh": inh, "sdg_beg": beg,
+                "sdg_t": ank["tiefe"], "sdg_z": ank["ziel"], "sdg_zu": ank["ziel_unsicher"], "sdg_v": ank["vorschlag"],
+                "sdg_ag": ank["codes"]["ziele"], "sdg_akf": ank["codes"]["kompetenzfelder"],
+            })
 
     if not ohne_personen:
         eintrag["verantwortung"] = _person(m.get("modulverantwortung"))
@@ -413,20 +538,36 @@ def _kennung(fp, vergeben):
     return kennung
 
 
+def _altes_format(module):
+    """
+    Erkennt Bewertungen im Format vor v0.7 (z.B. `anknuepfpotenzial`, `liste`,
+    `kompetenzfelder` in `ce`, Feld `eeindustrie`). Solche Dateien lassen sich
+    nicht sinnvoll mit dem neuen Schema darstellen.
+    """
+
+    for m in module:
+        ce, sdg = m.get("ce"), m.get("sdg")
+        if "eeindustrie" in m:
+            return True
+        if isinstance(ce, dict) and ("anknuepfpotenzial" in ce or "liste" in ce or "kompetenzfelder" in ce):
+            return True
+        if isinstance(sdg, dict) and ("anknuepfpotenzial" in sdg or "liste" in sdg):
+            return True
+    return False
+
+
 def _erkenne_bereiche(roh):
     """
     Erkennt, welche Themenbereiche (CE/E&E, SDG) in den eingelesenen
-    Modulhandbüchern tatsächlich vorkommen, damit das Dashboard nur dazu
-    passende Ansichten zeigt (siehe PLATZHALTER_DATEN/meta.bereiche). Ein
-    Mischbetrieb, bei dem nur ein Teil der Dateien SDG-Daten hat, ist
-    möglich; maßgeblich ist, ob IRGENDEIN Modul das jeweilige Feld hat.
+    Modulhandbüchern tatsächlich vorkommen; maßgeblich ist, ob IRGENDEIN
+    Modul das jeweilige Feld hat.
     """
 
     ce = sdg = False
 
     for _fp, _studiengang, module, _nicht_gefunden in roh:
         for m in module:
-            ce = ce or isinstance(m.get("ce"), dict)
+            ce = ce or isinstance(m.get("ce"), dict) or isinstance(m.get("ee_industrie"), dict)
             sdg = sdg or isinstance(m.get("sdg"), dict)
         if ce and sdg:
             break
@@ -438,16 +579,9 @@ def lade_module(dir_input=DIR_INPUT, ohne_texte=False, ohne_personen=False, leer
     """
     Liest alle "*_rated.json" aus dir_input ein. Ein Modulhandbuch (eine
     Datei) ist dabei ein Studiengang; sein Name kommt aus dem Feld
-    "studiengang" auf Dateiebene. Fehlerhafte Dateien werden übersprungen,
-    damit ein einzelnes kaputtes Modulhandbuch nicht das gesamte Dashboard
-    verhindert.
+    "studiengang" auf Dateiebene. Fehlerhafte Dateien werden übersprungen.
 
     Rückgabe: (studiengaenge, module, meldungen, uebersprungen, bereiche)
-    - studiengaenge: Liste von Dicts, alphabetisch nach Name
-    - module: flache Liste aller Module; "sg" ist der Index in studiengaenge
-    - meldungen: Liste von (dateiname, text) mit Auffälligkeiten
-    - uebersprungen: Liste der nicht lesbaren Dateien
-    - bereiche: dict {"ce": bool, "sdg": bool}, siehe _erkenne_bereiche()
     """
 
     roh = []
@@ -464,7 +598,6 @@ def lade_module(dir_input=DIR_INPUT, ohne_texte=False, ohne_personen=False, leer
             uebersprungen.append(fp)
             continue
 
-        # Reine Modulliste ohne Rahmenobjekt zulassen
         if isinstance(daten, list):
             daten = {"modules": daten}
 
@@ -477,8 +610,11 @@ def lade_module(dir_input=DIR_INPUT, ohne_texte=False, ohne_personen=False, leer
 
         module = [m for m in module if isinstance(m, dict)]
 
-        # Name des Studiengangs: Feld auf Dateiebene, sonst der häufigste Wert
-        # in den Modulen, sonst der Dateiname.
+        if _altes_format(module):
+            print(f"WARNUNG: {fp} ist im Bewertungsformat vor v0.7 (z.B. 'anknuepfpotenzial'), übersprungen.")
+            uebersprungen.append(fp)
+            continue
+
         namen_in_modulen = Counter(s for s in (_text(m.get("studiengang")) for m in module) if s)
         studiengang = _text(daten.get("studiengang"))
 
@@ -489,8 +625,6 @@ def lade_module(dir_input=DIR_INPUT, ohne_texte=False, ohne_personen=False, leer
             studiengang = os.path.splitext(os.path.basename(fp))[0]
             _melde(meldungen, fp, "kein Feld 'studiengang', Dateiname wird als Name verwendet")
 
-        # Uneinheitliche Benennung innerhalb eines Modulhandbuchs sichtbar machen
-        # (vgl. README, "Hürden"): Alle Module zählen zum Modulhandbuch.
         abweichend = {s: n for s, n in namen_in_modulen.items() if s != studiengang}
 
         if abweichend:
@@ -505,7 +639,6 @@ def lade_module(dir_input=DIR_INPUT, ohne_texte=False, ohne_personen=False, leer
     if not bereiche["ce"] and not bereiche["sdg"] and roh:
         _melde(meldungen, "(alle Dateien)", "Weder CE/E&E- noch SDG-Felder gefunden; Module werden ohne Bewertungsfelder dargestellt")
 
-    # Alphabetisch nach Name; gleichnamige Studiengänge bekommen ihre Kennung in den Namen
     roh.sort(key=lambda r: (r[1].casefold(), os.path.basename(r[0])))
     haeufigkeit = Counter(r[1] for r in roh)
 
@@ -524,7 +657,6 @@ def lade_module(dir_input=DIR_INPUT, ohne_texte=False, ohne_personen=False, leer
 
         fachbereiche = Counter(fb for fb in (_text(m.get("fachbereich")) for m in module) if fb)
 
-        # Module, die im Modulhandbuch nur namentlich gelistet sind (ohne Beschreibung)
         nicht_erfasst = [
             n for n in (_text(x.get("modulbezeichnung")) if isinstance(x, dict) else _text(x) for x in nicht_gefunden) if n
         ]
@@ -555,30 +687,36 @@ def _kennwert(werte, funktion):
     return f"{funktion(werte):.2f}" if werte else "–"
 
 
+def _anteil(werte):
+    """ Anteil ab Stufe VERBINDLICH als Prozenttext. """
+
+    return f"{round(100 * sum(w >= VERBINDLICH for w in werte) / len(werte))} %" if werte else "–"
+
+
 def _uebersicht(studiengaenge, module, bereiche):
     """
-    Kontrolltabelle für die Konsole, eine Zeile je Studiengang. Dieselben
-    Werte zeigt das Dashboard, solange dort kein Filter gesetzt ist. Welche
-    Spalten erscheinen, hängt von `bereiche` ab (CE/E&E- und/oder
-    SDG-Spalten). Immer dabei: Module gesamt, bewertbar, themenoffen
-    ("offen"), ohne Beschreibung ("leer"), im Modulhandbuch nur gelistet
-    ("fehlt").
+    Kontrolltabelle für die Konsole, eine Zeile je Studiengang, ungewichtet
+    und mit allen Modularten. Dieselben Werte zeigt das Dashboard, wenn dort
+    "alle Module", "gleich gewichtet" und "Themenoffene einbeziehen" gewählt
+    sind. Spalten "≥3 heute/Ziel": Anteil der bewertbaren Module mit Bezug ab
+    Stufe 3 heute bzw. nach Umsetzung aller Vorschläge; "T4": Vorschläge mit
+    Eingriffstiefe 4 (Schwerpunkt).
     """
 
     kopf = [("Studiengang", 46, "<"), ("Module", 6, ">"), ("bewertb.", 8, ">"),
             ("offen", 5, ">"), ("leer", 4, ">"), ("fehlt", 5, ">")]
 
     if bereiche["ce"]:
-        kopf += [("Ø CE", 5, ">"), ("Ø E&E", 5, ">"), ("Md CE", 5, ">"), ("Md E&E", 6, ">"), ("leicht", 6, ">")]
+        kopf += [("Ø CE", 5, ">"), ("Ø E&E", 5, ">"), ("CE≥3", 5, ">"), ("Ziel≥3", 6, ">"), ("T4", 3, ">")]
 
     if bereiche["sdg"]:
-        kopf += [("Ø SDG", 5, ">"), ("Md SDG", 6, ">")]
+        kopf += [("Ø SDG", 5, ">"), ("SDG≥3", 5, ">"), ("Ziel≥3", 6, ">"), ("T4", 3, ">")]
 
     def zeile(werte):
         return " ".join(f"{str(w):{ausrichtung}{breite}}" for w, (_, breite, ausrichtung) in zip(werte, kopf))
 
     zeilen = [zeile([name for name, _, _ in kopf])]
-    leitfeld = "ce" if bereiche["ce"] else "sdg"   # bestimmt, was als "bewertbares Modul" zählt
+    leitfeld = "ce" if bereiche["ce"] else "sdg"
 
     for sg_index, sg in enumerate(studiengaenge):
 
@@ -592,19 +730,15 @@ def _uebersicht(studiengaenge, module, bereiche):
             len(sg["nicht_erfasst"]),
         ]
 
-        if bereiche["ce"]:
-            ce_werte = [m["ce"] for m in bewertbar if m["ce"] is not None]
-            ee_werte = [m["ee"] for m in teil if m.get("ee") is not None]
-            leicht = sum(
-                1 for m in bewertbar
-                if m.get("pot") is not None and m["ce"] <= BEZUG_GERING and m["pot"] >= POTENZIAL_HOCH
-            )
-            werte += [_kennwert(ce_werte, statistics.mean), _kennwert(ee_werte, statistics.mean),
-                      _kennwert(ce_werte, statistics.median), _kennwert(ee_werte, statistics.median), leicht]
-
-        if bereiche["sdg"]:
-            sdg_werte = [m["sdg"] for m in teil if m.get("sdg") is not None]
-            werte += [_kennwert(sdg_werte, statistics.mean), _kennwert(sdg_werte, statistics.median)]
+        for b, partner in (("ce", "ee"), ("sdg", None)):
+            if not bereiche[b]:
+                continue
+            ist = [m[b] for m in teil if m.get(b) is not None]
+            ziel = [m[b + "_z"] for m in teil if m.get(b + "_z") is not None]
+            werte.append(_kennwert(ist, statistics.mean))
+            if partner:
+                werte.append(_kennwert([m[partner] for m in teil if m.get(partner) is not None], statistics.mean))
+            werte += [_anteil(ist), _anteil(ziel), sum(m.get(b + "_t") == 4 for m in teil)]
 
         zeilen.append(zeile(werte))
 
@@ -612,7 +746,7 @@ def _uebersicht(studiengaenge, module, bereiche):
 
 
 # ============================================================
-# HTML-EXPORT ("python 04_build_dashboard_v0_5.py")
+# HTML-EXPORT
 # ============================================================
 
 def _einbetten(vorlage, daten, titel):
@@ -638,8 +772,7 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output=DIR_OUTPUT, date
                     titel=TITEL, prompt_version=PROMPT_VERSION):
     """
     Exportiert das Dashboard als eine einzelne, eigenständige HTML-Datei
-    nach dir_output, die direkt im Browser lauffähig ist - ohne Server und
-    ohne Internetverbindung.
+    nach dir_output, die direkt im Browser lauffähig ist.
     """
 
     try:
@@ -651,7 +784,8 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output=DIR_OUTPUT, date
         return None
 
     daten = {
-        "meta": {"titel": titel, "erstellt": date.today().isoformat(), "prompt_version": prompt_version, "bereiche": bereiche},
+        "meta": {"titel": titel, "erstellt": date.today().isoformat(), "prompt_version": prompt_version,
+                 "bereiche": bereiche, "schema": "v0.7"},
         "studiengaenge": studiengaenge,
         "module": module,
     }
@@ -683,13 +817,15 @@ def _parse_args():
     """ Kommandozeilenoptionen. Ohne Angaben gelten die EINSTELLUNGEN oben. """
 
     parser = argparse.ArgumentParser(
-        description="Baut aus den bewerteten Modulhandbüchern (*_rated.json) ein eigenständiges HTML-Dashboard."
+        description="Baut aus den bewerteten Modulhandbüchern (*_rated.json, Schema ab v0.7) ein eigenständiges HTML-Dashboard."
     )
 
     parser.add_argument("--dir-input", default=DIR_INPUT,
                         help=f"Ordner mit den *_rated.json (Standard: {DIR_INPUT})")
     parser.add_argument("--dir-output", default=DIR_OUTPUT,
                         help=f"Ordner für {DATEI_OUTPUT} (Standard: {DIR_OUTPUT})")
+    parser.add_argument("--vorlage", default=DATEI_VORLAGE,
+                        help=f"HTML-Vorlage (Standard: {DATEI_VORLAGE})")
     parser.add_argument("--titel", default=TITEL,
                         help=f"Titel des Dashboards (Standard: {TITEL})")
     parser.add_argument("--prompt-version", default=PROMPT_VERSION,
@@ -739,6 +875,7 @@ if __name__ == "__main__":
         module,
         bereiche,
         dir_output=args.dir_output,
+        datei_vorlage=args.vorlage,
         titel=args.titel,
         prompt_version=args.prompt_version,
     )

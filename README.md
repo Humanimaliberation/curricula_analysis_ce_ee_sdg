@@ -69,6 +69,32 @@ In Ordner `02_llm_output/` Module mit mindest `ce.bezug` Wert finden (quick and 
 
 ###### 
 
+## Run 09.11.2026, prompt v0.7, gpt-5.5, xml2json (exa) + pdfjson datasource selection
+
+Run with:
+```
+# Select module handbooks from pdf2json and xml2json sources
+python 00_auswahl_modulhandbuecher.py --ueberschreiben --exa-tabelle ./Studiengaenge_20261106_Exa_Zuordnung_Übersicht.xlsx --pdf-tabelle ./Studiengaenge_20261109_json_files_dashboard_databank.xlsx
+# Preprocess modules into chunks
+python 01_preprocess.py -i 00_modulliste_all_20261109/ -o 01_chunks_20261109/
+# Process modules via LLM
+python 02_process.py --input 01_chunks_20261109/ --dir-out 02_llm_output_20261109_ce/ --prompt systemprompt_ce_v0_7.md --out-id ce_v0_7 --max-workers 10 --stop-after 300 --model gpt-5.5 
+python 02_process.py --input 01_chunks_20261109/ --dir-out 02_llm_output_20261109_sdg/ --prompt systemprompt_sdg_v0_7.md --out-id sdg_v0_7 --max-workers 10 --stop-after 300  --model gpt-5.5
+# Enrich original moduledata with metadata from llm assesement
+python 03_postprocess.py --dir_modules 00_modulliste_all_20261109 --dir_llm_data 02_llm_output_20261109_ce/ --dir_tmp tmp_20261109_ce --dir_output 03_ergebnisse_20261109_ce
+python 03_postprocess.py --dir_modules 03_ergebnisse_20261109_ce --dir_llm_data 02_llm_output_20261109_sdg/ --dir_tmp tmp_20261109_ce_sdg --dir_output 03_ergebnisse_20261109_ce_sdg
+
+```
+
+Out of Budget
+```
+CE:  Summary: 32 file(s), 306 module(s) processed, total budget used: $7.6851
+SDG: Summary: 28 file(s), 271 module(s) processed, total budget used: $6.3347
+```
+
+
+
+
 ## SDG Run (Partial) prompt_sdg_v0_2_gpt-5.5 [08.10.2026]
 
 Run with:

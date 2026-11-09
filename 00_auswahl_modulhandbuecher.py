@@ -11,10 +11,13 @@ Logik
    höchste PO-Version gewählt, für die eine Datei in 00_modulliste_xml2json existiert.
 2. Alle cids der PDF-Übersicht, die nicht über EXA_ZU_CID durch Exa abgedeckt sind,
    erhalten die Datei aus der Spalte „Aktuelle JSON-Extraktion“ (PDF2JSON).
-3. Dubletten werden nur einmal kopiert: byte-identische Dateien und Dateien mit
+3. Bei Exa-Dateien wird das JSON-Feld „abschluss“ (z. B. „Bachelor“) beim Kopieren durch den
+   akademischen Grad aus der Exa-Tabelle ersetzt (z. B. „B. Sc.“), aber nur wenn alle Plausibilitäts-
+   prüfungen bestehen (siehe setze_abschluss); sonst bleibt die Datei unverändert und es gibt einen Hinweis.
+4. Dubletten werden nur einmal kopiert: byte-identische Dateien und Dateien mit
    identischer Menge an Modultiteln. Der Manifest-Eintrag hält fest, welche
    Studiengänge die kopierte Datei mitversorgt.
-4. Berichte (neben dem Zielordner, damit ein Glob auf *.json im Zielordner sauber bleibt):
+5. Berichte (neben dem Zielordner, damit ein Glob auf *.json im Zielordner sauber bleibt):
      <ziel>_manifest.csv      – eine Zeile je Studiengang/Datei inkl. Quelle und Status
      <ziel>_ueberlappung.csv  – Dateipaare mit hoher Überlappung der Modultitel
 
@@ -138,6 +141,10 @@ class Auswahl:
     n_module: int = 0
     status: str = ""
     duplikat_von: str = ""
+    grade: frozenset = field(default_factory=frozenset)   # akademische Grade laut Exa-Tabelle
+    abschluss_alt: str = ""
+    abschluss_neu: str = ""
+    abschluss_status: str = ""
 
 
 # ---------------------------------------------------------------------------
@@ -208,6 +215,77 @@ def modultitel(pfad: Path, titel_feld: str | None) -> tuple[frozenset, int, str]
     return frozenset(titel), len(module), feld
 
 
+GRAD_RE = re.compile(r"^(Bachelor|Master)\s+of\s+.+\(([^()]+)\)\s*$")
+GRAD_KURZ_RE = re.compile(r"^([BM])\.\s*(Sc|Eng|A)\.$")
+GRAD_TYP = {"Bachelor": "BA", "Master": "MA"}
+
+
+def kurz_grad(grad: str) -> tuple[str, str] | None:
+    """„Bachelor of Science (B.Sc.)“ -> („Bachelor“, „B. Sc.“); None, wenn das Format unbekannt ist."""
+    m = GRAD_RE.match(grad.strip())
+    if not m:
+        return None
+    kurz = re.sub(r"\s+", "", m.group(2))
+    kurz = GRAD_KURZ_RE.sub(r"\1. \2.", kurz)   # B.Sc. -> B. Sc.; LL.B., MBA bleiben unverändert
+    return m.group(1), kurz
+
+
+def pruefe_abschluss(a: "Auswahl", daten: dict) -> tuple[str, str]:
+    """Liefert (neuer Abschluss, "") oder ("", Begründung, warum nichts ersetzt wird)."""
+    if not a.grade:
+        return "", "kein akademischer Grad in der Exa-Tabelle"
+    if len(a.grade) > 1:
+        return "", f"widersprüchliche Grade in der Exa-Tabelle: {sorted(a.grade)}"
+    kg = kurz_grad(next(iter(a.grade)))
+    if not kg:
+        return "", f"Grad nicht auswertbar: {next(iter(a.grade))!r}"
+    art, kurz = kg
+    if a.exa_kuerzel.split("|")[0] != GRAD_TYP[art]:
+        return "", f"Grad „{art}“ passt nicht zum Kürzel {a.exa_kuerzel}"
+    alt = daten.get("abschluss")
+    if not isinstance(alt, str):
+        return "", "JSON enthält kein Feld „abschluss“"
+    if alt.strip() == kurz:
+        return "", "bereits gesetzt"
+    if alt.strip().casefold() != art.casefold():
+        return "", f"JSON-Abschluss {alt!r} passt nicht zu {art!r}"
+    po = daten.get("po_version")
+    if po not in (None, "") and not str(po).endswith(a.exa_version):
+        return "", f"po_version {po!r} passt nicht zu Exa-Version {a.exa_version}"
+    return kurz, ""
+
+
+def setze_abschluss(a: "Auswahl", warn: list[str]) -> str | None:
+    """Prüft die Ersetzung des Abschlusses; gibt den neuen JSON-Text zurück oder None (unverändert)."""
+    if a.quelle != "exa":
+        return None
+    text = a.datei.read_text(encoding="utf-8")
+    try:
+        daten = json.loads(text)
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(daten, dict):
+        return None
+    a.abschluss_alt = str(daten.get("abschluss") or "")
+    neu, grund = pruefe_abschluss(a, daten)
+    if not neu:
+        a.abschluss_status = f"unverändert: {grund}"
+        if grund != "bereits gesetzt":
+            warn.append(f"{a.exa_kuerzel} V{a.exa_version}: Abschluss nicht ersetzt ({grund}) – {a.datei.name}")
+        return None
+    daten["abschluss"] = neu
+    a.abschluss_neu = neu
+    a.abschluss_status = "ersetzt"
+    neuer_text = json.dumps(daten, indent=2, ensure_ascii=False)
+    # Formatierung der Quelldatei muss erhalten bleiben, sonst nur der Abschluss-Wert ändern lassen
+    if json.dumps(json.loads(text), indent=2, ensure_ascii=False) != text:
+        a.abschluss_status = "unverändert: unerwartete JSON-Formatierung"
+        a.abschluss_neu = ""
+        warn.append(f"{a.exa_kuerzel}: Abschluss nicht ersetzt (unerwartete JSON-Formatierung) – {a.datei.name}")
+        return None
+    return neuer_text
+
+
 def jaccard(a: frozenset, b: frozenset) -> float:
     return len(a & b) / len(a | b) if a and b else 0.0
 
@@ -234,6 +312,7 @@ def lies_exa(pfad: Path) -> list[dict]:
             "bezeichnung": (r.get("Studiengangbezeichnung") or "").strip(),
             "standort": (r.get("Standort") or "").strip(),
             "freigegeben": str(r.get("Freigabekennzeichen") or "").startswith("Freigegeben"),
+            "grad": str(r.get("Akademischer Grad") or "").strip(),
         })
     return out
 
@@ -323,9 +402,10 @@ def waehle_exa(exa: list[dict], ordner: Path, warn: list[str]) -> list[Auswahl]:
         if cid is None:
             warn.append(f"{kuerzel}: Exa-Export ohne cid-Zuordnung – EXA_ZU_CID ergänzen, "
                         f"sonst droht eine Dublette mit dem PDF2JSON-MHB ({datei})")
+        grade = frozenset(r["grad"] for r in zeilen if r["version"] == z["version"] and r["grad"])
         auswahl.append(Auswahl(datei=ordner / datei, quelle="exa", cid=cid,
                                studiengang=z["bezeichnung"], standort=z["standort"],
-                               exa_kuerzel=kuerzel, exa_version=z["version"]))
+                               exa_kuerzel=kuerzel, exa_version=z["version"], grade=grade))
 
     for datei, meta in EXA_ZUSATZDATEIEN.items():
         if datei in vorhanden:
@@ -447,23 +527,31 @@ def main() -> None:
 
     # Kopieren
     kopiert = [a for a in auswahl if a.status == "kopiert"]
+    neuer_text = {a.datei.name: setze_abschluss(a, warn) for a in kopiert}
     if not args.dry_run:
         ziel.mkdir(parents=True, exist_ok=True)
         for a in kopiert:
             if (ziel / a.datei.name).exists():
                 sys.exit(f"Namenskollision im Ziel: {a.datei.name}")
-            shutil.copy2(a.datei, ziel / a.datei.name)
+            if neuer_text.get(a.datei.name) is None:
+                shutil.copy2(a.datei, ziel / a.datei.name)
+            else:
+                (ziel / a.datei.name).write_text(neuer_text[a.datei.name], encoding="utf-8")
+                shutil.copystat(a.datei, ziel / a.datei.name)
 
     # Manifest
     praefix = ziel.parent / ziel.name
     manifest = Path(f"{praefix}_manifest.csv")
     spalten = ["datei", "status", "duplikat_von", "quelle", "cid", "studiengang", "standort",
-               "exa_kuerzel", "exa_version", "pdf_auswahl", "n_module", "n_titel_unique", "sha256", "hinweis"]
+               "exa_kuerzel", "exa_version", "pdf_auswahl", "n_module", "n_titel_unique", "sha256", "hinweis",
+               "abschluss_alt", "abschluss_neu", "abschluss_status"]
     zeilen = [{
         "datei": a.datei.name, "status": a.status, "duplikat_von": a.duplikat_von, "quelle": a.quelle,
         "cid": a.cid or "", "studiengang": a.studiengang, "standort": a.standort,
         "exa_kuerzel": a.exa_kuerzel, "exa_version": a.exa_version, "pdf_auswahl": a.pdf_auswahl,
         "n_module": a.n_module, "n_titel_unique": len(a.titel), "sha256": a.sha256[:16], "hinweis": a.hinweis,
+        "abschluss_alt": a.abschluss_alt, "abschluss_neu": a.abschluss_neu,
+        "abschluss_status": a.abschluss_status,
     } for a in sorted(auswahl, key=lambda a: (a.cid or 0, a.quelle, a.datei.name))]
 
     # Überlappung der Modultitel zwischen kopierten Dateien
@@ -500,6 +588,9 @@ def main() -> None:
             print(f"  = {a.datei.name}\n      ≙ {a.duplikat_von} [{a.status}]")
     print(f"cids abgedeckt: {len(abgedeckt & pdf_cids)}/{len(pdf_cids)} der PDF-Tabelle"
           + (f", fehlend: {sorted(pdf_cids - abgedeckt)}" if pdf_cids - abgedeckt else ""))
+    ersetzt = [a for a in kopiert if a.abschluss_neu]
+    print(f"Abschluss ersetzt: {len(ersetzt)}/{sum(a.quelle == 'exa' for a in kopiert)} Exa-Dateien "
+          f"({', '.join(sorted({f'{a.abschluss_alt} -> {a.abschluss_neu}' for a in ersetzt}))})")
     print(f"Modultitel-Feld: {', '.join(sorted(titel_felder))}")
     if alle_titel:
         print(f"Module in kopierten Dateien: {len(alle_titel)}, davon eindeutige Titel: {len(set(alle_titel))} "
