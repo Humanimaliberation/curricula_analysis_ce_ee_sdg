@@ -1,0 +1,2590 @@
+{
+  "studiengang": "Master Maschinenbau",
+  "modules": [
+    {
+      "modulbezeichnung": "Höhere Mathematik",
+      "seite": 11,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "Hardy Mook",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Hans-Georg Sehlhorst",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Nach dem erfolgreichen Besuch dieses Moduls verfügen die Studierenden über vertiefte Kenntnisse weiterführender mathematischer Konzepte und Techniken der mehrdimensionalen Analysis. Durch die sehr allgemeine und abstrakte Darstellung des Stoffes werden das Abstraktionsvermögen und die Befähigung zum wissenschaftlichen Arbeiten bei den Studierenden gefördert. Über den sicheren Umgang mit den Methoden der Differential- und Integralrechnung für Funktionen mehrerer Veränderlicher, wie z.B. das Bestimmen von Extremstellen, das Berechnen von Kurven- und Flächenintegralen sowie der Konstruktion von Potentialfunktionen und dem Anwenden der Integralsätze, hinaus werden die Studierenden in die Lage versetzt: sich selbständig neue Gebiete zu erschließen, die ein hohes mathematisches Abstraktionsniveau erfordern, und die Verbindung herzustellen zwischen mathematischer Theorie und ingenieurwissenschaftlichen Problemstellungen.",
+      "inhalte": "Vektorräume und lineare Abbildungen: Allgemeine Vektorraumdefinition, Funktionenräume, Orthogonalprojektion (Fourier Koeffizienten), lineare Abbildungen zwischen Vektorräumen, Linear- und Bilinearformen, Eigenwert und Eigenvektoren. Differentialrechnung für Funktionen mehrerer Veränderlich: Partielle und totale Differenzierbarkeit, Taylorformel, Minima und Maxima, Extrema unter Nebenbedingungen, Lagrange-Multiplikatoren, Implizite Funktionen. Integralrechnung für Funktionen mehrerer Veränderlich: Mehrfache Integrale, Transformationssatz, Polar-, Zylinder- und Kugelkoordinaten. Kurven und Flächen: Parameterdarstellung von Kurve, ebene Kurven, Raumkurven, Krümmung, Torsion und Bogenlänge, Parameterdarstellung von Flächen, krummlinige Koordinaten. Kurven- und Oberflächenintegral: Differentialoperatoren (Divergenz und Rotation), Kurvenintegrale über Skalar- und Vektorfeldern, Pfaffsche Formen, Potentialfunktionen, Oberflächenintegrale im Raum. Integralsätze: Integralsätze von Green, Stokes und Gauß.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Prüfungs-Nr. 1100; Kontaktzeit (SWS): 0; geplante Gruppengröße: 10-20.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Höhere Technische Mechanik",
+      "seite": 13,
+      "modulverantwortung": {
+        "full_name": "Andreas Nevoigt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Hans-Georg Sehlhorst",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Selbststudium mit Lehrbrief und begleitende Präsenzübung. Präsenzübung unter Verwendung von Tafel und Projektor. In der Präsenzübung werden exemplarisch praxisrelevante Aufgaben vorgestellt bzw. durch die Studierenden unter Anleitung erarbeitet und diskutiert. Ergänzend werden Hausübungen mit Musterlösungen ausgegeben.",
+      "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Besuch der Lehrveranstaltung in der Lage, Lösungsverfahren insbesondere zur Berechnung von statisch unbestimmten Systemen anzuwenden. Sie lernen neue Verfahren kennen, die auf den im Bachelorstudium in den Lehrveranstaltungen Statik und Festigkeitslehre vermittelten Lehrinhalten aufsetzen. Sie verfügen damit über ein im Vergleich zum Bachelorstudium deutlich vergrößertes Spektrum an analytischen Lösungsmethoden für Problemstellungen aus den Bereichen der Statik und insbesondere der Festigkeitslehre. Die Studierenden sind in der Lage, einige der im Modul Höhere Mathematik vermittelten Lösungsverfahren in den behandelten analytischen Verfahren der Höheren Technischen Mechanik anzuwenden. Dadurch sind sie befähigt, die theoretischen Grundlagen aus der Höheren Mathematik zur Lösung konkreter Problemstellungen der Technischen Mechanik einzusetzen.",
+      "inhalte": "1. Einführung in die Höhere Technische Mechanik; 2. Das Prinzip der virtuellen Arbeit; Berechnung von komplexen gekoppelten Systemen; Bewertung der Stabilität von Gleichgewichtslagen; 3. Biegebeanspruchung bei statisch unbestimmten Systemen; Berechnung statisch unbestimmter Systeme mit der Dgl. der Biegelinie; Verformungen bei statisch unbestimmten Systemen; 4. Superpositionsprinzip; Berechnung von Systemen mit mehreren äußeren Lasten; Berechnung von statisch unbestimmten Systemen mittels Superposition; 5. Formänderungsenergiemethoden; Arbeitssatz; Verfahren von Castigliano für Systeme mit mehreren angreifenden Lasten; Verfahren von Castigliano für statisch unbestimmte Systeme; 6. Spezielle Biegeprobleme; Schiefe Biegung; Biegung von Profilen mit nicht-symmetrischem Querschnitt; 7. Schubspannungen in durch Querkräfte belasteten Verbundträgern; Übungen: Rechnen von Beispielen und Diskussion der verschiedenen Ansätze zur Lösungsfindung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO, 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Selbststudium mit Lehrbrief und begleitende Präsenzübung. Präsenzübung unter Verwendung von Tafel und Projektor. In der Präsenzübung werden exemplarisch praxisrelevante Aufgaben vorgestellt bzw. durch die Studierenden unter Anleitung erarbeitet und diskutiert. Ergänzend werden Hausübungen mit Musterlösungen ausgegeben.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "seite": 15,
+      "modulverantwortung": {
+        "full_name": "Professorin oder Professor der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Professorin oder Professor der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "6",
+      "dauer": "min. 30 Minuten",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Eigenständige Literaturstudien, persönliche Beratung durch den/die beteiligte(n) Professor(in).",
+      "lehr_und_lernform": "Eigenständige Literaturstudien, persönliche Beratung durch den/die beteiligte(n) Professor(in).",
+      "qualifikationsziele": "Das Kolloquium dient der Feststellung, ob die Studierenden befähigt sind, die Ergebnisse der Masterarbeit, ihre fachlichen Grundlagen, ihre fachübergreifenden Zusammenhänge und ihre außerfachlichen Bezüge mündlich darzustellen und selbstständig zu begründen sowie ihre Bedeutung für die Praxis einzuschätzen. Dabei soll auch die Art und Weise der Bearbeitung des Themas der Masterarbeit erörtert werden.",
+      "inhalte": "Themenkomplex und Umfeld der Masterarbeit.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. MPO/FPO; Inhaltlich: erfolgreich absolvierte Masterarbeit",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene mündliche Prüfung",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Kosten- und Investitionsrechnung",
+      "seite": 16,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Beate Burgfeld-Schächer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden sollen die Grundlagen und Weiterentwicklungen der Kosten- und Investitionsrechnung kennenlernen und auf praktische Situationen anwenden können. Somit erkennen die Studierenden, dass mit Hilfe der Kosten- und Investitionsrechnung Wirtschaftlichkeitskontrollen möglich sind und zugleich unternehmerische Entscheidungen auf einer soliden Basis zu treffen sind. Die Studierenden erhalten die Kompetenz, wann welche Kostenrechnungssysteme und Investitionsverfahren für welche Zielsetzungen im Unternehmen einzusetzen sind und wo deren Grenzen liegen.",
+      "inhalte": "Kostenrechnung: Grundlagen, Plankostenrechnung, Deckungsbeitragsrechnung, Prozesskostenrechnung, Zielkostenrechnung (Target Costing). Investitionsrechnung: Grundlagen, statische Verfahren, dynamische Verfahren, Besonderheiten (z.B. Unsicherheit, Risiko).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Masterarbeit",
+      "seite": 17,
+      "modulverantwortung": {
+        "full_name": "Professorin oder Professor an der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Professorin oder Professor an der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 375,
+      "credits": 15,
+      "studiensemester": "6",
+      "dauer": "3 Monate",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Eigenständige Recherche relevanter Quellen, eigenständiges Literatur- und Quellenstudium, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch den/die beteiligte(n) Professor(in)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Masterarbeit dient der Erlangung der Fähigkeit zur eigenständigen erfolgreichen Bearbeitung einer praxisrelevanten wissenschaftlichen bzw. technischen Fragestellung. Zudem werden überfachliche Kompetenzen sowie Schlüssel- und Methodenkompetenzen vertieft. Die Studierende oder der Studierende ist befähigt, innerhalb einer vorgegebenen Frist eine Aufgabe aus dem Bereich des Maschinenbaus selbstständig mit den in der Anwendung erprobten wissenschaftlichen und fachpraktischen Methoden zu bearbeiten und in fachübergreifende Zusammenhänge zu stellen.",
+      "inhalte": "Vorzugsweise anwendungsorientierte und damit berufsfeldorientierte Fragestellungen aus dem Gesamtbereich der im Studium vermittelten Wissensgebiete - nach Möglichkeit in Zusammenarbeit mit einem Unternehmen, einer kommunalen Einrichtung oder einer Forschungs- bzw. Entwicklungsinstitution. Die Masterarbeit ist entweder eine eigenständige Untersuchung oder betrachtet ein bekanntes Thema unter neuen Aspekten.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Mindestens 90 erbrachte Credits in den Modulprüfungen der Pflicht- und Wahlpflichtmodule des Studiums gemäß Prüfungsordnung",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Masterarbeit (schriftliche Ausarbeitung)",
+      "voraussetzungen_credits": "Bestandene Masterarbeit",
+      "stellenwert_note": "Anteilig gemäß RPO/FPO",
+      "lehr_und_lernformen": "Eigenständige Recherche relevanter Quellen, eigenständiges Literatur- und Quellenstudium, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch den/die beteiligte(n) Professor(in)",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Personalführung",
+      "seite": 18,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Ralf Lanwehr",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "1 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Seminar; Übung; Selbststudium",
+      "lehr_und_lernform": "Seminaristischer Unterricht",
+      "qualifikationsziele": "Die Studierenden bekommen einen Überblick über die wichtigsten Methoden der Personalführung. Sie sollten auch selbständig die Anwendbarkeit der verschiedenen Führungsstile sowie von Managementmodellen bewerten können. Hierzu bedeutend ist die Kenntnis der wichtigsten Aspekte zur Motivation und Führung von Mitarbeitenden. Die Studierenden sollten Grundlagen des modernen Arbeitsrechts kennen, die als Basis der Zusammenarbeit zwischen Unternehmen und Mitarbeitenden bzw. dem Betriebsrat zu sehen sind.",
+      "inhalte": "Personalführung ist die zielorientierte Einbindung der Mitarbeiter und Führungskräfte in die Aufgaben des Unternehmens; mit ihr beschäftigt sich auch die Führungspsychologie. Sie ist ein Teil der Unternehmensführung. Dazu gehören vor Allem: Unternehmenskultur; Führungsstil und Managementmodelle; Führung und Motivation; Führungsinstrumente, wie z.B. Gesprächsführung; Individualführung und Teamführung; Vorschlagswesen und Ideenmanagement sowie Gehaltsstruktur und Anreizsysteme. Personalführung ist eine der Aufgabe des Personalwesens, zu ihr zählen die Teilgebiete Personal- und Personalbedarfsplanung, Personalentwicklung, Zusammenarbeit mit dem Betriebs- oder Personalrat. Zum Verständnis der Zusammenarbeit mit dem Betriebsrat soll des Weiteren auch eine kurze Einführung in das Arbeitsrecht gegeben werden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Qualitätsmanagement",
+      "seite": 19,
+      "modulverantwortung": {
+        "full_name": "Klaus-Michael Mende",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Klaus-Michael Mende",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Mark Puritz",
+          "title": "Dipl. Ing."
+        },
+        {
+          "full_name": "Elmar Holschbach",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Den Studierenden ist die Bedeutung der Produktqualität für den Erfolg eines Unternehmens bewusst. Der Aufbau eines firmenspezifischen Qualitätsmanagementsystems ist die Voraussetzung für die Kundenzufriedenheit. Der Aufbau des Sollkonzeptes eines Qualitätsmanagementsystems, dessen Umsetzung, Dokumentation und Aufrechterhaltung wird vermittelt und die dafür erforderlichen Tools eingeübt, so dass die Studenten nach erfolgreichem Abschluss des Moduls in der Lage sind maßgeblich an der Einführung eines Qualitätsmanagementsystems mitzuwirken.",
+      "inhalte": "Einleitung und Motivation: Begriffe, Ziele, Bedeutung des Qualitätsmanagements, Produkthaftung, Dokumentationspflichten, Ausschreibungspflichten in der EU, Qualitätskosten. Das Qualitätsmanagementsystem: Allgemeine Forderungen, DIN EN ISO 9000 ff, Kapitel und Forderungen aus der Norm, Prozesse, Prüfmittelverwaltung, Dokumentation des Systems. Dokumente im QM-System: Arbeits- und Verfahrensanweisungen, Prüfpläne, Auditpläne, Auditberichte. Aufrechterhaltung des QM-Systems: Audits; Planung, Durchführung, Auswertung, Verbesserungsprozesse; Prozessschritte mit den hilfreichen Tools. Werkzeuge des Qualitätsmanagements in Abhängigkeit der Produktionsschritte wie: Quality Funktion Deployment, Failure Mode and Effects Analysis, Statistische Versuchsplanung, Maschinen- und Prozessfähigkeitsberechnung, Statistisches Prozesscontrolling.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Sondergebiete der Werkstofftechnik",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Arne Röttger",
+        "title": "Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Arne Röttger",
+          "title": "Dr.-Ing."
+        },
+        {
+          "full_name": "Christoph Sommer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "1",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "1 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "In der Betrachtung tribologischer Vorgänge steht der Verschleiß von Werkzeugen im Vordergrund. Aufbauend auf den Hauptverschleißmechanismen sollen Strategien zum Verschleißschutz vermittelt werden. Weiter ist das Ziel des Pflichtmoduls das Kennenlernen der wichtigsten Verschleißschutzschichten, deren Herstellung und Eigenschaften sowie ihrer Anwendung in Werkzeugen. Aufbauend auf dem Einsatz von Stählen erwerben die Studierenden Kompetenzen zur Verwendung von Ingenieurkeramik und Hartmetallen im Bereich der Werkzeuge.",
+      "inhalte": "Grundlagen der Tribologie: Reibung; Verschleiß; Hauptverschleißmechanismen; Adhäsion; Abrasion; Oberflächenzerrüttung; tribochemische Reaktion; Prüfverfahren. Verschleißschutzschichten: Dünnschichttechnologie (PVD-, CVD-, PACVD-Verfahren); elektrolytisch abgeschiedene Schichten (Hartchrom, Nickel-Phosphit); thermische Spritzschichten / Auftragsschweißen; Anwendungsbeispiele Ingenieurkeramik / Hartmetalle. Ingenieurkeramik / Hartmetalle: Struktur; Herstellung (Formgebung, Sintern, Endbearbeitung); Eigenschaften; Anwendungsbeispiel.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per E-Mail sowie in persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Unternehmensanalyse",
+      "seite": 22,
+      "modulverantwortung": {
+        "full_name": "Jürgen Gerhardt",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Gerhardt",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Beate Burgfeld-Schächer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden lernen Regeln zur Beurteilung der wirtschaftlichen Lage von Unternehmen kennen sowie ihre Aussagekraft; hier ist vor Allem die Analyse von Bilanz- und GuV zu nennen. Darüber hinaus kennen sie wichtige Kennzahlen zur Beurteilung der verschiedenen Unternehmensteilbereiche Finanzen, Absatz, Beschaffung, Konstruktion, Produktion und Personal. Des Weiteren lernen sie verschiedene Instrumente des strategischen Controllings kennen, wie z.B. Balanced Scorecard. Anhand des erlernten Stoffes sind sie in der Lage, eine Beurteilung sowohl des eigenen als auch von fremden Unternehmen vornehmen zu können.",
+      "inhalte": "Die Unternehmensanalyse untersucht die Stärken und Schwächen des eigenen Unternehmens. Hierzu werden unterschiedliche Instrumente eingesetzt, insbesondere ist hier das Instrument zur Analyse von Bilanz- und Gewinnund Verlust-Rechnung (GuV) zu nennen. Darüber hinaus lernen die Studierenden verschiedene wichtige Bilanz- und Finanzierungsregeln sowie weitere international gebräuchliche finanzwirtschaftliche Kennzahlen und Kennzahlensysteme zur Unternehmensbeurteilung kennen, wie z.B. EBIT, ROI, Cashflow u.ä. Des Weiteren wird auch die Beurteilung der verschiedenen Unternehmensbereiche, d.h. in Bezug auf Produkte, Technologie, Mitarbeiter, Unternehmensimage, Produktion usw. anhand bereichsspezifischer Kennzahlen behandelt. In diesem Zusammenhang soll u.a. die Aussagekraft der sog OEE (Overall Equipment Effectiveness) behandelt werden. Darüber hinaus erfolgt auch eine Darstellung verschiedener Instrumente des strategischen Controllings, wie z.B. Balanced Scorecard, GAP-Analyse, SWOT-Analyse, Benchmarking u.a..",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Wärme- und Stoffübertragung",
+      "seite": 23,
+      "modulverantwortung": {
+        "full_name": "Gruber",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gruber",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Christian Heiler",
+          "title": "Dipl.-Ing."
+        },
+        {
+          "full_name": "Wolfgang Wiest",
+          "title": null
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden haben nach erfolgreichem Besuch der Lehrveranstaltung die physikalischen Grundlagen und mathematischen Zusammenhänge erworben und gefestigt, die zur numerischen Lösung von Wärme- und Stoffübertragungsproblemen notwendig sind.",
+      "inhalte": "1. Wärmeleitung; 1.1 FOURIER-Gleichung; 1.2 Stationäre, eindimensionale Wärmeleitung; 1.3 Instationäre, eindimensionale Wärmeleitung; 2. Konvektive Wärmeübertragung; 2.1 Grundgleichungen der Thermofluidmechanik; 2.2 Laminar durchströmte Kanäle; 2.3 Turbulent durchströmte Kanäle; 2.4 Grenzschichtgleichungen; 2.5 Laminar überströmte Platte; 2.6 Turbulent überströmte Platte; 2.7 Querangeströmte Körper; 3. Freie Konvektion an der vertikalen Platte; 4. Konvektiver Wärmeübergang in mehrphasigen Fluiden; 4.1 Wärmeübergang beim Kondensieren; 4.2 Wärmeübergang beim Sieden; 5. Wärmestrahlung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Zum besseren Verstehen des Stoffes sind Technische Thermodynamik und Strömungsmechanik vorteilhaft",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Andere Bezeichnung des Moduls: Fluid- und Wärmetransport",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Additive Verfahren",
+      "seite": 26,
+      "modulverantwortung": {
+        "full_name": "Michael Gieß",
+        "title": "Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Gieß",
+          "title": "Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Praktikum; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Nach erfolgreicher Teilnahme an der Lehrveranstaltung kennt der Studierende die Aufgaben, Möglichkeiten und Grenzen der Additiven Verfahren in den unterschiedlichen Einsatzgebieten (Produktentwicklung, Fertigung, Tooling) im Vergleich zu den herkömmlichen Fertigungsverfahren. Die Studierenden lernen die technisch/ wirtschaftlichen Vor- und Nachteile der verschiedenen Additiven Verfahren kennen und können das für die jeweilige Aufgabe am besten geeignete Verfahren auswählen. Sie haben somit die Entscheidungskompetenz über den nutzbringenden Einsatz der Additiven Verfahren als Ergänzung/ Substitution zu/ von herkömmlichen Fertigungsverfahren erworben.",
+      "inhalte": "Rapid Prototyping; Das Grundprinzip des Rapid Prototyping; Die Rapid Prototyping-Prozesskette; Industrielle Rapid Prototyping-Verfahren; Eigenschaften von Rapid Prototyping-Modellen (geometrisch, mechanisch); Folgetechniken und Rapid Tooling; Reverse Engineering",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Faserverbundmaterialien, Hybride",
+      "seite": 27,
+      "modulverantwortung": {
+        "full_name": "Andreas Ujma",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Ujma",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Michael Sickert",
+          "title": "Dr. Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden sollen erlernen, wie die mechanischen und mechanisch-thermische Eigenschaften von Kunststoffen durch die Zugabe von Fasern verändert werden können. Hierzu sollen zum einen sollen die verschiedenen Faserwerkstoffe behandelt werden und zum anderen die Einarbeitung dieser Fasern in den Matrixwerkstoff (FaserMatrixhaftung) und die weitere Verarbeitung zu Halbzeugen und Fertigprodukten. Technische und wirtschaftliche Gesichtspunkte werden ebenfalls behandelt. Die Studierenden sollen nach erfolgreichem Abschluss dieses Moduls in der Lage sein, bei einem gegebenen Anforderungsprofil zu Erfüllung spezifischer Bauteileigenschaften die Notwendigkeit der Faserverstärkung zu erkennen, und basierend darauf die Faserauswahl hinsichtlich Art, Quantität und Qualität vorzunehmen. Des Weiteren sollen die Studierenden in der Lage sein das bestmögliche Verarbeitungsverfahren für verschiedenste Formteilgeometrien auszuwählen.",
+      "inhalte": "- Faserarten (synthetisch-, Naturfasern)\n- Faserherstellung, Faserlieferformen, Compoundierung\n- Kompatibilität von Kunststoffen und Faser\n- Faserschlichten und Verträglichkeitsmacher zur Erzielung eines festen Faser / Matrixmaterialverbundes (Faser-/ Kunststoffchemie)\n- Thermische und mechanische Sensibilität von Faserverbundwerkstoffen bei der Verarbeitung und die daraus resultierenden Sonderbauarten von Kunststoffverarbeitungsmaschinen bzw. Komponenten dieser Maschinen\n- Erzielbare mechanische und thermische Eigenschaften in Abhängigkeit der Faserar and -länge\n- Verarbeitungsverfahren zur Verarbeitung faserverstärkter Kunststffe\n- Verschleißverhalten der Verarbeitungsmaschinen durch die Faserverarbeitung\n- Isotrop- / anisotropes Werkstoffverhalten\n- Verbundfestigkeit von hybriden Bauteilen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Instandhaltung",
+      "seite": 28,
+      "modulverantwortung": {
+        "full_name": "Klaus Michael Mende",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Klaus Michael Mende",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Jörg Finking",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden nehmen die Erkenntnis aus dem Modul mit, dass zwar die Abnutzung von Komponenten einer Funktionseinheit unabdingbar ist und zu Komponentenausfällen führt, die Produktionsstillstände hervorrufen können, diese Abnutzungsprozesse jedoch durch Instandhaltungsmaßnahmen zu beeinflussen sind. Die anzuwendende Instandhaltungsstrategie ist u.a. vom Risiko das von der Anlagenkomponente ausgeht abhängig. Kein produzierendes Unternehmen kann über längere Zeit ohne eine externe oder interne Instandhaltung auskommen. Die Studierenden haben mit dem erfolgreichen Abschluss des Moduls das Rüstzeug, Risikokomponenten zu erkennen, Abnutzungen zu detektieren und zu analysieren sowie entsprechende Handlungen zur Beeinflussung der Abnutzungsprozesse einzuleiten und organisatorische Maßnahmen zu entwickeln.",
+      "inhalte": "Einleitung und Motivation: Begriffe, Ziele, Bedeutung der Instandhaltung für das Unternehmen, Instandhaltungskosten und Ausfallfolgekosten. Abnutzungsprozesse und ihre Beeinflussung; Instandhaltungsaktivitäten: Inspektion, Wartung, Instandsetzung, Verbesserung; Unterschiede in den Verbesserungs- und Modifikationsabläufen; Methoden und Abläufe der Inspektion, der Wartung, der Instandsetzung und bei Verbesserungen; Strategien in der Instandhaltung: Condition based maintenance, businesss centert maintenance, risk based maintenance; Total produktive maintenance; Reserveteilmanagement (Optimaler Reseveteilbestand, Reserveteillogistik, Reserveteilwahrenhaus); Einbindung der Instandhaltung in die Aufbauorganisation der Unternehmen und die Auswirkungen hieraus.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Kunststofftechnologie 1",
+      "seite": 29,
+      "modulverantwortung": {
+        "full_name": "Heinzler",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heinzler",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "1 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Pflichtmodul soll für alle Studierenden mit einem Bachelor- oder Diplomabschluss technisch orientierter Studiengänge einen Überblick und vertiefte Kenntnisse der Kunststoffe und deren Eigenschaften sowie der Kunststofftechnik, besonders der Verarbeitung von Thermoplasten vermitteln. Die Studierenden sollen nach erfolgreichem Abschluss dieses Moduls in der Lage sein, besonders die thermoplastischen Kunststoffe hinsichtlich ihrer Eigenschaften sowie hinsichtlich Verarbeitung und Bearbeitung zu charakterisieren und zu bewerten. Ferner sollen durch die gesamtheitliche Betrachtung der Herstellprozesse die Grundlagen für die entsprechende Werkstoff- und Verfahrensauswahl im Produktentstehungsprozess sowie auch für Investitionsentscheidungen, Entscheidungen zur Fremd- und Eigenfertigung etc. aus technischer Sicht vermittelt werden. Außerdem soll der Inhalt des Moduls das notwendige Wissen für die weiteren kunststoffrelevanten Module dieses Studienganges vermitteln.",
+      "inhalte": "1. Kunststoffe und Eigenschaften (Überblick)\n2. Verarbeitung von Kunststoffen\n3. Urformen: Extrudieren, Spritzgießen, Pressen, Gießen, Schäumen\n4. Umformen: Tiefziehen, Thermoformen\n5. Fügeverfahren: Schweißen (Ultraschall, Spiegel-, Reib-, Laserschweißen), Kleben, Schrauben, Clipsen/Klemmen, Nieten/Heißverstemmen\n6. Sonderverfahren: Verfahrenskombinationen, Hybridtechnologien, Sonstiges\n7. Prozesssimulation: Grundlagen und Grenzen\n8. Veredlungsverfahren: Bedrucken, Lackieren, Galvanisieren, PVD-Verfahren\n9. Prüfen von Kunststoffen und Kunststoffbauteilen: Klimawechselbeanspruchung, Chemikalienbeständigkeit, UV-Belastung (Sonnenlicht), Dauerfestigkeit, Reibung/Verschleiß\n10. Glossar",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Kunststofftechnologie 2",
+      "seite": 31,
+      "modulverantwortung": {
+        "full_name": "Michael Sickert",
+        "title": "Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Sickert",
+          "title": "Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache. In den Übungen werden in Gruppen für verschiedene Artikel die einzelnen Unterpunkte der Inhalte vertieft. Es kann z.B. in einer Semesterarbeit für einen Kunststoffartikel ein Werkzeuglastenheft mit Werkzeugkonzept, ggf. samt Angusssystem, Temperierung und Wartungsplan erstellt werden.",
+      "qualifikationsziele": "Das Modul soll den Studierenden einen vertieften Einblick in das Thema der vernetzenden Hochleistungswerkstoffe hauptsächlich Duroplaste - von der Rohstoffherstellung, der Artikel- und Werkzeugkonstruktion, den Verarbeitungsverfahren bis hin zu innovativen Produkten und deren Eigenschaften vermitteln. Dabei sollen die Studierenden ein umfangreiches Fachwissen bevorzugt zu den modernen duroplastischen sowie Haushalt qualitativ und wirtschaftlich durchführen zu können. Die vernetzenden Elastomere werden nur allgemein behandelt; vertiefte Kenntnisse werden in einem angebotenen Wahlpflichtfach vermittelt.",
+      "inhalte": "1. Grundlagen der Vernetzungskinetik bei Duroplasten und Elastomeren\n2. Rohstoffherstellung duroplastischer Formmassen; Historie der Duroplaste; rieselfähige Formmassen (PF, UF, MF, UP, EP), BMC und SMC-Formmassen, Schmelzfluss-Verfahren, Flüssigharz-Verfahren, Turbomischer-Verfahren, Harzmatten-Aufbereitung, Herstellung von BMC und SMC-Formmassen, GFK-Herstellung, Kohlefaserverbundwerkstoffe.\n3. Qualitätsüberwachung (Warenausgangs- und Wareneingangsprüfung); Fließ-Härteverhalten duroplastischer Werkstoffe; Viskosität, Reaktivität; Prüfverfahren zur Beschreibung des Fließ-Härteverhaltens: OFT- und Brabenderprüfung, Discflow, Spiral-, Becher-, Rheometer-, Ultraschall- und Forminnendruckprüfung.\n4. Duroplastische Eigenschaften im Vergleich zu thermoplastischen Werkstoffen: mechanische, elektrische, thermische, chemische und optische Eigenschaften.\n5. Artikelkonstruktion duroplastischer Formteile: Konstruktionsrichtlinien, Werkstoffauswahl, Konstruktionselemente.\n6. Fließverhalten duroplastischer Formmassen und rheologische Werkzeugauslegung: Block-/Scherströmung, Fließbereiche, Quellströmung, Einfluss der Wanddicken auf das Fließverhalten, Füllbildkonstruktion, Rheologie, Überblick zu Rechenprogrammen.\n7. Duroplastgerechte Werkzeugauslegung: Werkzeugarten, Werkzeugstähle, Gestaltungsrichtlinien, mechanische und thermische Werkzeugauslegung, Möglichkeiten der Gratvermeidung, Werkzeugkalkulation.\n8. Verarbeitungsverfahren: Spritzgießen, Pressverfahren mit und ohne Vorwärmung, Spritzprägen, Gegendruckkern-Prägen, Zwei-Komponenten-Verfahren, Duroplast-Flüssigsilikon LSR, Gasinnendruckverfahren, Kaltkanaltechnik, HTM-Verfahren, GFK-Verfahren.\n9. Prozessteuerung und -regelung: Regelgrößen, SPC, systematische Werkzeugmusterung, Temperatur-, Forminnendruck- und Ultraschallmessung, forminnendruckabhängige Umschaltung, Maschinen-Arbeitspunktermittlung.\n10. Recycling von Duroplasten: direktes Recycling, chemische Aufbereitung, Mahlen und Entwicklung neuer hochwertiger duroplastischer Formmassen.\n11. Entwicklungsbeispiele und hochwertige Anwendungen aus Automobil, Elektrotechnik, Luft- und Raumfahrt, Haushalt und Umwelt.\n12. Glossar",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Rheologie der Kunststoffe",
+      "seite": 33,
+      "modulverantwortung": {
+        "full_name": "Behmenburg",
+        "title": "Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Behmenburg",
+          "title": "Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Praktikum; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "In diesem Modul werden den Studierenden die komplexen Fließvorgänge von Kunststoffen vermittelt. Nach erfolgreichem Abschluss des Moduls sind die Studierenden in der Lage Fertigungszellen (Maschinen und Werkzeuge) zur Verarbeitung von Kunststoffen, unter Berücksichtigung des Fließverhaltens von Kunststoffschmelzen, rechnerisch auszulegen. Die Studierenden sind somit in der Lage, z.B. Drehmomente von Schneckenplastifizieraggregaten, Strömungsvorgänge, Wärmeströme und Druckverluste rechnerisch vorher zu bestimmen.",
+      "inhalte": "1. Grundbegriffe: Einteilung der Rheologie, rheologische Phänomene, Spannung, Deformation, Deformationsgeschwindigkeit, allgemeiner Spannungszustand, rheologische Stoffkenngrößen. 2. Rheologische Grundkörper: Hooke, Newton, Maxwell, St.-Venant. 3. Empirische Stoffgesetze: Phänomenologische Einteilung (Fließ- und Viskositätsfunktionen), Strukturviskosität, druck- und temperaturinvariante Darstellung der Viskositätsfunktionen. 4. Grundgleichungen und Approximationsfunktionen zur Beschreibung der Viskosität. 5. Flüssigkeiten mit zeitabhängigem Verhalten: Thixotropie, Rheopexie, viskoelastische Flüssigkeiten. 6. Feder-Dämpfer-Reibelementmodelle: Grundkörper, Bolzmann'sches Superpositionsprinzip, Maxwell, Bingham, Burger, Prandtl-Reuß, Kelvin-Voigt. 7. Grundgleichungen für Strömungen mit newtonschem und strukturviskosem Fließverhalten, Rohr- und Rechteckströmungen, Strömungen in zusammengesetzten Geometrien. 8. Rheometer, Viskosimeter: Messgeräte-Übersicht, Messmethoden, Messungen, Korrekturen, Funktionen, Kapillarrheometer (Rohr- und Schlitzkapillare), Dehnungsrheometer. 9. Phänomene bei Scherung und Dehnung viskoelastischer Polymere, Normalspannungsverhalten. 10. Ähnlichkeits-/Modelltheorie: Ermittlung dimensionsloser Kennzahlen, allgemein und zur Beschreibung von Strömungsvorgängen. 11. Rheologische Berechnungen CAE (Spritzgieß- und Extruderwerkzeuge).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verwendung in folgenden Studiengängen: Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Technologie der Werkzeuge",
+      "seite": 35,
+      "modulverantwortung": {
+        "full_name": "Andreas Ujma",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Ujma",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "1 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache. In den Übungen werden in Gruppen für verschiedene Artikel die einzelnen Unterpunkte der Inhalte vertieft. Es kann z.B. in einer Semesterarbeit für einen Kunststoffartikel ein Werkzeuglastenheft mit Werkzeugkonzept, ggf. samt Angusssystem, Temperierung und Wartungsplan erstellt werden.",
+      "qualifikationsziele": "Das Modul soll den Studierenden vertiefende Inhalte - technisch, wirtschaftlich und betriebsorganisatorisch - über die Werkzeuge für die wesentlichen Kunststoffverarbeitungsverfahren vermitteln, schwerpunktmäßig für das Spritzgießen von Thermoplasten. Speziell sollen Kompetenzen für führende Aufgaben in der Werkzeugkonstruktion, Werkzeugerstellung und Werkzeugwartung vermittelt werden, für eine prozesssichere und wirtschaftliche Produktion von Kunststoffteilen.",
+      "inhalte": "1. Überblick über die Entstehung und Lebensdauer eines Kunststoffverarbeitungswerkzeuges\n2. Einfluss der Artikelkonstruktion, Werkstoffauswahl und Verfahrensauswahl auf die Art des Kunststoffverarbeitungswerkzeuges\n3. Werkzeuge für verschiedene Verarbeitungsverfahren: Spritzgießwerkzeuge, Press- und Spritzpresswerkzeuge, SMC-Werkzeuge, GMT/LFT Werkzeuge, Werkzeuge für die PUR Verarbeitung, Extrusionswerkzeuge, Spritzblas- und Tauchblasformen, Warmformwerkzeuge, Rotations- und Slushwerkzeuge, Werkzeuge für Partikelschaumstoffe, Werkzeuge für FVK Bauteile, Werkzeuge für die Elastomerverarbeitung.\n4. Werkstoffauswahl für Werkzeuge: Werkzeugstahl, PM-Stähle, Kupfer-Beryllium-Legierungen, Aluminium-Legierungen\n5. Erzeugung von Werkzeugoberflächen: Polieren, Funkenerosion, Photoätztechnik, Strahltechnik, Laserabtrag, Herstellung naturnaher Oberflächen mittels Course4® Technologie, Sprengprägen, Cera-Shibo-Technik\n6. Rapid Tooling: Soft Tooling, Bridge Tooling, Hard Tooling, HSC, Kunstharzwerkzeuge\n7. Innovative Werkzeugtechnologien: Temperiertechnik (induktive Erwärmung von Spritzgießwerkzeugen, konturabhängige Temperierung, Vakuumlöttechnik, Selektives Lasersintern, BFMold, CO2-Temperierung, dynamische Temperierung / Variothermverfahren); Werkzeugtechnik (Vakuumtechnik zur Optimierung von Oberflächen, flexible Dichtelemente zum grat- und beschädigungsfreien Umspritzen von Einlegeteilen); Beschichtungstechnik (Erzeugung von Designoberflächen durch kombinierte Oberflächen- und Schichttechnologien)\n8. Werkzeugverschleiß, Phänomene und Schutzmaßnahmen: Tribologische Grundlagen; Abrasionsverschleiß an Spritzgießwerkzeugen; Korrosionsverschleiß an Spritzgießwerkzeugen; Reibverschleiß an Werkzeugelementen; Oberflächen- und Schichttechnologien\n9. Werkzeugkalkulation: Anfrage, Erstellung und Bewertung von Werkzeugkosten, Losgrößen und Formnestzahlen\n10. Werkzeugmusterung und Inbetriebnahme: Musterungsschleifen, Erkennen von Fehlerursachen und Festlegung von Abhilfemaßnahmen\n11. Absicherung der Produktion: Überwachungsmechanismen, Sensorik, Werkzeugbegleitheft, Wartungspläne\n12. Glossar",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO. Inhaltlich: Prüfung in Modulen Kunststofftechnologie 1 und 2 muss bestanden sein.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache. In den Übungen werden in Gruppen für verschiedene Artikel die einzelnen Unterpunkte der Inhalte vertieft. Es kann z.B. in einer Semesterarbeit für einen Kunststoffartikel ein Werkzeuglastenheft mit Werkzeugkonzept, ggf. samt Angusssystem, Temperierung und Wartungsplan erstellt werden.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Verarbeitung von Elastomeren",
+      "seite": 37,
+      "modulverantwortung": {
+        "full_name": "Hasan Kahraman",
+        "title": "Dipl.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hasan Kahraman",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "1 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Elastomere Formteile oder auch hybride Bauteile (Bauteile bestehend aus mindestens zwei verschiedenen Werkstoffen) gewinnen in allen Bereichen zunehmend an Bedeutung. Den Studierenden sollen in dem Modul umfangreiche Kenntnisse über das Materialverhalten, Prozessverhalten wie auch der Verarbeitung vermittelt werden. Die Studierenden sollen nach erfolgreichen Abschluss dieses Moduls in der Lage sein die elastomeren Kunststoffe hinsichtlich ihrer mechanischen und thermischen Eigenschaften zu charakterisieren, die Werkstoffauswahl selbstständig durchzuführen, sowie das bestmögliche Verarbeitungsverfahren unter Berücksichigung technischer und wirtschaftlicher Aspekte auszuwählen um bestimmte Elastomerbauteile herzustellen.",
+      "inhalte": "Industrielle Bedeutung elastomerer Werkstoffe; Makromolekularer Aufbau von Elastomeren, Vernetzungsgrad-/ Vernetzungsreaktionen, Füllstoffe, thermoplastische / duroplastische Elastomere; Werkstoffverhalten: Viskoelastizität, Relaxation, Retardation, Zustandsbereiche; Verarbeitungsverfahren zur Herstellung von Elastomerbauteilen; Prozessschritte (Plastifizieren/Vorwärmen, Formgebung, Vernetzung, Entformung) bei der Verarbeitung zu elastomeren Bauteilen; Verarbeitungsfehler bei Elastomeren; Werkstoffverbünde mit thermoplastischen- oder duromeren Kunststoffwerkstoffen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": [
+        "Produktentwicklung/Konstruktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Betriebsfestigkeit",
+      "seite": 39,
+      "modulverantwortung": {
+        "full_name": "Andreas Nevoigt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Vorlesung mit begleitender Übung",
+      "lehr_und_lernform": "Vorlesung mit begleitender Übung: Vorstellung/Diskussion der Vorlesungsinhalte in seminaristischem Stil unter Verwendung von Tafel und Projektor. Als Begleit- und Arbeitsmaterial wird ein Skript zur Verfügung gestellt. Vorbesprechung der Übungen sowie Diskussion und Besprechung der unter Anleitung erarbeiteten Lösungen. Intensive persönliche Betreuung.",
+      "qualifikationsziele": "Die Studierenden verfügen nach erfolgreichem Besuch der Lehrveranstaltungen über grundlegende Kenntnisse ausgewählter Themen der Betriebsfestigkeit sowie vertiefte Kenntnisse zur Lebensdauerberechnung von Maschinenbauteilen (s. Inhalte), die für die Tätigkeit einer Ingenieurin/ eines Ingenieurs mit Masterabschluss relevant sind.",
+      "inhalte": "Einführung in die Betriebsfestigkeit: Grundlagen der schwingenden Beanspruchung; Bauteilschädigungen unter schwingender Beanspruchung; Dauerfestigkeit und Zeitfestigkeit; experimenteller und rechnerischer Betriebsfestigkeitsnachweis. Wöhler-Versuche: Versuchsdurchführung zur Aufnahme von Wöhler-Linien; Versuchsauswertung unter Anwendung statistischer Verfahren; kritische Bewertung der Ergebnisse aus Wöhler-Versuchen. Dauerfestigkeitsberechnung bei schwingender Beanspruchung mit konstanter Lastamplitude: Festigkeitshypothesen; Kerbwirkung; Smith-Diagramm; Dauerfestigkeitsnachweis an gekerbten Bauteilen unter schwingender Beanspruchung. Dauerfestigkeitsberechnung bei schwingender Beanspruchung mit veränderlicher Lastamplitude: Beanspruchungskollektive und Klassierverfahren (Level-Crossing-Counting-Method, Range-Pair-Counting-Method, Rainflow-Counting-Method); Verfahren zur linearen Schadensakkumulation (nach Miner, nach Haibach). Einbindung des Betriebsfestigkeitsnachweises in den Konstruktionsprozess: Betriebsfestigkeit als Teilaufgabe des methodischen Konstruktionsprozesses; Maßnahmen bei unbefriedigender Betriebsfestigkeit. Übungen: Rechnen von Beispielen und Diskussion der verschiedenen Ansätze zur Lösungsfindung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Vorlesung mit begleitender Übung: Vorstellung/Diskussion der Vorlesungsinhalte in seminaristischem Stil unter Verwendung von Tafel und Projektor. Als Begleit- und Arbeitsmaterial wird ein Skript zur Verfügung gestellt. Vorbesprechung der Übungen sowie Diskussion und Besprechung der unter Anleitung erarbeiteten Lösungen. Intensive persönliche Betreuung.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": [
+        "Produktentwicklung/Konstruktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "FEM",
+      "seite": 41,
+      "modulverantwortung": {
+        "full_name": "Mark Fiolka",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Mark Fiolka",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Es wird eine Einführung in die Methode der Finiten Elemente für dreidimensionale Bauteile und Baugruppen vermittelt. Die abgeleiteten Verzerrungs- und Spannungstensoren sowie die zugehörigen konstitutiven Gleichungen findet man heute in fast jedem 3D CAE-System und diese werden in der Industrie verbreitet eingesetzt. Als Ergebnis können die Studierenden die Leistungsfähigkeit, die Einsatzmöglichkeiten sowie den Nutzen eines FEM Moduls in einem spezifischen betrieblichen Umfeld beurteilen und die Analyseergebnisse fachgerecht interpretieren.",
+      "inhalte": "Einführung in die FEM: Entstehungsgeschichte, Anwendungsgebiete, Vorgehensmodell; Herleitung der FEM Grundgleichungen über das Prinzip der virtuellen Verschiebung; Lineare und quadratische Verschiebungsansätze; Aufstellen der Steifigkeitsmatrix über die direkte Steifigkeitsmethode; Beschreibung der Kinematik, Bilanzgesetze der Kontinuumsmechanik, Spannungstensoren und Vergleichsspannungshypothesen; Formulierung der Randwertaufgaben; Klassifizierung der Randwertaufgaben: geometrisch linear bzw. nichtlinear, materiell linear bzw. nichtlinear, aus Kontakt resultierende Nichtlinearitäten, Mischformen; Approximation der Randwertaufgaben mit finiten Elementen; Lösungsverfahren für lineare und nichtlineare Gleichungssysteme.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Getriebelehre",
+      "seite": 43,
+      "modulverantwortung": {
+        "full_name": "Karsten Schöler",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karsten Schöler",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden kennen nach erfolgreichem Besuch der Lehrveranstaltungen die wichtigsten Formen von gleichmäßig übersetzenden Umlaufkoppelgetrieben und können diese bezüglich Übersetzung und Wirkungsgrad analysieren und konzipieren. Weiterhin kennen die Studierenden die wichtigsten ungleichförmig übersetzenden Mehrgelenkgetriebe und können hierfür kinematische Analysen sowie Getriebesynthesen erstellen.",
+      "inhalte": "Grundlagen: Systematik der Getriebelehre. Gekoppelte Umlaufgetriebe: elementare Planetengetriebe / Standgetriebe; Leistungsfluss; Wolfsymbole; reduzierte Koppelgetriebe; Übersetzung, Drehmoment, Leistungsfluss; Wirkungsgradbestimmung (Selbsthemmung); Stufenautomaten im Pkw (Simpson-, Ravigneaux-, Wilson-Radsatz). Mehrgelenkgetriebe: Freiheitsgrad von Gelenken, Mechanismen und Getrieben; Systematik der Viergelenkgetriebe (Kurbelschwinge, Schubkurbel,…); kinematische Analyse von Viergelenkgetrieben; v- und a-Plan (inkl. Coriolis-Beschleunigungen); Numerische Analyseverfahren (Schleifengleichungen, Modul-Verfahren); kinetostatische Analyse von Getrieben (Gelenkkraftverfahren, Energieansatz (Joukowski-Hebel)); Synthese ebener Viergelenkgetriebe (Bewegungsmuster, Zweilagenkonstriktion, Dreilagenkonstruktion, Polbahntangente, Hilfspole).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Grundkenntnisse bezüglich Vorgelegegetriebe und elementarer Planetengetriebe.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Konstruktionsmethodik",
+      "seite": 45,
+      "modulverantwortung": {
+        "full_name": "Franz Feyerabend",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Franz Feyerabend",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Praktikum; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden unterscheiden unterschiedliche Produktentstehungsprozesse und kennen verschiedene Methoden im Entwicklungsprozess bzw. -werkzeuge. Die Studierenden können diese Methoden zielgerichtet auswählen und anwenden. Sie sind in der Lage ein technisches Problemfeld methodisch, systematisch, zielgerichtet zu bearbeiten und wenden Leitregeln zum methodischen Entwickeln an.",
+      "inhalte": "Methodisches Entwickeln von Produkten (u. a. in Anlehnung an VDI 2206, 2221, 2222)\n- Planung, Aufgabenstellungen, Lastenheft/Pflichtenheft/Anforderungsliste, Entwicklungsstrukturerung\n- Gesamtfunktion, Teilfunktionen, Funktionsstruktur, Ideenfindung/Kreativitätsprozess\n- Methodenübersicht, diskursive und intuitive Methoden, Bewertung von Lösungsalternativen, Bewertungsverfahren\n\nAusgewählte Entwicklungsleitregeln und Inhalte, z.B.:\n- kostenbewusstes Entwickeln\n- funktionsgerechtes Konstruieren\n- beanspruchungsgerechtes Konstruieren\n- werkstoffgerechtes Konstruieren\n- instandhaltungsgerechtes Konstruieren\n- Wertanalyse in Anlehnung an VDI 2800-2806\n- Baureihen- und Baukästen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Grundkenntnisse der Konstruktionslehre (Technische Dokumentation, Maschinenelemente, Konstruktives Gestalten)",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Leichtbaukonstruktion",
+      "seite": 46,
+      "modulverantwortung": {
+        "full_name": "Mark Fiolka",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Mark Fiolka",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Funke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Praktikum; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden kennen Entwurfs- und Gestaltungsregeln für Produkte des Maschinenbaus und haben diese an verschiedenen konkreten Fallbeispielen anwenden gelernt.",
+      "inhalte": "Themenabgrenzung und Begriffsbestimmungen; Allgemeine Restriktionen bei der Entwicklung technischer Produkte; Grundregeln zur Gestaltung: Eindeutigkeit, Einfachheit, Sicherheit; Gestaltungsprinzipien: Kraftleitungen, Aufgabenteilung, Selbsthilfe, Stabilität und Bistabilität; Entwurfs- und Gestaltungsrichtlinien: beanspruchungs-/festigkeitsgerechtes Gestalten, werkstoffgerechtes Gestalten, toleranzgerechtes Gestalten, normgerechtes Gestalten, fertigungsgerechtes Gestalten (bohr-, gieß-, sinter-, fließpreß-, schmiedegerecht), fügegerechtes Gestalten (klebe-, löt-, schweißgerecht), handhabungs- und montagegerechtes Gestalten, kostenreduzierendes Gestalten, instandhaltungsgerechtes Gestalten, recyclinggerechtes Gestalten, ergonomiegerechtes Gestalten; Fallbeispiele zur Anwendung der vorgestellten Gestaltungsregeln, -prinzipien und -richtlinien durch Entwurf und Ausarbeitung technischer Lösungskonzepte sowie durch Analyse ausgeführter Konstruktionsbeispiele.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "Testat für erfolgreiche Teilnahme am Praktikum",
+      "pruefungsformen": "Klausur ggf. mit mündlicher Ergänzungsprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Maschinendynamik 1",
+      "seite": 48,
+      "modulverantwortung": {
+        "full_name": "Andreas Nevoigt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Borchert",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Eigenstudium mittels Lehrbrief. Begleitende Präsenzübungen. In den Übungen werden exemplarisch praxisrelevante Aufgaben aus dem Bereich der Maschinendynamik auch unter Nutzung von Simulationsprogrammen vorgestellt u/o durch die Studierenden unter Anleitung erarbeitet und diskutiert. Ergänzend werden Hausübungsaufgaben mit Musterlösungen ausgegeben.",
+      "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Besuch der Lehrveranstaltung befähigt, aufbauend auf den Grundlagen der technischen Mechanik die Wechselwirkung zwischen dynamischen Kräften und Bewegungsgrößen innerhalb von Maschinen/ Anlagen zu ermitteln und zu bewerten. Neben den grundlegenden Lösungsansätzen wurden ihnen Kompetenzen in den Bereichen Modellbildung, Schwingungsanalyse, analytische und numerische Verfahren als Grundlage der Simulation und Optimierung sowie die Kennwertermittlung und -interpretation vermittelt.",
+      "inhalte": "1. Kurze Wiederholung mathematischer und mechanischer Grundlagen Differentialgleichungen, Grundgesetze der Kinematik und Kinetik\n2. Methoden der Modellbildung für dynamische Systeme\n3. Grundlagen der Schwingungstechnik\n4. Schwinger mit einem Freiheitsgrad, Bewegungsdifferentialgleichung, Eigenschwingverhalten, erzwungene Schwingungen bei verschiedenen Anregungen, Resonanzverhalten, Schwingungsisolation\n5. Lineare Schwingungssysteme\n6. Schwingerketten, Eigenschwingverhalten gedämpfter und ungedämpfter Systeme, Schwingungstilgung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Erfolgreich bestandene Prüfungen in den Modulen 'Höhere technische Mechanik' und 'Simulation technischer Systeme'. Die Studierenden sollten mit den Grundlagen der Mathematik und Mechanik gut vertraut sein.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Maschinendynamik 2",
+      "seite": 50,
+      "modulverantwortung": {
+        "full_name": "Andreas Nevoigt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Nevoigt",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Borchert",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Besuch der Lehrveranstaltung befähigt, aufbauend auf den im Fach Maschinendynamik 1 erworbenen Grundlagen, weitere schwingungsfähige Maschinenteile (insbesondere Rotoren und Wellen) zu analysieren und zu bewerten. Neben den einschlägigen Lösungsansätzen werden ihnen Kompetenzen vermittelt, die eine gezielte Beeinflussung und Optimierung des Schwingungsverhaltens von Maschinenteilen ermöglichen.",
+      "inhalte": "1. Unwuchterregte Schwingungen\n2. Eigenschaften von Rotoren mit Unwuchten; Ermittlung und Ausgleich von Unwuchten; Auswuchtgüte\n3. Biegeschwingungen von Wellen\n4. Biegekritische Drehzahlen; Wellen mit einer Scheibe; Wellen mit mehreren Scheiben\n5. Drehschwingungen von Wellen\n6. Einführung in die Simulation von schwingungsfähigen Systemen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO\nInhaltlich: Erfolgreich bestandene Prüfungen in den Modulen 'Höhere technische Mechanik' und 'Simulation technischer Systeme'. Die Studierenden sollten mit den Grundlagen der Mathematik und Mechanik gut vertraut sein.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Eigenstudium mittels Lehrbrief. Begleitende Präsenzübungen. In den Übungen werden exemplarisch praxisrelevante Aufgaben aus dem Bereich der Maschinendynamik auch unter Nutzung von Simulationsprogrammen vorgestellt und/ oder durch die Studierenden unter Anleitung erarbeitet und diskutiert. Ergänzend werden Hausübungsaufgaben mit Musterlösungen ausgegeben.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Virtuelle Produktentwicklung",
+      "seite": 51,
+      "modulverantwortung": {
+        "full_name": "Mark Fiolka",
+        "title": "Prof. Dr. Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Mark Fiolka",
+          "title": "Prof. Dr. Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Produktentwicklung beinhaltet das Lösen von (Entwicklungs-)Problemen. Basierend auf diesem Verständnis werden im Modul Hilfsmittel zur Problemlösung vermittelt. Der Industriestandard sind hier virtuelle d.h. rechnerunterstützte Hilfsmittel. In dem Modul werden sowohl Hilfsmittel auf der Prozessebene, als auch auf der Ebene der Methodenwerkzeuge behandelt. Nach dem Besuch der Lehrveranstaltung sind die Studierenden dazu befähigt, komplexe Entwicklungsprobleme durch planvolles Vorgehen und Auswahl geeigneter Methodenwerkzeuge selbstständig zu lösen.",
+      "inhalte": "Kapitel 1: Einführung in die VPE: Gemeinsam ein Verständnis für die VPE erarbeiten; Produktentwicklung als 'Problemlösen'; Hilfsmittel für das Problemlösen; Historie der Hilfsmittel; Prinzipien der VPE; Zukunft der VPE. Kapitel 2: Problemlösen auf der Prozessebene: Der Vorgehenszyklus für allgemeines Problemlösen; V-Modell und MBSE; Agile Entwicklung. Kapitel 3: VPE-Methodenwerkzeuge: Methodenwerkzeuge allgemein; VPE-Methodenwerkzeugkatalog; Ausgewählte VPE-Methodenwerkzeuge.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine; geplante Gruppengröße 10-20; Kontaktzeit (SWS): 0; Kontaktzeit (h): 16; Selbststudium: 109",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Beanspruchungs- und produktionsgerechte Werkstoffauswahl",
+      "seite": 54,
+      "modulverantwortung": {
+        "full_name": "Christoph Sommer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christoph Sommer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht mit Präsentationen durch die Studierenden",
+      "qualifikationsziele": "Werkstoffauswahl und Produktionsprozess von Komponenten beeinflussen sich wechselseitig. Die Studierenden sind in der Lage, Anforderungen an den Werkstoff zu verstehen, die sich aus der Bauteilgeometrie und -beanspruchung ergeben. Sie können im Werkstoffauswahlprozess produktionstechnische Belange vertreten. Sie sind in der Lage, unter Berücksichtigung von Kostenaspekten werkstoffgerechte Produktionsprozesse zu definieren.",
+      "inhalte": "Wechselseitige Beeinflussung von Bauteilgeometrie und -beanspruchung, Werkstoff und Produktionsprozess, Methodik der Werkstoffauswahl im Entwicklungsprozess für Bauteile und Werkzeuge, Methodik zur vergleichenden Charakterisierung von Werkstoffen bei komplexen Bauteilanforderungen, Ashby Maps. Welche Werkstoffgruppe eignet sich grundsätzlich für welche Art von Komponenten und welchen Produktionsprozess? Mit welchen Schwierigkeiten ist zu rechnen? Welche Werkstoffeigenschaften sind für welchen Produktionsprozess relevant? Realisierung als Gussteil, Umformteil, zerspanend gefertigte Komponente, additiv gefertigte Komponente? Vorgehensweise zur Entscheidungsfindung und Validierung. Seminar: Die Studierenden erläutern anhand einer selbst gewählten Komponente die Werkstoffauswahl unter Berücksichtigung von Komponentenanforderungen, Produktionsprozess und Kostenaspekten. Die Themenauswahl im Seminarteil ergibt sich aus dem beruflichen Umfeld der jeweiligen Studierenden.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Grundlagen aus Werkstoffkunde, Konstruktion, Fertigungstechnik",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Reuter, Methodik der Werkstoffauswahl, Hanser-Verlag",
+        "Ashby, Materials Selection in Mechanical Design, Spektrum Akademischer Verlag",
+        "Moeller, Handbuch Konstruktionswerkstoffe, Hanser-Verlag"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: 10-20",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Digitale Produktion",
+      "seite": 55,
+      "modulverantwortung": {
+        "full_name": "Jürgen Bechtloff",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jürgen Bechtloff",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Seminaristischer Unterricht mit praktischen Übungen im Laborumfeld und Präsentationen durch die Studierenden.",
+      "lehr_und_lernform": "Seminaristischer Unterricht mit praktischen Übungen im Laborumfeld und Präsentationen durch die Studierenden.",
+      "qualifikationsziele": "Die Studierenden können im Zuge der Digitalisierung der Produktion im Sinne von 'Industrie 4.0 Konzepte für die automatisierte Produktion als cyberphysische Systeme entwerfen und realisieren. Neben der Flexibilisierung der Produktion gilt es dabei auch die Produkte miteinzubeziehen. Daraus werden verschiedenste Geschäftsmodelle entworfen. Als Basis für die anwendungs- und projektorientierte Arbeitsweise dient die TransferFactory im Laborumfeld. Die Studierenden können an dieser modularen Produktionsanlage neue Geschäftsmodelle entwickeln und durch Implementierung umsetzen. Dabei werden Softwarewerkzeuge der Automatisierungstechnik, wie CoDeSys, eingesetzt als auch webbasierte Softwareimplementierungen selbstständig umgesetzt. Die als Projekte angelegten Aufgabenstellungen können sie mit den Methoden des Projektmanagements durchführen, dokumentieren und präsentieren.",
+      "inhalte": "Aufbauend auf den Inhalten der Pflichtveranstaltungen Automatisierungstechnik, Technische Informatik, Grundlagen der BWL und Projektmanagement werden in diesem Mastermodul im seminaristischen Laborumfeld an der TransferFactory, die bereits einige Aspekte von Industrie 4.0 berücksichtigt, Erweiterungsprojekte erarbeitet. Die Themenbereiche umfassen die Bereiche webbasierte Beschaffung, ERP-Anbindung, Service Exellence, Big Data, cloudbasierte Dienste, Condition Monitoring, Smart Device, Livecycle Management, Projektierung usw. Es können auch Themen bearbeitet werden, die sich aktuellen Forschungsprojekten mit Unternehmen im Sinne von Studien ergeben. Die Wissensvermittlung orientiert an den Schwerpunktthemen der jeweiligen Studiengruppe.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Automatisierungstechnik, Informatik, Grundlagen der BWL",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht mit praktischen Übungen im Laborumfeld und Präsentationen durch die Studierenden.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": [
+        "Produktion"
+      ],
+      "literatur": [
+        "Bauernhansl, Thomas; Hompel, Michael ten; Vogel-Heuser, Birgit (Hg.) (2014): Industrie 4.0 in Produktion, Automatisierung und Logistik. Anwendung, Technologien, Migration. Wiesbaden: Springer Vieweg.",
+        "Westkämper, E.; Spath, D.; Constantinescu, C.; Lentes, J.: Digitale Produktion. Springer-Verlag Berlin Heidelberg 2013",
+        "Botthof, A.; Hartmann, E. A.: Zukunft der Arbeit in Industrie 4.0. Springer-Verlag Berlin Heidelberg 2015",
+        "Weitere Unterlagen stehen zum Download zur Verfügung bzw. werden in der Veranstaltung bekannt gegeben."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Methoden der virtuellen Produktion",
+      "seite": 56,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Sehlhorst",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Sehlhorst",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht und Studienarbeiten",
+      "qualifikationsziele": "Die Studierenden werden in die Lage versetzt, Produktionsprozesse mit modernen Simulationsprogrammen abzubilden und so am Rechner Vorhersagen über die Durchführbarkeit bzw. das Ergebnis treffen zu können. Hierzu werden sowohl theoretische Kenntnisse als auch praktische Fähigkeiten im Umgang mit Simulationssoftware vermittelt.",
+      "inhalte": "1. Grundlagen der Umformtechnik (Umformgrad, Fließwiderstand, Reibmodelle, elementare Plastizitätstheorie)\n2. Schmiedeprozesse mit Fokus auf den Einfluss der Reibung und die Ermittlung der Umformkraft, praktische Simulationsbeispiele\n3. Walzprozesse mit Grundlagen (Walzkraft- und Walzmomentbestimmung), praktischer Simulation und Abgleich mit der Theorie\n4. Strangpressprozesse anhand von Simulationsbeispielen\n5. Blechumformung (Rohrformprozesse und Innenhochdruckumformung)\n6. Studienarbeit zu einer praxisrelevanten Fragestellung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Höhere Mathematik und Höhere Technische Mechanik; Grundlagen aus Werkstoffkunde, Konstruktion, Fertigungstechnik",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Schriftlich und praktisch am Rechner",
+      "voraussetzungen_credits": "Bestandene Modulprüfung sowie erfolgreiche Studienarbeit",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine; geplante Gruppengröße: 10-20",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Produktionscontrolling",
+      "seite": 57,
+      "modulverantwortung": {
+        "full_name": "Beate Burgfeld-Schächer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Beate Burgfeld-Schächer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Vermittlung der Inhalte und Methoden des Produktionscontrollings befähigt die Studierenden, Verantwortung für die Abbildung und Gestaltung des Leistungserstellungsprozesses der Produktion sowie für die Überwachung der Wirtschaftlichkeit im Produktionsbereich zu übernehmen. Darüber hinaus können die Studierenden die wichtigsten Kennzahlen für produzierende Unternehmen vor dem Hintergrund verschiedenster Entwicklungen (Lean Production, Industrie 4.0) bewerten und ein auf die Belange des Unternehmens abgestimmtes Kennzahlensystem einzuführen. Anhand von Fallstudien lernen sie die Analyse und Bewertung von produktionsspezifischen Entscheidungssituationen und werden in die Lage versetzt, mit den gelernten Methoden und Konzepten zur Sicherung von Effizienz und Effektivität der Fertigung beizutragen.",
+      "inhalte": "1. Definition und Bedeutung des Produktionscontrollings\n2. Kostenmanagement\n3. Instrumente des Produktionscontrollings\n- a. Koordinationsinstrumente\n- b. Kontrollinstrumente\n- c. Informationsinstrumente (Kennzahlen, Berichtswesen)\n4. Operatives Produktionscontrolling (PPS-Systeme)\n5. Strategisches Produktionscontrolling (Produktentwicklung und -information)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Prüfung im Modul Kosten- und Investitionsrechnung muss bestanden sein",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulklausur sowie erfolgreiches Referat / Thesenpapier / Vortrag etc. (wird in der Veranstaltung festgelegt)",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": [
+        "Produktion"
+      ],
+      "literatur": [
+        "Steven, M.: Produktionscontrolling, 2016",
+        "Bauer, J., Hayessen, E.: 100 Produktionskennzahlen, 2009",
+        "Bauer, J.: Produktionscontrolling und -management mit SAP® ERP: Effizientes Controlling, Logistik- und Kostenmanagement moderner Produktionssysteme, 2013",
+        "Gottmann, Juliane: Produktionscontrolling: Wertströme und Kosten optimieren, 2016",
+        "Klein, A., Schell, H.: Controlling in der Produktion: Instrumente, Strategien und Best-Practices, 2012",
+        "Binner, Hartmut F.: Produktionscontrolling über BDE-Kennzahlen, in: CIM Management, H. 4/1993, Bd. 9, S. 33 - 35",
+        "Corsten, Hans/Friedl, Birgit: Produktionscontrolling - Schriften zum Produktionsmanagement, Kaiserslautern 1999",
+        "Fandel, Günter: Produktion I, Produktions- und Kostentheorie, Berlin et al., 6. A., 2005",
+        "Fandel, Günter: Stärkung der Disposition als Wettbewerbsfaktor in mittelständischen Unternehmen durch Enterprise Resource Planning (ERP)-Systeme, in: Entrepreneurial Spirits, hrsg. v. Sadowski, Dieter, Wiesbaden 2001, S. 203 - 221",
+        "Fandel, Günter: Analysis of Production Planning and Control (PPC) Systems as an Efficient Combination of Information Activities, in: Operations Research-Spektrum, Jg. 16, H. 4/1994, Bd. 15, S. 217 - 224",
+        "Fandel, Günter/François, Peter: IT-gestützte Entscheidungen bei der Einführung von PPS-Systemen - Ein Erfahrungsbericht aus der Praxis, in: IT-gestützte betriebswirtschaftliche Entscheidungsprozesse, hrsg. v. Wall, Friederike/Jahnke, Bernd, Wiesbaden 2001, S. 271 - 293",
+        "Hoitsch, Hans-Jörg: Strategisches Produktionscontrolling bei Einführung neuer Technologien, in: Controlling, H. 3/1989, Bd. 1, S. 158 - 165",
+        "Männel, Wolfgang/Weber, Jürgen: Formeln und Kennzahlen im Fertigungsbereich, in: WJST Jg. 11, H. 12/1982, S. 579 - 588",
+        "Ossadnik, Wolfgang/Maus, Stefan: Produktionscontrolling und Planung von Produktionstechnologien, in: Zeitschrift für Planung, 1995, Bd. 6, S. 11 - 24",
+        "Stadtler, Hartmut/Kilger, Christoph: in: Supply Chain Management and Advanced Planning, Berlin et al. 2000",
+        "Wollseiffen, Barbara: Lean Production und Fertigungsstufenplanung, Lohmar/Köln 1999",
+        "Zäpfel, Günther: Strategisches Produktions-Management, Berlin et al. 1989"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Produktionsmittel",
+      "seite": 59,
+      "modulverantwortung": {
+        "full_name": "Matthias Hermes",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Matthias Hermes",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Michael Schroer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden werden umfassend mit den heutigen modernen Produktionsmitteln und Fertigungsverfahren vertraut gemacht. Sie erlangen durch die Vorlesung die Kompetenz neue Produktionsanlagen und Fertigungsketten zu planen und auszulegen und bestehende Produktionen zu analysieren und zu optimieren.",
+      "inhalte": "Die Produktionstechnik ist in Deutschland von zentraler Bedeutung und unterliegt einem ständigen Wandel. Dieses ist darauf zurückzuführen, dass der Produktlebenszyklus in einem immer schnelllebigeren, globalisierten Markt immer kürzer wird. Veränderungen in der produzierenden Industrie sind weltweit zu beobachten. Einerseits entstehen in neuen Industrienationen wie Indien, China und Brasilien zunehmend moderne Produktionsstätten, andererseits wird die Notwendigkeit der eigenen, hochmodernen Produktion auch in etablierten Industrienationen wiedergesehen.\n\nIm Rahmen der Vorlesung werden die notwendigen Kenntnisse zu Produktionsmitteln und den dazu gehörigen Fertigungsmethoden und Werkstoffen bis hin zu den produktionsrelevanten Produkteigenschaften mit dem Schwerpunkt auf den Fertigungsleichtbau und umformtechnische Verfahren vermittelt.\n\nQuerschnittsthemen des Moduls Produktionsmittel:\n- Betriebsmittel und Maschinen des Produktionsprozesses, Werkzeuge, Maschinen\n- Verfahren, Methoden und Auslegung\n- Werkstoffgerechte Produktion\n- Ver- und Entsorgung von Produktionsprozessen\n- Automatisierung bei der Werkstückhandhabung\n- Planung und Auslegung von Produktionsanlagen und Prozessen\n- Prinzipien von Konstruktionen und Strukturen im Hinblick auf ihre Fertigung und den Leichtbau\n- Auslegung von Umformverfahren hinsichtlich Machbarkeit und Werkstoffverhalten\n- Fehleranalyse und -behebung\n- Verfahren zum Karosserieziehen\n- Profilumformverfahren\n- Verfahren zum Schneiden\n- Verfahren zum Fügen\n- Leichtbauwerkstoffe und deren Verarbeitung\n- Montageprozesse\n- Sonderverfahren\n- Aufbau und Funktionsweise von Vorrichtungen\n- Entwicklungstendenzen\n- Produktivität / Flexibilität von Produktionsanlagen\n\nÜberwachung der Produktion:\n- Sensorik und Analysemethoden\n- Maschinendatenerfassung MD\n\nEntwicklungstendenzen bei den Produktionsmitteln:\n- Systematische Entwicklung von Sondermaschinen und Sonderprozessen\n- Effiziente und moderne Antriebe in Produktionsmaschinen\n- Flexible Werkzeugtechnik\n- Innovative Fertigungsmethoden",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO, 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Produktionsprozesse",
+      "seite": 61,
+      "modulverantwortung": {
+        "full_name": "Michael Schroer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Schroer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Matthias Hermes",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Exkursion; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden werden umfassend mit der heutigen modernen Produktionstechnik /Produktionsprozessen vertraut gemacht. Sie erlangen durch die Vorlesung die Kompetenz bestehende Produktionsprozesse zu analysieren und zu optimieren.",
+      "inhalte": "Die Produktionstechnik ist in Deutschland von zentraler Bedeutung und unterliegt einem ständigen Wandel. Dieses ist darauf zurückzuführen, dass der Produktlebenszyklus in einem immer schnelllebigeren, globalisierten Markt immer kürzer wird. Veränderungen in der produzierenden Industrie sind weltweit zu beobachten. Einerseits entstehen in neuen Industrienationen wie Indien, China und Brasilien zunehmend moderne Produktionsstätten, andererseits wird die Notwendigkeit der eigenen, hochmodernen Produktion auch in etablierten Industrienationen wieder in den Fokus gerückt. Im Rahmen der Lehrveranstaltungen werden die notwendigen Kenntnisse zu Produktionsprozessen / zur Produktionstechnik vermittelt.\n\nGrundaufbau eines Produktionsbetriebes:\n- Organisation eines Produktionsunternehmens (Aufbauorganisation, Ablauforganisation)\n- Funktionen von Unternehmensbereichen\n- Einzelteilfertigung, Serienfertigung\n\nDer Produktentstehungsprozess:\n- Produktentstehungsprozess (Produktplanung, Produktentwicklung, Produktion)\n- Produktionsprozessentwicklung (Arbeitsablaufplanung, Arbeitsstättenplanung, Arbeitsmittelplanung, Logistik)\n- Parallelität von Produktentwicklung und Produktionsprozessentwicklung\n- Produktionsorientierte Produktgestaltung\n\nProduktionsplanung und -steuerung:\n- Funktion und Aufbau von ERP / PPS Systemen\n- Materialplanung, Kapazitäts- und Terminplanung, Auftragsfreigaben, Auftragsüberwachung\n- Fertigungssteuerung und Controlling\n- Nachhaltige Produktion\n- Produktlebenszyklus\n- Wieder- und Weiterverwendung\n\nOptimierung von Prozessen und Prozessketten:\n- Optimierung der Technologie, der Informations- / Datenflüsse, der Wirtschaftlichkeit\n- Standardisierung\n- Einbindung von Mitarbeitern in den Optimierungsprozess\n- Prozessdatenüberwachung\n- Wissensmanagement\n- Analyseverfahren FMEA\n- Innovative Fertigungsmethoden\n- Fügen\n- generative Verfahren\n- Umformtechnik\n- Oberflächentechnik\n- Strahlverfahren",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Rationeller Energieeinsatz im Betrieb",
+      "seite": 63,
+      "modulverantwortung": {
+        "full_name": "Wolfgang Wiest",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Wolfgang Wiest",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden werden in die Lage versetzt werden, im Unternehmen Energiemanagementsysteme zu installieren und Stoff- und Energiestromanalysen zu erstellen. Darauf aufbauend können sie den Energieeinsatz im Unternehmen optimieren. Dazu werden Methoden zur Optimierung der industriellen Prozesswärme- und Stromversorgung erlernt und die erforderlichen Apparate und Anlagen kennengelernt.",
+      "inhalte": "Energie- und Umweltmanagementsysteme; Energie- und Stoffstromanalysen; Industrielle Prozesswärme und Pinch-Point-Methode; Kraft-Wärme-Kältekopplung (KWKK); Kältetechnik und Wärmepumpen; Kühlung / Lüftung / Klimatisierung; Wärmeübertrager: Berechnung und Auslegung; Energieaspekte mechanischer Antriebe",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verwendung in folgenden Studiengängen: Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Thermodynamik 1",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "R. Neugebauer (Hrsg.): Handbuch Ressourcenorientierte Produktion, Hanser, 2014"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Vernetzte Automatisierung",
+      "seite": 64,
+      "modulverantwortung": {
+        "full_name": "Martin Botteck",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Martin Botteck",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Die Veranstaltung wird als Kombination von Vorlesung und begleitender Übung durchgeführt und durch ein Laborpraktikum sowie Eigenleistungen der Studierenden (Hausarbeiten, Referate) ergänzt.",
+      "qualifikationsziele": "Das Modul vermittelt ein vertieftes Verständnis von Methoden und Verfahren, die für die Vernetzung von Automatisierungssystemen notwendig sind. Dazu zählen insbesondere die Echtzeitkommunikation und die inhaltsbasierte Datenklassifikation. Erläutert wird der Einsatz dieser Verfahren an praktischen Beispielen aus der Automatisierungstechnik - auch im Vergleich zu 'klassischen' nicht-vernetzten Systemarchitekturen unter Bezug auf die wirtschaftlichen Aspekte des Systemdesigns. Die Studierenden sind anschließend in der Lage, typische Verfahren in speziellen Anwendungszusammenhängen auszuwählen und einfache Systementwürfe in Bezug auf ihre praktische Eignung zu bewerten.",
+      "inhalte": "1. Einführung und Überblick: Systemkonzept der 'vernetzten Automatisierung'. 2. Verkehrstheorie - Grundlagen: Verkehr und Verlust, Leitungsvermittlung vs. Paketvermittlung. 3. Qualitätsparameter bei digitaler Übertragung: QoS - Quality of Service, Echtzeitkommunikationsanforderungen. 4. QoS-Maßnahmen: Verkehrstrennung, Priorisierung, Overprovisioning. 5. Echtzeitkommunikation mit IP: Systemkonzept, verfügbare Protokolle und Standards. 6. 'Klassische' Automatisierungskommunikation: Hierarchiemodell, Feldbuskonzepte, Explosionsschutz und Funktionale Sicherheit. 7. Industrielle Sicherheitskonzepte: Explosionsschutz, Funktionale Sicherheit. 8. Inhaltsbasierte Datenklassifikation ('Data Mining'): Prinzip der Klassifikation, statistische und stochastische Kenngrößen, Modellbildung, Algorithmen, Cyberphysikalische Systeme (CPS), Anwendungsbeispiele. 9. Ökonomische Aspekte: Phasen der Produktentwicklung, Wertschöpfungsketten, Veränderung durch vernetzte Automatisierung, Innovationszyklen der Automatisierung im Vergleich.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: Vertrauter Umgang mit den Inhalten aus Mathematik und Grundlagen der Elektrotechnik; formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "5 / 120 x 100 % = 4 % (Anteilig gem. RPO/FPO)",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Beuth, et. al., Nachrichtentechnik, Vogel-Verlag",
+        "Siegmund, Technik der Netze Bd. 1 und Bd.2, Hüthig-Verlag",
+        "Schnell et al., Bussysteme in der Automatisierungs- und Prozesstechnik: Grundlagen, Systeme und Anwendungen der industriellen Kommunikation, Vieweg+Teubner",
+        "Klasen, F.; Oestreich, V.; Volz, M., Industrielle Kommunikation mit Feldbus und Ethernet, VDE-Verlag",
+        "Börcsök, J., Funktionale Sicherheit - Grundzüge sicherheitstechnischer Systeme, VDE-Verlag",
+        "Gohm, W., Explosionsschutz in der MSR-Technik, Leitfaden für den Anwender, Hüthig-Verlag",
+        "Weitere Unterlagen werden zum Download zur Verfügung gestellt."
+      ],
+      "sonstige_informationen": "Gegenstand des Laborpraktikums ist der Entwurf und Aufbau von Echtzeitkommunikationsverbindungen unter Verwendung von Standard-IP Netzwerkelementen sowie die entsprechende Analyse der Echtzeitfähigkeit in verschiedenen Betriebszuständen.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Entrepreneurship - Gründung und Unternehmensnachfolge",
+      "seite": 67,
+      "modulverantwortung": {
+        "full_name": "Birgit Schulte",
+        "title": "LbA Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Birgit Schulte",
+          "title": "LbA Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Präsenzveranstaltungen in Form von seminaristischem Unterricht. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden bestimmen zentrale Themen der Unternehmensnachfolge, insbesondere in den Bereichen Finanzierung, Strategie und Kommunikation; beschreiben und erklären geschäftsmodellbasierte Herangehensweisen für strategische Unternehmensentscheidungen sowie deren Grenzen; identifizieren und differenzieren unterschiedliche Geschäftsmodellkomponenten; recherchieren notwendige Informationen zu allen möglichen Themenbereichen in Bezug zur Unternehmensnachfolge sowie zur Konfiguration von Geschäftsmodellen selbständig; demonstrieren ihre Team- und Führungskompetenzen in Gruppenarbeiten; gestalten Präsentationen und dokumentieren Ergebnisse schriftlich.",
+      "inhalte": "1. Besondere Aspekte von Familienunternehmen\n2. Unternehmerische und familiäre Werte\n3. Finanzielle, rechtliche und steuerliche Aspekte der Unternehmensnachfolge\n4. Unternehmensbewertung und Finanzierungsmodelle\n5. Strategische Positionierung\n6. Erfolgsfaktoren der Unternehmensnachfolge\n7. Kommunikation, Coaching und Moderation im Nachfolgeprozess\n8. Existenzgründung in produzierenden Unternehmen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Baus, Kirsten: Die Familienstrategie - Wie Familien ihr Unternehmen über Generationen sichern, Gabler: Wiesbaden.",
+        "Felden, Birgit / Pfannenschwarz, Armin: Unternehmensnachfolge - Perspektiven und Instrumente für Lehre und Praxis, Oldenbourg: München.",
+        "Felden / Hack: Management von Familienunternehmen. Besonderheiten - Handlungsfelder - Instrumente. Wiesbaden, Springer Gabler.",
+        "Habig, Helmut / Berninghaus, Jochen: Die Nachfolge im Familienunternehmen ganzheitlich regeln, Springer: Berlin.",
+        "Halter, Frank / Schröder, Ralf: Unternehmensnachfolge in der Theorie und Praxis - Das St. Galler Nachfolge Modell, Haupt: Bern.",
+        "Kempert, Wolf: Praxishandbuch für die Nachfolge im Familienunternehmen - Leitfaden für Unternehmer und Nachfolger, Gabler: Wiesbaden.",
+        "Matschke, Manfred; Brösel, Gerrit: Unternehmensbewertung - Funktionen, Methoden, Grundsätze. Wiesbaden, Springer Gabler.",
+        "Schulte, Birgit (2019): Unternehmensnachfolgen und Entrepreneurship Education - Eine empirische Analyse im Kontext der Effectuation-Theorie. Wiesbaden. Springer Gabler.",
+        "Wiesehahn, Andreas: Unternehmensnachfolge - Praxishandbuch für Familienunternehmen, Wiesbaden, Springer Gabler."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Entwicklung von Berechnungswerkzeugen in der Umformtechnik",
+      "seite": 69,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Sehlhorst",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Sehlhorst",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Seminar; Übung; Selbststudium",
+      "lehr_und_lernform": "Seminaristischer Unterricht und Studienarbeiten",
+      "qualifikationsziele": "In diesem Modul werden Simulationsprogramme (für die Umformtechnik) nicht als Black-Box angesehen, sondern es werden Kenntnisse über deren Aufbau und die entsprechenden Implementierungen vermittelt. Hierdurch werden die Studierenden in die Lage versetzt, vorhandene Programme anwendungsspezifisch zu erweitern oder eigene Tools zu entwickeln.",
+      "inhalte": "1. Grundlagen von Simulationsprogrammen (Zeitintegration, Numerische Integration und Differentiation, praktische Beispiele)\n2. Betrachtung der umformtechnischen Grundlagen mit Fokus auf die Rechnerumsetzung\n3. Praktische Beispiele zu Stauchprozessen, Extrusionsprozessen und Walzprozessen\n4. Studienarbeit zu praxisrelevanten Themen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Methoden der virtuellen Produktion",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Schriftlich und praktisch am Rechner",
+      "voraussetzungen_credits": "Bestandene Modulprüfung/ erfolgreiche Studienarbeit",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Form- und Lagetoleranzen / Geometrische Produktspezifikationen (GPS)",
+      "seite": 70,
+      "modulverantwortung": {
+        "full_name": "Jörg Kolbe",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jörg Kolbe",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht und Fallstudien, Labor",
+      "qualifikationsziele": "Die Studierenden sollen in die Lage versetzt werden, technische Werkstücke eindeutig und vollständig mit Maß-, Form- und Lagetoleranzen basierend auf internationale Normen zu definieren. Die Studierenden erwerben Erkenntnisse im Verständnis und der Anwendung von geometrischen Produktspezifikationen (GPS) im technischen Zeichnen. Des Weiteren kennt der Studierende die Vor- und Nachteile statistischer Tolerierungen im Rahmen von Toleranzanalyse und kann diese anwenden.",
+      "inhalte": "Im Rahmen dieses Wahlpflichtmoduls werden die Grundlagen des Tolerierens mit geometrischen Produktspezifikationen GPS vermittelt. Hierbei liegt der Schwerpunkt auf einer funktionsgerechten Tolerierung, welche eindeutige Bezüge verwendet und zu einem effizienteren Austausch einzelner Fachabteilungen, Kunden oder Lieferanten führt. Thematisiert wird insbesondere die Anwendung internationaler Normen, welche Profiltoleranzen gegenüber Plus/Minus Toleranzen bevorzugen, um so eine Eindeutigkeit zur Beschreibung von Werkstücken zu gewährleisten. So wird der Ansatz des konsequenten Einsatzes von Bezugssystemen, Maximum-Material- und Minimal-Material-Bedingungen, Tolerierungsgrundsätze, Toleranzverknüpfungen sowie Grundsätze der statistischen Tolerierung thematisiert. Beispiele aus der Praxis runden dieses Wahlpflichtmodul ab.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: CAD 1",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Jorden, Walter; Schütte, Wolfgang: Form- und Lagetoleranzen. Handbuch für Studium und Praxis. Hanser. 9. Auflage, 2017",
+        "Fritz, Andreas (Hg.) (2018): Technisches Zeichnen. 36., überarbeitete und erweiterte Auflage. Berlin: Cornelsen",
+        "Normen: ISO 8015; ISO 14405-X; ISO 1660; ISO 1101; ISO 5458; ISO 5459; ISO 2692"
+      ],
+      "sonstige_informationen": "Literatur siehe Modulbeschreibung.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Gießereitechnik",
+      "seite": 71,
+      "modulverantwortung": {
+        "full_name": "Macher",
+        "title": "Dipl.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Macher",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden lernen die verschiedenen Verfahrenstechniken des Urformverfahrens Gießen kennen.",
+      "inhalte": "1. Grundbegriffe der Gießtechnologie\n2. Metallkundliche Grundlagen\n3. Gusswerkstoffe (Eisen- und Nichteisen-Gusswerkstoffe)\n4. Gießbarkeit, Gießtemperaturen\n5. Gießverfahren\n6. mit verlorenen Formen und verlorenen Modellen (u.a. Sandguss)\n7. mit verlorenen Formen und Dauermodellen\n8. mit Dauerformen (u.a. Kokillenguss)\n9. Aufbau von Gussformen, Modellen und Kernen\n10. Mechanische Eigenschaften von Gussteilen\n11. Gestaltung von Gussteilen\n12. Anwendungen aus verschiedenen Branchen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Industriekommunikation",
+      "seite": 72,
+      "modulverantwortung": {
+        "full_name": "Martin Botteck",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Martin Botteck",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Ausgehend von einem Überblick über die Einsatzmöglichkeiten elektronischer Kommunikationstechniken im Umfeld industrieller Produktion vermittelt das Modul vertiefende Kenntnisse über Anforderungen und Methoden der Industriekommunikation. Darüber hinaus werden verfügbare Technologien und ihre Beschränkungen in konkreten Anwendungen vergleichend analysiert sowie relevante gesetzliche Anforderungen (Explosionsschutz, funktionale Sicherheit) einbezogen. Die Studierenden sind anschließend in der Lage, typische Verfahren der industriellen Kommunikationstechnik in Konzepten für ausgewählte Anwendungszusammenhänge auszuwählen und für den praktischen Einsatz vorzubereiten.",
+      "inhalte": "Kommunikationstechnik in der industriellen Produktion: Überblick Fabrikautomatisierung; Kommunikationsmodell, Anforderungen, Verfahren Prozessautomatisierung; Übertragungsverfahren, Topologien, Anforderungen Sensor-Aktor Kommunikation; Stromschleifen, Bit-Übertragungsschicht, Brummschleifen Feldbus-Systeme; Anwendungsschicht, verbreitete Verfahren (u.a. HART, PROFIBUS, MODBUS), Systementwurf. Industrial Ethernet: Integrierte Stromversorgung (PoE), Zugriffssteuerung auf höheren Schichten (Virtual Token, Master Slave), verbreitete Verfahren (u.a. EtherCAT). Testen von Kommunikationseinrichtungen: Funktionstests, Interoperabilitätstests, Conformance Testing. Explosionsschutz und Funktionale Sicherheit: Anforderungen aus dem praktischen Einsatz, Vorgehensweise in der Geräte- und Systementwicklung, Standards und Lösungsansätze.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Vertrauter Umgang mit den Inhalten aus Mathematik und Grundlagen der Elektrotechnik",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Kombination von Vorlesung und begleitender Übung, ergänzt durch ein Laborpraktikum sowie Eigenleistungen der Studierenden (Hausarbeiten, Referate).",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Beuth et al., Nachrichtentechnik, Vogel-Verlag",
+        "Siegmund, Technik der Netze Bd. 1 und Bd. 2, Hüthig-Verlag",
+        "Schnell et al., Bussysteme in der Automatisierungs- und Prozesstechnik: Grundlagen, Systeme und Anwendungen der industriellen Kommunikation, Vieweg+Teubner",
+        "Klasen, F.; Oestreich, V.; Volz, M., Industrielle Kommunikation mit Feldbus und Ethernet, VDE-Verlag",
+        "Gohm, W., Explosionsschutz in der MSR-Technik, Leitfaden für den Anwender, Hüthig-Verlag",
+        "Weitere Unterlagen werden zum Download zur Verfügung gestellt"
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Innovationsmanagement",
+      "seite": 74,
+      "modulverantwortung": {
+        "full_name": "Franz Feyerabend",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Franz Feyerabend",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Selbststudium mittels Lehrbrief und Übungen/Praktikum. Praktikum und Übungen zu den im Lehrbrief vermittelten Themengebieten. Intensive persönliche Betreuung während des Praktikums/Übungen und außerhalb der Präsenz nach Absprache.",
+      "qualifikationsziele": "Die Studierenden sind in der Lage unterschiedliche Innovationsprozesse im Unternehmen zu beschreiben. Sie können selbstständig und handlungsorientiert geeignete Methoden zur Planung, Organisation und Umsetzung von Innovationsprozessen im Unternehmen anwenden. Die Studierenden können die Komplexität der Prozesse beurteilen und geeignete Vorgehensweisen auswählen, welche mit einer methodischen Problemlösung umgesetzt werden können. Die Veranstaltung befähigt die Studierenden zu eigenständigem ingenieurwissenschaftlichen Handeln im Innovationsumfeld eines Unternehmens.",
+      "inhalte": "- Innovation und Innovationsmanagement\n- Innovationsprozess - die frühen Phasen (Entstehung von Innovationen)\n- Innovationsprozess - die späten Phasen (Prozess-Steuerung, Erfolgsbeurteilung)\n- Produktmanagement - Randbedingungen und Erfolgsfaktoren\n- Methodisches Vorgehen - Wie macht 'man' Innovation?\n- Zusammenarbeit in Innovationsteams\n- Markt und Kunden als Innovationstreiber\n\nÜbung/Praktikum: Im Rahmen der Übungen werden die erlernten Methoden und Themen anhand praktischer Beispiele und Projekte geübt und weiter erläutert.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Konstruktionsmethodik",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Introduction to Data Science",
+      "seite": 75,
+      "modulverantwortung": {
+        "full_name": "Thomas Kopinski",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Thomas Kopinski",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Zeitalter der Digitalisierung müssen wir uns zunehmend mit der Welt der Daten auseinandersetzen: Smartphones, Kühlschränke sind mittlerweile genauso intelligent wie Warmumformlinien in der Fertigung von Karosserien für die Automobilindustrie. Überall werfen Sensoren Datenmengen in unterschiedlicher Frequenz und Art ab und wir müssen lernen, damit effizient umzugehen, um den Wert dieser Daten zu verstehen und extrahieren zu können. Die Werkzeuge des Data Science - der Datenwissenschaft - helfen uns dabei. Die Studierenden lernen den Umgang mit der Programmiersprache Python und den dazugehörigen Bibliotheken Numpy und Scipy. Darauf aufbauend werden Themen zur Datenaufbereitung, -vorverarbeitung und -analyse behandelt, mit dem Ziel, Informationen aus Daten extrahieren und Prognosen erstellen zu können. Hinweis: In dem sich schnell verändernden Themengebiet der Digitalisierung und im Speziellen auch des Data Science, kommt man nicht umhin, die Fachsprache Englisch zu benutzen. Konferenzen, Fachliteratur und der Austausch in der Industrie findet immer häufiger und teilweise ausschließlich in Englisch statt. Teile des Kurses werden daher auf Englisch angeboten und durchgeführt.",
+      "inhalte": "Einführung in die Programmiersprache Python: Programmierverständnis, OO-Programmierung, Python-Spezifika, Data Science Pakete. Explorative Datenanalyse: Data Ingestion, Data Preparation, Data Cleaning, Data Visualization. Clustering: Eingruppierung von Datensätze, unüberwachtes Lernen, Metriken. Regressionsanalyse: (nicht-)lineare Regression, Vorhersage von Ereignissen, SSE. Klassifikationsverfahren: Kategorisierung von Datenpunkten, Training und Test von Datensätzen, Generalisierungsfähigkeit, Konfusionsmatrizen, Gütemaße. Dimensionsreduktion: Algorithmen zur Dimensionsreduktion, PCA, LDA. Arbeiten mit offenen und geschlossenen (privaten) Datensätzen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Vertrauter Umgang mit den Inhalten aus Mathematik. Gute bis sehr gute Kenntnisse einer modernen Programmiersprache (C/C++, Java, Python, etc.)",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Die Veranstaltung wird als Kombination von Vorlesung und begleitender Übung durchgeführt und durch ein Laborpraktikum sowie Eigenleistungen der Studierenden (Hausarbeiten, Referate) ergänzt. Gegenstand des Laborpraktikums ist die Aufbereitung und Analyse ausgewählter Datensätze.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Raschka, Sebastian: Python Machine Learning. 2nd Edition",
+        "Christopher M. Bishop: Pattern Recognition and Machine Learning."
+      ],
+      "sonstige_informationen": "Teile des Kurses werden auf Englisch angeboten und durchgeführt.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Optimierung in der Prozesskette",
+      "seite": 77,
+      "modulverantwortung": {
+        "full_name": "Matthias Hermes",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Matthias Hermes",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 SWS / 0 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Praktikum; Seminar; Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht und Studienarbeiten",
+      "qualifikationsziele": "In diesem Modul werden Grundlagen der Produktion- und Konstruktionstechnik verknüpft und auf konkrete Praxisprobleme übertragen. Die Studierenden können bei erfolgreicher Teilnahme des Moduls: auf Basis des Grundlagenwissens ein konkretes Entwicklungsprojekt hinsichtlich aller relevanter Faktoren durchplanen, eine Problemstellung analysieren und konkrete Entwicklungsziele definieren, konstruktiv von der Entwurfsentwicklung bis hin zur Detailkonstruktion die Aufgabe umsetzen und das Ergebnis implementieren und bewerten.",
+      "inhalte": "Vertiefung der Kenntnisse der Konstruktionslehre und der Produktentwicklung übertragen auf praktische Anwendungen; Ressourcenorientierte Planung von Fertigungs- und Automationsanlagen; Praktische Umsetzung und Konstruktion der Grob- und Detailkonstruktion; Umsetzung und Implementierung von Anlagen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Das Modul sollte nach inhaltlicher Absprache mit einer/einem Dozierenden gewählt werden",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Patent- und Gebrauchsmusterschutz",
+      "seite": 78,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden lernen die rechtlichen Grundlagen des Patentrechtes und des Gebrauchsmusterrechts kennen. Diese sind bei der Entwicklung neuer Produkte und neuer Verfahrenstechnik unbedingt zu beachten.",
+      "inhalte": "Einführung in Gewerbliche Schutzrechte (wofür, für wen; Schutzrechtsarten; Institutionen)\n\nPatentrecht: Materielle Schutzvoraussetzungen: Technizität, gesetzliche Ausschlüsse, Neuheit, erfinderische Tätigkeit, Beurteilungsschema, gewerbliche Anwendbarkeit; Prioritätsrecht; Übung zum Durchführen einer Neuheitsprüfung; Übung zum Durchführen einer Prüfung auf erfinderische Tätigkeit; Patentanmeldung; Formelle Schutzvoraussetzungen; Patenterteilungsverfahren; Aufbau einer Patentanmeldung und von Patentansprüchen\n\nGebrauchsmusterrecht: Materielle Schutzvoraussetzungen im Vergleich zum Patentrecht, Unterschiede, Neuheitsbegriff, Neuheitsschonfrist, Zeitrangbeanspruchung, erfinderischer Schritt, Löschungsantrag\n\nAnmeldestrategien: Arbeitnehmererfinderrecht, arbeitnehmererfinderrechtliche Belange an der Hochschule\n\nArbeitnehmererfinderrecht: Rechtliche Einordnung, Anwendbarkeit, Dienst- / freie Erfindung\n\nInformationsbeschaffung: Stand der Technik, Bedeutung einer ausreichenden Informations- beschaffung, Durchführen von Recherchen, Recherchemedien\n\nGeschmacksmusterrecht: Zweck und Abgrenzung, Schutzgegenstand: Schutzfähigkeit; Anmeldevoraussetzungen; Hinterlegungsmöglichkeiten; Prüfungsschema\n\nMarkenrecht: Zweck einer Marke; Herkunfts- und Unterscheidungsfunktion; Eintragungsvoraussetzungen; Markenfähigkeit; Hindernisse; Registrierungsverfahren",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Präsentieren, Argumentieren, Verhandeln",
+      "seite": 80,
+      "modulverantwortung": {
+        "full_name": "Mende",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Mende",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Birgit Schulte",
+          "title": "LbA Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Das Wahlpflichtmodul vermittelt die theoretischen Grundlagen der Kommunikation. Die Studierenden lernen einen Vortrag inhaltlich und strukturell aufzubauen und zu bewerten, eine Diskussion zu führen und Argumente zielgerecht einzusetzen. Darüber hinaus lernen die Studierenden rhetorische Gestaltungsmittel sowie den bewussten Einsatz von Mimik, Gestik und Körpersprache kennen. Die Unterstützung von Vortragsinhalten durch Visualisierung und den geeigneten Einsatz von Medien wird behandelt. Interaktive Übungen und Videoaufzeichnungen, die eine unmittelbare Bewertung und Selbstreflexion ermöglichen, sind wesentlicher Bestandteil des Wahlpflichtmoduls.",
+      "inhalte": "Grundlagen der Kommunikation: Kommunikationsmodelle, Transaktionsanalyse, verbale und nonverbale Kommunikation, schriftliche Kommunikation. Vortrag: Vorbereitung des Vortrags, Vortragsaufbau, Zeitmanagement, psychologische Wirkung, Visualisierung. Diskussion und Argumentation: Diskussionsführung, Argumentation in Vortrag und Gespräch. Übungen: Körpersprache, Sprechdenken, Medieneinsatz, Redestrukturen, Kurzvortrag, Videovortrag.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung/ Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Produktionslogistik",
+      "seite": 82,
+      "modulverantwortung": {
+        "full_name": "Stefan Lier",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Stefan Lier",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Präsenzveranstaltungen in Form von seminaristischem Unterricht. Ergänzt werden diese je nach Vorerfahrungen und Interessen der Studierenden um Planspiele und/ oder aktuelle Projekte aus Unternehmen. Beratung und Betreuung per Video, telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden bestimmen die Position der Produktionslogistik in der gesamten Unternehmenslogistik und Supply Chain, beschreiben und erklären die Zusammenhänge zur Produktion sowie zur Beschaffungs- und Distributionslogistik, identifizieren und differenzieren unterschiedliche Konzepte zur Produktionsver- und entsorgung, recherchieren notwendige Informationen selbständig, demonstrieren Team- und Führungskompetenzen in Gruppenarbeiten, Planspielen und/oder Projektarbeit und gestalten Präsentationen sowie dokumentieren Ergebnisse schriftlich.",
+      "inhalte": "Die vertiefenden Inhalte werden in der Kick-off Veranstaltung je nach Kompetenzstand, Vorerfahrung und Interesse der Studierenden fixiert. Grundlagen: Abgrenzung und Zusammenhänge Produktionslogistik zur Beschaffungs- und Distributionslogistik und zur Produktion selbst; Grundlagen der Produktionslogistik; Produktionsversorgung mit Konzepten wie Kanban, Routenzügen und Supermärkten; Philosophie der schlanken Produktion und Logistik, Erarbeiten von Handlungsmöglichkeiten zur Umsetzung; Bestandsmanagement; Förder- und Lagerwesen, (Vor-)Kommissionierung; aktuelle Themen der Digitalisierung und Nachhaltigkeit von Produktionslogistik.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Gronau, Paul; Lier, Stefan; Teich, Irene. Logistik und Supply Chain Management. Meschede: Wissenschaftliche Genossenschaft Südwestfalen.",
+        "Christopher, Martin. Logistics and Supply Chain Management. London: Pearson.",
+        "Vahrenkamp, Richard. Logistik: Management und Strategien. München: Oldenbourg.",
+        "Schulte, Christof. Logistik - Wege zur Optimierung der Supply Chain. München: Vahlen.",
+        "Ohno, Taiichi. Das Toyota-Produktionssystem. Frankfurt: Campus Verlag.",
+        "Brunner, Franz J. Japanische Erfolgskonzepte. München: Hanser Verlag.",
+        "ten Hompel, Michael; Schmidt, Thorsten; Nagel, Lars. Materialflusssysteme: Förder- und Lagertechnik. Springer."
+      ],
+      "sonstige_informationen": "Die jeweils aktuellen Auflagen der unten aufgeführten Literatur; geplante Gruppengröße: 5-15.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Projektarbeit",
+      "seite": 84,
+      "modulverantwortung": {
+        "full_name": "Professorin oder Professor an der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Professorin oder Professor an der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 250,
+      "credits": 10,
+      "studiensemester": "3-6",
+      "dauer": "1-2 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Eigenständige Literaturstudien, Untersuchungen, Berechnungen und Experimente; persönliche Beratung durch den/die beteiligte(n) Professor(in).",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Projektarbeit bereitet die Studierenden auf die Masterarbeit vor, besitzt aber einen kleineren Umfang als diese. Zu diesem Zweck bearbeiten sie eine praxisrelevante Aufgabe mit den wissenschaftlichen Methoden des jeweiligen Fachgebiets. Dabei wenden sie die im Studium erworbenen fachlichen Kompetenzen an, müssen sich aber auch in neue Gebiete einarbeiten. Sie stellen dies in einer schriftlichen Ausarbeitung dar, die die fachlichen Einzelheiten enthält, aber auch fachübergreifende Zusammenhänge herstellt. Die Studierenden stellen unter Beweis, dass sie all dies innerhalb einer vorgegebenen Frist eigenständig und erfolgreich zu leisten vermögen. Im Zuge der Bearbeitung trainieren sie außerdem die im Studium erworbenen überfachlichen Kompetenzen.",
+      "inhalte": "Die Projektarbeit behandelt eine anwendungsbezogene Fragestellung aus dem Bereich des Maschinenbaus. Das Thema kann sich auf alle im Studium vermittelten Wissensgebiete erstrecken und ergänzend die Einarbeitung in neue Gebiete erfordern. Die Themen kommen regelmäßig aus Unternehmen und werden häufig auch in Unternehmen auf ingenieurwissenschaftlichem Niveau bearbeitet.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Module der ersten zwei Fachsemester",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Projektarbeit (schriftliche Ausarbeitung)",
+      "voraussetzungen_credits": "Bestandene Projektarbeit",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; im Dokument angegeben: 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Eigenständige Literaturstudien, Untersuchungen, Berechnungen und Experimente; persönliche Beratung durch den/die beteiligte(n) Professor(in).",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Qualitätsmanagement 2",
+      "seite": 85,
+      "modulverantwortung": {
+        "full_name": "Elmar Holschbach",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Elmar Holschbach",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Klaus Jürgen Hipp",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden erlangen Kenntnisse zur Gestaltung und Einführung eines unternehmensspezifischen QM-Systems, dessen Weiterentwicklung und einiger Werkzeuge und Methoden zum Qualitätsmanagement (QM).",
+      "inhalte": "Die Vorlesung gibt einen Überblick über das Qualitätsmanagementwissen, über die ISO Managementsystem-Standards (speziell QM-, aber auch Umwelt-, Sicherheits-, Energie- Management u. a.) und die Gestaltung interner Audits. Sie haben zum Ziel, die Studierenden in den Regelkreis der Management-Systeme und des Prozessmanagements einzuführen. Einbezogen werden die Themen 'Kundenanforderungen', 'Beschwerdebehandlung' und gesetzliche Grundlagen. In das operative QM wird mittels einiger Methoden in der Produktentwicklung und des Verbesserungsmanagements eingeführt. Die vermittelten Kenntnisse und Fertigkeiten sind Voraussetzungen für das Verständnis des Weiteren Vorlesungsangebots Qualitätsmanagement 2.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Grundkenntnisse im Qualitätsmanagement (möglichst QM 1)",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "M. Imai, Kaizen. Der Schlüssel zum Erfolg der Japaner im Wettbewerb, Verlag Ullstein",
+        "N.D. Seghezzi, Fr. Fahrni, Fr. Herrmann, Integriertes Qualitätsmanagement, Carl Hanser Verlag",
+        "W. Geiger, Qualitätslehre - Einführung, Systematik, Terminologie, DGQ-Band 11-20, Beuth-Verlag"
+      ],
+      "sonstige_informationen": "Die Zusatzqualifikation 'DGQ-Auditor' kann erworben werden",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Roboter- und Maschinensimulation",
+      "seite": 86,
+      "modulverantwortung": {
+        "full_name": "Gerrit Pohlmann",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gerrit Pohlmann",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht, Labor (u.a. Remote)",
+      "qualifikationsziele": "Die Studierenden sind nach dem erfolgreichen Abschluss des Moduls in der Lage Produktionsmaschinen und Roboter zu modellieren und in Ihrer Funktion zu simulieren. Im Einzelnen ist der Studierende befähigt: Zellen mit mehreren Robotern (z.B. mit der Software ABB Robotstudio) zu modellieren und zu simulieren; Maschinenfunktionen und -laufzeitverhalten mit Tools wie z.B. Matlab, Ciros oder Machineering zu entwickeln; Maschinen- und Roboterabläufe in Engineeringumgebungen wie z.B. Beckhoff Twincat und ABB Robotstudio zu programmieren und zu deployen; notwendige Technologiefunktionen (Kooperierende Roboter, Sicherheitssteuerung, ext. TCP, usw.) zu identifizieren und einzusetzen; die Grundlagen der Simulationen von Prozessen und Anlagen zu beschreiben sowie notwendige Mechanismen, Kommunikationswege und Datenstrukturen zu identifizieren; Vorgehensweisen der konventionellen und virtuellen Inbetriebnahme gemäß Bedarf sinnvoauszuwählen und ggf. miteinander zu kombinieren.",
+      "inhalte": "Der konventionelle Entwicklungs- und Inbetriebnahmeprozess in der Industrie wird zukünftig durch eine frühzeitige Simulation von kritischen Teilschritten unterstützt. Wichtige Elemente sind z.B. die aufwandsarme Modellierung des grundlegenden Zellenkonzepts und des Ablaufes als auch die Simulation von Kollisionsgeometrien, Erreichbarkeiten und Taktzeiten. Hierzu wird in der Regel Simulationssoftware wie z.B. ABB Robotstudio, Beckhoff Twincat, Festo Ciros, Matlab u.a. eingesetzt. Heutige Simulationstools besitzen einen großen Funktionsumfang und unterstützen zahlreiche Technologiefunktionen, so dass eine Einarbeitung in die wesentlichen Programmfunktionalitäten notwendig ist und im Modul vermittelt wird. In den Lehrveranstaltungen werden sowohl die theoretischen Grundlagen der Simulation als auch die Anforderungen der Produktionstechnik an die Automatisierung und die Wirtschaftlichkeit erarbeitet. Die Studierenden lernen in einem Praxisszenario eine bedarfsgerechte Automationslösung zu entwickeln und gegen alternative Konzepte zu benchmarken. Das notwendige Hintergrundwissen wird in einem begleiteten Prozess in Essays und Online-Tutorials mit den Themen wie Modellgenerierung und Simulation, Digitaler Zwilling, Model based Engineering, Virtuelle Inbetriebnahme, Hardware-In-The-Loop (HIL) sowie Software-In-The-Loop (SIL) vermittelt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Automatisierungstechnik, Messtechnik",
+      "pruefungsvoraussetzungen": "Laborausarbeitung Automationszelle",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Labor (u.a. Remote)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Schmelz- und Gießtechnik hoch beanspruchbarer NE-Gusswerkstoffe",
+      "seite": 88,
+      "modulverantwortung": {
+        "full_name": "Hans-Joachim Hagebölling",
+        "title": "Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Joachim Hagebölling",
+          "title": "Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Vorlesung, Übung/Seminar, Laborpraktikum",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden erhalten die Kompetenz, die speziellen werkstofflichen Eigenschaften von hoch beanspruchungsfähigen NE-Gusswerkstoffen zu beurteilen und gegeneinander bzw. mit anderen Werkstoffgruppen zu vergleichen. Daraus ableiten können die Studierenden die werkstückgerechte Auswahl derartiger Gusslegierungen. Sie können die zur Einstellung der gewünschten Eigenschaften erforderlichen Maßnahmen (Modifikation, Wärmebehandlung etc.) definieren und das Ergebnis an Hand werkstofflicher Untersuchungen beurteilen. Die Einflussgrößen wichtiger Prozessparameter sind bekannt und die Zusammenhänge mit der Qualität realer Gussteile werden richtig zugeordnet. Mit diesen Kompetenzen sind die Studierenden befähigt, selbständig die produktgerechte Auswahl des geeigneten Gießwerkstoffes und dessen Behandlung zu treffen und technisch zu beschreiben.",
+      "inhalte": "Vorlesung: Vertiefte Kenntnisse über Legierungen, Legierungssysteme, Schmelzen, Schmelzebehandlung / Modifikation, Gießeigenschaften, Erstarrungsverhalten /-Morphologie, technologische Eigenschaften von speziellen Nichteisen-Gusslegierungen, insbesondere auf Basis der Al-Gusslegierungen werden vermittelt. In Verbindung mit den Inhalten Modifikation, Wärmebehandlung, Werkstoff- und Bauteilprüfung sollen den Studierenden die legierungsspezifischen Eigenschaften derartiger Legierungen vermittelt werden. Neben technischen Anwendungsfällen sollen vertiefend auch typische Fehlerbilder der verschiedenen Werkstoffe und geeignete Maßnahmen zur Vermeidung derartiger Fehler behandelt werden. Übung: Vertiefung der Vorlesungsinhalte durch konkrete technische Beispiele. Wenn möglich sollen dazu insbesondere Beispiele aus dem beruflichen Umfeld der Studierenden herangezogen werden. Labor: Schmelzen, Schmelzebehandlung und Prüfung der Schmelze. Gießeigenschaften unter besonderer Berücksichtigung der verschiedenen Gießverfahren. Beurteilung der Gefügeausbildung, Bauteilgüte und (mechanischen, physikalischen) Eigenschaften.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: bevorzugt für Studierende mit gießereispezifischem Hintergrundwissen",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "In der Regel Portfolioprüfung (Hausarbeit (50%) + Vortrag (50%)); bei Bedarf Klausur bzw. mündliche Prüfung",
+      "voraussetzungen_credits": "Laborteilnahme (Bericht) anerkannt, bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Vorlesung, Übung/Seminar, Laborpraktikum. Im Rahmen der Lehrveranstaltung steht eine Vielzahl von Komponenten als Anschauungsstücke zur Verfügung.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Sensorsysteme",
+      "seite": 90,
+      "modulverantwortung": {
+        "full_name": "Christian Kutzera",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Kutzera",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium, Vorlesung, Übung, Seminar, Praktikum",
+      "lehr_und_lernform": "seminaristisches Wahlpflichtmodul",
+      "qualifikationsziele": "Das Modul Sensorsysteme ist ein seminaristisches Wahlpflichtmodul und dient zum einen der Vertiefung der spezifischen Kenntnisse der Studierenden in diesem Fachgebiet und zum anderen der Anwendung der erworbenen Fachkompetenz auf komplexe Problemstellungen der Ingenieurpraxis im Bereich der Sensorsysteme.",
+      "inhalte": "Für dieses Wahlpflichtmodul kann kein bestimmter Modulinhalt angegeben werden, da sich die zu behandelnden Themenstellungen durch regelmäßige Aktualisierungen von Semester zu Semester ändern. Bei der Auswahl der einzelnen Lehrinhalte werden dabei gleichermaßen die jeweiligen Interessen der Studierenden, konkrete Problemstellungen aus der Industriepraxis sowie die aktuelle Diskussion in Fachzeitschriften berücksichtigt. Diese inhaltliche Flexibilität ist insbesondere notwendig, um die erforderliche Aktualität der Lehre im Hinblick auf den jeweiligen Stand von Wissenschaft und Technik zu gewährleisten. Der Inhalt des Lehrmoduls wird sich im Wesentlichen aus den folgenden Bereichen der Sensorsysteme zusammensetzen: Messung (nicht)elektrischer Größen; Aufbau und Funktionsweise verschiedener Sensoren; Signalverarbeitung und Automatisierung; Vernetzung einzelner Sensoren; Anwendungsgebiete wie z.B. Fahrerassistenzsysteme, Hausautomation, Automatisierung industrieller Prozesse etc. Regelmäßig deutlicher Praxisbezug; komplexe Projektarbeiten sind möglich.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Elektrische Messtechnik, Elektronik, analoge Schaltungstechnik",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Selbststudium, Vorlesung, Übung, Seminar, Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Die verbindliche Ausgabe der semesterspezifischen Literatur erfolgt gegen Ende des Semesters, das dem Semester, in dem diese Lehrveranstaltung angeboten wird, unmittelbar vorausgeht.",
+        "Die Bekanntgabe erfolgt durch separaten Aushang und es wird - sofern möglich - ein Semesterapparat in der Bibliothek zur Verfügung gestellt."
+      ],
+      "sonstige_informationen": "Literatur und Lernunterlagen: Die verbindliche Ausgabe der semesterspezifischen Literatur erfolgt gegen Ende des Semesters, das dem Semester, in dem diese Lehrveranstaltung angeboten wird, unmittelbar vorausgeht. Die Bekanntgabe erfolgt durch separaten Aushang und es wird - sofern möglich - ein Semesterapparat in der Bibliothek zur Verfügung gestellt.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Simulation technischer Systeme",
+      "seite": 91,
+      "modulverantwortung": {
+        "full_name": "H. Müller",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "H. Müller",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Praktikum; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden werden befähigt, Funktionsstrukturen komplexer technischer Baugruppen und Systeme zu analysieren, geeignete Modelle für eine rechnergestützte Simulation zu erarbeiten, moderne Simulationswerkzeuge zielgerichtet auszuwählen und für die Auslegung und Optimierung technischer Produkte anzuwenden. An moderner Simulationssoftware werden praktische Erfahrungen zur Analyse z.B. des mechanisch-dynamischen Verhaltens solcher Baugruppen, zur Erstellung funktionell und numerisch sinnvoller Modelle und zur kritischen Beurteilung und Bewertung von Analyseergebnissen gesammelt.",
+      "inhalte": "Darstellung der grundlegenden Zusammenhänge zwischen realem System, Modell und Simulationsergebnis (Komplexität und Abstraktionsgrad des Modells im Hinblick auf Parametereinfluss, -verfügbarkeit und Abbildungsgenauigkeit). Vergleichender Überblick zu Entwicklungsstand, Einsatzfeldern und -grenzen verschiedener rechnergestützter Simulationsverfahren und -werkzeuge für komplexe dynamische Systeme und Produkte. Einarbeitung in eine grafisch-interaktive Simulationssoftware mit objektorientierter Modellerstellung (z.B. SIMX, MATLAB-Simulink), Arbeit mit Modellbibliotheken, Erstellung eigener Objekte, Parametrierung, Simulationsablauf, Ergebnisaufbereitung und -auswertung. Praktische Analyse und Simulation ausgewählter technischer Produkte mit multidisziplinären Strukturen (z.B. gesteuerte oder geregelte elektromechanische oder fluidtechnische Baugruppen) mit jeweils unterschiedlicher Komplexität und Abbildungsgenauigkeit: Problemaufbereitung, Modellierung und Ermittlung sinnvoller Modell- und Simulationsparameter, Variantensimulation, graphische Ergebnissaufbereitung mit kritischer Analyse im Zusammenhang mit dem jeweiligen Abstraktionsgrad des Modells und dem realen System.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Physik, Kinematik/Kinetik, Grundlagen der Konstruktion und Konstruktions-/Maschinenelemente, Elektrotechnik/Elektronik und elektrische Antriebstechnik, MSR-Technik, technische Schwingungslehre oder Maschinendynamik, Höhere Mathematik (Differentialgleichungen)",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Softwareentwicklung für Echtzeitsysteme",
+      "seite": 93,
+      "modulverantwortung": {
+        "full_name": "Martin Botteck",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Martin Botteck",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Labor; Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Seminaristischer Unterricht, Labor",
+      "qualifikationsziele": "Das Modul erweitert vorhandene Grundkenntnisse der Programmierung im Hinblick auf die Entwicklung echtzeitfähiger Anwendungen in entsprechenden Ausführungsumgebungen. Nach erfolgreichem Abschluss sind die Studierenden in der Lage, passende Echtzeitschedulingverfahren auszuwählen, Prinzipien der Echtzeitprogrammierung in typischen Programmiersprachen umzusetzen und Methoden zum Nachweis der zeitlichen Korrektheit anzuwenden.",
+      "inhalte": "Merkmale und Besonderheiten von Echtzeitsystemen; Echtzeitbetriebssysteme; Scheduling in Echtzeitsystemen; Synchronisation; Analyse; Anwendungen. Der thematische Anwendungsschwerpunkt wird in Abstimmung mit den Studierenden jeweils festgelegt. Dabei werden aktuelle Entwicklungen u.a. in den Bereichen Regelungstechnik, Signalverarbeitung, Multimedia, Robotik, Automatisierung und Mustererkennung berücksichtigt.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verwendung in folgenden Studiengängen: Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung/ Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht, Labor",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Sondergebiete der Form- und Gießverfahren",
+      "seite": 94,
+      "modulverantwortung": {
+        "full_name": "Hans-Joachim Hagebölling",
+        "title": "Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Joachim Hagebölling",
+          "title": "Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Vorlesung, Übung / Seminar, Laborpraktikum, ggf. Exkursion",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden erhalten einen vertieften Einblick in spezielle industrielle Gießverfahren für Eisen- und/oder Nichteisen-Gusslegierungen. Sie können die gießereispezifischen Prozessabläufe dieser Verfahren detailliert beschreiben und bewerten. Die Einflussgrößen wichtiger Prozessparameter sind bekannt und die Zusammenhänge mit der Qualität realer Gussteile werden richtig zugeordnet. Mit diesen Kompetenzen sind die Studierenden befähigt, selbständig die produktgerechte Auswahl der geeigneten Gieß- und Kernherstellungsverfahren zu treffen und technisch zu beschreiben. Prozessverbesserungen können selbständig in systematischer Form geplant / vorbereitet werden.",
+      "inhalte": "Die Auswahl der behandelten Themen soll sich bevorzugt am beruflichen Umfeld der Studierenden orientieren. Vorlesung: Vertiefte Inhalte über ausgesuchte industrielle Gießverfahren, jeweils hinsichtlich Maschinen & Anlagen, spezifischer Prozessabläufe und typischer Produkte. Neben der Prozessbeschreibung / -abbildung soll insbesondere an Hand geeigneter Anwendungsbeispiele aus den Arbeitsgebieten der Studierenden auf verfahrensspezifische Besonderheiten eingegangen werden. Ein weiterer Schwerpunkt liegt in der systematischen Erfassung und Bewertung der prozessrelevanten Zusammenhänge und dem Transfer moderner, modellbasierter Regelungsstrategien in Kombination mit vorhandenem Expertenwissen auf die Gießprozesse zur Reduzierung von Prozessinstabilitätsphasen. Daraus resultiert die Verbesserung der Produktqualität und damit eine Steigerung der Gesamtanlageneffektivität. Übung / Seminar: Vertiefung der Vorlesungsinhalte durch konkrete technische Beispiele, bevorzugt aus den Arbeitsgebieten der Studierenden. Labor: Abgestimmt auf die vermittelten Inhalte, z. B. durch Gießen in verlorene Formen und Dauerformen, Formherstellung, Formwartung und Produktionsvorbereitung.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: bevorzugt für Studierende mit gießereispezifischem Hintergrundwissen",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "In der Regel Portfolioprüfung (Hausarbeit (50%) + Vortrag (50%)); bei Bedarf Klausur bzw. mündliche Prüfung",
+      "voraussetzungen_credits": "Laborteilnahme (Bericht) anerkannt, bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Sonderverfahren der Umformtechnik",
+      "seite": 96,
+      "modulverantwortung": {
+        "full_name": "Matthias Hermes",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Matthias Hermes",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Präsenzveranstaltungen in Form von seminaristischem Unterricht; je nach Vorerfahrungen und Interessen der Studierenden ergänzt um Planspiele und/oder aktuelle Projekte aus Unternehmen; Beratung und Betreuung per Video, telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Zentrum der Veranstaltung steht die Vermittlung fertigungstechnischer Kenntnisse im Bereich der Umformtechnik hinsichtlich der allgemeinen Forderung zu ressourcenschonender Fertigung, Kostensenkung, Leichtbau, integrierter Fertigungsprozesse, Flexibilität in der Fertigung und robusten und regelbaren Prozessen. Dies wird erzielt mit modernen hochflexiblen Umformverfahren, der Anwendung moderner Hochleistungswerkstoffe und kosten- und energieoptimierter Fertigungstechnik. Der Schwerpunkt dieser Veranstaltung liegt im Bereich umformende Fertigungstechnik.",
+      "inhalte": "Innovative hochflexible Umformverfahren; Hochfeste Leichtbauwerkstoffe; Verbundwerkstoffe; Innovative Schneidtechnologie; Sonderverfahren der Biegeumformtechnik; Verfahren zur Profilumformtechnik; Hochgeschwindigkeitsumformtechnik; Sonderverfahren des Strangpressens; Verfahrenstechnologie zur Verarbeitung von Leichtbauwerkstoffen; Inkrementelle Umformtechnik; Fügetechnik; Prototypenherstellung in der Umformtechnik; Sonderverfahren der Warmumformung; Moderne Werkzeugtechnologie; Ressourcenschonung und Energieeinsparung in der Fertigung; Grundlagen zur prinzipiellen Auslegung der behandelten Prozesse.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Präsenzveranstaltungen in Form von seminaristischem Unterricht. Ergänzt werden diese je nach Vorerfahrungen und Interessen der Studierenden um Planspiele und/ oder aktuelle Projekte aus Unternehmen. Beratung und Betreuung per Video, telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Springer Fachmedien Wiesbaden GmbH 2017 H.E. Friedrich (Hrsg.), Leichtbau in der Fahrzeugtechnik, ATZ/MTZ-Fachbuch, DOI 10.1007/978-3-658-12295-9_7",
+        "Birkert et al.: Umformtechnische Herstellung komplexer Karosserieteile, DOI: 10.1007/978-3-642-34670-5_4, Springer-Verlag Berlin Heidelberg 2013",
+        "Neugebauer, R. et al.: Hydroumformung. ISBN-10 3-540-21171-3, Springer Berlin Heidelberg New York, 2007",
+        "Siegert, K. et al.: Blechumformung. Springer Vieweg, Springer-Verlag Berlin Heidelberg, 2015",
+        "Doege, E. et al.: Handbuch Umformtechnik. Springer-Verlag Berlin Heidelberg 2007, 2010",
+        "Hoffmann, H.; Neugebauer, R.; Spur, G.: Handbuch Umformen. Carl Hanser Verlag, München, 2012",
+        "Merkblatt 180 'Walzprofilieren von Flacherzeugnissen aus Stahl', Ausgabe 2013, ISSN 0175-2006, Herausgeber: Stahl-Informations-Zentrum",
+        "VDI-Richtlinie 3430, Rotationszugbiegen von Profilen, Juni 2014",
+        "VDI-Richtlinie 3431, Biegen von Profilen Prüfhinweise für Profilbiegebauteile, August 2016",
+        "VDI-Richtlinie 3432, Rotationszugbiegemaschine, März 2019, Entwurf",
+        "Dahmen, C.: Umformtechnologie 1, Theoretische Grundlagen, Studienbrief, Institut für Verbundstudien, Hagen",
+        "Hinzu kommt tagesaktuelle ausgewählte internationale Fachliteratur zu den Vorlesungsthemen."
+      ],
+      "sonstige_informationen": "Die jeweils aktuellen Auflagen der unten aufgeführten Literatur.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Spezialgebiete der Aktorik und Mechatronik",
+      "seite": 98,
+      "modulverantwortung": {
+        "full_name": "Christian Kutzera",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Kutzera",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Seminaristischer Unterricht und Fallstudien, Labor",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Modul Spezialgebiete der Aktorik und Mechatronik ist ein seminaristisches Wahlpflichtmodul und dient zum einen der Erweiterung der spezifischen Kenntnisse der Studierenden in diesem Fachgebiet und zum anderen der Anwendung der erworbenen Fachkompetenz auf komplexe Problemstellungen der Ingenieurpraxis im Bereich der Aktorik und der Mechatronik.",
+      "inhalte": "Für dieses Wahlpflichtmodul kann kein bestimmter Modulinhalt angegeben werden, da sich die zu behandelnden Themenstellungen in den Sondergebieten der Ingenieurwissenschaften durch regelmäßige Aktualisierungen von Semester zu Semester ändern. Bei der Auswahl der einzelnen Lehrinhalte werden dabei gleichermaßen die jeweiligen Interessen der Studierenden, konkrete Problemstellungen aus der Industriepraxis sowie die aktuelle Diskussion in Fachzeitschriften berücksichtigt. Diese inhaltliche Flexibilität ist insbesondere notwendig, um die erforderliche Aktualität der Lehre im Hinblick auf den jeweiligen Stand von Wissenschaft und Technik zu gewährleisten.\n\nDer Inhalt des Lehrmoduls wird im Wesentlichen die folgenden Themenbereiche abdecken:\n- Aktorik (Elektromechanisch, Hydraulisch, Pneumatisch, mit mechanischen Zwischenelementen)\n- Mechatronische Systeme\n- Mikromechanische Systeme und deren Integration mit Mikroelektronischen Systeme und einen deutlichen Bezug zur Praxis aufweisen. Komplexe Projektarbeiten sind möglich.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "Labor",
+      "pruefungsformen": "Klausur, Portfolioprüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung / Portfolioprüfungen",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Seminaristischer Unterricht und Fallstudien, Labor",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Literaturempfehlungen und Hintergrundmaterialien werden in der Veranstaltung bekannt gegeben sowie bei Bedarf im Semesterapparat der Bibliothek und / oder im Download-Bereich zur Verfügung gestellt."
+      ],
+      "sonstige_informationen": "Literaturempfehlungen und Hintergrundmaterialien werden in der Veranstaltung bekannt gegeben sowie bei Bedarf im Semesterapparat der Bibliothek und / oder im Download-Bereich zur Verfügung gestellt.",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Technisches Englisch",
+      "seite": 99,
+      "modulverantwortung": {
+        "full_name": "Bernd Bartunek",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bernd Bartunek",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Mckenzie",
+          "title": "Frau"
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe; WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen (Projektunterricht, Lehrvortrag, Gruppen- und/oder Partnerarbeit), Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "qualifikationsziele": "Die Studierenden sollen durch diese Lehrveranstaltung ihre Englischkenntnisse verbessern. Insbesondere werden zahlreiche technische Begriffe geübt und ein Verständnis für das sog. Technische Englisch gegeben, da die Kenntnis der englischen Sprache in Wort und Schrift heute allgemein in den meisten Industrieunternehmen vorausgesetzt wird. Die Studierenden sollen nach erfolgreichem Abschluss dieses Moduls in der Lage sein, englischsprachige Fachtexte zu lesen, zu verstehen sowie schriftlich und mündlich wiederzugeben und besonders an Besprechungen im Bereich Technik in englischer Sprache sicher teilnehmen zu können.",
+      "inhalte": "Wortschatzvertiefung, Erwerb von Fachvokabular (technisch, wirtschaftlich, juristisch); Vorträge schreiben und dokumentieren; Fachtexte verstehen, selbst verfassen und überarbeiten, visualisieren; Präsentationen planen, vorbereiten, erarbeiten und auswerten; Kommunikation (Customer care, Communication with colleagues, Small Talk). Die Veranstaltung findet in englischer Sprache statt. Durch Diskussion und Erklären technischer Problemstellungen und Abläufe wird die englische Sprache geübt und verbessert. Englische Schulbuchtexte, aber auch Originaltexte werden gelesen und erarbeitet. Das sinnerfassende Hören wird durch Hörtexte und Videoclips in britischem und amerikanischem Englisch, aber auch in nicht muttersprachlichem Englisch erprobt und verfeinert. Eigene Texte werden verfasst und präsentiert unter Zuhilfenahme visueller Medien. Auf interkulturelle Probleme wird aufmerksam gemacht (z. B. bei internationalen Meetings, auf Kongressen).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Fundierte Grundlagenkenntnisse in Englisch werden vorausgesetzt",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur, Mündliche Prüfung",
+      "voraussetzungen_credits": "Bestandene Modulprüfung/ Mündliche Prüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen (Projektunterricht, Lehrvortrag, Gruppen- und/oder Partnerarbeit), Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Theoretische Grundlagen der Umformtechnik",
+      "seite": 100,
+      "modulverantwortung": {
+        "full_name": "Claudio Dahmen",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Claudio Dahmen",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Das Modul soll zunächst vertiefende Kenntnisse der Abläufe im Werkstoffgefüge bei Umformvorgängen vermitteln. Darauf aufbauend liegt der Schwerpunkt des Moduls auf den Grundlagen und Methoden der Plastizitätstheorie mit dem Ziel, die Studierenden in die Lage zu versetzen, Umformverfahren auf wissenschaftlicher Grundlage einzuordnen sowie ihre Möglichkeiten und Grenzen bewerten zu können.",
+      "inhalte": "Metallphysikalische Grundlagen zur Umformung: Theorie der plastischen Verformung, Versetzungsbewegung, Verfestigung, Grenzformänderung, Fließkurve, Fließspannung. Grundlagen der Plastizitätstheorie: Spannungszustand; Formänderungen und Formänderungsgeschwindigkeiten; Umformgrade, Umformgeschwindigkeit; Volumenkonstanz; Gleichgewichtsbedingungen; Fließbedingungen (isotrop und anisotrop); Fließ-/Stoffgesetze nach Hill und Mises; Vergleichsformänderung und -geschwindigkeit; ideelle Umformkraft, Umformarbeit, Umformleistung, Formänderungsarbeit. Lösungsverfahren der Plastizitätstheorie: analytische Verfahren (Elementare Plastizitätstheorie, Gleitlinientheorie, visioplastische Methode) sowie Anwendungsbereiche und Grenzen der analytischen Methoden; numerische Verfahren (Schrankenverfahren, Finite-Elemente-Methoden) sowie Anwendungsbereiche und Grenzen der numerischen Methoden; Ähnlichkeitstheorie: Grundlagen, Maßstäbe, Modellgesetze und Ähnlichkeitskennzahlen. Rand- und Stoffbedingungen in der Umformtechnik: Reibung und Verschleiß; Wärmeübergang, -strahlung und Dissipation; Stoffgrößen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO; Inhaltlich: Gute Grundlagenkenntnisse in Mathematik und Mechanik.",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen, Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Werkzeugtheorie der Blechumformung",
+      "seite": 102,
+      "modulverantwortung": {
+        "full_name": "Claudio Dahmen",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Claudio Dahmen",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "WiSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Dieses Modul soll den Studierenden zuerst vertiefende Kenntnisse der Werkzeuge für die Blechumformung (Scherschneiden, Tiefziehen und Biegen) vermitteln. Im Vordergrund stehen dabei Werkzeuge für Einzel- und Mehrfachoperationen. Darauf aufbauend werden unter Berücksichtigung der Werkzeugbeanspruchung mögliche Werkzeugwerkstoffe und notwendige Beschichtungssysteme erörtert. Mit den so gewonnenen Kenntnissen erwerben die Studierenden die Kompetenz, Werkzeuge und Aufbau- und Aktivteile hinsichtlich eines entsprechenden Umformprozesses auszulegen.",
+      "inhalte": "Fertigungssysteme zur Herstellung von Blechformteilen; Einfluss der Fertigungsplanung auf die Werkzeuggestaltung; fertigungsgerechte Gestaltung von Blechformteilen; funktions- und werkstoffgerechte Gestaltung; Gestaltung des Stanzstreifens: Anordnung des Blechformteiles im Streifen, Steg- und Randbreiten, Festlegung von Vorschub und Streifenbreite, Werkstoffausnutzung, Gratlage, Toleranzen; grundlegender Aufbau von Werkzeugen für Blechformteile: Werkzeuge mit/ohne Führung, Werkzeuge mit Plattenführung, Werkzeuge mit Säulenführung, Einzel-, Folge- und Folgeverbundwerkzeuge, Transferwerkzeuge, Gesamtschneidwerkzeug; Werkzeuge zum Scherschneiden: Gestaltung der Aktivelemente (Stempel, Matrize), Maßbestimmung der Aktivelemente bei Schneidwerkzeugen, Beanspruchung von Stempel und Matrize; starre Werkzeuge zum Tiefziehen: Gestaltung von Ziehteilen, Auslegung der Ziehfolge und der Ziehtiefe, Stanzstreifenauslegung für Folgezüge im Band, Gestaltung des Niederhalters, Gestaltung der Aktivelemente (Stempel, Matrize), Maßbestimmung der Aktivelemente, Streifenanbindung des Ziehteiles; Aufbau von Biegewerkzeugen: Gestaltung von Biegeteilen, Werkzeuge für das Gesenk- und Rollbiegen, Biegewerkzeuge für das Gesenkbiegen, Biegeradius und Biegekante, konstruktive Möglichkeiten zur Reduzierung der Rückfederung; Werkzeuge für das Kragenziehen; Werkzeugwerkstoffe und Werkzeugbeschichtungen; Das Zusammenspiel von Werkzeug und Maschine - Vorschubeinrichtung / Vorschubüberwachung - Stößelhub - Abführen von Blechformteil und Abfall.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Verbundstudiengang Maschinenbau (M.Eng.)"
+    },
+    {
+      "modulbezeichnung": "Werkzeugwerkstoffe",
+      "seite": 104,
+      "modulverantwortung": {
+        "full_name": "Claudio Dahmen",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Claudio Dahmen",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Claudia Ernst",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3-6",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "SoSe",
+      "kontaktzeit": "0 SWS / 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Seminar; Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Im Vordergrund dieses Pflichtmoduls steht zunächst eine genaue Beanspruchungsanalyse der Werkzeuge bei den unterschiedlichen Anwendungsgebieten. Darauf aufbauend werden die Eigenschaften der verschiedenen Werkzeugwerkstoffe erläutert. Dies soll die Studierenden in die Lage versetzen, selbstständig eine Materialauswahl für die jeweiligen Verfahren treffen zu können.",
+      "inhalte": "Werkzeugwerkstoffe: 1. Warmarbeitswerkstähle: Beanspruchungsanalyse (Thermoschock, Warmverschleiß, Erosion usw.); Werkstoffe für das Druckgießen; Werkstoffe für das Strangpressen; Werkstoffe für das Gesenkschmieden und Warmpressen; Werkstoffe für Sonderverfahren (Rohrwalzen, Glasherstellung); Anwendungsbeispiele. 2. Kaltarbeitsstähle: Beanspruchungsanalyse (mechanische Eigenschaften, Verschleiß usw.); Werkstoffe für die Blechumformung (Tiefziehen, Biegen, Scherschneiden usw.); Werkstoffe für die Kaltmassivumformung (Fließpressen, Stauchen usw.); Anwendungsbeispiele. 3. Schnellarbeitsstähle: Beanspruchungsanalyse (Diffusionsvorgänge, Warmverschleiß usw.); Werkstoffe für die Zerspanung (Drehen, Fräsen, Bohren usw.); Werkstoffe für die Umformtechnik (Schneiden, Tiefziehen usw.); Anwendungsbeispiele. 4. Kunststoffformenstähle: Beanspruchungsanalyse (Verschleiß, Korrosion, mechanische Eigenschaften usw.); Werkstoffe für das Spritzgießen (Formen, Extruder, Temperiereinrichtungen usw.); Werkstoffe für Presswerkzeuge (Formen usw.); Anwendungsbeispiele.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Maschinenbau (M.Eng.)",
+      "besondere_teilnahmevoraussetzungen": "Formal: gem. RPO/FPO",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Klausur",
+      "voraussetzungen_credits": "Bestandene Modulprüfung",
+      "stellenwert_note": "Anteilig gem. RPO/FPO; 5 / 120 x 100 % = 4 %",
+      "lehr_und_lernformen": "Lehreinheiten zum Selbststudium, Präsenzveranstaltungen in Form von seminaristischem Unterricht, Diskussion, Versuchsberichte. Beratung und Betreuung telefonisch oder per Email sowie persönlichen Gesprächen nach Terminabsprache.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "keine",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Wahlpflichtmodul 1",
+      "seite": 2,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3. Semester",
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS",
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": null,
+      "inhalte": null,
+      "fachbereich": "Fachbereich Maschinenbau am Standort Iserlohn und Lüdenscheid; Fachbereich Ingenieur- und Wirtschaftswissenschaften am Standort Meschede",
+      "verwendung_andere_studiengaenge": "Master Maschinenbau, Studienrichtungen Kunststofftechnik / Produktentwicklung-Konstruktion / Produktion (6-semestrig)",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": null,
+      "voraussetzungen_credits": null,
+      "stellenwert_note": null,
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Kunststofftechnik",
+        "Produktentwicklung/Konstruktion",
+        "Produktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Im vorliegenden Dokumentausschnitt nur im Studienplan aufgeführt, keine eigene Modulbeschreibung vorhanden. Auf den Seiten 2 bis 4 jeweils mit 4 SWS, 5 Credits und 1 Modulprüfung im 3. Semester ausgewiesen.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Wahlpflichtmodul 2",
+      "seite": 2,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "4. Semester",
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS",
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": null,
+      "inhalte": null,
+      "fachbereich": "Fachbereich Maschinenbau am Standort Iserlohn und Lüdenscheid; Fachbereich Ingenieur- und Wirtschaftswissenschaften am Standort Meschede",
+      "verwendung_andere_studiengaenge": "Master Maschinenbau, Studienrichtungen Kunststofftechnik; Produktentwicklung/Konstruktion; Produktion (jeweils 6-semestrig)",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": null,
+      "voraussetzungen_credits": null,
+      "stellenwert_note": null,
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Kunststofftechnik",
+        "Produktentwicklung/Konstruktion",
+        "Produktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Im vorliegenden Dokumentausschnitt nur im Studienplan aufgeführt, keine eigene Modulbeschreibung enthalten. In den 6-semestrigen Studienrichtungen jeweils mit 4 SWS, 5 Credits und 1 Prüfung im 4. Semester ausgewiesen.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Wahlpflichtmodul 3",
+      "seite": 2,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Semester",
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS",
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": null,
+      "inhalte": null,
+      "fachbereich": "Fachbereich Maschinenbau am Standort Iserlohn und Lüdenscheid; Fachbereich Ingenieur- und Wirtschaftswissenschaften am Standort Meschede",
+      "verwendung_andere_studiengaenge": "Studienrichtung Kunststofftechnik (6-semestrig), Produktentwicklung/Konstruktion (6-semestrig), Produktion (6-semestrig)",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": null,
+      "voraussetzungen_credits": null,
+      "stellenwert_note": null,
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Kunststofftechnik",
+        "Produktentwicklung/Konstruktion",
+        "Produktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Im vorliegenden Dokumentchunk nur im Studienplan als Platzhalter ohne eigene Modulbeschreibung enthalten. Für die 5-semestrigen Varianten werden Wahlpflichtmodule nur gesammelt als 'Wahlpflichtmodule (max. 2 WPM, 1. bis 4. Semester)' ausgewiesen.",
+      "studiengang": "Master Maschinenbau FPO 2025"
+    },
+    {
+      "modulbezeichnung": "Wahlpflichtmodul 4",
+      "seite": 2,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "5. Semester",
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "4 SWS",
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": null,
+      "inhalte": null,
+      "fachbereich": "Fachbereich Maschinenbau am Standort Iserlohn und Lüdenscheid; Fachbereich Ingenieur- und Wirtschaftswissenschaften am Standort Meschede",
+      "verwendung_andere_studiengaenge": "Master Maschinenbau Studienrichtungen Kunststofftechnik, Produktentwicklung/Konstruktion, Produktion (jeweils 6-semestrig)",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": null,
+      "voraussetzungen_credits": null,
+      "stellenwert_note": null,
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Kunststofftechnik",
+        "Produktentwicklung/Konstruktion",
+        "Produktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Im vorliegenden Dokumentausschnitt nur als Platzhalter im Studienplan genannt; keine modulspezifische Detailbeschreibung enthalten. In den 6-semestrigen Studienrichtungen im 5. Semester mit 4 SWS, 5 Credits und 1 Prüfung ausgewiesen.",
+      "studiengang": "Master Maschinenbau"
+    },
+    {
+      "modulbezeichnung": "Wahlpflichtmodule (max. 2 WPM, 1. bis 4. Semester)",
+      "seite": 5,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 300,
+      "credits": 10,
+      "studiensemester": "1. bis 4. Semester",
+      "dauer": "4 Semester",
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "8 SWS",
+      "selbststudium": null,
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": null,
+      "inhalte": null,
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Studienrichtungen Kunststofftechnik, Produktentwicklung/Konstruktion und Produktion im Master-Verbundstudiengang Maschinenbau (5-semestrig)",
+      "besondere_teilnahmevoraussetzungen": "max. 2 Wahlpflichtmodule",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "2 Modulprüfungen",
+      "voraussetzungen_credits": null,
+      "stellenwert_note": null,
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Kunststofftechnik",
+        "Produktentwicklung/Konstruktion",
+        "Produktion"
+      ],
+      "literatur": [],
+      "sonstige_informationen": "Im Studienplan als Sammelposition ausgewiesen; konkrete Wahlpflichtmodule sind im Inhaltsverzeichnis ab Seite 63 aufgeführt.",
+      "studiengang": "Master Maschinenbau"
+    }
+  ],
+  "modules_not_found": [
+    {
+      "studiengang": "Master Maschinenbau",
+      "modulbezeichnung": "Blechumformung",
+      "reason": "Das Modul „Blechumformung“ ist im bereitgestellten Dokumentausschnitt nicht enthalten. Der Ausschnitt zeigt u. a. die Module „Produktionsprozesse“, „Rationeller Energieeinsatz im Betrieb“, „Vernetzte Automatisierung“ und „Entrepreneurship - Gründung und Unternehmensnachfolge“, aber keinen Eintrag zu „Blechumformung“."
+    }
+  ]
+}

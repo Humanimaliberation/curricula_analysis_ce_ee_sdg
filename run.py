@@ -1,0 +1,343 @@
+#!/usr/bin/env python3
+"""
+Orchestrates the module_fhswf pipeline end to end: preprocess -> one
+02_process.py stage per --prompt -> postprocess (merging all prompt stages
+in order) -> dashboard. Each step also remains runnable standalone via
+scripts/NN_*.py --help.
+
+Everything produced by one invocation is written under output_<run-tag>/
+(default run-tag: a timestamp), alongside a run_info.json manifest recording
+what was run - so the folder name itself doesn't need to carry every detail.
+Re-using the same --run-tag on a later call lets you re-run just a later
+step (e.g. --steps 4 to rebuild the dashboard) against that run's existing
+intermediate output.
+
+Steps:
+  0 - curate modules/selection/ from modules/xml2json/ + modules/pdf2json/
+      (scripts/00_auswahl_modulhandbuecher.py). Rarely re-run, opt-in only.
+  1 - chunk module data into output_<run-tag>/01_chunks/
+  2 - one LLM-process call per --prompt, into output_<run-tag>/02_llm_output/<prompt-tag>/
+  3 - merge all prompt stages onto the module data, into output_<run-tag>/03_modules_enhanced/
+  4 - build the HTML dashboard, into output_<run-tag>/04_dashboard/
+
+--run-tag names only the top-level output_<run-tag>/ directory for this invocation.
+--prompt-tag names the per-prompt subfolder/output-filename label (e.g. 'ce_v0_9'); the
+two are independent so a run folder and a prompt label never collide or get confused.
+
+Step 0 always writes to modules/selection/ regardless of --modules (it isn't part of the
+per-run output and has its own -o/--output if you need it elsewhere - call
+scripts/00_auswahl_modulhandbuecher.py directly for that).
+
+Steps 2 and 3 need at least one of --prompt / --prompt-tag (step 2 needs the
+actual prompt file; step 3 only needs the tag to find the matching
+02_llm_output/<prompt-tag>/ subfolder, e.g. when re-running steps 3-4 with the
+same --run-tag as an earlier invocation that already ran step 2).
+
+Examples:
+  python run.py --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
+  python run.py --run-tag demo --prompt prompts/prompt_ce_v0_9.md --stop-after 5 --dry-run
+  python run.py --run-tag demo --steps 4   # rebuild just the dashboard for an existing run
+
+Step 2 spends real API budget, so it asks for confirmation first (showing how many chunks
+are about to be sent) unless -y/--yes is given - handy for unattended/scripted runs.
+"""
+
+from __future__ import annotations
+
+import argparse
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+from _common import derive_prompt_id, write_run_info  # noqa: E402
+
+SCRIPTS_DIR = REPO_ROOT / "scripts"
+ALL_STEPS = (0, 1, 2, 3, 4)
+
+
+def _positive_int(value):
+    ivalue = int(value)
+    if ivalue < 1:
+        raise argparse.ArgumentTypeError(f"Expected a positive integer, got: {value!r}")
+    return ivalue
+
+
+def _parse_steps(value: str):
+    try:
+        steps = sorted({int(s) for s in value.split(",") if s.strip()})
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError(
+            f"--steps must be a comma-separated list of integers, got: {value!r}"
+        ) from exc
+    if any(s not in ALL_STEPS for s in steps):
+        raise argparse.ArgumentTypeError(f"--steps may only contain values from {ALL_STEPS}")
+    return steps
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
+    parser.add_argument(
+        "--run-tag", metavar="TAG",
+        help="Name for this run's output_<TAG>/ directory (default: a timestamp). Only labels "
+             "the top-level run folder, never the per-prompt subfolders (see --prompt-tag).",
+    )
+    parser.add_argument(
+        "--steps", type=_parse_steps, default=[1, 2, 3, 4], metavar="LIST",
+        help="Comma-separated subset of 0,1,2,3,4 to run (default: 1,2,3,4). Step 0 curates "
+             "modules/selection/ and is rarely needed on every run, so it's opt-in.",
+    )
+    parser.add_argument(
+        "--modules", nargs="+", default=None, metavar="PATH",
+        help="Steps 1 and 3: module-data file(s)/directories to read the module lists from "
+             "(default: modules/selection/).",
+    )
+    parser.add_argument(
+        "--prompt", nargs="+", default=[], metavar="PROMPT_FILE",
+        help="Step 2: one or more system prompt files; each is sent to the LLM as its own "
+             "call, producing its own 02_llm_output/<prompt-tag>/ subfolder.",
+    )
+    parser.add_argument(
+        "--prompt-tag", nargs="+", default=[], metavar="TAG",
+        help="Label(s) for --prompt, same order: used as the 02_llm_output/<prompt-tag>/ "
+             "subfolder name and embedded in output filenames. Missing entries are derived "
+             "from the prompt filename (e.g. 'prompt_ce_v0_9.md' -> 'ce_v0_9'). Can also be "
+             "given alone, without --prompt, to point step 3 at an existing run's "
+             "02_llm_output/ subfolders without re-calling the LLM.",
+    )
+    parser.add_argument(
+        "--model", metavar="MODEL",
+        help="Step 2 only: LLM model used for the API calls, e.g. 'gpt-5.5' or 'gpt-5-mini' "
+             "(default: scripts/02_process.py's own default).",
+    )
+    parser.add_argument(
+        "--chunksize", type=_positive_int, metavar="N",
+        help="Step 1 only: number of modules per chunk sent to the LLM in one call "
+             "(default: scripts/01_preprocess.py's own default).",
+    )
+    parser.add_argument(
+        "--max-workers", type=_positive_int, metavar="N",
+        help="Step 2 only (the only step making API calls): number of chunks to send to the "
+             "LLM in parallel. Use 1 (default) for sequential processing.",
+    )
+    parser.add_argument(
+        "--stop-after", type=_positive_int, metavar="N",
+        help="Step 2 only: stop each prompt stage after at most N chunks, e.g. for a cheap "
+             "test call before committing to the full API budget.",
+    )
+    parser.add_argument(
+        "--overwrite", action="store_true",
+        help="Step 2: re-send chunks whose output already exists. Step 3: re-merge handbooks "
+             "whose *_rated.json already exists. Does NOT affect step 0 (its own destructive "
+             "--ueberschreiben, which deletes modules/selection/ first, must be requested "
+             "directly via scripts/00_auswahl_modulhandbuecher.py).",
+    )
+    parser.add_argument(
+        "--save-raw", action="store_true",
+        help="Step 2 only: also keep each call's raw, unparsed model response, under "
+             "02_llm_output/<prompt-tag>/_raw/ (useful for debugging a flaky prompt/model).",
+    )
+    parser.add_argument(
+        "--keep-merged-chunks", action="store_true",
+        help="Step 3 only: also save the re-assembled (but not yet metadata-enriched) chunks "
+             "per prompt stage, under 03_modules_enhanced/_merged_chunks/.",
+    )
+    parser.add_argument(
+        "--dashboard-title", metavar="TITLE",
+        help="Step 4 only: page title for the dashboard (forwarded as --titel).",
+    )
+    # step 0 only:
+    parser.add_argument(
+        "--exa-tabelle", metavar="PATH",
+        help="Step 0 only: Exa mapping table (.xlsx). Default: newest matching file in the repo root.",
+    )
+    parser.add_argument(
+        "--pdf-tabelle", metavar="PATH",
+        help="Step 0 only: PDF/dashboard mapping table (.xlsx). Default: newest matching file in the repo root.",
+    )
+    parser.add_argument(
+        "--xml2json-dir", metavar="PATH",
+        help="Step 0 only: source directory for Exa-derived module JSON (default: modules/xml2json/).",
+    )
+    parser.add_argument(
+        "--pdf2json-dir", metavar="PATH",
+        help="Step 0 only: source directory for PDF-derived module JSON (default: modules/pdf2json/).",
+    )
+    parser.add_argument(
+        "--dry-run", action="store_true",
+        help="Print the planned command for each step without running it.",
+    )
+    parser.add_argument(
+        "-y", "--yes", action="store_true",
+        help="Skip the confirmation prompt before step 2 (the only step that spends API "
+             "budget) - e.g. for unattended/scripted runs. Like 'apt -y'.",
+    )
+    args = parser.parse_args()
+
+    if args.run_tag and ("/" in args.run_tag or "\\" in args.run_tag):
+        parser.error("--run-tag must be a plain name, not a path")
+
+    n_prompts = len(args.prompt)
+    if len(args.prompt_tag) > n_prompts and n_prompts > 0:
+        parser.error("--prompt-tag has more entries than --prompt")
+
+    if n_prompts == 0:
+        prompt_tags = list(args.prompt_tag)
+    else:
+        prompt_tags = list(args.prompt_tag) + [
+            derive_prompt_id(p) for p in args.prompt[len(args.prompt_tag):]
+        ]
+    if len(set(prompt_tags)) != len(prompt_tags):
+        parser.error(f"--prompt-tag values collide, pass --prompt-tag explicitly to disambiguate: {prompt_tags}")
+
+    if 2 in args.steps and not args.prompt:
+        parser.error("--prompt is required when step 2 is included")
+    if (2 in args.steps or 3 in args.steps) and not prompt_tags:
+        parser.error("need at least one of --prompt / --prompt-tag when step 2 or 3 is included")
+
+    args.prompt_tags = prompt_tags
+    return args
+
+
+def _run(cmd, dry_run):
+    printable = " ".join(str(c) for c in cmd)
+    print(f"$ {printable}")
+    if dry_run:
+        return
+    result = subprocess.run(cmd)
+    if result.returncode != 0:
+        raise SystemExit(f"Command failed (exit {result.returncode}): {printable}")
+
+
+def _confirm_step_2(dir_chunks: Path, n_prompts: int, stop_after, model, assume_yes: bool, dry_run: bool):
+    """Asks for confirmation before step 2 (the only step spending API budget), unless
+    --dry-run (nothing will run anyway) or -y/--yes (explicitly pre-approved) was given."""
+    if dry_run or assume_yes:
+        return
+
+    total_chunks = len(list(dir_chunks.glob("*.json"))) if dir_chunks.is_dir() else 0
+    per_stage = total_chunks if stop_after is None else min(total_chunks, stop_after)
+
+    print(f"Step 2 will send up to {per_stage} chunk(s) per prompt to the LLM API "
+          f"({n_prompts} prompt(s) -> up to {per_stage * n_prompts} call(s) total, "
+          f"model: {model or 'scripts/02_process.py default'}).")
+    if stop_after is None:
+        print("No --stop-after given, so this is NOT limited to a small test batch.")
+    print("This spends real API budget.")
+
+    if not sys.stdin.isatty():
+        raise SystemExit("Refusing to prompt for confirmation in a non-interactive terminal. "
+                          "Pass -y/--yes to proceed without prompting.")
+    if input("Proceed? [y/N]: ").strip().lower() not in ("y", "yes"):
+        raise SystemExit("Aborted.")
+
+
+def main():
+    args = parse_args()
+
+    run_tag = args.run_tag or time.strftime("%Y%m%d_%H%M")
+    output_root = REPO_ROOT / f"output_{run_tag}"
+
+    dir_chunks = output_root / "01_chunks"
+    dir_llm_output = output_root / "02_llm_output"
+    dir_enhanced = output_root / "03_modules_enhanced"
+    dir_dashboard = output_root / "04_dashboard"
+
+    print(f"Run-Tag: {run_tag}")
+    print(f"Output:  {output_root}")
+    print(f"Steps:   {','.join(str(s) for s in args.steps)}")
+    print()
+
+    if 0 in args.steps:
+        cmd = [sys.executable, str(SCRIPTS_DIR / "00_auswahl_modulhandbuecher.py")]
+        if args.exa_tabelle:
+            cmd += ["--exa-tabelle", args.exa_tabelle]
+        if args.pdf_tabelle:
+            cmd += ["--pdf-tabelle", args.pdf_tabelle]
+        if args.xml2json_dir:
+            cmd += ["--xml2json-dir", args.xml2json_dir]
+        if args.pdf2json_dir:
+            cmd += ["--pdf2json-dir", args.pdf2json_dir]
+        _run(cmd, args.dry_run)
+        print()
+
+    if 1 in args.steps:
+        cmd = [sys.executable, str(SCRIPTS_DIR / "01_preprocess.py"), "-o", str(dir_chunks)]
+        if args.modules:
+            cmd += ["-i", *args.modules]
+        if args.chunksize:
+            cmd += ["-c", str(args.chunksize)]
+        _run(cmd, args.dry_run)
+        print()
+
+    if 2 in args.steps:
+        _confirm_step_2(dir_chunks, len(args.prompt), args.stop_after, args.model, args.yes, args.dry_run)
+        for prompt_path, tag in zip(args.prompt, args.prompt_tags):
+            cmd = [
+                sys.executable, str(SCRIPTS_DIR / "02_process.py"),
+                "-i", str(dir_chunks),
+                "-o", str(dir_llm_output / tag),
+                "--prompt", prompt_path,
+                "--tag", tag,
+            ]
+            if args.model:
+                cmd += ["--model", args.model]
+            if args.max_workers:
+                cmd += ["--max-workers", str(args.max_workers)]
+            if args.stop_after:
+                cmd += ["--stop-after", str(args.stop_after)]
+            if args.overwrite:
+                cmd += ["--overwrite"]
+            if args.save_raw:
+                cmd += ["--save-raw"]
+            _run(cmd, args.dry_run)
+            print()
+
+    if 3 in args.steps:
+        cmd = [
+            sys.executable, str(SCRIPTS_DIR / "03_postprocess.py"),
+            "-d", *[str(dir_llm_output / tag) for tag in args.prompt_tags],
+            "-o", str(dir_enhanced),
+        ]
+        if args.modules:
+            cmd += ["-i", *args.modules]
+        if args.keep_merged_chunks:
+            cmd += ["--keep-merged-chunks"]
+        _run(cmd, args.dry_run)
+        print()
+
+    if 4 in args.steps:
+        cmd = [
+            sys.executable, str(SCRIPTS_DIR / "04_dashboard.py"),
+            "-i", str(dir_enhanced),
+            "-o", str(dir_dashboard),
+        ]
+        if args.prompt_tags:
+            cmd += ["--prompt-version", *args.prompt_tags]
+        if args.dashboard_title:
+            cmd += ["--titel", args.dashboard_title]
+        _run(cmd, args.dry_run)
+        print()
+
+    if not args.dry_run:
+        write_run_info(output_root, {
+            "run_tag": run_tag,
+            "created": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "steps": args.steps,
+            "modules_input": [str(p) for p in args.modules] if args.modules else ["modules/selection"],
+            "prompts": [
+                {"path": str(p), "tag": t} for p, t in zip(args.prompt, args.prompt_tags)
+            ],
+            "model": args.model,
+            "chunksize": args.chunksize,
+        })
+        print(f"run_info.json geschrieben nach: {output_root / 'run_info.json'}")
+
+
+if __name__ == "__main__":
+    main()

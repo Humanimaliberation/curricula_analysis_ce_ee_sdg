@@ -1,22 +1,14 @@
 __pycache__/
-00_modulliste_pdf2json/
-00_modulliste_xml2json/
-00_modulliste_xml/
-01_chunks_input/
-01_chunks_ohne_zuordnung/
-02_llm_output/
-02_llm_output_raw/
-02_llm_output_sdg/
-03_ergebnisse/
-03_ergebnisse_ce/
-03_ergebnisse_sdg/
-03_ergebnisse_ce_sdg/
-03_merged_tmp/
-04_grafiken/
-04_grafiken_preview/
-04_tmp/
-04_tmp_sdg/
+
+# modules/ is committed in full (source + curated data), not treated as generated/disposable.
+
+# per-run output of run.py / scripts/*.py (output_<tag>/, e.g. output_20261110_1432/)
+output_*/
+
+# historic/dated run data kept only on disk, not in git (see archive/legacy_runs/ itself
+# for pre-existing tracked exceptions such as archived dashboard.html snapshots)
+archive/legacy_runs/
+
 bak/
-modules_orig_pdf/
 .~lock.*
 *.bak

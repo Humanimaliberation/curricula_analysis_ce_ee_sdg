@@ -1,0 +1,6 @@
+# Third-party dependencies for scripts/*.py and run.py.
+# Install with: pip install -r requirements.txt
+lxml>=6.1
+openpyxl>=3.1
+openai>=3.0
+pandas>=2.3
