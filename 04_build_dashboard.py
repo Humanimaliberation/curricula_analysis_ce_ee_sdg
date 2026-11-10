@@ -9,8 +9,12 @@ Filter und alle Kennzahlen (Mittelwert, Median, Anteile, ECTS-Gewichtung)
 rechnet das Dashboard im Browser, weil sie von den gewählten Filtern abhängen.
 
 Datenformat: Bewertungen nach den Systemprompts ab v0.7
-(`systemprompt_ce_v0_7.md`/`_v0_8.md`, `systemprompt_sdg_v0_7.md`/`_v0_8.md`;
-beide Versionen haben dasselbe Ausgabeformat). Dateien im älteren Format
+(`systemprompt_ce_v0_7.md`/`_v0_8.md`/`_v0_9.md`, `systemprompt_sdg_v0_7.md`/
+`_v0_8.md`/`_v0_9.md`). v0.7 und v0.8 haben dasselbe Ausgabeformat des
+Unterobjekts `anknuepfung` (Modell gibt `ziel_bezug` aus); ab v0.9 ändert
+sich dieses Format (`andock_inhalte`, `andock_qualifikationsziele`,
+`fachuebergreifend` statt `ziel_bezug`; siehe `anknuepfung_v0_9.py`) und wird
+anhand der vorhandenen Felder automatisch erkannt. Dateien im älteren Format
 (v0.2 mit `anknuepfpotenzial`, `liste`, `eeindustrie`) werden erkannt und
 übersprungen.
 
@@ -101,6 +105,14 @@ Benötigt nur die Python-Standardbibliothek.
 # - Konsistenzregeln aus dem Begleitdokument (Abschnitt 6.7) werden geprüft.
 # - Kontrolltabelle mit Anteil ab Stufe 3 heute und nach den Vorschlägen.
 # - Dateien im Format vor v0.7 werden erkannt und übersprungen.
+#
+# 10.11.26: (Claude) v0.7 - Unterstützung für das Anknüpfungsschema ab v0.9:
+# Das Modell gibt `ziel_bezug` nicht mehr aus; stattdessen wird er aus bezug,
+# eingriffstiefe und dem neuen Feld fachuebergreifend errechnet und die neuen
+# Zitatfelder andock_inhalte/andock_qualifikationsziele gegen die Modultexte
+# geprüft (siehe anknuepfung_v0_9.py, eingebunden in _anknuepfung_v09).
+# Ob ein Modul im Schema bis v0.8 oder ab v0.9 vorliegt, wird je ce/sdg-Objekt
+# anhand der vorhandenen Felder erkannt; beide Formate lassen sich mischen.
 
 
 import os
@@ -112,6 +124,8 @@ import html
 import math
 import argparse
 import statistics
+
+import anknuepfung_v0_9            # Ziel-Bezug und Konsistenzprüfungen der Anknüpfung ab Schema v0.9
 
 from datetime import date
 from collections import Counter
@@ -332,9 +346,32 @@ def _bestand(obj, name, bereich, codefelder, fp, meldungen):
     return bezug, (None if bezug is None else unsicher), codes, inhalte, _text(obj.get("begruendung"))
 
 
-def _anknuepfung(obj, bezug, themenoffen, name, bereich, codefelder, fp, meldungen):
+def _anknuepfung(obj, bezug, themenoffen, bewertbarkeit, eingabe, name, bereich, codefelder, fp, meldungen):
     """
-    Liest das Unterobjekt `anknuepfung` und prüft es gegen die Regeln im Prompt:
+    Liest das Unterobjekt `anknuepfung` und prüft es gegen die Regeln des jeweiligen Prompts.
+
+    Erkennt anhand der vorhandenen Felder automatisch, ob die Daten dem Schema
+    bis v0.8 (Modell gibt `ziel_bezug` und `anknuepfung.unsicher` aus) oder ab
+    v0.9 (Modell gibt stattdessen `andock_inhalte`, `andock_qualifikationsziele`
+    und `fachuebergreifend` aus; `ziel_bezug` wird nicht mehr vom Modell geliefert,
+    sondern aus bezug, eingriffstiefe und fachuebergreifend errechnet) entsprechen,
+    und prüft mit den dazu passenden Regeln (siehe `_anknuepfung_v08`/`_anknuepfung_v09`).
+
+    eingabe: das Modul aus "*_rated.json" (für die Zitatprüfung ab v0.9).
+    Rückgabe: dict mit tiefe, ziel, ziel_unsicher, vorschlag und den Codelisten.
+    """
+
+    a = obj.get("anknuepfung") if isinstance(obj.get("anknuepfung"), dict) else {}
+
+    if any(k in a for k in ("andock_inhalte", "andock_qualifikationsziele", "fachuebergreifend")):
+        return _anknuepfung_v09(obj, a, bezug, bewertbarkeit, eingabe, name, bereich, codefelder, fp, meldungen)
+
+    return _anknuepfung_v08(obj, a, bezug, themenoffen, name, bereich, codefelder, fp, meldungen)
+
+
+def _anknuepfung_v08(obj, a, bezug, themenoffen, name, bereich, codefelder, fp, meldungen):
+    """
+    Schema bis v0.8: Konsistenzprüfungen gegen die Regeln im Prompt:
     - Eingriffstiefe 1 bis 4 oder null; null genau dann, wenn kein Vorschlag,
     - Tiefe 1 => leere Felder, ab Tiefe 2 mindestens ein Feld,
     - Tiefe 4 nur bei bezug 3 und nicht bei themenoffenen Modulen,
@@ -346,7 +383,6 @@ def _anknuepfung(obj, bezug, themenoffen, name, bereich, codefelder, fp, meldung
     Rückgabe: dict mit tiefe, ziel, ziel_unsicher, vorschlag und den Codelisten.
     """
 
-    a = obj.get("anknuepfung") if isinstance(obj.get("anknuepfung"), dict) else {}
     pfad = bereich + ".anknuepfung"
     vorschlag = _text(a.get("vorschlag"))
     codes = {k: _codes(a.get(k), bereich + "." + k, name, fp, meldungen, praefix="anknuepfung.") for k in codefelder}
@@ -404,6 +440,35 @@ def _anknuepfung(obj, bezug, themenoffen, name, bereich, codefelder, fp, meldung
             "vorschlag": vorschlag, "codes": codes}
 
 
+def _anknuepfung_v09(obj, a, bezug, bewertbarkeit, eingabe, name, bereich, codefelder, fp, meldungen):
+    """
+    Schema ab v0.9: ziel_bezug wird nicht mehr vom Modell ausgegeben, sondern
+    deterministisch aus bezug, eingriffstiefe und fachuebergreifend errechnet
+    (siehe `anknuepfung_v0_9.ziel_bezug`); ein Grenzfall wie bis v0.8 (Feld
+    `anknuepfung.unsicher`) gibt es deshalb nicht mehr. Konsistenzprüfungen
+    (Andockpunkte gegen die Eingabe, Codelisten, Eingriffstiefe) übernimmt
+    `anknuepfung_v0_9.pruefe_anknuepfung`.
+
+    Rückgabe: dict mit tiefe, ziel, ziel_unsicher (stets False), vorschlag und den Codelisten.
+    """
+
+    pfad = bereich + ".anknuepfung"
+    vorschlag = _text(a.get("vorschlag"))
+    codes = {k: _codes(a.get(k), bereich + "." + k, name, fp, meldungen, praefix="anknuepfung.") for k in codefelder}
+
+    tiefe = a.get("eingriffstiefe")
+    if tiefe is not None and (isinstance(tiefe, bool) or not isinstance(tiefe, int) or not 1 <= tiefe <= 4):
+        _melde(meldungen, fp, f"{name}: {pfad}.eingriffstiefe = {tiefe!r} ist ungültig und wird als 'kein Vorschlag' behandelt")
+        tiefe = None
+
+    for befund in anknuepfung_v0_9.pruefe_anknuepfung(obj, eingabe, bewertbarkeit, bereich):
+        _melde(meldungen, fp, f"{name}: {pfad}: {befund}")
+
+    ziel = anknuepfung_v0_9.ziel_bezug(bezug, tiefe, bool(a.get("fachuebergreifend")))
+
+    return {"tiefe": tiefe, "ziel": ziel, "ziel_unsicher": False, "vorschlag": vorschlag, "codes": codes}
+
+
 # ============================================================
 # MODUL REDUZIEREN
 # ============================================================
@@ -446,6 +511,7 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
     themenoffen = bewertbarkeit == "themenoffen"
     ziele = _text(m.get("qualifikationsziele"))
     inhalte = _text(m.get("inhalte"))
+    eingabe = {"inhalte": m.get("inhalte"), "qualifikationsziele": m.get("qualifikationsziele")}
 
     # Module ganz ohne Beschreibung sind nicht bewertbar. Eine 0 wäre hier ein
     # falscher Nullbefund. Themenoffene Module werden anhand ihrer verbindlichen
@@ -476,7 +542,7 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
                             "ee": None, "ee_u": None, "ee_fg": [], "ee_inh": [], "ee_beg": None})
         else:
             bez, uns, codes, inh, beg = _bestand(ce, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
-            ank = _anknuepfung(ce, bez, themenoffen, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
+            ank = _anknuepfung(ce, bez, themenoffen, bewertbarkeit, eingabe, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
             ebez, euns, ecodes, einh, ebeg = _bestand(ee, name, "ee_industrie", ["fachgebiete"], fp, meldungen)
             eintrag.update({
                 "ce": bez, "ce_u": uns, "ce_r": codes["r_strategien"], "ce_hf": codes["handlungsfelder"],
@@ -492,7 +558,7 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
                             "sdg_t": None, "sdg_z": None, "sdg_zu": None, "sdg_v": None, "sdg_ag": [], "sdg_akf": []})
         else:
             bez, uns, codes, inh, beg = _bestand(sdg, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
-            ank = _anknuepfung(sdg, bez, themenoffen, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
+            ank = _anknuepfung(sdg, bez, themenoffen, bewertbarkeit, eingabe, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
             eintrag.update({
                 "sdg": bez, "sdg_u": uns, "sdg_g": codes["ziele"], "sdg_kf": codes["kompetenzfelder"],
                 "sdg_inh": inh, "sdg_beg": beg,
