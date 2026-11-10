@@ -69,24 +69,44 @@ In Ordner `02_llm_output/` Module mit mindest `ce.bezug` Wert finden (quick and 
 
 ###### 
 
+
+## Run 10.11.2026, prompt v0.8, gpt-5.5 xml2json (exa) + pdfjson datasource selection
+
+Selben Ausgangsdaten wie Run vom 09.11.2026
+
+Run with:
+```bash
+# 0., 1. same data as run 20261109
+# 2. Process modules via LLM (24 files für ABWL Teilzeit und AI dual)
+python 02_process.py --input 01_chunks_20261109/ --dir-out 02_llm_output_20261110_ce/ --prompt systemprompt_ce_v0_8.md --out-id ce_v0_8 --max-workers 10 --stop-after 24 --model gpt-5.5 
+python 02_process.py --input 01_chunks_20261109/ --dir-out 02_llm_output_20261110_sdg/ --prompt systemprompt_sdg_v0_7.md --out-id sdg_v0_7 --max-workers 10 --stop-after 24  --model gpt-5.5
+# 3. Enrich original moduledata with metadata from llm assesement
+python 03_postprocess.py --dir_modules 00_modulliste_all_20261109 --dir_llm_data 02_llm_output_20261110_ce/ --dir_tmp tmp_20261110_ce --dir_output 03_ergebnisse_20261110_ce
+python 03_postprocess.py --dir_modules 03_ergebnisse_20261110_ce --dir_llm_data 02_llm_output_20261110_sdg/ --dir_tmp tmp_20261110_ce_sdg --dir_output 03_ergebnisse_20261110_ce_sdg
+```
+
+
+
+
 ## Run 09.11.2026, prompt v0.7, gpt-5.5, xml2json (exa) + pdfjson datasource selection
 
 Run with:
-```
-# Select module handbooks from pdf2json and xml2json sources
+```bash
+# 0. Select module handbooks from pdf2json and xml2json sources
 python 00_auswahl_modulhandbuecher.py --ueberschreiben --exa-tabelle ./Studiengaenge_20261106_Exa_Zuordnung_Übersicht.xlsx --pdf-tabelle ./Studiengaenge_20261109_json_files_dashboard_databank.xlsx
-# Preprocess modules into chunks
+# 1. Preprocess modules into chunks
 python 01_preprocess.py -i 00_modulliste_all_20261109/ -o 01_chunks_20261109/
-# Process modules via LLM
+# 2. Process modules via LLM
 python 02_process.py --input 01_chunks_20261109/ --dir-out 02_llm_output_20261109_ce/ --prompt systemprompt_ce_v0_7.md --out-id ce_v0_7 --max-workers 10 --stop-after 300 --model gpt-5.5 
 python 02_process.py --input 01_chunks_20261109/ --dir-out 02_llm_output_20261109_sdg/ --prompt systemprompt_sdg_v0_7.md --out-id sdg_v0_7 --max-workers 10 --stop-after 300  --model gpt-5.5
-# Enrich original moduledata with metadata from llm assesement
+# 3. Enrich original moduledata with metadata from llm assesement
 python 03_postprocess.py --dir_modules 00_modulliste_all_20261109 --dir_llm_data 02_llm_output_20261109_ce/ --dir_tmp tmp_20261109_ce --dir_output 03_ergebnisse_20261109_ce
 python 03_postprocess.py --dir_modules 03_ergebnisse_20261109_ce --dir_llm_data 02_llm_output_20261109_sdg/ --dir_tmp tmp_20261109_ce_sdg --dir_output 03_ergebnisse_20261109_ce_sdg
-
+# 4. Build Dashboard
+python 04_build_dashboard.py --dir-input 03_ergebnisse_20261109_ce_sdg --dir-output 04_grafiken_20261110
 ```
 
-Out of Budget
+Out of Budget (Note: Argument `--stop-after FILES` nicht `--stop-after MODULES`, 300 war viel zu hoch angesetzt.)
 ```
 CE:  Summary: 32 file(s), 306 module(s) processed, total budget used: $7.6851
 SDG: Summary: 28 file(s), 271 module(s) processed, total budget used: $6.3347

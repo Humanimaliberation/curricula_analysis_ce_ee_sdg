@@ -29,7 +29,7 @@ OUT_ID = "ce_v0_7"  # frei wählbares Label für Output-Dateinamen; unabhängig 
 
 MODEL = "gpt-5-mini" # e.g. "gpt-5.5" # "gpt-5-mini" # "gpt-4o-mini" # "gpt-4o" # "gpt-4o-mini" # "gpt-4o" # "anthropic/claude-opus-4-8" # "anthropic/claude-sonett-4-6"
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-BASE_URL = "https://hub.ki.fh-swf.de/v1" # uncomment if default endpoint is used
+BASE_URL = os.getenv("OPENAI_API_BASE_URL", "https://hub.ki.fh-swf.de/v1")
 
 OVERWRITE = False # set to True to overwrite existing output files, or use --overwrite command line argument
 MAX_WORKERS = 1
@@ -110,7 +110,8 @@ _parser.add_argument(
     "--base-url",
     type=str,
     metavar="BASE_URL",
-    help=f"Override the base URL for the API call. Default: {BASE_URL!r}.",
+    help="Override the base URL for the API call. Default: read from environment variable "
+         f"OPENAI_API_BASE_URL, falling back to {BASE_URL!r}.",
 )
 _parser.add_argument(
     "--overwrite",
