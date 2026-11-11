@@ -182,6 +182,8 @@ svg .blase.gedimmt { fill: var(--b0); }
 svg .blase.gedimmt + .blasentext { fill: var(--on-b0); }
 svg .ring { fill: none; stroke: var(--ink); stroke-width: 1.5; pointer-events: none; }
 svg .ring.wahl { stroke-width: 2.5; }
+/* Ring um eine Sammelblase: das Modul steckt in der Blase, ist aber nicht allein */
+svg .ring.sammel { stroke-dasharray: 5 3; }
 svg .gitter { stroke: var(--line); stroke-width: 1; }
 svg .grundlinie { stroke: var(--axis); stroke-width: 1; }
 svg .sgpunkt { fill: var(--blue); stroke: var(--surface); stroke-width: 2; }
@@ -232,6 +234,7 @@ svg .hantel-wert { fill: var(--ink-2); font-size: 11.5px; font-variant-numeric: 
 .liste-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 9px; font-size: 13px; color: var(--ink-2); min-height: 24px; }
 .merkzettel { display: inline-flex; align-items: center; gap: 6px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 99px; padding: 1px 4px 1px 10px; font-size: 12.5px; color: var(--ink); }
 .merkzettel button { border: 0; background: none; padding: 0 5px; font-size: 15px; line-height: 1; color: var(--ink-2); border-radius: 50%; }
+.merkzettel-gruppe { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
 .liste-rollen { overflow: auto; flex: 1; }
 table { border-collapse: collapse; width: 100%; }
 .modultabelle th { position: sticky; top: 0; background: var(--surface); z-index: 1; text-align: left; font-weight: 500; font-size: 12.5px; color: var(--ink-2); padding: 0; border-bottom: 1px solid var(--line); }
@@ -756,6 +759,17 @@ table { border-collapse: collapse; width: 100%; }
   function klein(s) { return String(s || '').toLocaleLowerCase('de'); }
   function ects(x) { return x == null ? null : zahl(x, x % 1 ? 1 : 0); }
   function istPflicht(m) { return m.pflicht === true; }
+  // Mehrfachauswahl im Diagramm: Strg+Klick, auf dem Mac ⌘+Klick (Strg+Klick öffnet dort das Kontextmenü)
+  var IST_MAC = /Mac|iPhone|iPad/.test((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '');
+  var MEHRFACH = IST_MAC ? '⌘+Klick' : 'Strg+Klick';
+  function mehrfach(ev) { return !!(ev && (ev.ctrlKey || ev.metaKey)); }
+  // Auswahlliste umschalten: mit Modifikator hinzufügen/entfernen, sonst nur diesen Eintrag
+  // wählen bzw. die Auswahl aufheben, wenn er bereits als einziger gewählt ist.
+  function umschalten(liste, wert, mehr) {
+    var pos = liste.indexOf(wert);
+    if (mehr) return pos >= 0 ? liste.filter(function (w) { return w !== wert; }) : liste.concat([wert]);
+    return pos >= 0 && liste.length === 1 ? [] : [wert];
+  }
   var messflaeche = document.createElement('canvas').getContext('2d');
   function textbreite(s, groesse) {
     if (!messflaeche) return s.length * 6.4;
@@ -785,8 +799,8 @@ table { border-collapse: collapse; width: 100%; }
     sg: SG.length ? 0 : -1,                // Index des Studiengangs, -1 = alle
     art: 'alle', offen: 'aus', einstufung: 'alle',
     suche: '', tag: '',
-    zelle: null,                           // gewählte Rasterzelle "x|y"
-    feld: null,                            // gewählte Zeile der Felder-Ansicht (Code)
+    zellen: [],                            // gewählte Rasterzellen ["x|y", ...]; Strg/⌘+Klick wählt mehrere
+    felder: [],                            // gewählte Zeilen der Felder-Ansicht (Codes); Strg/⌘+Klick wählt mehrere
     modul: null,                           // geöffnetes Modul
     yachse: { ce: 'ee', sdg: 'g' },        // Y-Achse im Reiter "Module", je Bereich
     ankachse: { ce: 'ziel', sdg: 'ziel' }, // Darstellung im Reiter "Anknüpfung", je Bereich
@@ -973,12 +987,17 @@ table { border-collapse: collapse; width: 100%; }
         s.y = function (m) { return m[opt.feld] == null ? null : [m[opt.feld]]; };
         s.tick = String;
         s.yName = function (y) { return opt.label + ' ' + y; };
+        s.yKurz = function (y) { return (SPALTE_KURZ[opt.id] || opt.kurz) + ' ' + y; };
       } else {
         s.zeilen = [];
         for (var c = opt.max; c >= opt.min; c--) s.zeilen.push(c);
         s.y = function (m) { var codes = m[opt.feld] || []; return codes.length ? codes : ['oz']; };
         s.tick = function (y) { return y === 'oz' ? 'ohne' : (opt.id === 'r' ? 'R' + y : String(y)); };
         s.yName = function (y) { return y === 'oz' ? opt.label + ': ohne Zuordnung' : codeName(opt.liste, +y); };
+        s.yKurz = function (y) {
+          if (y === 'oz') return 'ohne ' + opt.label;
+          return opt.id === 'r' ? 'R' + y : opt.id === 'g' ? 'SDG ' + y : (SPALTE_KURZ[opt.id] || opt.kurz) + ' ' + y;
+        };
       }
       s.yTitel = opt.achsentitel;
       s.kategorien = [{ label: 'ein Modul', f: 'var(--blue)', on: 'var(--on-b3)' }];
@@ -995,6 +1014,7 @@ table { border-collapse: collapse; width: 100%; }
       s.y = function (m) { return m[F.z] == null ? null : [m[F.z]]; };
       s.tick = String;
       s.yName = function (y) { return 'Ziel-Bezug ' + y; };
+      s.yKurz = function (y) { return 'Ziel ' + y; };
       s.yTitel = 'Ziel-' + F.bezugName + ' nach Umsetzung des Vorschlags';
       s.kategorien = [0, 1, 2, 3, 4].map(function (t) { var f = farbeTiefe(t); f.label = t ? 'Tiefe ' + t + ': ' + TIEFE[t] : 'kein Vorschlag'; return f; });
       s.kategorie = function (m) { return m[F.t] || 0; };
@@ -1005,6 +1025,7 @@ table { border-collapse: collapse; width: 100%; }
       s.y = function (m) { return [m[F.t] || 0]; };
       s.tick = function (y) { return y ? y + ' ' + TIEFE[y] : 'kein Vorschlag'; };
       s.yName = function (y) { return y ? 'Eingriffstiefe ' + y + ' (' + TIEFE[y] + ')' : 'kein Vorschlag'; };
+      s.yKurz = function (y) { return y ? 'Tiefe ' + y : 'kein Vorschlag'; };
       s.yTitel = 'Eingriffstiefe des Vorschlags';
       s.kategorien = [0, 1, 2, 3, 4, 5].map(function (z) { var f = farbeStufe(z); f.label = 'Ziel ' + z; return f; });
       s.kategorie = function (m) { return m[F.z] == null ? 0 : m[F.z]; };
@@ -1017,8 +1038,16 @@ table { border-collapse: collapse; width: 100%; }
     var t = key.split('|');
     return F.bezugName + ' ' + t[0] + ', ' + s.yName(t[1] === 'oz' ? 'oz' : +t[1]);
   }
+  // Kurzform für die Merkzettel der Mehrfachauswahl, z. B. "CE 4 · E&E 5" oder "CE 2 · R8"
+  function zellKurz(key, s, F) {
+    var t = key.split('|');
+    return F.name + ' ' + t[0] + ' · ' + s.yKurz(t[1] === 'oz' ? 'oz' : +t[1]);
+  }
 
-  var md = { punkte: [], zellen: {}, ort: {}, rechtecke: {}, ringHover: null, ringWahl: null, zellwahl: null, spec: null };
+  // ort: je Modulindex alle Stellen, an denen das Modul im Raster steht (bei mehrwertiger
+  // Y-Achse mehrere), als Einzelpunkt oder als Teil einer Sammelblase. Die Ringe für
+  // Hover und Auswahl sind Gruppen, damit jede dieser Stellen markiert werden kann.
+  var md = { punkte: [], zellen: {}, ort: {}, rechtecke: {}, c: 0, ringHover: null, ringWahl: null, zellwahl: null, hoverI: null, spec: null };
 
   function zeichneRaster(mods, s, F) {
     var halter = $('#md-svg');
@@ -1042,7 +1071,6 @@ table { border-collapse: collapse; width: 100%; }
     var zeilen = s.zeilen.slice();
     if (ozBenutzt) zeilen.push('oz');
     var liste = Object.keys(zellen).map(function (k) { return zellen[k]; });
-    if (Z.zelle && !zellen[Z.zelle]) Z.zelle = null;
 
     // Geometrie: Zellen so groß wie möglich, begrenzt durch Breite (6 Spalten) und Höhe
     var tickBreite = Math.max.apply(null, zeilen.map(function (y) { return textbreite(s.tick(y)); }).concat([12]));
@@ -1084,10 +1112,14 @@ table { border-collapse: collapse; width: 100%; }
     zeilen.forEach(function (y) {
       for (var x = 0; x <= 5; x++) {
         var gesperrt = y !== 'oz' && !s.erlaubt(x, y);
-        var rc = sv('rect', { x: x0 + x * c + .5, y: obenVon(y) + .5, width: c, height: c, class: 'zelle' + (gesperrt ? ' gesperrt' : '') });
+        var rc = sv('rect', { x: x0 + x * c + .5, y: obenVon(y) + .5, width: c, height: c, class: 'zelle' + (gesperrt ? ' gesperrt' : ''), 'data-zelle': x + '|' + y });
         md.rechtecke[x + '|' + y] = rc; gZ.append(rc);
       }
     });
+    md.c = c;
+    // Gewählte Zellen bleiben auch dann gewählt, wenn sie nach einem Filter- oder Studiengangswechsel
+    // leer sind (z. B. zum Vergleich zweier Läufe); nur Zellen, die es auf dieser Achse nicht gibt, fallen weg.
+    Z.zellen = Z.zellen.filter(function (k) { return !!md.rechtecke[k]; });
     // Achsen
     for (var t = 0; t <= 5; t++) svg.append(sv('text', { x: x0 + (t + .5) * c, y: y0 + rows * c + luecke + 17, 'text-anchor': 'middle', class: 'tick' }, String(t)));
     zeilen.forEach(function (y) { svg.append(sv('text', { x: mL - 9, y: obenVon(y) + c / 2 + 4, 'text-anchor': 'end', class: 'tick' }, s.tick(y))); });
@@ -1103,11 +1135,11 @@ table { border-collapse: collapse; width: 100%; }
       svg.append(sv('rect', { x: x0 + 3 * c + 3, y: obenVon(5) + 3, width: c - 5, height: 2 * c - 5, rx: 7, class: 'zone' }));
       svg.append(sv('text', { x: x0 + 3 * c + 4, y: y0 - 8, class: 'zonentext' }, 'Schwerpunkt'));
     }
-    md.zellwahl = sv('rect', { class: 'zellwahl', width: c - 1, height: c - 1, rx: 2, visibility: 'hidden' }); svg.append(md.zellwahl);
+    md.zellwahl = sv('g'); svg.append(md.zellwahl);
 
     // Punkte und Blasen
     var gP = sv('g'); svg.append(gP);
-    md.punkte = []; md.ort = {}; md.zellen = zellen; md.spec = s;
+    md.punkte = []; md.ort = {}; md.zellen = zellen; md.spec = s; md.hoverI = null;
     liste.forEach(function (z) {
       if (z.blase) {
         var zaehl = {};
@@ -1117,6 +1149,8 @@ table { border-collapse: collapse; width: 100%; }
         var dim = aktiv && !z.treffer;
         gP.append(sv('circle', { cx: z.cx, cy: z.cy, r: rr, class: 'blase', style: 'fill:' + kat.f, opacity: dim ? .3 : null }));
         gP.append(sv('text', { x: z.cx, y: z.cy + 4.5, 'text-anchor': 'middle', class: 'blasentext', style: 'fill:' + kat.on }, aktiv ? z.treffer + '/' + ganz(z.n) : ganz(z.n)));
+        // Jedes Modul der Blase merkt sich die Blase als einen seiner Orte (gestrichelter Ring)
+        z.mods.forEach(function (m) { ortMerken(m.i, z.cx, z.cy, rr + 3.5, true); });
         return;
       }
       var p = packung(z.n), d = 2 * r + 2;
@@ -1127,19 +1161,20 @@ table { border-collapse: collapse; width: 100%; }
         gP.append(sv('circle', { cx: px, cy: py, r: uns ? r - 1 : r, class: 'pkt',
           style: uns ? 'fill:var(--surface);stroke:' + kat.f + ';stroke-width:2' : 'fill:' + kat.f, opacity: dim ? .22 : null }));
         md.punkte.push({ m: m, x: px, y: py, yCode: yCode });
-        md.ort[m.i] = { x: px, y: py };
+        ortMerken(m.i, px, py, r + 3.5, false);
       });
       if (z.n >= 4) svg.append(sv('text', { x: z.links + c - 6, y: z.oben + 14, 'text-anchor': 'end', class: 'anzahl' }, aktiv ? z.treffer + '/' + z.n : String(z.n)));
     });
-    md.ringHover = sv('circle', { class: 'ring', r: r + 3.5, visibility: 'hidden' }); svg.append(md.ringHover);
-    md.ringWahl = sv('circle', { class: 'ring wahl', r: r + 3.5, visibility: 'hidden' }); svg.append(md.ringWahl);
+    md.ringHover = sv('g'); svg.append(md.ringHover);
+    md.ringWahl = sv('g'); svg.append(md.ringWahl);
 
-    // Zeiger: nächstgelegener Punkt gewinnt, sonst die Zelle
-    function ziel(ev) {
+    // Zeiger: nächstgelegener Punkt gewinnt, sonst die Zelle. Mit Strg/⌘ zählt immer die
+    // Zelle, damit sich auch dicht belegte Zellen der Auswahl hinzufügen lassen.
+    function ziel(ev, nurZelle) {
       var box = svg.getBoundingClientRect(), f = breite / box.width;
       var px = (ev.clientX - box.left) * f, py = (ev.clientY - box.top) * f;
       var best = null, bd = Math.pow(r + 9, 2);
-      md.punkte.forEach(function (q) { var dd = (q.x - px) * (q.x - px) + (q.y - py) * (q.y - py); if (dd < bd) { bd = dd; best = q; } });
+      if (!nurZelle) md.punkte.forEach(function (q) { var dd = (q.x - px) * (q.x - px) + (q.y - py) * (q.y - py); if (dd < bd) { bd = dd; best = q; } });
       if (best) return { modul: best.m, yCode: best.yCode };
       if (px < x0 || px >= x0 + 6 * c) return null;
       var wert = null;
@@ -1157,19 +1192,27 @@ table { border-collapse: collapse; width: 100%; }
       if (z && z.modul) {
         ueberZelle(null); ringAuf(z.modul.i); svg.style.cursor = 'pointer';
         zeigeTipp(modulTipp(z.modul, F, s, z.yCode), ev.clientX, ev.clientY);
-      } else if (z && zellen[z.zelle]) {
-        var zz = zellen[z.zelle];
+      } else if (z && (zellen[z.zelle] || Z.zellen.indexOf(z.zelle) >= 0)) {
+        var zz = zellen[z.zelle], gewaehlt = Z.zellen.indexOf(z.zelle) >= 0;
+        var mitModul = Z.modul != null && zz && zz.mods.indexOf(MODULE[Z.modul]) >= 0;
         ringAuf(null); ueberZelle(z.zelle); svg.style.cursor = 'pointer';
         zeigeTipp([el('b', { text: zellName(z.zelle, s, F) }),
-          el('div', { text: anzahl(zz.n, 'Modul', 'Module') + (aktiv ? ', davon ' + zz.treffer + ' Treffer' : '') }),
-          el('div', { class: 'fuss', text: Z.zelle === z.zelle ? 'Klick hebt die Eingrenzung auf' : 'Klick grenzt die Liste auf diese Zelle ein' })], ev.clientX, ev.clientY);
+          el('div', { text: (zz ? anzahl(zz.n, 'Modul', 'Module') : 'keine Module') + (aktiv && zz ? ', davon ' + zz.treffer + ' Treffer' : '') +
+            (mitModul ? ', darunter das geöffnete Modul' : '') }),
+          el('div', { class: 'fuss', text: !gewaehlt ? 'Klick grenzt die Liste auf diese Zelle ein; ' + MEHRFACH + ' nimmt sie zur Auswahl hinzu'
+            : Z.zellen.length === 1 ? 'Klick hebt die Eingrenzung auf; ' + MEHRFACH + ' nimmt weitere Zellen hinzu'
+            : 'Klick wählt nur diese Zelle; ' + MEHRFACH + ' nimmt sie aus der Auswahl' })], ev.clientX, ev.clientY);
       } else { ueberZelle(null); ringAuf(null); svg.style.cursor = ''; versteckeTipp(); }
     });
     svg.addEventListener('pointerleave', function () { ueberZelle(null); ringAuf(null); versteckeTipp(); });
     svg.addEventListener('click', function (ev) {
-      var z = ziel(ev);
+      var mehr = mehrfach(ev), z = ziel(ev, mehr);
       if (z && z.modul) { versteckeTipp(); oeffneModul(z.modul.i); }
-      else if (z && zellen[z.zelle]) { Z.zelle = Z.zelle === z.zelle ? null : z.zelle; Z.grenze = 150; markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F); }
+      else if (z && (zellen[z.zelle] || Z.zellen.indexOf(z.zelle) >= 0)) {
+        if (mehr) ev.preventDefault();
+        Z.zellen = umschalten(Z.zellen, z.zelle, mehr); Z.grenze = 150; versteckeTipp();
+        markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F);
+      }
     });
 
     leeren(halter).append(svg);
@@ -1182,7 +1225,7 @@ table { border-collapse: collapse; width: 100%; }
     s.kategorien.forEach(function (k, i) { if (vorhanden[i]) leg.append(el('span', null, el('i', { class: 'punkt', style: 'background:' + k.f }), k.label)); });
     leg.append(el('span', null, el('i', { class: 'hohl' + (s.kategorien.length > 1 ? ' neutral' : '') }), s.unsicherText));
     if (aktiv) leg.append(el('span', null, el('i', { class: 'grau' }), 'blass: kein Treffer der Suche'));
-    if (liste.some(function (z) { return z.blase; })) leg.append(el('span', null, el('i', { class: 'gross' }), 'zu viele Module für Einzelpunkte: Anzahl'));
+    if (liste.some(function (z) { return z.blase; })) leg.append(el('span', null, el('i', { class: 'gross' }), 'zu viele Module für Einzelpunkte: Anzahl; ein gestrichelter Ring zeigt, dass das gewählte Modul darin liegt'));
     if (mod_hatGesperrt(s)) leg.append(el('span', null, el('i', { class: 'feld-gesperrt' }), 'laut Bewertungsschema nicht möglich'));
     if (s.zonen) leg.append(el('span', null, el('i', { class: 'rahmen-zone' }), 'wird verbindlich: heute unter 3, mit Vorschlag ab 3; Schwerpunkt: Tiefe 4'));
 
@@ -1213,25 +1256,35 @@ table { border-collapse: collapse; width: 100%; }
       abl.append(span);
     });
   }
+  // Ort eines Moduls im Raster vormerken; r ist der Radius des Rings, sammel = Teil einer Blase
+  function ortMerken(i, x, y, r, sammel) { (md.ort[i] || (md.ort[i] = [])).push({ x: x, y: y, r: r, sammel: sammel }); }
+  // Zeichnet in die Ringgruppe g je Ort des Moduls i einen Ring (Einzelpunkt durchgezogen, Blase gestrichelt)
+  function ringe(g, i, wahl) {
+    leeren(g);
+    if (i == null) return;
+    (md.ort[i] || []).forEach(function (o) {
+      g.append(sv('circle', { cx: o.x, cy: o.y, r: o.r, class: 'ring' + (wahl ? ' wahl' : '') + (o.sammel ? ' sammel' : '') }));
+    });
+  }
   function ringAuf(i) {
     if (!md.ringHover) return;
-    var o = i == null ? null : md.ort[i];
-    if (o) { md.ringHover.setAttribute('cx', o.x); md.ringHover.setAttribute('cy', o.y); md.ringHover.setAttribute('visibility', 'visible'); }
-    else md.ringHover.setAttribute('visibility', 'hidden');
+    if (i === undefined) i = null;
+    if (md.hoverI === i) return;               // pointermove feuert oft; nur bei Wechsel neu zeichnen
+    md.hoverI = i;
+    ringe(md.ringHover, i, false);
   }
   function markiereWahl() {
-    if (md.ringWahl) {
-      var o = Z.modul == null ? null : md.ort[Z.modul];
-      if (o) { md.ringWahl.setAttribute('cx', o.x); md.ringWahl.setAttribute('cy', o.y); md.ringWahl.setAttribute('visibility', 'visible'); }
-      else md.ringWahl.setAttribute('visibility', 'hidden');
-    }
+    if (md.ringWahl) ringe(md.ringWahl, Z.modul, true);
     document.querySelectorAll('[data-i]').forEach(function (e) { e.classList.toggle('wahl', Z.modul != null && +e.getAttribute('data-i') === Z.modul); });
   }
   function markiereZelle() {
     if (!md.zellwahl) return;
-    var z = Z.zelle && md.zellen[Z.zelle];
-    if (z) { md.zellwahl.setAttribute('x', z.links + 1); md.zellwahl.setAttribute('y', z.oben + 1); md.zellwahl.setAttribute('visibility', 'visible'); }
-    else md.zellwahl.setAttribute('visibility', 'hidden');
+    leeren(md.zellwahl);
+    Z.zellen.forEach(function (k) {
+      var rc = md.rechtecke[k];
+      if (!rc) return;
+      md.zellwahl.append(sv('rect', { class: 'zellwahl', x: +rc.getAttribute('x') + .5, y: +rc.getAttribute('y') + .5, width: md.c - 1, height: md.c - 1, rx: 2 }));
+    });
   }
 
   // ================================================================
@@ -1281,7 +1334,7 @@ table { border-collapse: collapse; width: 100%; }
     svg.append(sv('text', { x: mL + W / 2, y: H - 6, 'text-anchor': 'middle', class: 'achsentitel' }, 'Zahl der Module'));
     daten.forEach(function (z, k) {
       var y = mT + k * rh + rh / 2;
-      var g = sv('g', { class: 'hantel-zeile' + (Z.feld === z.code ? ' wahl' : ''), 'data-code': z.code, style: 'cursor:pointer' });
+      var g = sv('g', { class: 'hantel-zeile' + (Z.felder.indexOf(z.code) >= 0 ? ' wahl' : ''), 'data-code': z.code, style: 'cursor:pointer' });
       g.append(sv('rect', { x: 0, y: y - rh / 2, width: B, height: rh, rx: 3 }));
       g.append(sv('text', { x: mL - 10, y: y + 4, 'text-anchor': 'end', class: 'hantel-name' + (z.spaeter ? '' : ' leer') }, namen[k]));
       if (z.spaeter > z.heute) g.append(sv('line', { x1: X(z.heute), x2: X(z.spaeter), y1: y, y2: y, class: 'hantel-linie' }));
@@ -1294,18 +1347,23 @@ table { border-collapse: collapse; width: 100%; }
         t.append(tippZeile(ganz(z.spaeter), 'mit Vorschlägen' + (z.pSpaeter ? ', davon ' + z.pSpaeter + ' Pflicht' : '')));
         t.append(tippZeile('+' + ganz(z.spaeter - z.heute), 'neu durch Vorschläge'));
         zeigeTipp([el('b', { text: codeName(l, z.code) }), t,
-          el('div', { class: 'fuss', text: z.spaeter > z.heute ? (Z.feld === z.code ? 'Klick hebt die Eingrenzung auf' : 'Klick listet die Module, deren Vorschlag dies neu erschließt') : 'Kein Vorschlag erschließt dies neu' })], ev.clientX, ev.clientY);
+          el('div', { class: 'fuss', text: z.spaeter > z.heute ? (Z.felder.indexOf(z.code) < 0
+            ? 'Klick listet die Module, deren Vorschlag dies neu erschließt; ' + MEHRFACH + ' nimmt die Zeile zur Auswahl hinzu'
+            : Z.felder.length === 1 ? 'Klick hebt die Eingrenzung auf; ' + MEHRFACH + ' nimmt weitere Zeilen hinzu'
+            : 'Klick wählt nur diese Zeile; ' + MEHRFACH + ' nimmt sie aus der Auswahl') : 'Kein Vorschlag erschließt dies neu' })], ev.clientX, ev.clientY);
       });
       g.addEventListener('pointerleave', versteckeTipp);
-      g.addEventListener('click', function () {
-        Z.feld = Z.feld === z.code ? null : z.code; Z.grenze = 150;
-        svg.querySelectorAll('.hantel-zeile').forEach(function (e) { e.classList.toggle('wahl', +e.getAttribute('data-code') === Z.feld); });
+      g.addEventListener('click', function (ev) {
+        var mehr = mehrfach(ev);
+        if (mehr) ev.preventDefault();
+        Z.felder = umschalten(Z.felder, z.code, mehr); Z.grenze = 150;
+        svg.querySelectorAll('.hantel-zeile').forEach(function (e) { e.classList.toggle('wahl', Z.felder.indexOf(+e.getAttribute('data-code')) >= 0); });
         zeichneListe(sgModule().filter(inAuswahl), s, F);
       });
       svg.append(g);
     });
     leeren(halter).append(svg);
-    md.punkte = []; md.ort = {}; md.zellen = {}; md.ringHover = md.ringWahl = md.zellwahl = null; md.spec = s;
+    md.punkte = []; md.ort = {}; md.zellen = {}; md.ringHover = md.ringWahl = md.zellwahl = null; md.hoverI = null; md.spec = s;
 
     var leg = leeren($('#md-legende'));
     leg.append(el('span', null, el('i', { class: 'heute' }), 'heute (Ist-Bewertung)'));
@@ -1406,17 +1464,17 @@ table { border-collapse: collapse; width: 100%; }
     if (mod === 'bezug') {
       titel = F.bezugName + ' und ' + s.opt.label + ' der Module';
       unter = s.opt.mehrwertig
-        ? 'Jeder Punkt ist ein Modul und ein zugeordneter Code; Module mit mehreren Zuordnungen erscheinen mehrfach. Ein Klick auf eine Zelle grenzt die Liste ein, ein Klick auf einen Punkt öffnet das Modulblatt.'
-        : 'Jeder Punkt ist ein Modul. Weil die Stufen ganzzahlig sind, sammeln sich die Module in den Rasterzellen. Ein Klick auf eine Zelle grenzt die Liste ein, ein Klick auf einen Punkt öffnet das Modulblatt.';
+        ? 'Jeder Punkt ist ein Modul und ein zugeordneter Code; Module mit mehreren Zuordnungen erscheinen mehrfach und werden beim Überfahren überall markiert. Ein Klick auf eine Zelle grenzt die Liste ein (' + MEHRFACH + ' wählt weitere Zellen dazu), ein Klick auf einen Punkt öffnet das Modulblatt.'
+        : 'Jeder Punkt ist ein Modul. Weil die Stufen ganzzahlig sind, sammeln sich die Module in den Rasterzellen. Ein Klick auf eine Zelle grenzt die Liste ein (' + MEHRFACH + ' wählt weitere Zellen dazu), ein Klick auf einen Punkt öffnet das Modulblatt.';
     } else if (s.felder) {
       titel = s.liste.label + ' heute und mit Vorschlägen';
-      unter = 'Je Zeile die Zahl der bewertbaren Module, die den Eintrag heute aufweisen (blau) und nach Umsetzung ihres Anknüpfungsvorschlags (orange). Was auch mit Vorschlägen kaum vorkommt, lässt sich nicht durch Anknüpfung erschließen, sondern nur durch neue Module. Ein Klick auf eine Zeile listet die Module, deren Vorschlag den Eintrag neu erschließt.';
+      unter = 'Je Zeile die Zahl der bewertbaren Module, die den Eintrag heute aufweisen (blau) und nach Umsetzung ihres Anknüpfungsvorschlags (orange). Was auch mit Vorschlägen kaum vorkommt, lässt sich nicht durch Anknüpfung erschließen, sondern nur durch neue Module. Ein Klick auf eine Zeile listet die Module, deren Vorschlag den Eintrag neu erschließt (' + MEHRFACH + ' wählt weitere Zeilen dazu).';
     } else if (s.opt.id === 'ziel') {
       titel = 'Heutiger ' + F.bezugName + ' und Ziel-Bezug der Module';
-      unter = 'Jeder Punkt ist ein Modul: waagerecht der heutige Bezug, senkrecht der Bezug nach Umsetzung seines Anknüpfungsvorschlags; die Farbe zeigt die Eingriffstiefe. Ein Klick auf eine Zelle grenzt die Liste ein, ein Klick auf einen Punkt öffnet das Modulblatt.';
+      unter = 'Jeder Punkt ist ein Modul: waagerecht der heutige Bezug, senkrecht der Bezug nach Umsetzung seines Anknüpfungsvorschlags; die Farbe zeigt die Eingriffstiefe. Ein Klick auf eine Zelle grenzt die Liste ein (' + MEHRFACH + ' wählt weitere Zellen dazu), ein Klick auf einen Punkt öffnet das Modulblatt.';
     } else {
       titel = F.bezugName + ' und Eingriffstiefe der Vorschläge';
-      unter = 'Jeder Punkt ist ein Modul: waagerecht der heutige Bezug, senkrecht, was der Vorschlag am Modul ändert; die Farbe zeigt den damit erreichbaren Bezug. Ab Tiefe 3 ändert sich ein Qualifikationsziel, bei Tiefe 4 der Kern des Moduls.';
+      unter = 'Jeder Punkt ist ein Modul: waagerecht der heutige Bezug, senkrecht, was der Vorschlag am Modul ändert; die Farbe zeigt den damit erreichbaren Bezug. Ab Tiefe 3 ändert sich ein Qualifikationsziel, bei Tiefe 4 der Kern des Moduls. Ein Klick auf eine Zelle grenzt die Liste ein (' + MEHRFACH + ' wählt weitere Zellen dazu).';
     }
     $('#md-titel').textContent = titel;
     $('#md-unter').textContent = unter;
@@ -1436,16 +1494,19 @@ table { border-collapse: collapse; width: 100%; }
       m.credits != null && !ohneEcts ? ects(m.credits) + ' ECTS' : null,
       m.bewertbarkeit !== 'vollstaendig' ? BEWERTBARKEIT[m.bewertbarkeit] : null].filter(Boolean).join(', ');
   }
+  // Mehrfachauswahl wirkt als Vereinigung: Ein Modul passt, wenn es in mindestens einer gewählten
+  // Zelle steht (bzw. mindestens einen gewählten Eintrag neu erschließt). Es erscheint einmal in der Liste.
   function inZelle(m, s, F) {
     if (s.felder) {
-      if (Z.feld == null) return true;
-      return (m[s.liste.ank] || []).indexOf(Z.feld) >= 0 && (m[s.liste.ist] || []).indexOf(Z.feld) < 0;
+      if (!Z.felder.length) return true;
+      var an = m[s.liste.ank] || [], ist = m[s.liste.ist] || [];
+      return Z.felder.some(function (c) { return an.indexOf(c) >= 0 && ist.indexOf(c) < 0; });
     }
-    if (!Z.zelle) return true;
+    if (!Z.zellen.length) return true;
     var x = m[F.bezug];
     if (x == null) return false;
     var ys = s.y(m);
-    return !!ys && ys.some(function (y) { return (x + '|' + y) === Z.zelle; });
+    return !!ys && ys.some(function (y) { return Z.zellen.indexOf(x + '|' + y) >= 0; });
   }
   function vergleiche(a, b, key, dir) {
     if (key === 'name') return dir * a.name.localeCompare(b.name, 'de');
@@ -1459,9 +1520,24 @@ table { border-collapse: collapse; width: 100%; }
     var gefunden = mods.filter(function (m) { return trifft(m) && inZelle(m, s, F); });
     var st = leeren($('#liste-status'));
     st.append(gefunden.length === mods.length ? anzahl(mods.length, 'Modul', 'Module') : ganz(gefunden.length) + ' von ' + anzahl(mods.length, 'Modul', 'Modulen'));
-    var merk = s.felder ? (Z.feld != null ? 'Neu durch Vorschlag: ' + codeName(s.liste, Z.feld) : null) : (Z.zelle ? zellName(Z.zelle, s, F) : null);
-    if (merk) st.append(el('span', { class: 'merkzettel' }, merk,
-      el('button', { type: 'button', 'aria-label': 'Eingrenzung aufheben', text: '×', onclick: function () { Z.zelle = null; Z.feld = null; zeichneModulansicht(); } })));
+    // Merkzettel: je gewählter Zelle bzw. Zeile einer, einzeln entfernbar
+    var wahlListe = s.felder ? Z.felder : Z.zellen;
+    if (wahlListe.length) {
+      var gruppe = el('span', { class: 'merkzettel-gruppe' }, s.felder ? 'Neu durch Vorschlag:' : null);
+      wahlListe.forEach(function (w) {
+        var lang = s.felder ? codeName(s.liste, w) : zellName(w, s, F);
+        var kurz = s.felder ? kuerzen(lang, 34) : zellKurz(w, s, F);
+        gruppe.append(el('span', { class: 'merkzettel', title: lang }, kurz,
+          el('button', { type: 'button', 'aria-label': 'Eingrenzung ' + lang + ' aufheben', text: '×', onclick: function () {
+            if (s.felder) Z.felder = Z.felder.filter(function (c) { return c !== w; });
+            else Z.zellen = Z.zellen.filter(function (k) { return k !== w; });
+            Z.grenze = 150; zeichneModulansicht();
+          } })));
+      });
+      if (wahlListe.length > 1) gruppe.append(el('button', { type: 'button', class: 'textknopf', text: 'alle aufheben', onclick: function () {
+        Z.zellen = []; Z.felder = []; Z.grenze = 150; zeichneModulansicht(); } }));
+      st.append(gruppe);
+    }
     if (finderAktiv()) st.append(el('button', { type: 'button', class: 'textknopf', text: 'Suche leeren', onclick: function () {
       Z.suche = ''; Z.tag = ''; $('#suche').value = ''; $('#schlagwort').value = ''; zeichneModulansicht(); } }));
 
@@ -1681,7 +1757,8 @@ table { border-collapse: collapse; width: 100%; }
   function sgEintraegeIndex() { var basis = SG.length > 1 ? 1 : 0; return Z.sg < 0 ? 0 : Z.sg + basis; }
   function schliesseSg(fokus) { if (sgKlappe.hidden) return; sgKlappe.hidden = true; sgKnopf.setAttribute('aria-expanded', 'false'); if (fokus) sgKnopf.focus(); }
   function waehleSg(i) {
-    Z.sg = i; Z.zelle = null; Z.feld = null; Z.grenze = 150; schliesseSg(true); schliesseModul(); zeichne();
+    // Gewählte Zellen/Zeilen bleiben beim Wechsel des Studiengangs erhalten (gleiche Achsen), z. B. zum Vergleich von Läufen
+    Z.sg = i; Z.grenze = 150; schliesseSg(true); schliesseModul(); zeichne();
   }
   sgKnopf.addEventListener('click', function () { if (sgKlappe.hidden) oeffneSg(); else schliesseSg(true); });
   sgSuche.addEventListener('input', function () { sgAktiv = 0; fuelleSgListe(); });
@@ -1950,7 +2027,7 @@ table { border-collapse: collapse; width: 100%; }
     halter.append(el('table', { class: 'vergleichstabelle' }, el('thead', null, kopf), tb));
   }
   function oeffneStudiengang(i) {
-    Z.sg = i; Z.zelle = null; Z.feld = null; Z.grenze = 150; setzeReiter('module', true);
+    Z.sg = i; Z.grenze = 150; setzeReiter('module', true);
   }
 
   // ================================================================
@@ -1958,7 +2035,7 @@ table { border-collapse: collapse; width: 100%; }
   // ================================================================
   var reiter = Array.prototype.slice.call(document.querySelectorAll('.reiter [role="tab"]'));
   function setzeReiter(name, fokus) {
-    Z.reiter = name; Z.zelle = null; Z.feld = null; Z.grenze = 150;
+    Z.reiter = name; Z.zellen = []; Z.felder = []; Z.grenze = 150;
     reiter.forEach(function (b) {
       var an = b.getAttribute('data-reiter') === name;
       b.setAttribute('aria-selected', an ? 'true' : 'false'); b.tabIndex = an ? 0 : -1;
@@ -2014,14 +2091,14 @@ table { border-collapse: collapse; width: 100%; }
   });
   document.querySelectorAll('input[name="bereich"]').forEach(function (r) {
     r.addEventListener('change', function () {
-      Z.bereich = r.value; Z.zelle = null; Z.feld = null; Z.tag = ''; Z.grenze = 150;
+      Z.bereich = r.value; Z.zellen = []; Z.felder = []; Z.tag = ''; Z.grenze = 150;
       Z.sortierung = { key: domainFelder(Z.bereich).bezug, dir: -1 };
       zeichne();
     });
   });
   $('#y-achse').addEventListener('change', function (ev) {
     if (modus() === 'bezug') Z.yachse[Z.bereich] = ev.target.value; else Z.ankachse[Z.bereich] = ev.target.value;
-    Z.zelle = null; Z.feld = null; Z.grenze = 150; zeichneModulansicht();
+    Z.zellen = []; Z.felder = []; Z.grenze = 150; zeichneModulansicht();
   });
   $('#vg-yachse').addEventListener('change', function (ev) { Z.vgYachse[Z.bereich] = ev.target.value; zeichneVergleich(); });
   var suchTakt = null;
