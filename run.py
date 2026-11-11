@@ -204,8 +204,19 @@ def parse_args() -> argparse.Namespace:
     return args
 
 
+def _display(value) -> str:
+    """Best-effort relative-path rendering for the printed '$ ...' preview only.
+    The actual argv passed to subprocess.run() is never touched - it stays
+    absolute, since each step runs as a subprocess inheriting whatever CWD the
+    caller happened to invoke run.py from, not necessarily the repo root."""
+    try:
+        return str(Path(value).resolve().relative_to(REPO_ROOT))
+    except ValueError:
+        return str(value)
+
+
 def _run(cmd, dry_run):
-    printable = " ".join(str(c) for c in cmd)
+    printable = " ".join(_display(c) for c in cmd)
     print(f"$ {printable}")
     if dry_run:
         return
