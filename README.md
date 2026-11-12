@@ -65,9 +65,9 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 **Kompletter Durchlauf (`run.py`)**:
 
 ```bash
-pip install -r requirements.txt
+#pip install -r requirements.txt
 python run.py --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md \
-              --model gpt-5.5 --max-workers 10
+              --model gpt-5.5 --max-workers 10 --stop-after 24
 ```
 
 Legt `output_<Zeitstempel>/` an (oder `output_<run-tag>/` mit `--run-tag <run-tag>`, z.B. für

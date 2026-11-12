@@ -192,6 +192,7 @@ svg .sgname { fill: var(--ink); font-size: 12px; }
 svg .sgname.gedimmt { fill: var(--ink-3); }
 svg .zelle.gesperrt, svg .zelle.gesperrt.ueber { fill: var(--line); fill-opacity: .6; }
 svg .zelle.pruef { fill: url(#pruef-muster); }
+svg text.tick.gewaehlt { font-weight: 650; fill: var(--ink); }
 svg .zelle.pruef.ueber { fill: var(--hover); }
 svg .schwelle { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 5 4; pointer-events: none; }
 svg .schwellentext { fill: var(--ink-2); font-size: 11.5px; }
@@ -238,6 +239,26 @@ svg .hantel-wert { fill: var(--ink-2); font-size: 11.5px; font-variant-numeric: 
 .liste { border-left: 1px solid var(--border); min-width: 0; display: flex; flex-direction: column; max-height: 900px; }
 .liste-kopf { padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
 .finder { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 8px; }
+/* Schlagwortfilter: Mehrfachauswahl je Gruppe */
+.sw-knopf { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px; text-align: left;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 5px 9px; font-size: 13px; min-height: 32px; }
+.sw-knopf:hover { border-color: var(--axis); }
+.sw-knopf.aktiv { border-color: var(--ink-2); font-weight: 600; }
+.sw-knopf svg { flex: none; color: var(--ink-3); }
+.sw-klappe { left: auto; right: 0; width: min(460px, calc(100vw - 32px)); }
+.sw-regel { font-size: 12px; color: var(--ink-2); margin: 8px 2px 4px; }
+.sw-gruppen { max-height: 380px; overflow: auto; margin-top: 4px; }
+.sw-gruppe { padding: 6px 2px 8px; border-top: 1px solid var(--line); }
+.sw-gruppe:first-child { border-top: 0; }
+.sw-kopf { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 2px 6px 4px; font-size: 13px; }
+.sw-kopf .textknopf { font-size: 12px; }
+.sw-eintrag { display: flex; align-items: center; gap: 8px; padding: 4px 6px; border-radius: 6px; font-size: 13px; cursor: pointer; }
+.sw-eintrag:hover { background: var(--hover); }
+.sw-eintrag input { flex: none; margin: 0; }
+.sw-eintrag .sw-name { flex: 1; min-width: 0; }
+.sw-eintrag .sw-zahl { color: var(--ink-3); font-size: 12px; font-variant-numeric: tabular-nums; }
+.sw-eintrag.leer .sw-name { color: var(--ink-3); }
+.merkzettel-gruppe .und { color: var(--ink-3); font-size: 12px; }
 .liste-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 9px; font-size: 13px; color: var(--ink-2); min-height: 24px; }
 .merkzettel { display: inline-flex; align-items: center; gap: 6px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 99px; padding: 1px 4px 1px 10px; font-size: 12.5px; color: var(--ink); }
 .merkzettel button { border: 0; background: none; padding: 0 5px; font-size: 15px; line-height: 1; color: var(--ink-2); border-radius: 50%; }
@@ -343,6 +364,22 @@ table { border-collapse: collapse; width: 100%; }
 .marke.neu { border-color: var(--orange); }
 .marke.neu::after { content: " neu"; color: var(--ink-3); font-size: 11px; }
 .blatt details { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 14px; }
+/* Einklappbare Bereiche (CE, E&E, SDG) mit Werten in der Kopfzeile */
+.blatt details.bereich { margin-top: 18px; padding-top: 12px; }
+.blatt details.bereich > summary { display: flex; align-items: center; gap: 10px; list-style: none; font-size: 15px; font-weight: 650; padding: 2px 0; }
+.blatt details.bereich > summary::-webkit-details-marker { display: none; }
+.blatt details.bereich > summary::before { content: ''; flex: none; width: 7px; height: 7px; margin: 0 2px 0 1px;
+  border-right: 2px solid var(--ink-2); border-bottom: 2px solid var(--ink-2); transform: rotate(-45deg); transition: transform .15s; }
+.blatt details.bereich[open] > summary::before { transform: rotate(45deg); }
+.blatt details.bereich > summary .bereich-titel { flex: 1; }
+.blatt details.bereich > summary .bereich-werte { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.blatt details.bereich > summary:hover .bereich-titel { text-decoration: underline; text-underline-offset: 3px; }
+.blatt details.bereich h4 { font-size: 13.5px; font-weight: 650; margin: 18px 0 8px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.blatt details.bereich p { white-space: normal; }
+.blatt ul.zitate { list-style: none; margin-top: 4px; }
+.blatt ul.zitate li { border-left: 3px solid var(--orange); padding: 1px 0 1px 10px; margin-top: 5px; font-size: 13.5px; }
+.blatt ul.zitate li.fehlt { border-left-style: dashed; }
+.zitat-hinweis { display: inline-block; margin-left: 8px; padding: 0 6px; font-size: 12px; color: var(--ink-2); border: 1px dashed var(--ink-3); border-radius: 4px; }
 .blatt summary { cursor: pointer; font-weight: 650; }
 .blatt details h4 { font-size: 13px; margin: 12px 0 0; }
 .blatt details p { white-space: pre-line; }
@@ -504,7 +541,17 @@ table { border-collapse: collapse; width: 100%; }
         <div class="liste-kopf">
           <div class="finder">
             <input type="search" id="suche" placeholder="Modul, Inhalt oder Person suchen" aria-label="Module durchsuchen" autocomplete="off">
-            <select id="schlagwort" aria-label="Nach Schlagwort eingrenzen"><option value="">Alle Schlagworte</option></select>
+            <div class="auswahlfeld" id="sw-feld">
+              <button type="button" class="sw-knopf" id="sw-knopf" aria-haspopup="true" aria-expanded="false" aria-controls="sw-klappe">
+                <span id="sw-knopf-text">Schlagworte</span>
+                <svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 5l4.5 4.5L11.5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="auswahl-klappe sw-klappe" id="sw-klappe" hidden role="group" aria-label="Nach Schlagworten eingrenzen">
+                <input type="search" id="sw-suche" placeholder="Schlagwort suchen" aria-label="Schlagworte durchsuchen" autocomplete="off">
+                <p class="sw-regel">Innerhalb einer Gruppe genügt einer der Einträge (oder), zwischen den Gruppen müssen alle zutreffen (und). Die Zahl nennt die Module, die mit diesem Eintrag zuträfen.</p>
+                <div class="sw-gruppen" id="sw-gruppen"></div>
+              </div>
+            </div>
           </div>
           <div class="liste-status" id="liste-status" aria-live="polite"></div>
         </div>
@@ -599,7 +646,7 @@ table { border-collapse: collapse; width: 100%; }
     <div>
       <h3>Was in die Kennzahlen eingeht</h3>
       <p>Gezählt werden nur bewertbare Module. Module ohne Beschreibung im Modulhandbuch gelten als nicht einstufbar; Module, die im Handbuch nur namentlich gelistet sind, fehlen ganz, ihre Zahl steht beim Studiengang. Themenoffene Module (Abschlussarbeit, Praxisphase, Projekte) werden nur anhand ihrer verbindlichen Vorgaben bewertet und sind deshalb zunächst ausgeblendet; der Filter oben blendet sie ein.</p>
-      <p>Modulart, Themenoffene Module und Einstufungen verändern die Grundgesamtheit und damit alle Kennzahlen. Suche und Schlagwort heben Module nur hervor und grenzen die Liste ein. Im Studiengangsvergleich lassen sich die Module gleich oder nach ECTS gewichten; Module ohne ECTS-Angabe gehen dann nicht ein.</p>
+      <p>Modulart, Themenoffene Module und Einstufungen verändern die Grundgesamtheit und damit alle Kennzahlen. Suche und Schlagworte heben Module nur hervor und grenzen die Liste ein. Im Studiengangsvergleich lassen sich die Module gleich oder nach ECTS gewichten; Module ohne ECTS-Angabe gehen dann nicht ein.</p>
       <p>Die Stufen sind eine Rangskala. Der Mittelwert ist eine Hilfsgröße; direkter lesbar ist der Anteil ab Stufe 3. Werte „mit Vorschlägen“ unterstellen, dass alle Vorschläge umgesetzt werden, und sind deshalb eine theoretische Obergrenze.</p>
     </div>
   </div>
@@ -714,10 +761,12 @@ table { border-collapse: collapse; width: 100%; }
   function domainFelder(bereich) {
     if (bereich === 'sdg') return {
       b: 'sdg', bezug: 'sdg', u: 'sdg_u', t: 'sdg_t', z: 'sdg_z', zu: 'sdg_zu', v: 'sdg_v', beg: 'sdg_beg', inh: 'sdg_inh',
+      ai: 'sdg_ai', aq: 'sdg_aq', fu: 'sdg_fu',
       partner: null, partnerU: null, name: 'SDG', bezugName: 'SDG-Bezug', thema: 'Nachhaltigkeitsthemen',
       listen: [LISTEN.g, LISTEN.kf] };
     return {
       b: 'ce', bezug: 'ce', u: 'ce_u', t: 'ce_t', z: 'ce_z', zu: 'ce_zu', v: 'ce_v', beg: 'ce_beg', inh: 'ce_inh',
+      ai: 'ce_ai', aq: 'ce_aq', fu: 'ce_fu',
       partner: 'ee', partnerU: 'ee_u', name: 'CE', bezugName: 'CE-Bezug', thema: 'Kreislaufwirtschaft',
       listen: [LISTEN.r, LISTEN.hf] };
   }
@@ -864,8 +913,8 @@ table { border-collapse: collapse; width: 100%; }
     bereich: BEREICHE.ce ? 'ce' : 'sdg',   // ce | sdg
     sg: SG.length ? 0 : -1,                // Index des Studiengangs, -1 = alle
     art: 'alle', offen: 'aus', einstufung: 'alle',
-    suche: '', tag: '',
-    zellen: [],                            // gewählte Rasterzellen ["x|y", ...]; Strg/⌘+Klick wählt mehrere
+    suche: '', tags: {},                   // Suche; Schlagworte je Feld, z. B. { ce_r: [1, 2], ce_hf: [6] }
+    zellen: [],                            // Auswahl im Raster: "x|y", "x|*" (Spalte), "*|y" (Zeile), "P" (Prüfbereich)
     felder: [],                            // gewählte Zeilen der Felder-Ansicht (Codes); Strg/⌘+Klick wählt mehrere
     modul: null,                           // geöffnetes Modul
     xachse: { ce: 'ce', sdg: 'sdg' },      // X-Achse im Reiter "Module", je Bereich (Bezugsstufe der Auswertung)
@@ -874,7 +923,10 @@ table { border-collapse: collapse; width: 100%; }
     sortierung: { key: 'ce', dir: -1 },
     grenze: 150,
     kennzahl: 'mittel', skala: 'auto', gewicht: 'gleich', sgFilter: '', sgSort: { key: 'x', dir: -1 }, form: 'streifen',
-    vgXachse: { ce: 'ce', sdg: 'sdg' }, vgYachse: { ce: 'ee', sdg: 'ziel' }
+    vgXachse: { ce: 'ce', sdg: 'sdg' }, vgYachse: { ce: 'ee', sdg: 'ziel' },
+    // Aufgeklappte Bereiche im Modulblatt, je Themenbereich: die der gewählten Auswertung offen.
+    // Was man auf- oder zuklappt, gilt für weitere Module fort, bis der Themenbereich wechselt.
+    blattOffen: { ce: { ce: true, ee: true, sdg: false }, sdg: { ce: false, ee: false, sdg: true } }
   };
   if (!BEREICHE.ce) Z.sortierung.key = 'sdg';
 
@@ -893,21 +945,25 @@ table { border-collapse: collapse; width: 100%; }
     }
     return true;
   }
-  // Suche und Schlagwort: heben nur hervor
-  function finderAktiv() { return !!(Z.suche || Z.tag); }
+  // Suche und Schlagworte: heben nur hervor und grenzen die Liste ein.
+  // Schlagworte: Z.tags[feld] = [Codes]; innerhalb eines Feldes ODER, zwischen Feldern UND.
+  function tagsAktiv() { return Object.keys(Z.tags).some(function (f) { return Z.tags[f].length > 0; }); }
+  function trifftTags(m, ohneFeld) {
+    for (var f in Z.tags) {
+      if (f === ohneFeld || !Z.tags[f].length) continue;
+      var codes = m[f] || [];
+      if (!Z.tags[f].some(function (c) { return codes.indexOf(c) >= 0; })) return false;
+    }
+    return true;
+  }
+  function finderAktiv() { return !!(Z.suche || tagsAktiv()); }
   function trifftSuche(m) {
     if (!Z.suche) return true;
     var worte = klein(Z.suche).split(/\s+/).filter(Boolean);
     for (var i = 0; i < worte.length; i++) if (m.such.indexOf(worte[i]) < 0) return false;
     return true;
   }
-  function trifft(m) {
-    if (Z.tag) {
-      var teile = Z.tag.split(':'), feld = m[teile[0]];
-      if (!feld || feld.indexOf(+teile[1]) < 0) return false;
-    }
-    return trifftSuche(m);
-  }
+  function trifft(m) { return trifftTags(m) && trifftSuche(m); }
   function sgModule() { return Z.sg < 0 ? MODULE : SG[Z.sg].module; }
   function modus() { return Z.reiter === 'anknuepfung' ? 'ank' : 'bezug'; }
 
@@ -1062,6 +1118,7 @@ table { border-collapse: collapse; width: 100%; }
         s.tick = String;
         s.yName = function (y) { return opt.label + ' ' + y; };
         s.yKurz = function (y) { return opt.kurz + ' ' + y; };
+        s.stufenY = true;
       } else {
         s.zeilen = [];
         for (var c = opt.max; c >= opt.min; c--) s.zeilen.push(c);
@@ -1092,6 +1149,7 @@ table { border-collapse: collapse; width: 100%; }
       s.tick = String;
       s.yName = function (y) { return 'Ziel-Bezug ' + y; };
       s.yKurz = function (y) { return 'Ziel ' + y; };
+      s.stufenY = true;
       s.yTitel = 'Ziel-' + F.bezugName + ' nach Umsetzung des Vorschlags';
       s.kategorien = [0, 1, 2, 3, 4].map(function (t) { var f = farbeTiefe(t); f.label = t ? 'Tiefe ' + t + ': ' + TIEFE[t] : 'kein Vorschlag'; return f; });
       s.kategorie = function (m) { return m[F.t] || 0; };
@@ -1124,7 +1182,7 @@ table { border-collapse: collapse; width: 100%; }
   // ort: je Modulindex alle Stellen, an denen das Modul im Raster steht (bei mehrwertiger
   // Y-Achse mehrere), als Einzelpunkt oder als Teil einer Sammelblase. Die Ringe für
   // Hover und Auswahl sind Gruppen, damit jede dieser Stellen markiert werden kann.
-  var md = { punkte: [], zellen: {}, ort: {}, rechtecke: {}, c: 0, ringHover: null, ringWahl: null, zellwahl: null, hoverI: null, spec: null };
+  var md = { punkte: [], zellen: {}, ort: {}, rechtecke: {}, c: 0, geo: null, svg: null, ringHover: null, ringWahl: null, zellwahl: null, hoverI: null, spec: null };
 
   function zeichneRaster(mods, s, F) {
     var halter = $('#md-svg');
@@ -1206,13 +1264,13 @@ table { border-collapse: collapse; width: 100%; }
         md.rechtecke[x + '|' + y] = rc; gZ.append(rc);
       }
     });
-    md.c = c;
-    // Gewählte Zellen bleiben auch dann gewählt, wenn sie nach einem Filter- oder Studiengangswechsel
-    // leer sind (z. B. zum Vergleich zweier Läufe); nur Zellen, die es auf dieser Achse nicht gibt, fallen weg.
-    Z.zellen = Z.zellen.filter(function (k) { return !!md.rechtecke[k]; });
-    // Achsen
-    for (var t = 0; t <= 5; t++) svg.append(sv('text', { x: x0 + (t + .5) * c, y: y0 + rows * c + luecke + 17, 'text-anchor': 'middle', class: 'tick' }, String(t)));
-    zeilen.forEach(function (y) { svg.append(sv('text', { x: mL - 9, y: obenVon(y) + c / 2 + 4, 'text-anchor': 'end', class: 'tick' }, ticks[y])); });
+    md.c = c; md.svg = svg;
+    // Geometrie für Auswahl und Rahmen. Gewählte Zellen, Spalten und Zeilen bleiben auch dann gewählt,
+    // wenn sie nach einem Filter- oder Studiengangswechsel leer sind (z. B. zum Vergleich zweier Läufe).
+    md.geo = { zeilen: zeilen, x0: x0, c: c, obenVon: obenVon, s: s };
+    // Achsen (Beschriftungen sind anklickbar: ganze Spalte bzw. Zeile wählen)
+    for (var t = 0; t <= 5; t++) svg.append(sv('text', { x: x0 + (t + .5) * c, y: y0 + rows * c + luecke + 17, 'text-anchor': 'middle', class: 'tick', 'data-spalte': t }, String(t)));
+    zeilen.forEach(function (y) { svg.append(sv('text', { x: mL - 9, y: obenVon(y) + c / 2 + 4, 'text-anchor': 'end', class: 'tick', 'data-zeile': y }, ticks[y])); });
     svg.append(sv('text', { x: x0 + 3 * c, y: y0 + rows * c + luecke + 38, 'text-anchor': 'middle', class: 'achsentitel' }, c >= 60 ? s.xTitel : s.xName));
     svg.append(sv('text', { x: 0, y: 13, class: 'achsentitel' }, s.yTitel));
     // Schwelle "verbindlich" und Zonen (nur Ist → Ziel)
@@ -1267,14 +1325,29 @@ table { border-collapse: collapse; width: 100%; }
       if (!nurZelle) md.punkte.forEach(function (q) { var dd = (q.x - px) * (q.x - px) + (q.y - py) * (q.y - py); if (dd < bd) { bd = dd; best = q; } });
       if (best) return { modul: best.m, yCode: best.yCode };
       if (px >= x0 + 6 * c) return null;
+      var unten = y0 + rows * c + luecke;
+      if (py >= unten && py < unten + 26) return px >= x0 ? { spalte: Math.floor((px - x0) / c) } : null;   // Beschriftung der X-Achse
       var wert = null;
       zeilen.forEach(function (y) { var o = obenVon(y); if (py >= o && py < o + c) wert = y; });
       if (wert == null) return null;
       if (px < x0) return { zeile: wert };          // Beschriftung der Y-Achse
       return { zelle: Math.floor((px - x0) / c) + '|' + wert };
     }
-    // Nichtleere Zellen einer Zeile (für Tooltip und Auswahl über die Achsenbeschriftung)
-    function zeilenZellen(y) { return liste.filter(function (z) { return String(z.y) === String(y); }); }
+    // Zahl der Module einer Zeile bzw. Spalte (je Modul einmal) für die Tooltips der Beschriftungen
+    function zeilenModule(y) { return summe(liste.filter(function (z) { return String(z.y) === String(y); }).map(function (q) { return q.n; })); }
+    function spaltenModule(x) {
+      var ids = {};
+      liste.forEach(function (z) { if (z.x === x) z.mods.forEach(function (m) { ids[m.i] = 1; }); });
+      return Object.keys(ids).length;
+    }
+    function gesperrt(key) { return !md.rechtecke[key] || md.rechtecke[key].classList.contains('gesperrt'); }
+    function klickHinweis(k, was) {
+      var gewaehlt = Z.zellen.indexOf(k) >= 0;
+      if (!gewaehlt) return 'Klick grenzt die Liste auf ' + was + ' ein; ' + MEHRFACH + ' nimmt sie zur Auswahl hinzu';
+      return Z.zellen.length === 1 ? 'Klick hebt die Eingrenzung auf; ' + MEHRFACH + ' nimmt weitere hinzu'
+        : 'Klick wählt nur ' + was + '; ' + MEHRFACH + ' nimmt sie aus der Auswahl';
+    }
+    function nachWahl() { Z.grenze = 150; versteckeTipp(); markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F); }
     var ueber = null;
     function ueberZelle(key) {
       if (ueber && md.rechtecke[ueber]) md.rechtecke[ueber].classList.remove('ueber');
@@ -1286,43 +1359,41 @@ table { border-collapse: collapse; width: 100%; }
       if (z && z.modul) {
         ueberZelle(null); ringAuf(z.modul.i); svg.style.cursor = 'pointer';
         zeigeTipp(modulTipp(z.modul, F, s, z.yCode), ev.clientX, ev.clientY);
-      } else if (z && (zellen[z.zelle] || Z.zellen.indexOf(z.zelle) >= 0)) {
-        var zz = zellen[z.zelle], gewaehlt = Z.zellen.indexOf(z.zelle) >= 0;
+      } else if (z && z.zelle && !gesperrt(z.zelle)) {
+        // Auch leere Zellen sind wählbar (z. B. um beim Wechsel des Studiengangs dieselbe Eingrenzung zu behalten)
+        var zz = zellen[z.zelle], tz = z.zelle.split('|'), gewaehlt = zelleGewaehlt(tz[0], tz[1], s);
         var mitModul = Z.modul != null && zz && zz.mods.indexOf(MODULE[Z.modul]) >= 0;
-        var inPruef = md.rechtecke[z.zelle] && md.rechtecke[z.zelle].classList.contains('pruef');
+        var inPruef = md.rechtecke[z.zelle].classList.contains('pruef');
         ringAuf(null); ueberZelle(z.zelle); svg.style.cursor = 'pointer';
         zeigeTipp([el('b', { text: zellName(z.zelle, s) }),
           el('div', { text: (zz ? anzahl(zz.n, 'Modul', 'Module') : 'keine Module') + (aktiv && zz ? ', davon ' + zz.treffer + ' Treffer' : '') +
             (mitModul ? ', darunter das geöffnete Modul' : '') }),
           inPruef ? el('div', { class: 'fuss', text: 'Prüfbereich: CE-Bezug höher als SDG-Bezug' }) : null,
-          el('div', { class: 'fuss', text: !gewaehlt ? 'Klick grenzt die Liste auf diese Zelle ein; ' + MEHRFACH + ' nimmt sie zur Auswahl hinzu'
-            : Z.zellen.length === 1 ? 'Klick hebt die Eingrenzung auf; ' + MEHRFACH + ' nimmt weitere Zellen hinzu'
-            : 'Klick wählt nur diese Zelle; ' + MEHRFACH + ' nimmt sie aus der Auswahl' })], ev.clientX, ev.clientY);
+          el('div', { class: 'fuss', text: !gewaehlt ? klickHinweis(z.zelle, 'diese Zelle')
+            : Z.zellen.indexOf(z.zelle) >= 0 ? klickHinweis(z.zelle, 'diese Zelle')
+            : 'Klick wählt nur diese Zelle; ' + MEHRFACH + ' nimmt sie aus der gewählten Zeile, Spalte bzw. dem Prüfbereich heraus' })], ev.clientX, ev.clientY);
       } else if (z && z.zeile != null) {
-        var zz2 = zeilenZellen(z.zeile), nZeile = summe(zz2.map(function (q) { return q.n; }));
-        ueberZelle(null); ringAuf(null); svg.style.cursor = nZeile ? 'pointer' : '';
-        zeigeTipp([el('b', { text: s.yName(z.zeile) }),
-          el('div', { text: anzahl(nZeile, 'Modul', 'Module') + ' in dieser Zeile' }),
-          nZeile ? el('div', { class: 'fuss', text: 'Klick wählt alle Zellen dieser Zeile; ' + MEHRFACH + ' nimmt sie zur Auswahl hinzu' }) : null], ev.clientX, ev.clientY);
+        var bedeutungY = s.stufenY && typeof z.zeile === 'number' ? ': ' + BEZUG_KURZ[z.zeile] : '';
+        ueberZelle(null); ringAuf(null); svg.style.cursor = 'pointer';
+        zeigeTipp([el('b', { text: s.yName(z.zeile) + bedeutungY }),
+          el('div', { text: anzahl(zeilenModule(z.zeile), 'Modul', 'Module') + ' in dieser Zeile' }),
+          el('div', { class: 'fuss', text: klickHinweis('*|' + z.zeile, 'diese Zeile') })], ev.clientX, ev.clientY);
+      } else if (z && z.spalte != null) {
+        ueberZelle(null); ringAuf(null); svg.style.cursor = 'pointer';
+        zeigeTipp([el('b', { text: s.xName + ' ' + z.spalte + ': ' + BEZUG_KURZ[z.spalte] }),
+          el('div', { text: anzahl(spaltenModule(z.spalte), 'Modul', 'Module') + ' in dieser Spalte' }),
+          el('div', { class: 'fuss', text: klickHinweis(z.spalte + '|*', 'diese Spalte') })], ev.clientX, ev.clientY);
       } else { ueberZelle(null); ringAuf(null); svg.style.cursor = ''; versteckeTipp(); }
     });
     svg.addEventListener('pointerleave', function () { ueberZelle(null); ringAuf(null); versteckeTipp(); });
     svg.addEventListener('click', function (ev) {
       var mehr = mehrfach(ev), z = ziel(ev, mehr);
-      if (z && z.zeile != null) {
-        var keys = zeilenZellen(z.zeile).map(function (q) { return q.key; });
-        if (!keys.length) return;
-        if (mehr) ev.preventDefault();
-        Z.zellen = (mehr ? Z.zellen.filter(function (k) { return keys.indexOf(k) < 0; }) : []).concat(keys);
-        Z.grenze = 150; versteckeTipp(); markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F);
-        return;
-      }
-      if (z && z.modul) { versteckeTipp(); oeffneModul(z.modul.i); }
-      else if (z && (zellen[z.zelle] || Z.zellen.indexOf(z.zelle) >= 0)) {
-        if (mehr) ev.preventDefault();
-        Z.zellen = umschalten(Z.zellen, z.zelle, mehr); Z.grenze = 150; versteckeTipp();
-        markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F);
-      }
+      if (!z) return;
+      if (mehr) ev.preventDefault();
+      if (z.zeile != null) { waehleLinie('*|' + z.zeile, mehr); nachWahl(); }
+      else if (z.spalte != null) { waehleLinie(z.spalte + '|*', mehr); nachWahl(); }
+      else if (z.modul) { versteckeTipp(); oeffneModul(z.modul.i); }
+      else if (z.zelle && !gesperrt(z.zelle)) { waehleZelle(z.zelle, mehr); nachWahl(); }
     });
 
     leeren(halter).append(svg);
@@ -1334,7 +1405,7 @@ table { border-collapse: collapse; width: 100%; }
     mods.forEach(function (m) { if (m[s.xFeld] != null) vorhanden[s.kategorie(m)] = true; });
     s.kategorien.forEach(function (k, i) { if (vorhanden[i]) leg.append(el('span', null, el('i', { class: 'punkt', style: 'background:' + k.f }), k.label)); });
     leg.append(el('span', null, el('i', { class: 'hohl' + (s.kategorien.length > 1 ? ' neutral' : '') }), s.unsicherText));
-    if (aktiv) leg.append(el('span', null, el('i', { class: 'grau' }), 'blass: kein Treffer der Suche'));
+    if (aktiv) leg.append(el('span', null, el('i', { class: 'grau' }), 'blass: kein Treffer von Suche bzw. Schlagworten'));
     if (liste.some(function (z) { return z.blase; })) leg.append(el('span', null, el('i', { class: 'gross' }), 'zu viele Module für Einzelpunkte: Anzahl; ein gestrichelter Ring zeigt, dass das gewählte Modul darin liegt'));
     if (mod_hatGesperrt(s)) leg.append(el('span', null, el('i', { class: 'feld-gesperrt' }), 'laut Bewertungsschema nicht möglich'));
     if (s.zonen) leg.append(el('span', null, el('i', { class: 'rahmen-zone' }), 'wird verbindlich: heute unter 3, mit Vorschlag ab 3; Schwerpunkt: Tiefe 4'));
@@ -1342,7 +1413,7 @@ table { border-collapse: collapse; width: 100%; }
       var pruefKeys = liste.filter(function (z) { return md.rechtecke[z.key] && md.rechtecke[z.key].classList.contains('pruef'); }).map(function (z) { return z.key; });
       leg.append(el('span', null, el('i', { class: 'schraffur' }), 'Prüfbereich: CE-Bezug höher als SDG-Bezug (der SDG-Prompt erfasst CE-Bezüge als SDG-Bezüge)'));
       if (pruefKeys.length) leg.append(el('span', null, el('button', { type: 'button', class: 'textknopf', text: 'Prüfbereich in der Liste zeigen', onclick: function () {
-        Z.zellen = pruefKeys; Z.grenze = 150; markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F); } })));
+        Z.zellen = ['P']; Z.grenze = 150; markiereZelle(); zeichneListe(sgModule().filter(inAuswahl), s, F); } })));
     }
 
     zeichneAblage(ablage, F, s, aktiv);
@@ -1393,14 +1464,84 @@ table { border-collapse: collapse; width: 100%; }
     if (md.ringWahl) ringe(md.ringWahl, Z.modul, true);
     document.querySelectorAll('[data-i]').forEach(function (e) { e.classList.toggle('wahl', Z.modul != null && +e.getAttribute('data-i') === Z.modul); });
   }
-  function markiereZelle() {
-    if (!md.zellwahl) return;
-    leeren(md.zellwahl);
-    Z.zellen.forEach(function (k) {
-      var rc = md.rechtecke[k];
-      if (!rc) return;
-      md.zellwahl.append(sv('rect', { class: 'zellwahl', x: +rc.getAttribute('x') + .5, y: +rc.getAttribute('y') + .5, width: md.c - 1, height: md.c - 1, rx: 2 }));
+  // ---- Auswahl im Raster ----
+  // Einträge in Z.zellen: "x|y" (eine Zelle), "x|*" (ganze Spalte), "*|y" (ganze Zeile), "P" (Prüfbereich).
+  // Spalten, Zeilen und Prüfbereich gelten unabhängig davon, welche Zellen gerade belegt sind; ein Modul
+  // passt, wenn es in mindestens einer gewählten Zelle steht.
+  function zeilenWert(y) { return y === 'oz' ? 'oz' : +y; }
+  function wahlDeckt(k, x, y, s) {
+    if (k === 'P') return !!(s.pruef && String(y) !== 'oz' && s.pruef(+x, +y));
+    var t = k.split('|');
+    return (t[0] === '*' || t[0] === String(x)) && (t[1] === '*' || t[1] === String(y));
+  }
+  function zelleGewaehlt(x, y, s) { return Z.zellen.some(function (k) { return wahlDeckt(k, x, y, s); }); }
+  // Zellen des aktuellen Rasters, die ein Eintrag umfasst (ohne laut Schema ausgeschlossene)
+  function wahlZellen(k) {
+    var g = md.geo, out = [];
+    if (!g) return out;
+    g.zeilen.forEach(function (y) {
+      for (var x = 0; x <= 5; x++) if ((y === 'oz' || g.s.erlaubt(x, y)) && wahlDeckt(k, x, y, g.s)) out.push(x + '|' + y);
     });
+    return out;
+  }
+  // Auswahl ordnen: Zellen, die eine gewählte Spalte, Zeile oder der Prüfbereich schon umfasst, entfallen;
+  // vollständig gewählte Spalten bzw. Zeilen (ab zwei wählbaren Zellen) werden zu einem Eintrag.
+  function wahlOrdnen() {
+    var g = md.geo;
+    if (!g) return;
+    var linien = [], einzeln = [];
+    Z.zellen.forEach(function (k) { var l = k === 'P' || k.indexOf('*') >= 0; if ((l ? linien : einzeln).indexOf(k) < 0) (l ? linien : einzeln).push(k); });
+    function voll(k) { var z = wahlZellen(k); return z.length >= 2 && z.every(function (q) { return einzeln.indexOf(q) >= 0; }); }
+    for (var x = 0; x <= 5; x++) if (linien.indexOf(x + '|*') < 0 && voll(x + '|*')) linien.push(x + '|*');
+    g.zeilen.forEach(function (y) { if (linien.indexOf('*|' + y) < 0 && voll('*|' + y)) linien.push('*|' + y); });
+    einzeln = einzeln.filter(function (k) {
+      var t = k.split('|');
+      return !linien.some(function (l) { return wahlDeckt(l, t[0], t[1], g.s); });
+    });
+    Z.zellen = linien.concat(einzeln);
+  }
+  // Klick auf eine Achsenbeschriftung (Spalte "x|*", Zeile "*|y") oder den Knopf Prüfbereich ("P")
+  function waehleLinie(k, mehr) {
+    if (!mehr) Z.zellen = Z.zellen.length === 1 && Z.zellen[0] === k ? [] : [k];
+    else Z.zellen = Z.zellen.indexOf(k) >= 0 ? Z.zellen.filter(function (q) { return q !== k; }) : Z.zellen.concat([k]);
+    wahlOrdnen();
+  }
+  // Klick auf eine Zelle. Mit Strg/⌘ in einer gewählten Spalte, Zeile oder im Prüfbereich: diese werden
+  // in Einzelzellen aufgelöst und die angeklickte Zelle herausgenommen.
+  function waehleZelle(key, mehr) {
+    if (!mehr) { Z.zellen = Z.zellen.length === 1 && Z.zellen[0] === key ? [] : [key]; return; }
+    if (Z.zellen.indexOf(key) >= 0) { Z.zellen = Z.zellen.filter(function (q) { return q !== key; }); return; }
+    var t = key.split('|'), s = md.geo.s;
+    var deckend = Z.zellen.filter(function (q) { return wahlDeckt(q, t[0], t[1], s); });
+    if (!deckend.length) Z.zellen = Z.zellen.concat([key]);
+    else {
+      var rest = Z.zellen.filter(function (q) { return deckend.indexOf(q) < 0; });
+      deckend.forEach(function (q) { wahlZellen(q).forEach(function (kk) { if (kk !== key) rest.push(kk); }); });
+      Z.zellen = rest;
+    }
+    wahlOrdnen();
+  }
+  // Rahmen um gewählte Zellen, Spalten und Zeilen; Beschriftungen gewählter Spalten und Zeilen fett
+  function markiereZelle() {
+    if (!md.zellwahl || !md.geo) return;
+    var g = md.geo, haupt = g.zeilen.filter(function (y) { return y !== 'oz'; }), hatOz = g.zeilen.indexOf('oz') >= 0;
+    leeren(md.zellwahl);
+    function rahmen(x, y, w, h) { md.zellwahl.append(sv('rect', { class: 'zellwahl', x: x + 1, y: y + 1, width: w - 1, height: h - 1, rx: 2 })); }
+    Z.zellen.forEach(function (k) {
+      var t = k.split('|');
+      if (k === 'P') {
+        wahlZellen('P').forEach(function (kk) { var q = kk.split('|'); rahmen(g.x0 + +q[0] * g.c, g.obenVon(zeilenWert(q[1])), g.c, g.c); });
+      } else if (t[0] === '*') {
+        if (g.zeilen.indexOf(zeilenWert(t[1])) >= 0) rahmen(g.x0, g.obenVon(zeilenWert(t[1])), 6 * g.c, g.c);
+      } else if (t[1] === '*') {
+        if (haupt.length) rahmen(g.x0 + +t[0] * g.c, g.obenVon(haupt[0]), g.c, haupt.length * g.c);
+        if (hatOz) rahmen(g.x0 + +t[0] * g.c, g.obenVon('oz'), g.c, g.c);
+      } else if (g.zeilen.indexOf(zeilenWert(t[1])) >= 0) {
+        rahmen(g.x0 + +t[0] * g.c, g.obenVon(zeilenWert(t[1])), g.c, g.c);
+      }
+    });
+    md.svg.querySelectorAll('text.tick[data-spalte]').forEach(function (e) { e.classList.toggle('gewaehlt', Z.zellen.indexOf(e.getAttribute('data-spalte') + '|*') >= 0); });
+    md.svg.querySelectorAll('text.tick[data-zeile]').forEach(function (e) { e.classList.toggle('gewaehlt', Z.zellen.indexOf('*|' + e.getAttribute('data-zeile')) >= 0); });
   }
 
   // ================================================================
@@ -1479,7 +1620,7 @@ table { border-collapse: collapse; width: 100%; }
       svg.append(g);
     });
     leeren(halter).append(svg);
-    md.punkte = []; md.ort = {}; md.zellen = {}; md.ringHover = md.ringWahl = md.zellwahl = null; md.hoverI = null; md.spec = s;
+    md.punkte = []; md.ort = {}; md.zellen = {}; md.ringHover = md.ringWahl = md.zellwahl = null; md.geo = null; md.hoverI = null; md.spec = s;
 
     var leg = leeren($('#md-legende'));
     leg.append(el('span', null, el('i', { class: 'heute' }), 'heute (Ist-Bewertung)'));
@@ -1640,7 +1781,7 @@ table { border-collapse: collapse; width: 100%; }
     var x = m[s.xFeld];
     if (x == null) return false;
     var ys = s.y(m);
-    return !!ys && ys.some(function (y) { return Z.zellen.indexOf(x + '|' + y) >= 0; });
+    return !!ys && ys.some(function (y) { return zelleGewaehlt(x, y, s); });
   }
   function vergleiche(a, b, key, dir) {
     if (key === 'name') return dir * a.name.localeCompare(b.name, 'de');
@@ -1654,38 +1795,60 @@ table { border-collapse: collapse; width: 100%; }
     var gefunden = mods.filter(function (m) { return trifft(m) && inZelle(m, s, F); });
     var st = leeren($('#liste-status'));
     st.append(gefunden.length === mods.length ? anzahl(mods.length, 'Modul', 'Module') : ganz(gefunden.length) + ' von ' + anzahl(mods.length, 'Modul', 'Modulen'));
-    // Merkzettel: je gewählter Zelle bzw. Zeile einer, einzeln entfernbar
+    // Merkzettel: je Auswahl einer, einzeln entfernbar. Ganze Spalten und Zeilen heißen wie ihr
+    // Achsenwert ("CE 5", "R8"), einzelne Zellen "CE 4 · E&E 5".
+    function wahlName(k) {
+      if (s.felder) { var n = codeName(s.liste, k); return [kuerzen(n, 34), n]; }
+      if (k === 'P') return ['Prüfbereich CE > SDG', 'Prüfbereich: CE-Bezug höher als SDG-Bezug'];
+      var w = k.split('|');
+      if (w[0] === '*') return [s.yKurz(zeilenWert(w[1])), s.yName(zeilenWert(w[1])) + ' (ganze Zeile)'];
+      if (w[1] === '*') return [s.xKurz + ' ' + w[0], s.xName + ' ' + w[0] + ' (ganze Spalte)'];
+      return [zellKurz(k, s), zellName(k, s)];
+    }
     var wahlListe = s.felder ? Z.felder : Z.zellen;
     if (wahlListe.length) {
       var gruppe = el('span', { class: 'merkzettel-gruppe' }, s.felder ? 'Neu durch Vorschlag:' : null);
-      // Viele gewählte Zellen (z. B. der ganze Prüfbereich) als ein Merkzettel, Einzelnamen im Tooltip
+      // Viele Einträge als ein Merkzettel, Einzelnamen im Tooltip
       if (wahlListe.length > 6) {
-        var namen = wahlListe.map(function (w) { return s.felder ? codeName(s.liste, w) : zellKurz(w, s); }).join('; ');
-        gruppe.append(el('span', { class: 'merkzettel', title: namen }, anzahl(wahlListe.length, s.felder ? 'Zeile' : 'Zelle', s.felder ? 'Zeilen' : 'Zellen') + ' gewählt',
+        gruppe.append(el('span', { class: 'merkzettel', title: wahlListe.map(function (w) { return wahlName(w)[0]; }).join('; ') },
+          anzahl(wahlListe.length, 'Auswahl', 'Auswahlen') + ' aktiv',
           el('button', { type: 'button', 'aria-label': 'Eingrenzung aufheben', text: '×', onclick: function () {
             Z.zellen = []; Z.felder = []; Z.grenze = 150; zeichneModulansicht(); } })));
         wahlListe = [];
       }
       wahlListe.forEach(function (w) {
-        var lang = s.felder ? codeName(s.liste, w) : zellName(w, s);
-        var kurz = s.felder ? kuerzen(lang, 34) : zellKurz(w, s);
-        gruppe.append(el('span', { class: 'merkzettel', title: lang }, kurz,
-          el('button', { type: 'button', 'aria-label': 'Eingrenzung ' + lang + ' aufheben', text: '×', onclick: function () {
+        var namen = wahlName(w);
+        gruppe.append(el('span', { class: 'merkzettel', title: namen[1] }, namen[0],
+          el('button', { type: 'button', 'aria-label': 'Eingrenzung ' + namen[1] + ' aufheben', text: '×', onclick: function () {
             if (s.felder) Z.felder = Z.felder.filter(function (c) { return c !== w; });
             else Z.zellen = Z.zellen.filter(function (k) { return k !== w; });
             Z.grenze = 150; zeichneModulansicht();
           } })));
       });
-      if (wahlListe.length > 1 && wahlListe.length <= 6) gruppe.append(el('button', { type: 'button', class: 'textknopf', text: 'alle aufheben', onclick: function () {
+      if (wahlListe.length > 1) gruppe.append(el('button', { type: 'button', class: 'textknopf', text: 'alle aufheben', onclick: function () {
         Z.zellen = []; Z.felder = []; Z.grenze = 150; zeichneModulansicht(); } }));
       st.append(gruppe);
     }
-    if (finderAktiv()) st.append(el('button', { type: 'button', class: 'textknopf', text: 'Suche leeren', onclick: function () {
-      Z.suche = ''; Z.tag = ''; $('#suche').value = ''; $('#schlagwort').value = ''; zeichneModulansicht(); } }));
+    // Merkzettel der Schlagworte: je Gruppe einer ("R-Strategien: R1, R2 oder R3"), verbunden mit "und"
+    var tagListen = alleListen().filter(function (l) { return (Z.tags[l.ist] || []).length; });
+    if (tagListen.length) {
+      var tg = el('span', { class: 'merkzettel-gruppe' });
+      tagListen.forEach(function (l, i) {
+        var codes = Z.tags[l.ist];
+        var kurz = codes.length === 1 && !(l.id === 'r' || l.id === 'g') ? kuerzen(codeName(l, codes[0]), 30) : oderListe(codes.map(function (c) { return l.id === 'r' ? 'R' + c : String(c); }));
+        if (i > 0) tg.append(el('span', { class: 'und', text: 'und' }));
+        tg.append(el('span', { class: 'merkzettel', title: l.label + ': ' + oderListe(codes.map(function (c) { return codeName(l, c); })) }, l.label + ': ' + kurz,
+          el('button', { type: 'button', 'aria-label': 'Schlagworte ' + l.label + ' aufheben', text: '×', onclick: function () {
+            Z.tags[l.ist] = []; Z.grenze = 150; zeichneModulansicht(); } })));
+      });
+      st.append(tg);
+    }
+    if (Z.suche) st.append(el('button', { type: 'button', class: 'textknopf', text: 'Suche leeren', onclick: function () {
+      Z.suche = ''; $('#suche').value = ''; zeichneModulansicht(); } }));
 
     var rollen = leeren($('#liste-rollen'));
     if (!gefunden.length) {
-      rollen.append(el('p', { class: 'leerstand', text: mods.length ? 'Kein Modul passt zu Suche, Schlagwort oder Eingrenzung.' : 'Für diese Filter gibt es hier keine Module. Die Filter oben lassen sich zurücksetzen.' }));
+      rollen.append(el('p', { class: 'leerstand', text: mods.length ? 'Kein Modul passt zu Suche, Schlagworten oder Eingrenzung.' : 'Für diese Filter gibt es hier keine Module. Die Filter oben lassen sich zurücksetzen.' }));
       return;
     }
     if (modus() === 'bezug') zeichneTabelle(rollen, gefunden, F, s); else zeichneArbeitsliste(rollen, gefunden, F, s);
@@ -1820,42 +1983,68 @@ table { border-collapse: collapse; width: 100%; }
     zeile('Bewertbarkeit', BEWERTBARKEIT[m.bewertbarkeit]);
     blatt.append(st);
 
-    function abschnitt(titelText, wert, unsicher, begruendung, inhalte, extra) {
-      blatt.append(el('h3', { text: titelText }));
-      blatt.append(el('div', { class: 'einstufung' }, stufe(wert, 'b', unsicher),
-        wert == null ? 'nicht einstufbar' : 'Stufe ' + wert + ': ' + BEZUG[wert]));
-      if (unsicher) blatt.append(el('p', { class: 'klein', text: 'Grenzfall: Zwischen zwei Stufen wurde die höhere vergeben.' }));
-      if (begruendung) blatt.append(el('p', { text: begruendung }));
-      if (inhalte && inhalte.length) { blatt.append(el('p', { class: 'klein', text: 'Relevante Inhalte' })); blatt.append(aufzaehlung(inhalte)); }
-      anhaengen(blatt, extra);
+    // Ein Bereich (CE, E&E, SDG) als einklappbarer Abschnitt; die Kopfzeile zeigt die Stufen auch zugeklappt
+    function bereich(key, titelText, werte) {
+      var d = el('details', { class: 'bereich', 'data-bereich': key },
+        el('summary', null, el('span', { class: 'bereich-titel', text: titelText }), el('span', { class: 'bereich-werte' }, werte)));
+      d.open = !!Z.blattOffen[Z.bereich][key];
+      d.addEventListener('toggle', function () { Z.blattOffen[Z.bereich][key] = d.open; });
+      blatt.append(d);
+      return d;
     }
-    function anknuepfung(F, titelText) {
-      blatt.append(el('h3', { text: titelText }));
-      if (m[F.bezug] == null) { blatt.append(el('p', { class: 'klein', text: 'Ohne Bezugsstufe gibt es keine Anknüpfung.' })); return; }
+    function istZustand(ziel, wert, unsicher, begruendung, inhalte, extra) {
+      ziel.append(el('div', { class: 'einstufung' }, stufe(wert, 'b', unsicher),
+        wert == null ? 'nicht einstufbar' : 'Stufe ' + wert + ': ' + BEZUG[wert]));
+      if (unsicher) ziel.append(el('p', { class: 'klein', text: 'Grenzfall: Zwischen zwei Stufen wurde die höhere vergeben.' }));
+      if (begruendung) ziel.append(el('p', { text: begruendung }));
+      if (inhalte && inhalte.length) { ziel.append(el('p', { class: 'klein', text: 'Relevante Inhalte' })); ziel.append(aufzaehlung(inhalte)); }
+      anhaengen(ziel, extra);
+    }
+    // Andock-Zitate; nicht wörtlich in der Eingabe gefundene sind gekennzeichnet (Abgleich im Build-Skript)
+    function andock(einzahl, mehrzahl, liste) {
+      if (!liste || !liste.length) return null;
+      return [el('p', { class: 'klein', text: liste.length > 1 ? mehrzahl : einzahl }),
+        el('ul', { class: 'zitate' }, liste.map(function (z) {
+          return el('li', { class: z.ok === false ? 'fehlt' : null }, '„' + z.t + '“',
+            z.ok === false ? el('span', { class: 'zitat-hinweis', text: 'nicht wörtlich in der Eingabe gefunden' }) : null);
+        }))];
+    }
+    function anknuepfung(ziel, F) {
+      ziel.append(el('h4', { text: 'Anknüpfung' }));
+      if (m[F.bezug] == null) { ziel.append(el('p', { class: 'klein', text: 'Ohne Bezugsstufe gibt es keine Anknüpfung.' })); return; }
       var t = m[F.t], z = m[F.z];
-      blatt.append(el('div', { class: 'einstufung' }, stufe(m[F.bezug], 'b', m[F.u]), el('span', { class: 'pfeil', text: '→' }), stufe(z, 'b', m[F.zu]),
+      ziel.append(el('div', { class: 'einstufung' }, stufe(m[F.bezug], 'b', m[F.u]), el('span', { class: 'pfeil', text: '→' }), stufe(z, 'b', m[F.zu]),
         z == null ? 'kein Ziel-Bezug' : 'Ziel-Bezug ' + z + ': ' + BEZUG_KURZ[z]));
       if (t) {
-        blatt.append(el('div', { class: 'einstufung', style: 'margin-top:8px' }, tiefeChip(t), 'Eingriffstiefe ' + t + ': ' + TIEFE[t]));
-        blatt.append(el('p', { class: 'klein', text: TIEFE_LANG[t] }));
-        if (m[F.zu]) blatt.append(el('p', { class: 'klein', text: 'Grenzfall: Der Ziel-Bezug wurde niedriger angesetzt.' }));
-        blatt.append(el('p', { text: m[F.v] || 'Kein Vorschlagstext hinterlegt.' }));
-        F.listen.forEach(function (l) { anhaengen(blatt, marken(l.label + ' des Vorschlags (neu gegenüber heute markiert)', m[l.ank], l, m[l.ist] || [])); });
+        ziel.append(el('div', { class: 'einstufung', style: 'margin-top:8px' }, tiefeChip(t), 'Eingriffstiefe ' + t + ': ' + TIEFE[t]));
+        ziel.append(el('p', { class: 'klein', text: TIEFE_LANG[t] }));
+        if (m[F.zu]) ziel.append(el('p', { class: 'klein', text: 'Grenzfall: Der Ziel-Bezug wurde niedriger angesetzt.' }));
+        anhaengen(ziel, andock('Andockpunkt in den Inhalten', 'Andockpunkte in den Inhalten', m[F.ai]));
+        anhaengen(ziel, andock('Andockpunkt in den Qualifikationszielen', 'Andockpunkte in den Qualifikationszielen', m[F.aq]));
+        ziel.append(el('p', { class: 'klein', text: 'Vorschlag' }));
+        ziel.append(el('p', { style: 'margin-top:2px', text: m[F.v] || 'Kein Vorschlagstext hinterlegt.' }));
+        if (m[F.fu]) ziel.append(el('p', { class: 'klein', text: 'Fachübergreifend angelegt: Damit ist Ziel-Bezug 5 erreichbar (von Stufe 3 mit Tiefe 4 oder von Stufe 4 mit Tiefe 3).' }));
+        F.listen.forEach(function (l) { anhaengen(ziel, marken(l.label + ' des Vorschlags (neu gegenüber heute markiert)', m[l.ank], l, m[l.ist] || [])); });
       } else {
-        blatt.append(el('p', { class: 'klein', text: 'Kein Vorschlag: Für dieses Modul wurde keine fachlich begründete Anknüpfung gefunden.' }));
+        ziel.append(el('p', { class: 'klein', text: 'Kein Vorschlag: Für dieses Modul wurde keine fachlich begründete Anknüpfung gefunden.' }));
       }
+    }
+    function kopfwerte(F) {
+      return [stufe(m[F.bezug], 'b', m[F.u]), m[F.bezug] != null && m[F.z] != null && m[F.t] ? [el('span', { class: 'pfeil', text: '→' }), stufe(m[F.z], 'b', m[F.zu])] : null];
     }
     if (BEREICHE.ce) {
       var C = domainFelder('ce');
-      abschnitt('Kreislaufwirtschaft (CE)', m.ce, m.ce_u, m.ce_beg, m.ce_inh, C.listen.map(function (l) { return marken(l.label, m[l.ist], l); }));
-      anknuepfung(C, 'Anknüpfung Kreislaufwirtschaft');
-      abschnitt('Elektro- und Elektronikindustrie (E&E)', m.ee, m.ee_u, m.ee_beg, m.ee_inh,
-        [marken('Fachgebiete', m.ee_fg, { namen: EE_FG, mitCode: true })]);
+      var dCe = bereich('ce', 'Kreislaufwirtschaft (CE)', kopfwerte(C));
+      istZustand(dCe, m.ce, m.ce_u, m.ce_beg, m.ce_inh, C.listen.map(function (l) { return marken(l.label, m[l.ist], l); }));
+      anknuepfung(dCe, C);
+      var dEe = bereich('ee', 'Elektro- und Elektronikindustrie (E&E)', stufe(m.ee, 'b', m.ee_u));
+      istZustand(dEe, m.ee, m.ee_u, m.ee_beg, m.ee_inh, [marken('E&E-Fachgebiete', m.ee_fg, LISTEN.fg)]);
     }
     if (BEREICHE.sdg) {
       var S = domainFelder('sdg');
-      abschnitt('UN-Nachhaltigkeitsziele (SDG)', m.sdg, m.sdg_u, m.sdg_beg, m.sdg_inh, S.listen.map(function (l) { return marken(l.label, m[l.ist], l); }));
-      anknuepfung(S, 'Anknüpfung Nachhaltigkeit (SDG)');
+      var dSdg = bereich('sdg', 'UN-Nachhaltigkeitsziele (SDG)', kopfwerte(S));
+      istZustand(dSdg, m.sdg, m.sdg_u, m.sdg_beg, m.sdg_inh, S.listen.map(function (l) { return marken(l.label, m[l.ist], l); }));
+      anknuepfung(dSdg, S);
     }
     if (m.ziele || m.inhalte) {
       blatt.append(el('details', null, el('summary', { text: 'Qualifikationsziele und Inhalte laut Modulhandbuch' }),
@@ -2246,7 +2435,9 @@ table { border-collapse: collapse; width: 100%; }
   });
   document.querySelectorAll('input[name="bereich"]').forEach(function (r) {
     r.addEventListener('change', function () {
-      Z.bereich = r.value; Z.zellen = []; Z.felder = []; Z.tag = ''; Z.grenze = 150;
+      Z.bereich = r.value; Z.zellen = []; Z.felder = []; Z.grenze = 150;
+      // Ein offenes Modulblatt übernimmt die Klappstellung des neuen Themenbereichs
+      blatt.querySelectorAll('details.bereich').forEach(function (d) { d.open = !!Z.blattOffen[Z.bereich][d.getAttribute('data-bereich')]; });
       Z.sortierung = { key: finde(xOptionen(Z.bereich), Z.xachse[Z.bereich]).feld, dir: -1 };
       zeichne();
     });
@@ -2269,37 +2460,84 @@ table { border-collapse: collapse; width: 100%; }
     var wert = ev.target.value;
     suchTakt = setTimeout(function () { Z.suche = wert.trim(); Z.grenze = 150; zeichneModulansicht(); }, 120);
   });
-  $('#schlagwort').addEventListener('change', function (ev) { Z.tag = ev.target.value; Z.grenze = 150; zeichneModulansicht(); });
   $('#kennzahl').addEventListener('change', function (ev) { Z.kennzahl = ev.target.value; zeichneVergleich(); });
   document.querySelectorAll('input[name="skala"]').forEach(function (r) { r.addEventListener('change', function () { Z.skala = r.value; zeichneVergleich(); }); });
   document.querySelectorAll('input[name="gewicht"]').forEach(function (r) { r.addEventListener('change', function () { Z.gewicht = r.value; zeichneVergleich(); }); });
   document.querySelectorAll('input[name="form"]').forEach(function (r) { r.addEventListener('change', function () { Z.form = r.value; zeichneVergleich(); }); });
   $('#sg-filter').addEventListener('input', function (ev) { Z.sgFilter = ev.target.value; zeichneVergleich(); });
-  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') { if (!sgKlappe.hidden) schliesseSg(true); else schliesseModul(); } });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape') return;
+    if (!sgKlappe.hidden) schliesseSg(true); else if (!swKlappe.hidden) schliesseSw(true); else schliesseModul();
+  });
 
-  // Schlagworte: nur Codes, die in der aktuellen Auswahl vorkommen (Anzahl in Klammern ist dynamisch).
-  function aktualisiereSchlagwortListe(s, F) {
-    var basis = sgModule().filter(inAuswahl).filter(trifftSuche).filter(function (m) { return inZelle(m, s, F); });
-    // Alle Kategorienlisten der vorliegenden Auswertungen, die des gewählten Themenbereichs zuerst
-    var gruppen = [];
+  // Schlagwortfilter. Alle Kategorienlisten der vorliegenden Auswertungen, die des gewählten Themenbereichs
+  // zuerst. Die Zahl je Eintrag zählt die Module der aktuellen Auswahl (Filter, Suche, Zellen), die mit
+  // diesem Eintrag zuträfen, d. h. unter den Schlagworten der anderen Gruppen (Facettenzählung).
+  function alleListen() {
+    var out = [];
     (Z.bereich === 'sdg' ? ['sdg', 'ce'] : ['ce', 'sdg']).forEach(function (b) {
-      if (BEREICHE[b]) LISTEN_JE_BEREICH[b].forEach(function (k) { var l = LISTEN[k]; gruppen.push([l.ist, l.label, l]); });
+      if (BEREICHE[b]) LISTEN_JE_BEREICH[b].forEach(function (k) { out.push(LISTEN[k]); });
     });
-    var wahl = $('#schlagwort'), vorher = wahl.value;
-    leeren(wahl);
-    wahl.append(el('option', { value: '', text: 'Alle Schlagworte' }));
-    gruppen.forEach(function (g) {
-      var zaehler = {};
-      basis.forEach(function (m) { (m[g[0]] || []).forEach(function (c) { zaehler[c] = (zaehler[c] || 0) + 1; }); });
-      var codes = Object.keys(zaehler).map(Number).sort(function (a, b) { return a - b; });
-      if (!codes.length) return;
-      var og = el('optgroup', { label: g[1] });
-      codes.forEach(function (c) { og.append(el('option', { value: g[0] + ':' + c, text: codeName(g[2], c) + ' (' + zaehler[c] + ')' })); });
-      wahl.append(og);
-    });
-    wahl.value = vorher;
-    if (wahl.value !== vorher) Z.tag = '';
+    return out;
   }
+  function oderListe(teile) { return teile.length < 2 ? teile.join('') : teile.slice(0, -1).join(', ') + ' oder ' + teile[teile.length - 1]; }
+  var swKnopf = $('#sw-knopf'), swKlappe = $('#sw-klappe'), swSuche = $('#sw-suche'), swGruppen = $('#sw-gruppen'), swLetzte = null;
+  function baueSchlagwortKlappe() {
+    leeren(swGruppen);
+    alleListen().forEach(function (l) {
+      var zurueck = el('button', { type: 'button', class: 'textknopf', text: 'Auswahl aufheben', onclick: function () { Z.tags[l.ist] = []; Z.grenze = 150; zeichneModulansicht(); } });
+      var sek = el('section', { class: 'sw-gruppe', 'data-feld': l.ist }, el('div', { class: 'sw-kopf' }, el('b', { text: l.label }), zurueck));
+      for (var c = l.min; c <= l.max; c++) (function (c) {
+        var cb = el('input', { type: 'checkbox', value: c });
+        cb.addEventListener('change', function () {
+          var a = (Z.tags[l.ist] || []).filter(function (q) { return q !== c; });
+          if (cb.checked) a.push(c);
+          Z.tags[l.ist] = a.sort(function (x, y) { return x - y; }); Z.grenze = 150; zeichneModulansicht();
+        });
+        sek.append(el('label', { class: 'sw-eintrag', 'data-text': klein(l.label + ' ' + codeName(l, c)) }, cb,
+          el('span', { class: 'sw-name', text: codeName(l, c) }), el('small', { class: 'sw-zahl' })));
+      })(c);
+      swGruppen.append(sek);
+    });
+  }
+  function filtereSw() {
+    var q = klein(swSuche.value).trim();
+    swGruppen.querySelectorAll('.sw-gruppe').forEach(function (sek) {
+      var sichtbar = 0;
+      sek.querySelectorAll('.sw-eintrag').forEach(function (lab) { var ok = !q || lab.getAttribute('data-text').indexOf(q) >= 0; lab.hidden = !ok; if (ok) sichtbar++; });
+      sek.hidden = !sichtbar;
+    });
+  }
+  function aktualisiereSchlagwortListe(s, F) {
+    swLetzte = [s, F];
+    var n = 0;
+    Object.keys(Z.tags).forEach(function (f) { n += Z.tags[f].length; });
+    $('#sw-knopf-text').textContent = n ? 'Schlagworte: ' + n + ' gewählt' : 'Schlagworte';
+    swKnopf.classList.toggle('aktiv', n > 0);
+    if (swKlappe.hidden) return;
+    var basis = sgModule().filter(inAuswahl).filter(trifftSuche).filter(function (m) { return inZelle(m, s, F); });
+    swGruppen.querySelectorAll('.sw-gruppe').forEach(function (sek) {
+      var feld = sek.getAttribute('data-feld'), gewaehlt = Z.tags[feld] || [], zaehler = {};
+      basis.forEach(function (m) { if (trifftTags(m, feld)) (m[feld] || []).forEach(function (c) { zaehler[c] = (zaehler[c] || 0) + 1; }); });
+      sek.querySelectorAll('.sw-eintrag').forEach(function (lab) {
+        var cb = lab.querySelector('input'), c = +cb.value, k = zaehler[c] || 0;
+        cb.checked = gewaehlt.indexOf(c) >= 0;
+        lab.querySelector('.sw-zahl').textContent = ganz(k);
+        lab.classList.toggle('leer', !k && !cb.checked);
+      });
+      sek.querySelector('.sw-kopf .textknopf').hidden = !gewaehlt.length;
+    });
+  }
+  function oeffneSw() {
+    baueSchlagwortKlappe();
+    swKlappe.hidden = false; swKnopf.setAttribute('aria-expanded', 'true'); swSuche.value = ''; filtereSw();
+    if (swLetzte) aktualisiereSchlagwortListe(swLetzte[0], swLetzte[1]);
+    swSuche.focus();
+  }
+  function schliesseSw(fokus) { if (swKlappe.hidden) return; swKlappe.hidden = true; swKnopf.setAttribute('aria-expanded', 'false'); if (fokus) swKnopf.focus(); }
+  swKnopf.addEventListener('click', function () { if (swKlappe.hidden) oeffneSw(); else schliesseSw(false); });
+  swSuche.addEventListener('input', filtereSw);
+  document.addEventListener('pointerdown', function (ev) { if (!swKlappe.hidden && !$('#sw-feld').contains(ev.target)) schliesseSw(false); });
 
   // Lesehilfe, Kopf und Fuß
   BEZUG.forEach(function (t, i) { $('#lh-bezug').append(el('li', null, stufe(i, 'b'), el('span', { text: t }))); });
