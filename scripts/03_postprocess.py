@@ -18,7 +18,7 @@ import csv
 import re
 import argparse
 
-from _common import REPO_ROOT, collect_input_paths
+from _common import REPO_ROOT, collect_input_paths, long_path
 
 # 29.09.26: (Matthias) v0.2 - Neuentwurf: Chunks werden über modules/*.json
 # wiedergefunden, mit den beim Preprocessing entfernten Metadaten
@@ -151,7 +151,7 @@ def lese_json_datei(json_datei):
 
     try:
 
-        with open(json_datei, "r", encoding="utf-8") as f:
+        with open(long_path(json_datei), "r", encoding="utf-8") as f:
             return json.load(f)
 
     except json.JSONDecodeError as e:
@@ -645,7 +645,7 @@ def erstelle_csv(csv_datei, module_liste):
                 gesehen.add(schluessel)
                 fieldnames.append(schluessel)
 
-    with open(csv_datei, "w", encoding="utf-8-sig", newline="") as f:
+    with open(long_path(csv_datei), "w", encoding="utf-8-sig", newline="") as f:
 
         writer = csv.DictWriter(
             f,
@@ -762,7 +762,7 @@ def main():
 
             if dir_merged_chunks:
                 fp_tmp = os.path.join(dir_merged_chunks, f"{basisname}_unchunked.json")
-                with open(fp_tmp, "w", encoding="utf-8") as f:
+                with open(long_path(fp_tmp), "w", encoding="utf-8") as f:
                     json.dump(bewertete_module, f, ensure_ascii=False, indent=2)
                 print(f"  [{dir_llm_data}] Zusammengefügt (--keep-merged-chunks): {fp_tmp}")
 
@@ -777,7 +777,7 @@ def main():
 
         fp_json = os.path.join(args.output, f"{modulhandbuch_name}_rated.json")
 
-        with open(fp_json, "w", encoding="utf-8") as f:
+        with open(long_path(fp_json), "w", encoding="utf-8") as f:
             json.dump(ergebnis, f, ensure_ascii=False, indent=2)
 
         print(f"  JSON erstellt: {fp_json}")

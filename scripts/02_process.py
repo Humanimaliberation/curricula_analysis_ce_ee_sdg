@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from openai import OpenAI
 from pathlib import Path
 
-from _common import collect_input_paths
+from _common import collect_input_paths, long_path
 
 DEFAULT_MODEL = "gpt-5-mini"  # e.g. "gpt-5.5" / "gpt-5-mini" / "gpt-4o" / "anthropic/claude-opus-4-8"
 DEFAULT_BASE_URL = "https://hub.ki.fh-swf.de/v1"
@@ -204,7 +204,7 @@ def _would_skip_file(filename, output_dir, tag, model, save_raw, overwrite):
     if overwrite:
         return False
     _, fp_out, fp_raw_out = _output_paths(filename, output_dir, tag, model, save_raw)
-    return fp_out.exists() or (fp_raw_out is not None and fp_raw_out.exists())
+    return long_path(fp_out).exists() or (fp_raw_out is not None and long_path(fp_raw_out).exists())
 
 
 def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
@@ -212,15 +212,15 @@ def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
     filename = fp_in.name
     fp_dir_out, fp_out, fp_raw_out = _output_paths(filename, output_dir, tag, model, save_raw)
 
-    if fp_out.exists() and not overwrite:
+    if long_path(fp_out).exists() and not overwrite:
         print(f"SKIP: {filename} \n-> output already exists: {fp_out}\n(use --overwrite to force)")
         return None
 
-    if fp_raw_out is not None and fp_raw_out.exists() and not overwrite:
+    if fp_raw_out is not None and long_path(fp_raw_out).exists() and not overwrite:
         print(f"SKIP: {filename} \n-> raw output already exists: {fp_raw_out}\n(use --overwrite to force)")
         return None
 
-    module_text = fp_in.read_text(encoding="utf-8") # read module JSON file as raw text
+    module_text = long_path(fp_in).read_text(encoding="utf-8") # read module JSON file as raw text
     input_modules = json.loads(module_text)
     if not isinstance(input_modules, list):
         raise ValueError(f"Input file must contain a JSON array of modules: {filename}")
@@ -235,14 +235,14 @@ def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
         f"Modulliste:\n{module_text}"
     )
 
-    fp_dir_out.mkdir(parents=True, exist_ok=True)
+    long_path(fp_dir_out).mkdir(parents=True, exist_ok=True)
     if fp_raw_out is not None:
-        fp_raw_out.parent.mkdir(parents=True, exist_ok=True)
+        long_path(fp_raw_out).parent.mkdir(parents=True, exist_ok=True)
 
     raw, usage_line, call_cost = api_call(model, api_key, base_url, systemprompt, message)
     if fp_raw_out is not None:
         # Save model text as-is for easier debugging (no extra JSON escaping).
-        fp_raw_out.write_text(raw, encoding="utf-8")
+        long_path(fp_raw_out).write_text(raw, encoding="utf-8")
 
     parsed = json.loads(raw)
     if isinstance(parsed, dict) and isinstance(parsed.get("modules"), list):
@@ -262,7 +262,7 @@ def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
             "(rerun with --save-raw to keep the raw response for inspection)."
         )
 
-    fp_out.write_text(json.dumps(parsed_modules, indent=4, ensure_ascii=False), encoding="utf-8")
+    long_path(fp_out).write_text(json.dumps(parsed_modules, indent=4, ensure_ascii=False), encoding="utf-8")
 
     print(f"OK ({len(parsed_modules)} Module analysiert): {filename}")
     print(f"Output saved to: {fp_out}")

@@ -9,6 +9,7 @@ working directory, and the shared run_info.json manifest writer used by run.py.
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 
@@ -45,7 +46,12 @@ def collect_input_paths(inputs, pattern="*.json"):
         if p.is_file():
             _add(p)
         elif p.is_dir():
-            for match in sorted(p.glob(pattern)):
+            # Sort by filename string, not by Path comparison: PureWindowsPath
+            # compares case-insensitively while PurePosixPath is case-sensitive,
+            # so plain `sorted(p.glob(pattern))` silently reorders files (e.g.
+            # "cid_..." vs "Modulhandbuch ...") depending on the OS. Sorting by
+            # name as a str gives the same, platform-independent order everywhere.
+            for match in sorted(p.glob(pattern), key=lambda fp: fp.name):
                 _add(match)
         else:
             raise FileNotFoundError(f"Input path not found: {p}")
@@ -76,9 +82,42 @@ def derive_prompt_id(prompt_path) -> str:
     return p.name
 
 
+def long_path(path) -> Path:
+    r"""
+    Returns a Windows "extended-length" path (`\\?\...` prefix) for use in
+    filesystem calls (open/read_text/write_text/mkdir/exists), so the legacy
+    260-character MAX_PATH limit doesn't apply - even if the OS-level opt-in
+    (registry `LongPathsEnabled`) isn't set on the machine. Chunk/output
+    filenames in this pipeline are built from module list names and can get
+    long enough (base folder + "out_<tag>_<model>_" prefix + original name)
+    to cross that limit, which Windows then reports as a generic
+    FileNotFoundError - for the *output* path, even while writing/reading it,
+    which is easy to mistake for a sync or permissions problem.
+
+    No-op on non-Windows platforms. `path` must already be absolute (or
+    resolvable); relative paths and the bare 260-char check don't interact
+    with `\\?\` - Windows resolves relative paths to absolute ones internally
+    before ever checking the length, so passing a relative path here wouldn't
+    help and `.resolve()`/`os.path.abspath()` don't add the prefix on their own.
+
+    Only use the result for I/O calls - for anything shown to the user
+    (print/logging/run_info.json), keep using the original, unprefixed Path,
+    since `\\?\` paths print as the raw, hard-to-read form.
+    """
+    if os.name != "nt":
+        return Path(path)
+    p = Path(path).resolve()
+    s = str(p)
+    if s.startswith("\\\\?\\"):
+        return p
+    if s.startswith("\\\\"):  # UNC-Pfad (Netzlaufwerk), z.B. \\server\share\...
+        return Path("\\\\?\\UNC\\" + s.lstrip("\\"))
+    return Path("\\\\?\\" + s)
+
+
 def write_run_info(output_dir, info: dict) -> Path:
     """Writes/overwrites the run_info.json manifest at the root of a run's output directory."""
     fp = Path(output_dir) / "run_info.json"
-    fp.parent.mkdir(parents=True, exist_ok=True)
-    fp.write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
+    long_path(fp).parent.mkdir(parents=True, exist_ok=True)
+    long_path(fp).write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     return fp

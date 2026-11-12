@@ -20,7 +20,7 @@ import json
 import re
 import os
 
-from _common import REPO_ROOT, collect_input_paths
+from _common import REPO_ROOT, collect_input_paths, long_path
 
 # ---------------------------------------------------------------------------
 # Konfiguration (Default-Werte, über Kommandozeile mit argparse überschreibbar)
@@ -124,7 +124,7 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
         <dir_out>/<basename_ohne_endung>/chunk_<n>_of_<N>.json
     """
 
-    with open(fp_in, "r", encoding="utf-8") as f:
+    with open(long_path(fp_in), "r", encoding="utf-8") as f:
         data = json.load(f)
 
     studiengang = data.get("studiengang", "")
@@ -133,7 +133,7 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
 
     basename = os.path.splitext(os.path.basename(fp_in))[0]
     dir_not_found = os.path.join(dir_out, "_ohne_zuordnung")
-    os.makedirs(dir_out, exist_ok=True)
+    os.makedirs(long_path(dir_out), exist_ok=True)
 
     print(f"[{basename}] Studiengang: {studiengang}")
 
@@ -145,16 +145,16 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
 
         filtered_modules = [merge_studiengaenge(filter_module(m, blacklist)) for m in chunk_modules]
 
-        with open(fp_out, "w", encoding="utf-8") as f_out:
+        with open(long_path(fp_out), "w", encoding="utf-8") as f_out:
             json.dump(filtered_modules, f_out, ensure_ascii=False, indent=2)
         
         print(f"  -> Chunk {chunk} von {chunks} geschrieben nach: {dir_out}")
 
     if modules_not_found:
         # optional: separat protokollieren, welche Module nicht gefunden wurden
-        os.makedirs(dir_not_found, exist_ok=True)
+        os.makedirs(long_path(dir_not_found), exist_ok=True)
         fp_not_found = os.path.abspath(os.path.join(dir_not_found, f"{basename}_ohne_zuordnung.json"))
-        with open(fp_not_found, "w", encoding="utf-8") as f_out:
+        with open(long_path(fp_not_found), "w", encoding="utf-8") as f_out:
             json.dump(modules_not_found, f_out, ensure_ascii=False, indent=2)
         print(f"  -> {len(modules_not_found)} nicht gefundene Module protokolliert in "
               f"{fp_not_found}")

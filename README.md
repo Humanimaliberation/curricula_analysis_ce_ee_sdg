@@ -41,28 +41,21 @@ archive/legacy_runs/        # Läufe von vor der Umstellung auf run.py, nicht me
 
 Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 
-- `-i`/`--input`: primäre Eingabe. Akzeptiert eine oder mehrere Dateien und/oder Ordner gemischt
-  (z.B. um nur eine Teilmenge der Modullisten zu verarbeiten statt immer eines ganzen Ordners).
-- `-o`/`--output`: Zielverzeichnis. Bei den Schritt-Skripten (01-04) immer Pflichtangabe (kein
-  stiller Default), weil die Ausgabe immer zu einem bestimmten Lauf gehört; nur die beiden
-  Skripte, die den langlebigen Bestand in `modules/` pflegen (00_xml2json, 00_auswahl), haben
-  sinnvolle Standardpfade.
-- Debug-/Zwischendateien (rohe LLM-Antwort, wieder zusammengefügte Chunks vor der Anreicherung)
-  werden nur auf Wunsch gespeichert (`--save-raw`, `--keep-merged-chunks`) und ihr Pfad wird
-  automatisch aus `--output` abgeleitet (z.B. `<output>/_raw/`), statt eine eigene, mitzupflegende
-  Ordnerangabe zu verlangen.
+- `-i`/`--input`: primäre Eingabe. Akzeptiert eine oder mehrere Dateien und/oder Ordner gemischt (z.B. um nur eine Teilmenge der Modullisten zu verarbeiten statt immer eines ganzen Ordners).
+- `-o`/`--output`: Zielverzeichnis. Bei den Schritt-Skripten (01-04) immer Pflichtangabe (kein stiller Default), weil die Ausgabe immer zu einem bestimmten Lauf gehört; nur die beiden Skripte, die den langlebigen Bestand in `modules/` pflegen (00_xml2json, 00_auswahl), haben sinnvolle Standardpfade.
+- Debug-/Zwischendateien (rohe LLM-Antwort, wieder zusammengefügte Chunks vor der Anreicherung) werden nur auf Wunsch gespeichert (`--save-raw`, `--keep-merged-chunks`) und ihr Pfad wird automatisch aus `--output` abgeleitet (z.B. `<output>/_raw/`), statt eine eigene, mitzupflegende Ordnerangabe zu verlangen.
 
-| Skript                                     | Input                                                                  | Output                                       | Beschreibung                                                                                                                                      |
-|----------------------------------------------|---------------------------------------------------------------------------|-------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| – (PDF-Extraktion, extern)                  | –                                                                       | `modules/pdf2json/`                           | Quell-JSONs je Modulhandbuch, unverändert                                                                                                        |
-| `scripts/00_xml2json.py`                    | `modules/xml/`                                                          | `modules/xml2json/`                           | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                                                                         |
-| `scripts/00_auswahl_modulhandbuecher.py`    | `modules/xml2json/` + `modules/pdf2json/`                               | `modules/selection/`                          | Je Studiengang ein aktuelles Modulhandbuch auswählen (Exa vor PDF, Dubletten zusammenführen)                                                     |
-| `scripts/01_preprocess.py`                  | `modules/selection/` (Default)                                          | `output_<run-tag>/01_chunks/`                 | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                               |
-| `scripts/02_process.py`                     | `output_<run-tag>/01_chunks/`                                            | `output_<run-tag>/02_llm_output/<prompt-tag>/`| Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                              |
-| `scripts/03_postprocess.py`                 | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output_<run-tag>/03_modules_enhanced/`  | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
-| `scripts/04_dashboard.py`                   | `output_<run-tag>/03_modules_enhanced/`                                  | `output_<run-tag>/04_dashboard/`              | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                            |
+| Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
+|------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| – (PDF-Extraktion, extern)               | –                                                                             | `modules/pdf2json/`                            | Quell-JSONs je Modulhandbuch, unverändert                                                                                                                                       |
+| `scripts/00_xml2json.py`                 | `modules/xml/`                                                                | `modules/xml2json/`                            | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                                                                                                        |
+| `scripts/00_auswahl_modulhandbuecher.py` | `modules/xml2json/` + `modules/pdf2json/`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen (Exa vor PDF, Dubletten zusammenführen)                                                                                    |
+| `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
+| `scripts/02_process.py`                  | `output_<run-tag>/01_chunks/`                                                 | `output_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
+| `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output_<run-tag>/03_modules_enhanced/`        | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
+| `scripts/04_dashboard.py`                | `output_<run-tag>/03_modules_enhanced/`                                       | `output_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
 
-**Kompletter Durchlauf (`run.py`)**:
+**Kompletter Durchlauf (**`run.py`**)**:
 
 ```bash
 #pip install -r requirements.txt
@@ -129,19 +122,19 @@ In Ordner `02_llm_output/` Module mit mindest `ce.bezug` Wert finden (quick and 
 
 # Logs
 
-######
+###### 
 
 Hinweis: Die Logs unten sind ein historisches, chronologisches Protokoll - die darin
 verwendeten Skriptpfade/Ordnernamen (`00_xml2json.py`, `00_modulliste_all_20261109/`,
 `systemprompt_ce_v0_8.md`, ...) entsprechen dem Stand VOR der Umstrukturierung vom
 10.11.26 (siehe oben) und werden hier nicht nachträglich umgeschrieben.
 
-
 ## Run 10.11.2026, prompt v0.8, gpt-5.5 xml2json (exa) + pdfjson datasource selection
 
 Selben Ausgangsdaten wie Run vom 09.11.2026
 
 Run with:
+
 ```bash
 # 0., 1. same data as run 20261109
 # 2. Process modules via LLM (24 files für ABWL Teilzeit und AI dual)
@@ -154,12 +147,10 @@ python 03_postprocess.py --dir_modules 03_ergebnisse_20261110_ce --dir_llm_data 
 python 04_build_dashboard.py --dir-input 03_ergebnisse_20261110_ce_sdg --dir-output 04_grafiken_20261110
 ```
 
-
-
-
 ## Run 09.11.2026, prompt v0.7, gpt-5.5, xml2json (exa) + pdfjson datasource selection
 
 Run with:
+
 ```bash
 # 0. Select module handbooks from pdf2json and xml2json sources
 python 00_auswahl_modulhandbuecher.py --ueberschreiben --exa-tabelle ./Studiengaenge_20261106_Exa_Zuordnung_Übersicht.xlsx --pdf-tabelle ./Studiengaenge_20261109_json_files_dashboard_databank.xlsx
@@ -176,13 +167,11 @@ python 04_build_dashboard.py --dir-input 03_ergebnisse_20261109_ce_sdg --dir-out
 ```
 
 Out of Budget (Note: Argument `--stop-after FILES` nicht `--stop-after MODULES`, 300 war viel zu hoch angesetzt.)
+
 ```
 CE:  Summary: 32 file(s), 306 module(s) processed, total budget used: $7.6851
 SDG: Summary: 28 file(s), 271 module(s) processed, total budget used: $6.3347
 ```
-
-
-
 
 ## SDG Run (Partial) prompt_sdg_v0_2_gpt-5.5 [08.10.2026]
 
@@ -341,16 +330,11 @@ v9_1:
 
 [10.11.2026]: Repo umstrukturiert (s. Workflow oben für Details):
 
-- Scripte nach `scripts/` verschoben, Prompts nach `prompts/` (Prompt-Dateien umbenannt von
-  `systemprompt_*.md` zu `prompt_*.md`), Moduldaten nach `modules/{xml,xml2json,pdf,pdf2json,selection}/`
-- Einheitliches `-i/--input` (mehrere Dateien/Ordner möglich) und `-o/--output` (bei 01-04 ohne
-  stillen Default) über alle Scripte
-- `02_process.py`: rohe LLM-Antwort nur noch auf Wunsch gespeichert (`--save-raw`, abgeleiteter
-  Pfad `<output>/_raw/` statt eigener `--dir-raw`-Angabe); `--out-id` → `--tag` (Pflichtangabe)
-- `03_postprocess.py`: `-d/--data` akzeptiert mehrere LLM-Daten-Ordner in einem Aufruf (ersetzt
-  das Verketten zweier Aufrufe für z.B. CE + SDG); `--dir_tmp` → optional `--keep-merged-chunks`
-- Neu: `run.py` orchestriert Schritte 0-4 in einem Aufruf, schreibt nach `output_<run-tag>/`
-  inkl. `run_info.json`-Manifest; ältere, nicht mehr gepflegte Läufe liegen unter `archive/legacy_runs/`
+- Scripte nach `scripts/` verschoben, Prompts nach `prompts/` (Prompt-Dateien umbenannt von `systemprompt_*.md` zu `prompt_*.md`), Moduldaten nach `modules/{xml,xml2json,pdf,pdf2json,selection}/`
+- Einheitliches `-i/--input` (mehrere Dateien/Ordner möglich) und `-o/--output` (bei 01-04 ohne stillen Default) über alle Scripte
+- `02_process.py`: rohe LLM-Antwort nur noch auf Wunsch gespeichert (`--save-raw`, abgeleiteter Pfad `<output>/_raw/` statt eigener `--dir-raw`-Angabe); `--out-id` → `--tag` (Pflichtangabe)
+- `03_postprocess.py`: `-d/--data` akzeptiert mehrere LLM-Daten-Ordner in einem Aufruf (ersetzt das Verketten zweier Aufrufe für z.B. CE + SDG); `--dir_tmp` → optional `--keep-merged-chunks`
+- Neu: `run.py` orchestriert Schritte 0-4 in einem Aufruf, schreibt nach `output_<run-tag>/` inkl. `run_info.json`-Manifest; ältere, nicht mehr gepflegte Läufe liegen unter `archive/legacy_runs/`
 - Neu: `requirements.txt` statt `try/except ImportError`-Workaround in `00_auswahl_modulhandbuecher.py`
 
 [29.09.2026]: Update! Umbenennung der Scripte mit nummerierten Präfixes (s. Tabelle oben unter Workflow)!
