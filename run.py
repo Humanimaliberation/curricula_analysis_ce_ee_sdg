@@ -116,6 +116,16 @@ def parse_args() -> argparse.Namespace:
              "(default: scripts/02_process.py's own default).",
     )
     parser.add_argument(
+        "--openai-api-key", metavar="KEY",
+        help="Step 2 only: forwarded to scripts/02_process.py's --openai-api-key, overriding "
+             "the OPENAI_API_KEY environment variable. Never printed here to avoid leaking secrets.",
+    )
+    parser.add_argument(
+        "--base-url", metavar="URL",
+        help="Step 2 only: forwarded to scripts/02_process.py's --base-url, overriding the "
+             "OPENAI_API_BASE_URL environment variable (falls back to 02_process.py's own default).",
+    )
+    parser.add_argument(
         "--chunksize", type=_positive_int, metavar="N",
         help="Step 1 only: number of modules per chunk sent to the LLM in one call "
              "(default: scripts/01_preprocess.py's own default).",
@@ -209,6 +219,8 @@ def _display(value) -> str:
     The actual argv passed to subprocess.run() is never touched - it stays
     absolute, since each step runs as a subprocess inheriting whatever CWD the
     caller happened to invoke run.py from, not necessarily the repo root."""
+    if "://" in str(value):
+        return str(value)  # e.g. --base-url: not a path, don't mangle it via Path()
     try:
         return str(Path(value).resolve().relative_to(REPO_ROOT))
     except ValueError:
@@ -216,7 +228,11 @@ def _display(value) -> str:
 
 
 def _run(cmd, dry_run):
-    printable = " ".join(_display(c) for c in cmd)
+    parts = [_display(c) for c in cmd]
+    for i, part in enumerate(parts[:-1]):
+        if part == "--openai-api-key":
+            parts[i + 1] = "***"  # never print the API key, even in --dry-run previews
+    printable = " ".join(parts)
     print(f"$ {printable}")
     if dry_run:
         return
@@ -298,6 +314,10 @@ def main():
             ]
             if args.model:
                 cmd += ["--model", args.model]
+            if args.openai_api_key:
+                cmd += ["--openai-api-key", args.openai_api_key]
+            if args.base_url:
+                cmd += ["--base-url", args.base_url]
             if args.max_workers:
                 cmd += ["--max-workers", str(args.max_workers)]
             if args.stop_after:
