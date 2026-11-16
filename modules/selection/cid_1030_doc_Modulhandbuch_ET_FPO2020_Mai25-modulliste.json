@@ -1,5 +1,59 @@
 {
   "studiengang": "Bachelor Elektrotechnik / Elektrotechnik dual praxisintegrierend / Elektrotechnik dual ausbildungsintegrierend",
+  "studiengang_meta": {
+    "course_id": "1030",
+    "name": "Elektrotechnik B.Eng.",
+    "fachbereich": "Elektrische Energietechnik",
+    "fachbereich_quelle": "url:modulhandbuch",
+    "standort": [
+      "Soest"
+    ],
+    "abschluss": "Bachelor of Engineering (B.Eng.)",
+    "abschluss_kurz": "B.Eng.",
+    "abschlussart": "Bachelor",
+    "po_modulhandbuch": "FPO 2020",
+    "po_modulhandbuch_jahr": 2020,
+    "po_modulhandbuch_quelle": "modulhandbuch.fpo_label",
+    "po_aktuell": "FPO 2026",
+    "po_aktuell_jahr": 2026,
+    "po_aktuell_bekanntmachung_nr": "1443",
+    "po_aktuell_datum": "2026-08-17",
+    "po_aktuell_letzte_aenderung_nr": "1452",
+    "po_aktuell_letzte_aenderung_datum": "2026-09-24",
+    "po_aktuell_url": "https://publikationen.fhb.fh-swf.de/servlets/MCRFileNodeServlet/fhswf_derivate_00002968/Nr.%201443%20vom%2017.08.2026%20-%20FPO%20BA%20Elektrotechnik%20ET%20dual%20praxisintegrierend%20ET%20dual%20ausbildungsintegrierend%20FH%20SWF%20Soest.pdf",
+    "po_abweichung": true,
+    "stand": "2025-05",
+    "stand_iso": "2025-05-01",
+    "stand_genauigkeit": "monat",
+    "stand_roh": "Mai25",
+    "stand_quelle": "dateiname",
+    "modulhandbuch_quelle": "pdf",
+    "modulhandbuch_bezeichnung": "FPO 2020: Modulhandbuch",
+    "modulhandbuch_variante": null,
+    "modulhandbuch_url": "https://www.fh-swf.de/media/neu_np/hv_2/dateien_sg_2_4/verlaufsplaene_modulhandbuecher_1/soest_4/fb_eet_3/Modulhandbuch_ET_FPO2020_Mai25.pdf",
+    "his_id": null,
+    "verbundstudium": false,
+    "international": false,
+    "geteiltes_modulhandbuch_mit": [],
+    "weitere_aktuelle_dokumente": [
+      {
+        "art": "Ergänzung",
+        "bezeichnung": "FPO 2020: Modulhandbuch Wahlpflichtangebot im Wintersemester",
+        "variante": "Wahlpflichtangebot im Wintersemester",
+        "json_datei": "cid_1030_doc_Modulhandbuch_WPM-ET-WiSe-allg_Okt26-modulliste.json",
+        "json_vorhanden": true
+      },
+      {
+        "art": "Ergänzung",
+        "bezeichnung": "FPO 2020: Modulhandbuch Wahlpflichtangebot im Sommersemester",
+        "variante": "Wahlpflichtangebot im Sommersemester",
+        "json_datei": "cid_1030_doc_Modulhandbuch_WPM-ET-SoSe-allg_Mar26-modulliste.json",
+        "json_vorhanden": true
+      }
+    ],
+    "meta_quelle": "studiengaenge.db",
+    "meta_erzeugt_am": "2026-11-16"
+  },
   "modules": [
     {
       "modulbezeichnung": "Bachelorarbeit und Kolloquium",

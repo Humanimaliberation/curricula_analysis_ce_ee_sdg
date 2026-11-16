@@ -1,5 +1,59 @@
 {
   "studiengang": "Bachelorstudiengänge Wirtschaftsingenieurwesen / Wirtschaftsingenieurwesen dual praxisintegrierend / Wirtschaftsingenieurwesen dual ausbildungsintegrierend",
+  "studiengang_meta": {
+    "course_id": "1413",
+    "name": "Wirtschaftsingenieurwesen B.Eng.",
+    "fachbereich": "Elektrische Energietechnik",
+    "fachbereich_quelle": "url:modulhandbuch",
+    "standort": [
+      "Soest"
+    ],
+    "abschluss": "Bachelor of Engineering (B.Eng.)",
+    "abschluss_kurz": "B.Eng.",
+    "abschlussart": "Bachelor",
+    "po_modulhandbuch": "FPO 2020",
+    "po_modulhandbuch_jahr": 2020,
+    "po_modulhandbuch_quelle": "modulhandbuch.fpo_label",
+    "po_aktuell": "FPO 2026",
+    "po_aktuell_jahr": 2026,
+    "po_aktuell_bekanntmachung_nr": "1442",
+    "po_aktuell_datum": "2026-08-17",
+    "po_aktuell_letzte_aenderung_nr": "1454",
+    "po_aktuell_letzte_aenderung_datum": "2026-09-24",
+    "po_aktuell_url": "https://publikationen.fhb.fh-swf.de/servlets/MCRFileNodeServlet/fhswf_derivate_00002967/Nr.%201442%20vom%2017.08.2026%20-%20FPO%20BA%20Wirtschaftsingenieurwesen%20WI%20dual%20praxisintegrierend%20WI%20dual%20ausbildungsintegrierend%20FH%20SWF%20Soest.pdf",
+    "po_abweichung": true,
+    "stand": "2024-07",
+    "stand_iso": "2024-07-01",
+    "stand_genauigkeit": "monat",
+    "stand_roh": "Jul24",
+    "stand_quelle": "dateiname",
+    "modulhandbuch_quelle": "pdf",
+    "modulhandbuch_bezeichnung": "FPO 2020: Modulhandbuch",
+    "modulhandbuch_variante": null,
+    "modulhandbuch_url": "https://www.fh-swf.de/media/neu_np/hv_2/dateien_sg_2_4/verlaufsplaene_modulhandbuecher_1/soest_4/fb_eet_3/Modulhandbuch-WING_FPO2020_mit6.AeO_Jul24.pdf",
+    "his_id": null,
+    "verbundstudium": false,
+    "international": false,
+    "geteiltes_modulhandbuch_mit": [],
+    "weitere_aktuelle_dokumente": [
+      {
+        "art": "Ergänzung",
+        "bezeichnung": "FPO 2020: Modulhandbuch Wahlpflichtangebot im Wintersemester",
+        "variante": "Wahlpflichtangebot im Wintersemester",
+        "json_datei": "cid_1413_doc_Modulhandbuch_WPM-WING-WiSe-allg_15-09-26-modulliste.json",
+        "json_vorhanden": true
+      },
+      {
+        "art": "Ergänzung",
+        "bezeichnung": "FPO 2020: Modulhandbuch Wahlpflichtangebot im Sommersemester",
+        "variante": "Wahlpflichtangebot im Sommersemester",
+        "json_datei": "cid_1413_doc_Modulhandbuch_WPM-WING-SoSe-allg_Mar26-modulliste.json",
+        "json_vorhanden": true
+      }
+    ],
+    "meta_quelle": "studiengaenge.db",
+    "meta_erzeugt_am": "2026-11-16"
+  },
   "modules": [
     {
       "modulbezeichnung": "Bachelorarbeit und Kolloquium",

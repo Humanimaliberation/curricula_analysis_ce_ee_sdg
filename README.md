@@ -2,6 +2,11 @@
 
 ##########
 
+[16.11.26] Datenquelle aktualisiert: 
+- Alle Modulhandbücher als JSON in `modules/json/` 
+- Modulhandbücher Metadaten in `modules/studiengaenge.db`. 
+- Vorauswahl und Anreicherung der JSON mit Metadaten via `scripts/00_auswahl_modulhandbuecher.py`
+
 [10.11.26] Repo umstrukturiert: Skripte liegen jetzt in `scripts/`, Moduldaten in `modules/`,
 Prompts in `prompts/`, jeder Lauf schreibt nach `output_<run-tag>/`, ältere Läufe liegen unter
 `archive/legacy_runs/`. `run.py` im Repo-Root orchestriert einen kompletten Durchlauf; jedes
@@ -13,7 +18,6 @@ README.md
 requirements.txt           # pip install -r requirements.txt
 scripts/
   _common.py                # gemeinsame Hilfsfunktionen (REPO_ROOT, -i/--input-Handling, ...)
-  00_xml2json.py
   00_auswahl_modulhandbuecher.py
   01_preprocess.py
   02_process.py
@@ -21,11 +25,9 @@ scripts/
   04_dashboard.py
   anknuepfung_v0_9.py
 modules/
-  xml/                      # Modulhandbuch-XML (HISinOne/Exa), je Studiengang eine Datei
-  xml2json/                 # ... daraus extrahiert (00_xml2json.py)
-  pdf/                      # Modulhandbuch-PDFs
-  pdf2json/                 # ... daraus extrahiert (extern erzeugt, im Repo committed)
-  selection/                # kuratierte Auswahl je Studiengang (00_auswahl_modulhandbuecher.py)
+  json/                     # Modulhandbuch-JSONs (aus HISinOne und aus PDFs extrahiert)
+  selection/                # kuratierte Auswahl je Studiengang (00_auswahl_modulhandbuecher.py) (übernommen von extern)
+  studiengaenge.db          # Metadaten zu den Modulhandbüchern (übernommen von extern)
 prompts/
   prompt_ce_v0_9.md
   prompt_sdg_v0_9.md
@@ -47,9 +49,7 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 
 | Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
 |------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| – (PDF-Extraktion, extern)               | –                                                                             | `modules/pdf2json/`                            | Quell-JSONs je Modulhandbuch, unverändert                                                                                                                                       |
-| `scripts/00_xml2json.py`                 | `modules/xml/`                                                                | `modules/xml2json/`                            | XML-Modulhandbücher (XSL-FO) in das `modulliste.json`-Format extrahieren                                                                                                        |
-| `scripts/00_auswahl_modulhandbuecher.py` | `modules/xml2json/` + `modules/pdf2json/`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen (Exa vor PDF, Dubletten zusammenführen)                                                                                    |
+| `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen und Metadaten aus der Datenbank ergänzen                                                                                    |
 | `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
 | `scripts/02_process.py`                  | `output_<run-tag>/01_chunks/`                                                 | `output_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
 | `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output_<run-tag>/03_modules_enhanced/`        | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |

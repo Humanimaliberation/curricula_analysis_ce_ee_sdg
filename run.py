@@ -13,7 +13,7 @@ step (e.g. --steps 4 to rebuild the dashboard) against that run's existing
 intermediate output.
 
 Steps:
-  0 - curate modules/selection/ from modules/xml2json/ + modules/pdf2json/
+  0 - curate modules/selection/ from modules/json/ with metadata from studiengaenge.db
       (scripts/00_auswahl_modulhandbuecher.py). Rarely re-run, opt-in only.
   1 - chunk module data into output_<run-tag>/01_chunks/
   2 - one LLM-process call per --prompt, into output_<run-tag>/02_llm_output/<prompt-tag>/
@@ -163,20 +163,16 @@ def parse_args() -> argparse.Namespace:
     )
     # step 0 only:
     parser.add_argument(
-        "--exa-tabelle", metavar="PATH",
-        help="Step 0 only: Exa mapping table (.xlsx). Default: newest matching file in the repo root.",
+        "--json-dir-in", metavar="PATH",
+        help="Step 0 only: input directory for module JSON files (default: modules/json/).",
     )
     parser.add_argument(
-        "--pdf-tabelle", metavar="PATH",
-        help="Step 0 only: PDF/dashboard mapping table (.xlsx). Default: newest matching file in the repo root.",
+        "--selection-dir", metavar="PATH",
+        help="Step 0 only: output directory for selected module handbooks (default: modules/selection/).",
     )
     parser.add_argument(
-        "--xml2json-dir", metavar="PATH",
-        help="Step 0 only: source directory for Exa-derived module JSON (default: modules/xml2json/).",
-    )
-    parser.add_argument(
-        "--pdf2json-dir", metavar="PATH",
-        help="Step 0 only: source directory for PDF-derived module JSON (default: modules/pdf2json/).",
+        "--db", metavar="PATH",
+        help="Step 0 only: path to the database file (default: modules/studiengaenge.db).",
     )
     parser.add_argument(
         "--dry-run", action="store_true",
@@ -282,14 +278,12 @@ def main():
 
     if 0 in args.steps:
         cmd = [sys.executable, str(SCRIPTS_DIR / "00_auswahl_modulhandbuecher.py")]
-        if args.exa_tabelle:
-            cmd += ["--exa-tabelle", args.exa_tabelle]
-        if args.pdf_tabelle:
-            cmd += ["--pdf-tabelle", args.pdf_tabelle]
-        if args.xml2json_dir:
-            cmd += ["--xml2json-dir", args.xml2json_dir]
-        if args.pdf2json_dir:
-            cmd += ["--pdf2json-dir", args.pdf2json_dir]
+        if args.db:
+            cmd += ["--db", args.db]
+        if args.json_dir_in:
+            cmd += ["--json-dir-in", args.json_dir_in]
+        if args.selection_dir:
+            cmd += ["--selection-dir", args.selection_dir]
         _run(cmd, args.dry_run)
         print()
 
