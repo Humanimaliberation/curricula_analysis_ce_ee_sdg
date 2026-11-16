@@ -1,16 +1,18 @@
+# Modulhandbuch Auswertung
+
+Wertet Modulhandbücher in JSON Format mittels LLM (OpenAI-API kompatibel) aus und erstellt daraus angereicherte Module sowie Dashboards.
+
+Bewertet wird mithilfe zweier Prompts (optional erweiterbar):
+  1. **CE** (Circular Economy) + **E&E-Industrie**
+  2. **SDG** (Sustainable Development Goals der UN)
+
+Für jeden der drei Bereiche werden Ist-Zustände der Module erfasst und bewertet.
+Für CE und SDG werden zudem Anknüpfungspunkte zu den jeweiligen Themenbereichen erfasst.
+
+
 # Workflow
 
 ##########
-
-[16.11.26] Datenquelle aktualisiert: 
-- Alle Modulhandbücher als JSON in `modules/json/` 
-- Modulhandbücher Metadaten in `modules/studiengaenge.db`. 
-- Vorauswahl und Anreicherung der JSON mit Metadaten via `scripts/00_auswahl_modulhandbuecher.py`
-
-[10.11.26] Repo umstrukturiert: Skripte liegen jetzt in `scripts/`, Moduldaten in `modules/`,
-Prompts in `prompts/`, jeder Lauf schreibt nach `output/run_<run-tag>/`, ältere Läufe liegen unter
-`archive/legacy_runs/`. `run.py` im Repo-Root orchestriert einen kompletten Durchlauf; jedes
-Skript in `scripts/` bleibt daneben einzeln aufrufbar (`python scripts/NN_*.py --help`).
 
 ```
 run.py                     # ein Aufruf für den kompletten Durchlauf
@@ -86,20 +88,7 @@ Abdeckung der JSON-Felder:
 
 Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise abgetrennt (z.B. „LL.M.“, „LfbA“ bleiben im `full_name`). Ob die Zusatzfelder in `01_preprocess` stören, ist ungetestet.
 
-**Überlegungen**:
-
-- Eventuell die zusätzlichen Metadaten wie Studiengang, etc., welche sich während eines Modulhandbuchs nicht ändern, trotzdem schon in den .csv Dateien des jeweiligen Modulhandbuches mit angeben. --> Einheitliche Spalten, egal ob CSV für alle Modulhandbücher oder für einzelne Modulhandbücher
-- Logdateien bei Fehlermeldungen, falls z.B. beim CSV Export was schief geht?
-- Datei- und Script-Benennungen: [29.09.26] auf nummerierte Stufen-Präfixe umgestellt (`00_`-`03_`), siehe Ordnerliste oben. Reihenfolge der Steps ergibt sich jetzt direkt aus der Nummerierung.
-
-**Verbesserungspotenzial Dashboard**:
-
-- Drop-Down Menü mit integriertem Suchfeld und "fuzzy search"
-- Bei Studiengangsvergleich: Filterung nach:
-  + Studiengänge ("alle Studiengänge", oder einzeln an-/abwählbar, integriertes Suchfeld mit "fuzzy search", alle Studiengänge einzelner Fachbereiche an-/abwählen)
-  + ce.bezug alle Werte, 0, 1, 2, 3, 4, 5
-  + eeindustrie.bezug alle Werte, 0, 1, 2, 3, 4, 5
-- 
+# Überlegungen
 
 **Hürden, fehlerhafte Inputdaten, etc.**:
 
@@ -112,13 +101,6 @@ Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise ab
 - Identische Module in verschiedenen Studiengängen kaum zu identifizieren, da die Felder `studiengang` und `verwendung_andere_studiengaenge` keinem einheitlichen Benennungsschema folgen und kaum korrekterweise miteinander abgeglichen werden können.
   + Theoretisch für statistische Auswertungen, wenn z.B. nach Fachbereichen oder über alle Module hinweg ausgewertet werden soll, braucht es Infos wie:
     * Dict mit Studiengängen, Fachbereichen, Standorten (ggf. standortübergreifend!), und ein eindeutiges Mapping welche Module in welchen Studiengängen vorkommen. Letzteres ist nicht wirklich machbar, ohne eindeutige Kennung der Module. (Prüfungsnummer???) (Feld `fachbereich` vorhanden, aber oft `null` als Wert, zum Teil inkorrekte Angaben in Input Daten? Beispiel `"fachbereich": "Logistik und Supply Chain Management"` in `cid_20672_doc_Modulhandbuch_WiPsy_Master_berufsbegleitend_2026_05-modulliste.json`)
-
-# Cheatsheet
-
-###########
-
-In Ordner `02_llm_output/` Module mit mindest `ce.bezug` Wert finden (quick and dirty, bash, overview) via grep
-`grep -E 'modulbezeichnung|"bezug":' ./* | grep -v null | grep -E -B1 '"bezug": 3' | grep -A1 modulbezeichnung`
 
 # Logs
 
@@ -257,6 +239,20 @@ Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk ge
 
 ###########
 
+
+
+[16.11.26] Datenquelle aktualisiert: 
+- Alle Modulhandbücher als JSON in `modules/json/` 
+- Modulhandbücher Metadaten in `modules/studiengaenge.db`. 
+- Vorauswahl und Anreicherung der JSON mit Metadaten via `scripts/00_auswahl_modulhandbuecher.py`
+
+[10.11.26] Repo umstrukturiert: Skripte liegen jetzt in `scripts/`, Moduldaten in `modules/`,
+Prompts in `prompts/`, jeder Lauf schreibt nach `output/run_<run-tag>/`, ältere Läufe liegen unter
+`archive/legacy_runs/`. `run.py` im Repo-Root orchestriert einen kompletten Durchlauf; jedes
+Skript in `scripts/` bleibt daneben einzeln aufrufbar (`python scripts/NN_*.py --help`).
+
+
+
 ## Systemprompt
 
 sdg_v0-2:
@@ -367,263 +363,3 @@ v0.1: einzelne Module
   + Neu: Speicherung der LLM-Ausgabe als rohe Textdatei für Debugging bei inkorrektem JSON-Output.
   + Note: Testlauf ca. 0,40 $ pro Modul mit systemprompt v9.1 und gpt-5.5
 
-# Notes
-
-#######
-
-- DG-HochN SDG-Ziele Lehre (Hochschulverband für Nachhaltigkeit in der Lehre)
-  + Lernziele für SDG
-- Prorektorat für Studium und Lehre -> Kompetenzcluster
-- PDF -> json: Repo zum Laufen kriegen für aktuelle JSON files, da nicht alle MHB als JSON vorhanden und nicht alle aktuell sind
-
-# Studiengänge an der FH SWF, Modulsuche
-
-########################################
-
-Übersicht zu Studiengängen an der FH und Sammlung von Modulen, die thematisch zu KreisEL passen.
-
-**Keywords**:
-
-- nachhaltig, Nachhaltigkeit, ökologisch, zirkulär, Kreislauf, Umwelt
-- sustainable, Sustainability, ecological, circular, environment, environmental
-
-\--> Keyword-Suche für Stichproben gut, aber nicht für Vollständigkeit, da relevante Module nicht immer explizit die Keywords enthalten.
-
-## FH-SWF Ansprechpartner*innen
-
----------------------------------------------
-
-Ansprechpartner*innen:
-
-- Studienkoordination? (SG 2.1?)
-  + Koordinator*innen für einzelne Studiengänge -> vermutlich über 50 (je 1 je Studiengang)
-- SG 2.1 Akkreditierung u. Reakkreditierung (Studienkoordination) https://www.fh-swf.de/de/ueber_uns/beschaeftigte_1/verwaltungunddezernat/dezernat2/sg21/index.php
-- Stabstelle Nachhaltigkeit https://www.fh-swf.de/de/ueber_uns/beschaeftigte_1/organisation_1/beauftragteundvertretung/stabstelle_nachhaltigkeit/index.php Christine Schneider -> Vorarbeit, Erfassung des ESG-Bezugs von Studiengängen
-  + Erfassung Nachhaltigkeitsbezug 1-5 (1: **am Rande** 2: **implizit**, 3: **explizit**, 4: **explizit (Kernanteil)** 5: **explizit (fachübergreifend)**, Erfassungskriterien z.B. min. 2 explizit genannte Nachhaltigkeitsaspekte, ...
-  + Kategorien (sehr viele) z.B. Nachhaltige Mobilität, Nachhaltige Energieversorgung, Nachhaltiger Tourismus, ...
-  + Manuelle korrektur z.B. Grundlagen Physik raus, da kein direkter Bezug gegeben (sehr indirekt)
-
-Neues System für Prüfungsordnungen und Modulhandbücher: Exa -> extra Eintrag für Nachhaltigkeitskompetenzen/SDG-Bezug: https://hochschulportal.fh-swf.de/qisserver/pages/cm/exa/curricula/genericRailsSearchUnitsSimple.xhtml?\_flowId=searchCourseOfStudyForModuleDescription-flow
-
-**Überlegungen**:
-
-- Was ist mit "Grundlagen-Kompetenzen" ohne Nachhaltigkeitsbezug, die sich "nachhaltig" einsetzen lassen?
-  + Beispiel: KI-gestützte Stoffstromanalyse in Recyclinganlagen mit KI + Messtechnik/Sensorik + BWL (Wasteflow)
-  + Kompetenzen "neutral", Nachhaltigkeit anwendungsabhängig
-  + \--> SDG-Bezug in allgemeinen Modulen schaffen? Z.B. einleitend Beispiele nachhaltiger Anwendungen? Wie SDG Bezug von z.B. Mathematik herstellen? Sinnvoll?
-- Nachhaltigkeitskompetenzen:
-  + allgemein vs.(?) speziell mit Bezug zur CE in der E&E-Industrie; FH SWF & KreisEL
-  + "fachübergreifend, explizit" nur in Relation zum Studiengang von Bedeutung, bei KreisEL Unterscheidung zwischen "fachübergreifend" und "fachspezifisch" nicht relevant, stattdessen nur E&E-Industrie-Bezug relevant
-  + SDG- und CE-Bezug differenzieren oder nicht? (CE für KreisEL relevant, SDG für KreisEL nur bedingt relevant)
-- Potentialerfassung?
-  + Möglichkeit zur Inkorporation von Nachhaltigkeits-/CE-Themen falls nicht schon enthalten
-  + Beispiel El. Maschinen/Antriebstechnik/Leistungselektronik --> Energieeinsparpotentiale
-  + Wie potentielle Inhalte ermitteln?
-
-Modulmapping:
-\- Studiengang/-gänge
-\- Standort
-\- Lehrende
-
-Visualisierung:
-\- x/y-Achsen (CE/E&E-Industrie-Bezug) statt Force-directed Network Graph
-
-**Fragen**:
-
-- [ ] Datenbank mit allen Modulen vorhanden? Mit den Infos: Modulbezeichnung, Studiengang/-gänge, Standort, Lehrende [SG2.1?]
-
----------------------------------------------
-
-# Archiv
-
----------------------------------------------
-
-Alte Testläufe... Vor Chunking und vor dem Entfernen unnötiger Metainformationen vor den API Calls.
-
-```python
-# NOTIZEN (Chronologisch)
-
-# Test: v0.1.py, prompt v9.1, model gpt-5.5 für ein(!) Modul:  Wirtschaftspsychologie B.Sc. FPO19_11_2025/schlusselkompetenzen_b_analysis.json 
-# ACHTUNG!!! KOSTEN ca. 0,40 $ für 1 Modul! TEUER!!! --> Bei 1000 Modulen ca. 400 $!!! 
-# EVENTUELL DOCH LIEBER LOKALES LLM NUTZEN.
-
-# Run mit v0.2.py, prompt v9.1, model gpt-5.5 für ganzes modulhandbuch Wirtschaftspsychologie B.Sc. FPO19_11_2025.json (160 Module):
-# 3.09 $ - 2.34 $ = 0.75 $ für Errormeldung: "Die Modulliste ist zu umfangreich, um sie in einer einzelnen Antwort vollständig, regelkonform und ohne Kürzung als valides JSON-Array auszugeben. Bitte teilen Sie die Module in kleinere Pakete auf, z. B. Seiten 11–60, 61–120, 121–180 und 181–269; ich analysiere dann jedes Paket vollständig im geforderten JSON-Format."
-
-# Run mit v0.2.py, prompt v9.1, model gpt-5.5, aber mit chunking (10 Module pro Chunk) für erstes Chunk: 
-# 3.22 $ - 3.09 $ = 0.13 $ für 10 Module, also ca. 2.08 $ für 160 Module, bzw. 13.00 $ für 1000 Module. Immer noch teuer, aber deutlich günstiger als 400 $ für 1000 Module ohne Chunking.
-# Fehler! In "raw" ist nur die Bachelorarbeit (ein Modul) beschrieben. Alle anderen 9 Module aus dem mitgelieferten Chunk fehlen! 
-
-# Run mit v0.2.py, prompt v9.1, model gpt-5.5, aber mit chunking (10 Module pro Chunk) für erstes Chunk UND JSON-Array als erwartetes Ausgabeformat, solidere Abspeicherung der Ausgabe-Rohdaten und Validierung der Ausgabe (Vergleich Modulanzahl Input und Output)
-# 3.49 $ - 3.21 $ = 0.28 $ für 10 Module; 28.00 $ für 1000 Module. Teuer, aber besser als ohne Chunking. 
-# Kein Fehler. Alle 10 Module in Chunk korrekt in der Ausgabe enthalten.
-
-# Chunk à 10 Module, gpt-5-mini, prompt v9.1: 3.51 $ - 3.49 $ = 0.02 $ für 10 Module; 2.00 $ für 1000 Module.
-# Note: Felder "seite: null", "credits: null" und "ist_pflichtmodul: null" in Ausgabe, obwohl nicht in gefilterten Input-Modulen enthalten. ??? 
-
-# Run v0.3.py, prompt ce_v0_1, model gpt-5-mini, chunking (10 Module pro Chunk) für Chunk 1/16: ?.?? $ für 10 Module (danach 3.53 $, ca. 0.04 $?)
-# Run v0.3.py, prompt ce_v0_1, model gpt-5-mini, chunking (10 Module pro Chunk) für Chunk 2/16: 0.03 $ für 10 Module (danach 3.56 $)
-# Run v0.3.py, prompt ce_v0_1, model gpt-5-mini, chunking (10 Module pro Chunk) für Chunk 3/16: 0.02 $ für 10 Module (danach 3.58 $)
-# Run v0.3.py, prompt ce_v0_1, model gpt-5-mini, chunking (10 Module pro Chunk) für Chunk 4/16: 0.02 $ für 10 Module (danach 3.60 $)
-# Chunks 5/16 bis 16/16: 3.78 $ - 3.60 $ = 0.18 $ für 111 Module, also ca. 0.016 $ pro Modul.
-```
-
-## Überlegungen zu Bewertungskriterien
-
----------------------------------------------
-
-**Deprecated!**
-
-Nachhaltigkeitsbezug: direkt, indirekt, keine Relevanz (3|1|0)
-E&E-Bezug: direkt, indirekt, keine Relevanz (2|1|0)
-
-\--> Gesamtwertung: 0..5 (0=keine Relevanz, 5=direkte Relevanz)
-
-Beispiele (nicht abschließend):
-
-- **Nachhaltigkeitsbezug/-anschlussfähigkeit**:
-  + **direkt**: Kreislaufwirtschaft (CE), Nachhaltigkeit, Recyclingtechnik, Eco Product Design, Life Cycle Assessment (LCA), Product Carbon Footprint (PCF), ESG, Umwelt- und Ressourcenmanagement, kritische Rohstoffe (CRM), Lieferkettensorgfaltspflichtengesetz (LkSG), Kreislaufwirtschaftsgesetz, Umweltrecht, Ressourceneffizienz, Energieeffizienz, Elektrochemie, elektrische Antriebe, Batterietechnik, WEE
-  + **indirekt**: Werkstoffkunde, Produktionsplanung, Energiemanagement, Produktions-, Fertigungs- und Verfahrenstechnik, Produktentwicklung/Konstruktion, Qualitätsmanagement, Chemie
-  + **keine Relevanz**: kein Bezug zu Nachhaltigkeit/Kreislaufwirtschaft
-- **E&E-Industrie-Bezug/-Anschlussfähigkeit**:
-  + **direkt**: Elektrotechnik, Elektronik, Batterietechnik, Halbleitertechnik, Mikroelektronik, Aktorik/Sensorik, Mess-, Regelungs-, Automatisierungstechnik, Digitalisierung, Datenanalyse, KI, Simulation, Produktionstechnik, Fertigungstechnik, Verfahrenstechnik, Produktionsplanung, Werkstoffkunde allgemein, Kunststofftechnik
-  + **indirekt**: Mathematik, Physik, Chemie, Informatik, allgemeine BWL, Projektmanagement, wissenschaftliches Arbeiten, Produktentwicklung/Konstruktion, Qualitätsmanagement, Energiemanagement
-  + **keine Relevanz**: kein Bezug zu E&E
-
-Statt *direkt*/*indirekt*/*keine Relevanz* evtl. lieber *explizit*/*implizit*/*kein Bezug*?
-
-## Schema für Dateinamen von Modulhandbüchern
-
----------------------------------------------
-
-<Hochschul-Kürzel>*<Studiengang>*<Abschluss>.pdf
-
-Regeln:
-
-- Sonderzeichen wie Bindestriche, Punkte, Leerzeichen mit Unterstrich ersetzen.
-- Maximal ein Unterstrich hintereinander.
-- Jahreszahl (und Monat) bezogen auf "Stand", optional
-
-Beispiel:
-FH_SWF_Agrarwirtschaft_M_SC_202603.pdf
-
-**Anmerkung:** Bei FH SWF Standort relevant, da Studiengänge mehrfach an verschiedenen Standorten mit Variationen im Curriculum angeboten werden!
-**Anmerkung:** Datum der Prüfungsordnung bzw. Modulhandbuch relevant, wegen Anpassungen im Curriculum über die Jahre!
-
-## Download via CLI
-
----------------------------------------------
-
-Mit `wget`:
-
-```bash
-wget LINK -O "OUTPUT-FILENAME"
-```
-
-Bsp.:
-
-```bash
-wget https://www.fh-swf.de/media/neu_np/hv_2/downloads_der_studiengangsseiten/fb_aw_4/agrarwirtschaft_b_sc__und_m_sc_/Modulhandbuch_Master_MPO_2025_2026-03-02.pdf -O FH_SWF_Agrarwirtschaft_M_SC_202603.pdf
-```
-
-## Prompt für ChatGPT
-
----------------------------------------------
-
-1. zur Formulierung eines System-Prompts zur Modulhandbuch-Analyse und
-2. zum Erstellen eines Scripts zur automatisierten Nutzung von ChatGPT via API für alle Modulhandbücher PDFs https://chatgpt.com/share/6a437823-e454-83ed-8ae8-bea153688783
-
-Prompt:
-
-```
-# Rolle
-
-Hilfe bitte bei der automatisierten Textanalyse von Modulhandbüchern, bei denen Module gesucht werden sollen, die unmittelbar Themen der Kreislaufwirtschaft und Nachhaltigkeit in der Elektro- und Elektronikindustrie behandeln oder dafür relevante Themen behandeln. 
-
-Da es sich um mehrere Dutzend Modulhandbücher handelt, soll jedes Modulhandbuch einzeln durch ein LLM ausgewertet werden. Du unterstützt 1.) durch Prompt-Formulierung und 2.) durch Script-Formulierung zur automatisierten Nutzung eines LLMs via API.
-
-# Hintergrund
-
-Für ein Drittmittelprojekt KreisEL zur Unterstützung der Transformation hin zu mehr Kreislaufwirtschaft in der Elektro- und Elektronikindustrie soll zunächst analysiert werden, welche Themenbereiche die für diese Transformation notwendig sind bereits in Studiengängen bzw. Modulen an der FH SWF gelehrt werden. 
-
-Zur Vorbereitung habe ich die Modulhandbücher aller 68 aktuellen und zwei von auslaufenden, aber eventuell passenden Studiengängen mit thematischer Überschneidung heruntergeladen (abzüglich ein Modulhandbuch, das noch nicht vorlag) und einheitlich benannt nach dem Schema: 
-FH_SWF_<Studiengangsname_ggf._extra_Infos>_<Abschlusskürzel>.pdf
-z.B. 
-FH_SWF_Elektrotechnik_Hagen_B_Sc.pdf (oder ähnlich)
-
-Die Modulhandbuch PDFs befinden sich alle im gleichen Ordner. Ein paar Studiengänge aus dem Fachbereich Technische Betriebswirtschaftslehre sind davon ausgeklammert, da die Modulhandbücher nicht in PDF-Format vorliegen. (Etwa 5 verwandte Studiengänge.) Die Links führten zum Hochschulportal, wo diese interaktiv in HTML Format im Browser betrachtet werden können. Die Analyse dieser Studiengänge ist für später (nach den gesammelten PDFs) vorgesehen.
-
-Zum Teil werden mehrere Varianten eines Studiengangs angeboten, zum Beispiel in Teilzeit und in Vollzeit. In diesen Fällen ist nur das (leicht umfangreichere) Modulhandbuch der Vollzeit-Variante heruntergeladen worden. Teilweise wird ein Studiengang auch im Verbundstudium (berufsbegleitend) oder im Präsenzstudium (Vollzeit/Teilzeit) oder gar dual (Duales Studium) angeboten. Die Modulhandbücher haben in der Regel große inhaltliche Überschneidung, aber etwas andere Schwerpunkte, Gewichtungen, Tiefe je Thema. Zum Teil werden Studiengänge auch an verschiedenen Standorten angeboten, die FH SWF ist ja auf mehrere Standorte (Hagen, Iserlohn, Lüdenscheid, Soest, Meschede) verteilt, zum Teil mit unterschiedlichen Abschlüssen. (B. Sc. oder B. Eng. für ein Elektrotechnik Studium)
-
-Einige Modulhandbücher werden von mehreren Studiengängen verwendet. Einige haben vermutlich keine Module mit irgendeiner Themenüberschneidung (z.B. Frühpädagogik). 
-
-# Aufgabe
-
-1.) formuliere bitte eine konzise Prompt für ein LLM, welche zur Analyse eines Modulhandbuches genutzt werden kann. Als Ausgabe soll eine Liste der für das Projekt KreisEL relevanten Module gelistet werden mit den Informationen:
-- Name des Moduls
-- Relevanz: sehr direkt (bei direkter Themenbehandlung Kreislaufwirtschaft/Nachhaltigkeit in der Elektro-/Elektronikindustrie), direkt (z.B. Kreislaufwirtschaft allgemein, Kreislaufwirtschaftsgesetz, Nachhaltiges Produktdesign, Technikfolgenabschätzung, ...), indirekt (Werkstoffkunde, nachhaltige Kunststoffproduktion, CO2 Fußabdruck Berechnung, ...) 
-- Relevante Modulinhalte:
-
-Optimiere für die Prompt gerne die Vorgabe, der auszugebenden Informationen im Hinblick auf gute Nutzbarkeit im Projekt. (Übersicht bisheriger Lehrinhalte zu dem Projektthema.) Passe insbesondere gerne die Einstufung der Relevanz an. Sowohl Abstufung und als auch thematische Einordnungen je Stufe.
-
-2.) Schreibe ein Script (z.B. Python, oder auch Bash) zur automatisierten Abfrage eines LLMs (ChatGPT über die OpanAI API, angepasst damit dieses über die K!mpuls-Projekt der FH SWF laufen kann via https://www.ki.fh-swf.de mit dem FH SWF Endpoint und für Mitarbeitende frei gegebenen API key) mit der in 1.) formulierten Systemprompt und der nächsten PDF. 
-
-Optional: Falls förderlich, kannst du im Script auch Funktionen unterbringen, welche die vorstrukturieren z.B. wie Python Library Docling als json-File, oder mit ähnlichen Ansätzen, falls das die Analyse des Modulhandbuchs erleichtert. 
-```
-
-## Prompt 2 (für Claude)
-
----------------------------------------------
-
-Bitte erstelle ein Webcrawler Script in Python, welches die im folgenden aufgelisteten Aufgaben erfüllt.
-
-Zunächst ein paar Informationen zum Vorgehen.
-Ausganspunkt für die Webcrawler ist die Website mit Studiengangsliste:
-
-https://www.fh-swf.de/de/studienangebot/studiengaenge/index.php
-
-Auf dieser gibt es es 68 Links zu anderen Unterseiten der FH-SWF Website, auf denen die 68 verschiedenen Studiengänge vorgestellt werden.
-Identifizierbar sind die Links im Quelltext der Seite anhand der span Elemente der Klasse "fh-iconfont icon--arrow-right-long fc--secondary". 
-Deren parent node sind Elemente der Form: <a class href="..." title="..."> aus denen der jeweilige Studiengangname (title) und der Link (href) entnommen werden kann.
-
-Beispiel:
-
-```html
-<a href="/de/studienangebot/studiengaenge/hagen_3/betriebswirtschaftslehre__berufsbegleitendes_verbundstudium_/index.php" title="Betriebswirtschaftslehre B.Sc. (berufsbegleitendes Verbundstudium)" class=""> <span class="fh-iconfont icon--arrow-right-long fc--secondary"></span></a>
-```
-
-Ziel des Scriptes ist es iterativ den Websitequelltext jeden dieser Links einzeln temporär herunterladen und nach einem Link zur aktuellen (sprich neusten) Version des Modulhandbuchs heraussuchen.
-
-Websiteaufbau (Verlinkungsschema):
-Webseite mit Studiengangsliste -> Webseite mit Studiengangsvorstellung -> Webseite mit Infos zu Modulhandbüchern und Prüfungsordnung -> Links zu verschiedenen PDFs
-
-Hier die einzelnen Aufgabenschritte in Kürze:
-1\. Obige Website mit Studiengangsliste durchcrawlen und Links zu Vorstellungs-Webseiten ("href") der einzelnen Studiengänge inkl. Name der Studiengänge ("title") in Liste speichern.
-2\. "title" Liste (mit Studiengangsnamen) formatieren: Sonderzeichen entfernen
-3\. Leere CSV Datei mit zwei Spalten anlegen zum sammeln von: Studiengangsname (formatiert); Array aus in Frage kommenden Links für das zugehörige Modulhandbuch
-4\. Durch Liste mit Link-Studiengangsnamen-Tupel iterieren und für jeden Studiengang:
-4a. Quelltext von Website mit Studiengangsvorstellung nach einem Link zur Webseite mit Infos zu Modulhandbüchern und Prüfungsordnung durchsuchen. Der Link sollte in der url oder im title einen der folgenden Begriffe (case insensitive) enthalten: "Modul", "Modulhandbücher", "Modulhandbuecher" o.ä.
-4b. (Bei gefundenem Link) Quelltext von Website mit Infos zu Modulhandbüchern und Prüfungsordnung nach href Links zu .pdf Dateien durch crawlen und alle Links zu PDF-Dateien in der angelegten CSV Datei mit Studiengangnamen als neue Einträge hinzufügen. Bei mehreren PDF-Links pro Studiengang, diese als seperate Einträge immer mit Studiengangsnamen angeben.
-
-Die mittels Webcrawling gesammelte Daten in der CSV-Datei sollen im Anschluss mithilfe eines LLMs auf valide Links reduziert werden, welche zum jeweiligen aktuellen (neusten) und für den Studiengang korrekten Modulhandbuch führen.
-
-## Prompt 1 (fehlerfrei von ChatGPT) https://chatgpt.com/share/6a390636-2990-83ed-a11b-fc19e48b87c1
-
----------------------------------------------
-
-[Liste von Studiengangnamen vorformatieren, Kürzel für Abschluss raus schneiden und als extra Spalte ablegen, als Tabelle ausgeben]
-
-Bitte formatiere die angehängte Liste von Studiengängen entsprechend der folgenden Vorgaben:
-
-1. Entferne in jeder Zeile alle Textbestandteile von Beginn bis einschließlich des letzten "|" und gegebenenfalls darauf folgenden Leerzeichens.
-2. Ersetze alle Sonderzeichen wie " ", ".", "&", "(", ")", "/", ":", "-", durch "\_".
-3. Reduziere mehrfache direkt aufeinander folgende "*" zu einfachen "*".
-
-Gebe im Anschluss die formatierte Liste als zweispaltige Tabelle aus, sodass diese direkt in die Zwischenablage kopiert werden können. Die beiden Spalten sollen enthalten:
-
-1. Studiengangname (formatiert) mit entferntem Kürzel für den Abschluss (wie z.B. "M_Sc", "M_A" oder "B_Sc", etc.)
-2. Kürzel für den Abschluss (wie z.B. "M_Sc", "M_A" oder "B_Sc", etc.)
-
-Hier ist die Liste an Studiengängen:
-
-<Liste https://www.fh-swf.de/de/studienangebot/studiengaenge/index.php (Listenansicht) hierhin kopiert>
