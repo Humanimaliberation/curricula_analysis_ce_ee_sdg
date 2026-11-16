@@ -66,7 +66,7 @@ Arbeitsschritte:
 
 Aufruf:
 
-- `python scripts/04_dashboard.py -i output_<tag>/03_modules_enhanced -o output_<tag>/04_dashboard`:
+- `python scripts/04_dashboard.py -i output/run_<tag>/03_modules_enhanced -o output/run_<tag>/04_dashboard`:
   Dashboard aus einem Lauf bauen (siehe run.py für den kompletten Durchlauf).
 - `python scripts/04_dashboard.py -i <Ordner1> <Ordner2> -o <Output> --ohne-texte --ohne-personen`:
   Mehrere Ergebnis-Ordner zusammen einlesen, schlanke Fassung ohne Modultexte und ohne Namen.

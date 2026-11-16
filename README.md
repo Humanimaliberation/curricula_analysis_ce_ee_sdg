@@ -8,7 +8,7 @@
 - Vorauswahl und Anreicherung der JSON mit Metadaten via `scripts/00_auswahl_modulhandbuecher.py`
 
 [10.11.26] Repo umstrukturiert: Skripte liegen jetzt in `scripts/`, Moduldaten in `modules/`,
-Prompts in `prompts/`, jeder Lauf schreibt nach `output_<run-tag>/`, ältere Läufe liegen unter
+Prompts in `prompts/`, jeder Lauf schreibt nach `output/run_<run-tag>/`, ältere Läufe liegen unter
 `archive/legacy_runs/`. `run.py` im Repo-Root orchestriert einen kompletten Durchlauf; jedes
 Skript in `scripts/` bleibt daneben einzeln aufrufbar (`python scripts/NN_*.py --help`).
 
@@ -32,7 +32,7 @@ prompts/
   prompt_ce_v0_9.md
   prompt_sdg_v0_9.md
   begleitdokument_bewertungsschemata_v0_9.md
-output_<run-tag>/           # ein kompletter Lauf (Default: Zeitstempel, siehe `run.py --run-tag`)
+output/run_<run-tag>/       # ein kompletter Lauf (Default: Zeitstempel, siehe `run.py --run-tag`)
   run_info.json             # Manifest: Tag, Prompts, Modell, Argumente je Schritt
   01_chunks/
   02_llm_output/<prompt-tag>/
@@ -50,10 +50,10 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 | Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
 |------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen und Metadaten aus der Datenbank ergänzen                                                                                    |
-| `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
-| `scripts/02_process.py`                  | `output_<run-tag>/01_chunks/`                                                 | `output_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
-| `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output_<run-tag>/03_modules_enhanced/`        | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
-| `scripts/04_dashboard.py`                | `output_<run-tag>/03_modules_enhanced/`                                       | `output_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
+| `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
+| `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
+| `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output/run_<run-tag>/03_modules_enhanced/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
+| `scripts/04_dashboard.py`                | `output/run_<run-tag>/03_modules_enhanced/`                                | `output/run_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
 
 **Kompletter Durchlauf (**`run.py`**)**:
 
@@ -63,8 +63,8 @@ python run.py --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md \
               --model gpt-5.5 --max-workers 10 --stop-after 24
 ```
 
-Legt `output_<Zeitstempel>/` an (oder `output_<run-tag>/` mit `--run-tag <run-tag>`, z.B. für
-`output_run_01/` vs. `output_run_02/` zum Vergleichen) und führt Schritte 1-4 nacheinander aus.
+Legt `output/run_<Zeitstempel>/` an (oder `output/run_<run-tag>/` mit `--run-tag <run-tag>`, z.B. für
+`output/run_01/` vs. `output/run_02/` zum Vergleichen) und führt Schritte 1-4 nacheinander aus.
 Schritt 0 (`00_auswahl_modulhandbuecher.py`) ist optional (`--steps 0,1,2,3,4`), weil
 `modules/selection/` meist schon aktuell ist. `--dry-run` zeigt die geplanten Aufrufe, ohne sie
 auszuführen; `--steps 4` mit demselben `--run-tag` baut z.B. nur das Dashboard für einen
@@ -334,7 +334,7 @@ v9_1:
 - Einheitliches `-i/--input` (mehrere Dateien/Ordner möglich) und `-o/--output` (bei 01-04 ohne stillen Default) über alle Scripte
 - `02_process.py`: rohe LLM-Antwort nur noch auf Wunsch gespeichert (`--save-raw`, abgeleiteter Pfad `<output>/_raw/` statt eigener `--dir-raw`-Angabe); `--out-id` → `--tag` (Pflichtangabe)
 - `03_postprocess.py`: `-d/--data` akzeptiert mehrere LLM-Daten-Ordner in einem Aufruf (ersetzt das Verketten zweier Aufrufe für z.B. CE + SDG); `--dir_tmp` → optional `--keep-merged-chunks`
-- Neu: `run.py` orchestriert Schritte 0-4 in einem Aufruf, schreibt nach `output_<run-tag>/` inkl. `run_info.json`-Manifest; ältere, nicht mehr gepflegte Läufe liegen unter `archive/legacy_runs/`
+- Neu: `run.py` orchestriert Schritte 0-4 in einem Aufruf, schreibt nach `output/run_<run-tag>/` inkl. `run_info.json`-Manifest; ältere, nicht mehr gepflegte Läufe liegen unter `archive/legacy_runs/`
 - Neu: `requirements.txt` statt `try/except ImportError`-Workaround in `00_auswahl_modulhandbuecher.py`
 
 [29.09.2026]: Update! Umbenennung der Scripte mit nummerierten Präfixes (s. Tabelle oben unter Workflow)!

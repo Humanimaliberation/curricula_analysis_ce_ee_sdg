@@ -2,8 +2,8 @@ __pycache__/
 
 # modules/ is committed in full (source + curated data), not treated as generated/disposable.
 
-# per-run output of run.py / scripts/*.py (output_<tag>/, e.g. output_20261110_1432/)
-output_*/
+# per-run output of run.py / scripts/*.py (output/run_<tag>/, e.g. output/run_20261110_1432/)
+output/
 
 # historic/dated run data kept only on disk, not in git (see archive/legacy_runs/ itself
 # for pre-existing tracked exceptions such as archived dashboard.html snapshots)

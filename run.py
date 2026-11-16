@@ -5,7 +5,7 @@ Orchestrates the module_fhswf pipeline end to end: preprocess -> one
 in order) -> dashboard. Each step also remains runnable standalone via
 scripts/NN_*.py --help.
 
-Everything produced by one invocation is written under output_<run-tag>/
+Everything produced by one invocation is written under output/run_<run-tag>/
 (default run-tag: a timestamp), alongside a run_info.json manifest recording
 what was run - so the folder name itself doesn't need to carry every detail.
 Re-using the same --run-tag on a later call lets you re-run just a later
@@ -15,12 +15,12 @@ intermediate output.
 Steps:
   0 - curate modules/selection/ from modules/json/ with metadata from studiengaenge.db
       (scripts/00_auswahl_modulhandbuecher.py). Rarely re-run, opt-in only.
-  1 - chunk module data into output_<run-tag>/01_chunks/
-  2 - one LLM-process call per --prompt, into output_<run-tag>/02_llm_output/<prompt-tag>/
-  3 - merge all prompt stages onto the module data, into output_<run-tag>/03_modules_enhanced/
-  4 - build the HTML dashboard, into output_<run-tag>/04_dashboard/
+  1 - chunk module data into output/run_<run-tag>/01_chunks/
+  2 - one LLM-process call per --prompt, into output/run_<run-tag>/02_llm_output/<prompt-tag>/
+  3 - merge all prompt stages onto the module data, into output/run_<run-tag>/03_modules_enhanced/
+  4 - build the HTML dashboard, into output/run_<run-tag>/04_dashboard/
 
---run-tag names only the top-level output_<run-tag>/ directory for this invocation.
+--run-tag names only the top-level output/run_<run-tag>/ directory for this invocation.
 --prompt-tag names the per-prompt subfolder/output-filename label (e.g. 'ce_v0_9'); the
 two are independent so a run folder and a prompt label never collide or get confused.
 
@@ -84,7 +84,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--run-tag", metavar="TAG",
-        help="Name for this run's output_<TAG>/ directory (default: a timestamp). Only labels "
+        help="Name for this run's output/run_<TAG>/ directory (default: a timestamp). Only labels "
              "the top-level run folder, never the per-prompt subfolders (see --prompt-tag).",
     )
     parser.add_argument(
@@ -264,7 +264,7 @@ def main():
     args = parse_args()
 
     run_tag = args.run_tag or time.strftime("%Y%m%d_%H%M")
-    output_root = REPO_ROOT / f"output_{run_tag}"
+    output_root = REPO_ROOT / "output" / f"run_{run_tag}"
 
     dir_chunks = output_root / "01_chunks"
     dir_llm_output = output_root / "02_llm_output"
@@ -281,9 +281,9 @@ def main():
         if args.db:
             cmd += ["--db", args.db]
         if args.json_dir_in:
-            cmd += ["--json-dir-in", args.json_dir_in]
+            cmd += ["--json-dir", args.json_dir_in]
         if args.selection_dir:
-            cmd += ["--selection-dir", args.selection_dir]
+            cmd += ["--out-dir", args.selection_dir]
         _run(cmd, args.dry_run)
         print()
 
