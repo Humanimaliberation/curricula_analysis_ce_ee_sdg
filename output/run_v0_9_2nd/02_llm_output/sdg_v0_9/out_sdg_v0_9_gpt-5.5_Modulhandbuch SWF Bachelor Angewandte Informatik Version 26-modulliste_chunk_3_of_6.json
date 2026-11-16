@@ -1,0 +1,304 @@
+[
+    {
+        "modulbezeichnung": "Betriebliche Informationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln betriebliche IT und Prozesse ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einführung von Betrieblichen Informationssystemen: Herausforderungen im Vorgehen, Auswahl und Inbetriebnahme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Entscheidungskriterien unter Betrachtung unternehmensspezifischer Anforderungen anwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Systemauswahl werden Anforderungen an Nachhaltigkeitsreporting, Material- und Emissionsdaten in ERP-Prozessen ergänzt; dafür wird der Auswahlaspekt umgewichtet. Das Qualifikationsziel wird erweitert: Entscheidungskriterien auch hinsichtlich regulatorischer Nachhaltigkeitsberichte anwenden; fachliche Grundlage sind ERP-/EAM-Praxis und CSRD-nahe Unternehmens-IT.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    4,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Maschinen und Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energie wird als technische Grundlage elektrischer Maschinen behandelt, nicht als Effizienz- oder Nachhaltigkeitsgegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Antriebsphysik: Struktur von Antriebssystemen, Bewegungsdifferentialgleichung, Betriebsquadranten, Energiebilanz"
+                ],
+                "andock_qualifikationsziele": [
+                    "für eine Antriebsaufgabe den geeigneten Maschinentyp auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Energiebilanz wird um Wirkungsgrad, Teillastverhalten und energieeffiziente Antriebsauswahl ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird erweitert: Maschinentypen auch nach Energieeffizienz auswählen; fachliche Grundlage sind Antriebstechnik und Effizienzbewertung elektrischer Maschinen.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik und elektrische Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Elektronik- und Messgrundlagen ohne SDG-bezogenen Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Operationsverstärker: Eigenschaften und messtechnische Anwendungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Als messtechnische Anwendung wird statt eines generischen Schaltungsbeispiels die Messung von Leistungsaufnahme und Standby-Verbrauch einfacher Elektronik genutzt. Die Messmethoden bleiben unverändert; fachliche Grundlage ist elektrische Leistungsmesstechnik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik und Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Sensoren und Messgrößen werden allgemein technisch behandelt; ein SDG-Gegenstand ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Durchfluss, Füllstand"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um Sensorik zur Überwachung von Wasser- und Materialströmen in Anlagen ergänzt; andere Beispiele innerhalb des Punktes werden umgewichtet. Fachliche Grundlage ist industrielle Prozesssensorik für Durchfluss- und Füllstandsmessung.",
+                "ziele": [
+                    6,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Agiles Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Agile Methoden, Flow und Organisation werden ohne ausgewiesenen Nachhaltigkeits- oder Arbeitsbedingungsbezug behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kennzahlen zur Optimierung von agilen Flow (z. B. Lead Time, WIP Limit)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um nachhaltige Arbeitslast, WIP-Begrenzung und „sustainable pace“ als Kriterien agilen Flows ergänzt; bestehende Kennzahlenbeispiele werden umgewichtet. Fachliche Grundlage ist die agile Praxis der Flussoptimierung und Belastungsbegrenzung.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Steuerungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln SPS-Programmierung ohne Energie-, Umwelt- oder Sozialaspekte.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Implementierung von Sensoren und Aktoren in die SPS"
+                ],
+                "andock_qualifikationsziele": [
+                    "Programme für einfache bis mittlere Steuerungsaufgaben mit CodeSys erstellen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "In Steuerungsaufgaben werden energieeffiziente Betriebszustände, Abschaltlogiken und bedarfsgerechte Aktoransteuerung ergänzt; Übungsanteile werden entsprechend umgewichtet. Das Qualifikationsziel wird erweitert: Programme unter Berücksichtigung energieeffizienter Betriebsweisen erstellen; fachliche Grundlage ist SPS-basierte Maschinen- und Anlagensteuerung.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Applications",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Randbedingungen wie Speicher, Rechenzeit, Energie"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieverbrauch ist als Umsetzungsrandbedingung in den Qualifikationszielen verankert; Inhalte führen ihn nicht aus. Er bildet nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen des nutzerzentrierten Designs"
+                ],
+                "andock_qualifikationsziele": [
+                    "Interaktionskonzepte für mobile Anwendungen unter Berücksichtigung des nutzerzentrierten Designs umsetzen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Das nutzerzentrierte Design wird um barrierearme mobile Interaktion und Accessibility-Guidelines ergänzt; allgemeine Trendbeispiele werden umgewichtet. Das Qualifikationsziel wird erweitert: Interaktionskonzepte auch barrierearm umsetzen; fachliche Grundlage sind etablierte HCI- und Mobile-Accessibility-Standards.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ergonomie von manuellen Fertigungssystemen"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie ist eigener Inhaltspunkt, aber in den Qualifikationszielen nicht ausdrücklich als Planungskriterium verankert. Sie ist nicht Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ergonomie von manuellen Fertigungssystemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Fertigungssysteme planen und die erforderlichen Komponenten auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Ergonomiepunkt wird um einfache ergonomische Bewertung manueller Arbeitsplätze und Greif-/Bewegungsräume ergänzt; andere Beispiele werden umgewichtet. Das Qualifikationsziel wird erweitert: Fertigungssysteme auch nach ergonomischen Kriterien planen; fachliche Grundlage ist arbeitsgerechte Gestaltung in der Fertigungsautomatisierung.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Embedded Systems 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Mikrocontroller, Schnittstellen und Entwicklungsmethoden werden ohne Nachhaltigkeits- oder Effizienzbezug beschrieben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vergleich von Mikrocontrollerfamilien"
+                ],
+                "andock_qualifikationsziele": [
+                    "Mikrocontrollerarchitekturen sowie IO-Interfaces und Peripheriemodulen zu vergleichen und zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Vergleich von Mikrocontrollerfamilien wird um Energieaufnahme, Sleep-Modi und Low-Power-Peripherie ergänzt; andere Vergleichskriterien werden umgewichtet. Das Qualifikationsziel wird erweitert: Architekturen und Peripherie auch nach Energieeffizienz bewerten; fachliche Grundlage ist Low-Power-Design eingebetteter Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Maschinelles Lernen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Lernverfahren, Modellgüte und Datenaufbereitung werden methodisch behandelt; soziale oder ökologische Wirkungen sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Erfolgskontrolle und Parameterisierung von Lernverfahren"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Ergebnisse können sie in Hinsicht auf ihre Güte bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Punkt Erfolgskontrolle wird um datensatzbezogene Verzerrungen, Fairness-Metriken und gruppenbezogene Fehleranalyse ergänzt; technische Validierungsmethoden werden umgewichtet. Das Qualifikationsziel wird erweitert: Ergebnisse auch hinsichtlich Fairness und Diskriminierungsrisiken bewerten; fachliche Grundlage sind etablierte ML-Evaluations- und Responsible-AI-Praktiken.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

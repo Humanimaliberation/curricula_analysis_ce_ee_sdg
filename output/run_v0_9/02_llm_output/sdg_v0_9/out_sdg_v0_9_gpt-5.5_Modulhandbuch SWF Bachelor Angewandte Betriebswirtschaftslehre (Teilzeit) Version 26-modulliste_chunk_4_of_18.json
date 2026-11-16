@@ -1,0 +1,353 @@
+[
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektrotechnische Grundlagen ohne SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Komplexe Leistungsanpassung und Resonanzkreise"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Eine Rechenaufgabe zur komplexen Leistungsanpassung kann durch ein Beispiel zur Blindleistungskompensation und Verlustminderung ersetzt werden. Die fachliche Grundlage liegt in der Leistungsberechnung elektrischer Wechselstromsysteme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Hochfrequenztechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Hochfrequenzschaltungen ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Hochfrequente Eigenschaften von Transistoren"
+                ],
+                "andock_qualifikationsziele": [
+                    "geeignete Bauelemente und Komponenten auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Bauelementauswahl werden Leistungsverluste und Energieeffizienz hochfrequenter Schaltungen ergänzt; dafür werden Detailanteile zu einzelnen Kenngrößen umgewichtet. Das Qualifikationsziel wird um die Auswahl unter Berücksichtigung energieeffizienter Auslegung erweitert; fachliche Grundlage ist die HF-Schaltungsdimensionierung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kommunikationsnetze 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kommunikationsnetze, Standardisierung und Übertragungstechnik werden ohne Nachhaltigkeits- oder Zugangskriterien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Mobilfunk; Satellitenfunk; Powerline; DSL"
+                ],
+                "andock_qualifikationsziele": [
+                    "Lösungsarchitekturen für die Vernetzung technischer Systeme vergleichend beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Vergleich typischer Zugangstechnologien wird um deren Energiebedarf im Betrieb ergänzt; dafür werden Vergleichsbeispiele innerhalb der Netzwerktechnologien umgewichtet. Das Qualifikationsziel wird um die Beurteilung von Lösungsarchitekturen nach Energieeffizienz erweitert; fachliche Grundlage ist die Netzplanung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik und Automatisierung",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Systeme autonomer, energieeffizienter und nachhaltiger gestalten"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Systemgestaltung ist im Qualifikationsziel verankert; die flexiblen Inhalte nennen sie nicht ausdrücklich, Kern ist Sensorik und Automatisierung.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "vernetzten Gebäudetechnik (Smart Home)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Systeme autonomer, energieeffizienter und nachhaltiger zu gestalten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Im Smart-Home-Anwendungsfeld werden sensorbasierte Energiebedarfssteuerung und ressourcenschonender IoT-Betrieb ergänzt; dafür werden Anwendungsbeispiele umgewichtet. Das Qualifikationsziel wird durch konkrete Kriterien wie Energiebedarf und Ressourceneinsatz präzisiert; fachliche Grundlage ist Gebäudeautomation.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Aluminiumwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nachhaltigkeitsaspekten energetisch, stofflich, CO2-Fußabdruck bewerten"
+            ],
+            "ziele": [
+                7,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                3
+            ],
+            "begruendung": "Nachhaltigkeitsbewertung ist im Qualifikationsziel verankert; die Inhalte nennen Herstellung und Werkstoffeigenschaften ohne ausdrückliche Nachhaltigkeitsausführung.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Herstellung von Aluminium"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Aluminiumherstellung werden Primär- und Sekundäraluminium hinsichtlich Energiebedarf, Stoffkreislauf und CO2-Fußabdruck ergänzt; dafür wird innerhalb der Herstellungsdarstellung umgewichtet. Das Qualifikationsziel wird auf lebenszyklusbezogene Bewertung konkretisiert; fachliche Grundlage ist die Werkstoffauswahl.",
+                "ziele": [
+                    7,
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Grundlagen der Tragflügel und der Windkraftanlagen",
+                "Windkraftanlagen: Grundlagen, Leistung, Leistungsfaktor, Wirkungsgrad"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Windkraftanlagen sind eigener Lerngegenstand und in Inhalten sowie Qualifikationszielen genannt; sie prägen das Modul nicht insgesamt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Zusammenwirken von Pumpe und Verbraucher",
+                    "Windkraftanlagen: Grundlagen, Leistung, Leistungsfaktor, Wirkungsgrad, Betzsches Gesetz"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auslegung von strömungstechnischen Anlagen",
+                    "wählen Komponenten entsprechend gegebener Anforderungen praxisgerecht aus"
+                ],
+                "eingriffstiefe": 4,
+                "vorschlag": "Das Modul wird zu energieeffizienten strömungstechnischen Anlagen und Windkraft umgewichtet; Pumpenbetrieb, Arbeitspunkte und Windkraft werden stärker auf Wirkungsgrad und Energieertrag bezogen. Die Qualifikationsziele werden um energieeffiziente Auslegung und Komponentenauswahl ergänzt. Fachliche Grundlage sind Strömungsmaschinen und Anlagenbetrieb.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wirkungsgrade",
+                "Vergleich mit elektrischen Lösungen",
+                "Hydraulische Leistungsermittlung an Prüfständen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz wird über Wirkungsgrade als Inhalt behandelt; Qualifikationsziele verankern sie nicht ausdrücklich, Kern ist Antriebsauswahl.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vergleich mit elektrischen Lösungen."
+                ],
+                "andock_qualifikationsziele": [
+                    "entscheiden, ob eine hydraulische Lösung zum Ziel führt"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Vergleich hydraulischer, pneumatischer, mechanischer und elektrischer Antriebe wird um Energiebedarf und Leckage- bzw. Stoffverlustrisiken ergänzt; dafür werden Vergleichskriterien umgewichtet. Das Entscheidungsziel wird um Effizienz- und Umweltkriterien erweitert; fachliche Grundlage ist die industrielle Antriebsauslegung.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitsschutzes, des Umweltschutzes und der Sicherheitstechnik",
+                "Gefährdungsbeurteilung nach dem Arbeitsschutzgesetz",
+                "Grundlagen des Immissionsschutzes",
+                "Luftreinhaltetechnik",
+                "Klimaerwärmung, Feinstaub, thermische Abfallverwertung"
+            ],
+            "ziele": [
+                3,
+                8,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                1,
+                2,
+                5,
+                6
+            ],
+            "begruendung": "Arbeits- und Umweltschutz sind Kern in Titel, Inhalten und Qualifikationszielen; rechtliche, technische, gesundheitliche und ökologische Aspekte sind verknüpft.",
+            "bezug": 5,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Erschütterungen, Hitze, Druck, Explosionsschutz"
+                ],
+                "andock_qualifikationsziele": [
+                    "sichere Bewältigung der jeweiligen Gefährdungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Abschnitt zu physikalischen Gefährdungen wird um klimawandelbedingte Hitzebelastung am Arbeitsplatz und Schutzmaßnahmen ergänzt; dafür wird innerhalb der Gefährdungsarten umgewichtet. Das Qualifikationsziel wird um klimabezogene Gefährdungsbewältigung erweitert; fachliche Grundlage sind Arbeitsschutzrecht und Technische Regeln.",
+                "ziele": [
+                    3,
+                    8,
+                    13
+                ],
+                "kompetenzfelder": [
+                    5,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "soziale Gründe für Automatisierungsvorhaben",
+                "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie und soziale Gründe sind eigene Inhalte; Qualifikationsziele fokussieren wirtschaftliche Produktionsgestaltung ohne diesen Bezug.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+                ],
+                "andock_qualifikationsziele": [
+                    "weitgehend automatische Gestaltung technischer Abläufe"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die ergonomische Arbeitsplatzgestaltung wird mit humanorientierter Automatisierung und Belastungsreduktion verknüpft; dafür wird dieser Inhalt innerhalb der Automatisierungsgestaltung stärker gewichtet. Das Qualifikationsziel wird um Gestaltung technischer Abläufe unter ergonomischen Arbeitsbedingungen erweitert; fachliche Grundlage ist Produktionsautomatisierung.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Automatisierung, Steuerungsprogrammierung und IoT-Infrastrukturen werden ohne SDG-bezogene Kriterien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Datenbereitstellung über Schnittstellen wie OPC und MQTT"
+                ],
+                "andock_qualifikationsziele": [
+                    "Netzwerke und Kommunikationskonzepte auslegen und projektieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Datenbereitstellung wird um Energie- und Ressourcendaten aus Produktionsanlagen ergänzt; dafür werden Laborapplikationen umgewichtet. Das Qualifikationsziel wird um Projektierung von Kommunikationskonzepten für Energie- und Ressourcenmonitoring erweitert; fachliche Grundlage ist industrielle IoT-Integration.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

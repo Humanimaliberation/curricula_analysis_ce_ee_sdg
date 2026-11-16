@@ -1,0 +1,320 @@
+[
+    {
+        "modulbezeichnung": "Projektgruppe Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Software-Engineering, Projektarbeit und Qualitätssicherung ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Performance-Vorhersage"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der Performance-Vorhersage wird Energie- und Ressourcenverbrauch von Software ergänzt; dafür wird der bestehende Performance-Aspekt umgewichtet. Fachliche Grundlage ist Software-Performance- und Ressourcenanalyse als Teil qualitätsorientierter Softwareentwicklung.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Embedded Systems 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Funktionale Sicherheit"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Funktionale Sicherheit ist eigener Inhaltspunkt mit Gesundheitsbezug, aber nicht in den Qualifikationszielen verankert und nicht Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Model-based Design mit Matlab/Simulink"
+                ],
+                "andock_qualifikationsziele": [
+                    "eingebettete Software als Teilsystem modellbasiert entwerfen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Im Model-based Design wird Energiebedarf als Entwurfskriterium eingebetteter Software ergänzt; andere Modellierungsaspekte werden anteilig gekürzt. Das Qualifikationsziel wird erweitert zu modellbasiertem Entwerfen eingebetteter Software auch unter Energieeffizienzanforderungen; fachliche Grundlage sind Leistungs- und Energiegrenzen eingebetteter Systeme.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Computer Vision",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Bildverarbeitungsalgorithmen und Implementierung ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Implementierung von Beispielen auf Basis von Python"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein bestehendes Implementierungsbeispiel wird durch eine Bildklassifikation zur Sortierung von Wertstoffen ersetzt. Die Methoden der Objekterkennung bleiben unverändert; fachliche Grundlage ist Computer Vision als Standardverfahren der visuellen Inspektion.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kommunikationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln industrielle Bussysteme und Kommunikationstechnik ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektmodul Technik",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Das Projekt ist themenoffen; verbindliche SDG-bezogene Gegenstände oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "FinishING",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Verbindlich ist ein Produktentwicklungsprozess; Inhalte und Qualifikationsziele enthalten dabei keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Konstruktion und Gestaltung: Technische Umsetzung, Design und Funktionalität"
+                ],
+                "andock_qualifikationsziele": [
+                    "ein vollwertiges, marktfähiges Produkt, von der ersten Idee bis zum Prototypen, konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "In Konstruktion und Gestaltung wird ressourcen- und recyclinggerechtes Produktdesign ergänzt; technische und gestalterische Anforderungen werden entsprechend umgewichtet. Das Qualifikationsziel wird erweitert zu einem marktfähigen Produkt, das auch nach Kriterien der Ressourceneffizienz konzipiert wird; fachliche Grundlage ist nachhaltige Produktentwicklung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [
+                "Optimierung hinsichtlich Ressourceneffizienz",
+                "Wirtschaftlichkeit und Nachhaltigkeit im unternehmerischen Leistungsprozess"
+            ],
+            "ziele": [
+                12
+            ],
+            "kompetenzfelder": [
+                2,
+                4
+            ],
+            "begruendung": "Ressourceneffizienz ist in Qualifikationszielen und Inhalten verbindlich verankert, prägt die Praxisphase aber nicht als Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirtschaftlichkeit und Nachhaltigkeit im unternehmerischen Leistungsprozess"
+                ],
+                "andock_qualifikationsziele": [
+                    "Optimierung hinsichtlich Ressourceneffizienz"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Betrachtung von Wirtschaftlichkeit und Nachhaltigkeit wird um Energieverbrauch und Treibhausgasemissionen betrieblicher Prozesse ergänzt; der allgemeine Nachhaltigkeitsüberblick wird entsprechend fokussiert. Das Qualifikationsziel wird zu Optimierung hinsichtlich Ressourceneffizienz sowie Energie- und Klimawirkungen erweitert; fachliche Grundlage ist betriebliche Prozessoptimierung.",
+                "ziele": [
+                    7,
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3,
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Entwurf eingebetteter Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Systeme energieeffizient auszulegen",
+                "ressourceneffizienten Entwurfs, insbesondere Energieeffizienz",
+                "technische und ökonomische Vorgaben"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energie- und Ressourceneffizienz sind in Inhalten und Qualifikationszielen verankert, prägen das Modul mit, bilden aber nicht allein den Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Möglichkeiten des ressourceneffizienten Entwurfs, insbesondere Energieeffizienz",
+                    "Vor- und Nachteile verschiedener Zielarchitekturen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Systeme energieeffizient auszulegen",
+                    "verschiedene Zielarchitekturen auf Prozessor- und Systemebene zu bewerten"
+                ],
+                "eingriffstiefe": 4,
+                "vorschlag": "Das Modul wird zum Schwerpunkt nachhaltiger Entwurf eingebetteter Systeme erweitert. Energieeffizienz, Ressourcenaufwand von Hardware und Zielkonflikte mit Leistungsfähigkeit und Kosten werden in mehreren Architektur- und Entwurfsthemen stärker gewichtet. Die Qualifikationsziele werden um Bewertung nach Energie-, Ressourcen- und Lebenszykluskriterien ergänzt; fachliche Grundlage sind Low-Power-Design und Hardwareeffizienz.",
+                "ziele": [
+                    7,
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": true
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Neue Werkstoffe und Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Werkstoffe, Herstellverfahren und Leichtbauanwendungen ohne expliziten SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Multimaterialdesign und Hybridwerkstoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "können sie sinnvoll einsetzen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Multimaterialdesign und Hybridwerkstoffen werden Recyclingfähigkeit, Materialeffizienz und CO2-intensive Herstellung ergänzt; andere Anwendungsbeispiele werden umgewichtet. Das Qualifikationsziel wird erweitert zu sinnvollem Einsatz auch nach Ressourcen- und Lebenszykluskriterien; fachliche Grundlage sind Werkstoffauswahl und recyclinggerechte Konstruktion.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Energietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wasserkraftwerke",
+                "Brennstoffzelle",
+                "Vor- und Nachteile der einzelnen Technologien",
+                "elektrische Netze"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Saubere Energieformen sind in Inhalten und Qualifikationszielen mitbehandelt, stehen aber neben konventioneller und nuklearer Kraftwerkstechnik.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen Energietechnik (Erzeugung, Transport, Verteilung, Wandlung)",
+                    "Kohlekraftwerke",
+                    "Nieder-, Mittel- und Hochspannungsnetze"
+                ],
+                "andock_qualifikationsziele": [
+                    "traditionellen Formen der Energiewandlung zur Gewinnung elektrischer Energie",
+                    "Vor- und Nachteile der einzelnen Technologien",
+                    "elektrische Netze in den verschiedenen Formen geläufig"
+                ],
+                "eingriffstiefe": 4,
+                "vorschlag": "Das Modul wird um den Schwerpunkt nachhaltige Energieversorgung ergänzt. Bei Erzeugung, Wandlung und Netzen werden erneuerbare Energien, Wirkungsgrade, Speicher- und Netzintegration sowie Treibhausgaswirkungen stärker gewichtet; Detailtiefe einzelner konventioneller Kraftwerke wird reduziert. Die Qualifikationsziele werden um Bewertung von Technologien nach Emissionen, Versorgungssicherheit und Netzanforderungen erweitert; fachliche Grundlage ist aktuelle Energietechnik.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": true
+            }
+        }
+    }
+]

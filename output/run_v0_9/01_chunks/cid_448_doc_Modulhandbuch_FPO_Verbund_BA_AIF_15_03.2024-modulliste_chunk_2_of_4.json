@@ -1,0 +1,100 @@
+[
+  {
+    "modulbezeichnung": "Rechnerarchitektur",
+    "qualifikationsziele": "Kenntnisse über den Aufbau, Funktion und Zusammenwirken der Komponenten eines Computers. Kenntnisse über die Behandlung von besonderen Betriebszuständen nach dem Einschalten oder nach dem Netzausfall oder im Interrupt. Aufbau von Maschinenbefehlen, Assemblerbefehle, Adressierungsarten. Berechnung der Performance in MIPS anhand der Clockfrequenz, CPI-Werten und Architekturmerkmalen. Speicherorganisation und Kenntnisse über Fehlererkennung und -korrektur. Berechnung der Zugriffszeit. Kenntnisse über Speicheradressierungsarten, Memory-I/O. Bussysteme verstehen und Datenraten berechnen. Busfehlermechanismen beschreiben.",
+    "inhalte": "Ebenen eines Computers, Einordnung der Rechnerarchitektur. Architektur von Systemen mit Prozessor, Speicher, Bussystem und Ein/Ausgabe-Geräten, Blockschaltbilder. Spektrum von Computern. Modularer Aufbau. Funktion von Prozessor mit den Einheiten Steuerwerk Rechenwerk. Befehlssatz-Design und Befehls-Ausführung auf Register-Transfer-Ebene. Adressierungsarten, Aufbau Registersatz sowie interne Bussysteme mit Performanceberechnung für den Kern. Maßnahmen zur Performancesteigerung. Pipelining, Vektorrechner und Array-Computer, Cluster und Parallel Computing. Vergleich RISC kontra CISC-Architektur. Primäre Speicherarten mit Bewertung der Vor- und Nachteile, Definition und Berechnung von Zugriffszeit, Zykluszeit und Bandbreite. Cache mit Ankopplung an Pipeline-CPUs. Speicher-Hierarchien und Berechnung der mittleren Zugriffszeit. Fehlererkennung und -korrektur. Synchrone und asynchrone Bussysteme; Datenrate, Steuersignale, Adress- und Datenwortorganisation. Multimasterbus, Arbiter, Interrupt-, Reset- und Netzausfallsignalisierung. Signalübertragung und Leitungsabschluss.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Java-Programmierung 1",
+    "qualifikationsziele": "Die Vorlesung vermittelt grundlegende Kenntnisse der Programmiersprache Java und stellt in Auszügen die umfangreichen Bibliotheken der Java 2 Standard Edition vor.",
+    "inhalte": "Grundlegende Syntax von Java; Objektorientierung in Java; Ausgewählte Bibliotheken der Java-Plattform; Im Praktikum werden auf die Vorlesung abgestimmte Präsenzaufgaben bearbeitet.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Internettechnologien",
+    "qualifikationsziele": "Die Vorlesung vermittelt grundlegende Kenntnisse zur Erstellung einfacher Webanwendungen und verwendet dabei als Plattform das bei vielen Providern verfügbare Gespann aus dem Webserver Apache und der Skriptsprache PHP. Darüber hinaus wird der Einsatz fortgeschrittener Techniken wie Codegeneratoren und Template-Engines erlernt.",
+    "inhalte": "HTML-Grundlagen; Cascading Style Sheets; PHP; Codegeneratoren und Datenbankanbindung; Template-Engines. Im Praktikum werden auf die Vorlesung abgestimmte Präsenzaufgaben bearbeitet. Dabei wird sukzessive ein einfacher Prototyp einer Webanwendung (Online-Auktion, Bulletin Board, etc.) erstellt.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Datenbanken 1",
+    "qualifikationsziele": "Das Modul Datenbanken 1 soll vertiefte Kenntnisse in der Datenmodellierung, der Nutzung der Structured Query Language (SQL) vorwiegend auf eine Tabelle und dem Zusammenwirken mit Programmiersprachen, vorwiegend C++, vermitteln.",
+    "inhalte": "Einführung in die Datenmodellierung; Normalisierung; Prinzipieller Aufbau einer relationalen Datenbank; kurze Einführung ins Relationenmodell; Vorgehensmodell zur Herleitung einer Datenbankstruktur; Einführung in SQL, insbesondere Tabellenstrukturanweisungen, Abfragen einzelner Tabellen, einfache Verbundanweisungen, Anzeigeaufbereitungen; Einbindung von SQL in Programmierumgebungen",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Grundlagen Betriebssysteme",
+    "qualifikationsziele": "Erwerb von Grundkenntnisse auf dem Gebiet der Betriebssysteme",
+    "inhalte": "Geschichtliche Entwicklung, grundlegende Konzepte und Strukturen; Geräte, Partitionen, Dateisysteme; Prozesse und Prozesskommunikation; Scheduling; Prozesssynchronisation; Threads; Dateisysteme; Hauptspeicherverwaltung",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Java-Programmierung 2",
+    "qualifikationsziele": "Die Vorlesung vermittelt die zur Erstellung von graphischen Benutzeroberflächen erforderlichen Kenntnisse der Swing-Bibliotheken. Sie stellt darüber hinaus erprobte Utility-Klassen und Frameworks für diesen Problemkreis vor.",
+    "inhalte": "Grundlegende Konzepte von JavaFX; Dynamische Layouts; JavaFX-Komponenten im Überblick; Utility-Klassen und Frameworks zur Steuerung graphischer Oberflächen. Im Praktikum werden auf die Vorlesung abgestimmte Präsenzaufgaben bearbeitet.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Microsoftbasierte Betriebssysteme",
+    "qualifikationsziele": "Dieses Modul vermittelt den Studierenden die Grundlagen und die nötigen Fähigkeiten und Kenntnisse zur Auswahl, Bereitstellung und Verwaltung einer Microsoft-Netzwerklösung für kleine und mittelständische sowie große Unternehmen. Am Ende dieses Moduls sind die Studierenden in der Lage: Entwerfen einer Netzwerklösung für kleine, mittelständische und große Unternehmen; Auswahl geeigneter Microsoft Server; Installieren oder Aktualisieren von Microsoft Servern; Konfigurieren von Microsoft Servern als Datei- und Druck-Server; Konfigurieren von Microsoft Servern als Domaincontroller; Verwalten und überwachen von Microsoft Servers; Absichern eines Netzwerks mit Microsoft Servern; Verwalten des Messaging.",
+    "inhalte": "Umgang mit der MMC; Benutzerverwaltung, Computerverwaltung; DHCP, DNS; ADS, Gruppenrichtlinien; Installation von Microsoft-Servern; Internet- und Remote-Verbindungen; Lizenzverwaltung; Verwalten von Clientcomputern, Benutzer-Gruppen und Remote Arbeitsplätzen; Datei- und Druckserver; Domaincontroller; Serversicherheit: Internetzugriff mittels NAT, Remotezugriff, VPN, Absichern von Datei-, Ordner- und Druckobjekten, Virenschutzmaßnahmen, Schutz vor Datenverlusten; Domain, Forest.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "IT-Projektmanagement",
+    "qualifikationsziele": "Die Studierenden kennen die grundlegenden Aufgaben und Methoden des IT-Projektmanagements. Sie besitzen die theoretischen und praktischen Kompetenzen, um sich in einem Projekt zu orientieren und konstruktiv in einem Projekt mitzuarbeiten. Darüber hinaus haben die Studierenden das theoretische Wissen, um eine Projektleitung auszuüben. Die Studierenden kennen die wesentlichen Elemente einer Projektinfrastruktur zur Softwareentwicklung, können diese bedarfsgerecht planen, installieren, konfigurieren und administrieren. In den Übungen sammeln die Studierenden erste praktische Erfahrungen mit dem Einsatz der Techniken und Methoden des Projektmanagements bei der Lösung von Fallbeispielen und Übungsaufgaben. Im Fokus des Praktikums stehen der Aufbau und die Erweiterung der Fähigkeiten und Fertigkeiten zur Planung, Installation, Konfiguration und Administration einer Projektinfrastruktur zur Softwareentwicklung.",
+    "inhalte": "Grundbegriffe: Projekt, Projektphasen, Aufgaben des Projektmanagements, Projektmanagementzyklus, Methoden, Instrumente und Werkzeuge des Projektmanagements, Erfolgsfaktoren des Projektmanagements; besondere Aspekte beim Management von Softwareprojekten; Vorgehensmodelle zur Abwicklung von Softwareprojekten; Qualitätssicherung in Softwareprojekten; Definitionsphase: Machbarkeitsstudie, Projektziele, Lasten- und Pflichtenheft, Projektorganisation, Kick-Off, Anforderungsmanagement, Schätzverfahren für Aufwand und Laufzeit; Planungsphase: Arbeitspakete, Projektstrukturplan, Ablaufplan, Terminplan, Ressourcenplan, Kostenplan, Qualitätsplan; Durchführungsphase: Projektcontrolling, Teamführung, Qualitätssicherung, Dokumentation; Projektabschlussphase: Abschluss-Präsentation, Abschluss-Bericht, Abschluss-Besprechung, Regelung der Projektnachbetreuung, Auflösung der Projektorganisation, Reflexion; Arbeitsumgebung zur Softwareentwicklung: Versionsverwaltung mit Subversion, Build Management mit Maven, Coding Standards, Tests, Testabdeckung, Continuous Integration, Bug Tracking.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Datenbanken 2",
+    "qualifikationsziele": "Das Modul Datenbanken 1 soll Kenntnisse in der Datenmodellierung ergänzen, detaillierte Kenntnisse über anspruchsvoll, z.B. mengenbasierte, SQL-Anweisungen vermitteln. Ferner soll in die Handhabung Schnittstellen von relationalen Datenbanken zu Programmierumgebungen eingeführt werden.",
+    "inhalte": "Modellierung von Datenbanken; mengenalgebraische Grundlagen und Verbundanweisungen; Unterabfragen; skalare Unterabfragen, Listenabfragen; Unterabfragen in Ergebnisspalten; Unterabfragen als Datenquellen; Zusammenhang Unterabfragen und Gruppierungen; Unterabfragen zur Wertebereichseinschränkung; mengenmäßige Weiterverarbeitung von Selektionsergebnissen; Umgang mit Benutzerrechten in Form von Einzelberechtigungen und Benutzerrollen; Benutzersichten auf Datenbestände; Programmierung von DB-Anwendungen; Umgang mit Stored Procedures; Verwendung von Triggern; Einsatz von Transaktionen; Einstieg in alternative Informationsstrukturierung insbes. in XML",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Unixbasierte Betriebssysteme",
+    "qualifikationsziele": "Praktische Kenntnisse in der UNIX-Systemverwaltung und der Shell-Programmierung",
+    "inhalte": "Shell-Programmierung (Bash); Kommandozeilenwerkzeuge; Prozesse, Prozessmanagement; Dateisysteme, Dateirechte; Die Verwendung von Awk und Sed; Zeitdienste; Parallelität",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  }
+]

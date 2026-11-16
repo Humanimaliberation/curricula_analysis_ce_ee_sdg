@@ -1,0 +1,346 @@
+[
+    {
+        "modulbezeichnung": "Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln strömungsmechanische Grundlagen ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pumpen und deren Kennlinien"
+                ],
+                "andock_qualifikationsziele": [
+                    "wählen passende Pumpen aus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Pumpenauswahl wird um Energieeffizienz, Betriebspunktoptimierung und Strombedarf über den Betrieb ergänzt; dafür werden Beispiele innerhalb des Pumpen-Themas umgewichtet. Das Qualifikationsziel wird erweitert zu „wählen passende und energieeffiziente Pumpen aus“. Fachliche Grundlage sind Pumpenkennlinien und Effizienzanforderungen in der fluidtechnischen Praxis.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Statik ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ebene Fachwerke"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei ebenen Fachwerken wird die materialeffiziente Lastabtragung als Kriterium ergänzt; dafür werden Aufgaben innerhalb dieses Inhaltspunkts umgewichtet. Fachliche Grundlage ist die statische Bewertung von Tragwerksformen und Stabkräften im konstruktiven Leichtbau.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Festigkeitslehre und Kinetik ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Zug und Druck"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei Zug- und Druckbeanspruchung wird materialeffiziente Dimensionierung bei gleicher Sicherheit ergänzt; dafür werden Rechenbeispiele innerhalb dieses Inhaltspunkts umgewichtet. Fachliche Grundlage ist die Festigkeitsauslegung mit Sicherheits- und Werkstoffausnutzungsgraden.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 3",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Elastostatik, Kinetik und Schwingungen ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schwingungslehre"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "In der Schwingungslehre werden Auswirkungen mechanischer Schwingungen auf Arbeitssicherheit und Gesundheit ergänzt; dafür werden Beispiele innerhalb des Schwingungsteils umgewichtet. Fachliche Grundlage sind etablierte Grenzwerte und Auslegungsfragen zur Schwingungsbelastung technischer Systeme.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Thermodynamik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Entropie, Exergie und Prozessqualität",
+                "Effizienz von Prozessen",
+                "Wärmekraftmaschinen und Wärmepumpen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Energieeffizienz wird als Lerngegenstand in Inhalten und Qualifikationszielen behandelt. Sie prägt das Modul mit, bildet aber nicht allein seinen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entropie und 2. Hauptsatz der Thermodynamik, Exergie",
+                    "Carnot-Prozess, Wärmekraftmaschinen und Kältemaschinen / Wärmepumpen",
+                    "Wärmeübertragung durch Wärmeleitung und Konvektion"
+                ],
+                "andock_qualifikationsziele": [
+                    "durch Bilanzen für Energie, Masse, Entropie und Exergie systematisch analysieren",
+                    "Effizienz von Prozessen ist verstanden"
+                ],
+                "eingriffstiefe": 4,
+                "vorschlag": "Das Modul wird zu „Technische Thermodynamik und Energieeffizienz“ erweitert. Exergieanalyse, Kreisprozesse und Wärmeübertragung werden stärker auf energieeffiziente Anlagen und emissionsarme Wärmebereitstellung bezogen; andere Beispiele werden umgewichtet. Die Qualifikationsziele werden um die Bewertung thermodynamischer Prozesse hinsichtlich Energiebedarf und Klimawirkung ergänzt. Fachliche Grundlage sind Exergie-, Wirkungsgrad- und Wärmeübertragungsanalysen.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Abwasserreinigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "nachhaltige Abwasserbehandlung",
+                "kommunale und industrielle Abwasserbehandlung",
+                "Auslegung der einzelnen Prozessstufen"
+            ],
+            "ziele": [
+                6,
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Abwasserbehandlung ist als eigener Lerngegenstand in Inhalten und Qualifikationszielen verankert und bildet den Kern. Der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "kommunalen und industriellen Abwasserbehandlung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auslegung der einzelnen Prozessstufen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung wird um Energiebedarf, Treibhausgasemissionen und Nährstoffrückgewinnung ergänzt; dafür werden Berechnungsübungen innerhalb der Prozessstufen umgewichtet. Das Qualifikationsziel wird erweitert zu „Auslegung der Prozessstufen unter Reinigungs-, Energie- und Ressourcenkennwerten“. Fachliche Grundlage sind Energie- und Stoffbilanzen der Abwassertechnik.",
+                "ziele": [
+                    6,
+                    7,
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": true
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Schwammstadt",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "nachhaltige Regenwasserbewirtschaftung",
+                "Folgen des Klimawandel",
+                "Rückhalt, Entsiegelung, Versickerung und Verdunstung",
+                "Temperatur- und Feuchteregulierung",
+                "nachhaltiges Gestalten von Urbanen Räumen"
+            ],
+            "ziele": [
+                6,
+                11,
+                13
+            ],
+            "kompetenzfelder": [
+                1,
+                2,
+                3
+            ],
+            "begruendung": "Schwammstadt und Klimaanpassung sind in Inhalten und Qualifikationszielen zentral verankert. Soziale oder ökonomische Zielkonflikte werden nicht ausdrücklich behandelt.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Temperatur- und Feuchteregulierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "nachhaltigen Gestalten von Urbanen Räumen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Temperatur- und Feuchteregulierung wird um die Bewertung von Hitzebelastung für vulnerable Gruppen ergänzt; dafür werden technische Beispiele um soziale Wirkungskriterien erweitert. Das Qualifikationsziel wird ergänzt zu „nachhaltiges Gestalten urbaner Räume unter Berücksichtigung klimatischer und gesundheitlicher Wirkungen“. Fachliche Grundlage ist die klimaangepasste Stadt- und Freiraumplanung.",
+                "ziele": [
+                    3,
+                    10,
+                    11,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3,
+                    5
+                ],
+                "fachuebergreifend": true
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Wärmebehandlung von Stahl",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Wärmebehandlung und Werkstoffeigenschaften ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Temperaturverteilung und –verlauf im Werkstück"
+                ],
+                "andock_qualifikationsziele": [
+                    "Wärmebehandlungsverfahren von Stählen selbst planen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Planung der Wärmebehandlung wird um Energiebedarf, Ofenführung und CO2-Wirkung geeigneter Temperatur-Zeit-Verläufe ergänzt; dafür werden Beispiele innerhalb der Temperaturführung umgewichtet. Das Qualifikationsziel wird erweitert zu „Wärmebehandlungsverfahren werkstoffgerecht und energieeffizient planen“. Fachliche Grundlage sind Prozessführung und Energieeinsatz industrieller Wärmebehandlung.",
+                "ziele": [
+                    7,
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Werkstoffkunde",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nachhaltigkeitsaspekte energetisch, stofflich, CO2-Fußabdruck"
+            ],
+            "ziele": [
+                7,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Die Nachhaltigkeitsbewertung von Werkstoffen ist im Qualifikationsziel verankert, in den Inhalten aber nicht ausgeführt. Sie bildet nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kunststoffe: Aufbau, Eigenschaften, Formgebungsverfahren, Sorten und Anwendungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Kunststoffen werden Recyclingfähigkeit, Rezyklateinsatz und biobasierte Alternativen ergänzt; dafür werden Anwendungen innerhalb dieses Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um „Kreislauffähigkeit und CO2-Fußabdruck“ konkretisiert. Fachliche Grundlage sind Werkstoffauswahl, Kunststoffverarbeitung und werkstoffliches Recycling.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Werkzeugmaschinen der spanenden Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Werkzeugmaschinen ohne ausgewiesenen SDG-Gegenstand; Industriebezug allein genügt nicht.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aktuelle technologische Entwicklungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Aktuelle Entwicklungen werden um energieeffiziente Antriebe, bedarfsgerechte Nebenaggregate und reduzierten Kühlschmierstoffeinsatz ergänzt; dafür werden technologische Beispiele umgewichtet. Fachliche Grundlage sind Energie- und Ressourceneffizienz moderner Werkzeugmaschinen.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

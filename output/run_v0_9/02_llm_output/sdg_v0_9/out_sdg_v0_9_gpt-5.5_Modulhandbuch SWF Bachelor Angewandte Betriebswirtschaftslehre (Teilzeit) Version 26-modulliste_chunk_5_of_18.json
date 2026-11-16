@@ -1,0 +1,321 @@
+[
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; aus der Modulbezeichnung allein ist kein belastbarer SDG-Bezug ableitbar.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "umweltfreundliche Erzeugung elektrischer Energie",
+                "verlustarme Umformung",
+                "ökologische Stromerzeugung mit Windkraftanlagen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Der SDG-Bezug klingt in Beispielen und Aufgaben elektrischer Antriebe an. Er steht vor allem in den Qualifikationszielen und bildet nicht den Modulkern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grenzen der Maschine sowie Leistungs- und Energiebeziehungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung elektrischer Maschinen wird um Wirkungsgrad, Verlustminimierung und Betriebspunktwahl zur Energieeffizienz ergänzt; dafür werden bestehende Berechnungsbeispiele umgewichtet. Das Qualifikationsziel wird erweitert um „unter Berücksichtigung energieeffizienter Auslegung“. Fachliche Grundlage sind Wirkungsgradanforderungen und Effizienzbetrachtungen elektrischer Antriebe.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieverbrauchsstrukturen analysieren",
+                "Energiemanagementsysteme",
+                "Abwärmenutzung und Koppelprozesse",
+                "energieeffizienter Komponenten",
+                "Wärmerückgewinnung"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2,
+                3,
+                4
+            ],
+            "begruendung": "Energieeffizienz ist eigener Lerngegenstand in Inhalten und Qualifikationszielen. Sie bildet den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiemanagementsysteme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Energieverbrauchsstrukturen zu analysieren und in ein Energiemanagementsystem zu integrieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Energiemanagementsysteme werden um Treibhausgas- und Kostenwirkungen von Effizienzmaßnahmen ergänzt; bestehende Energieanalysen werden entsprechend umgewichtet. Das Qualifikationsziel wird erweitert um „einschließlich CO2- und Wirtschaftlichkeitsindikatoren“. Fachliche Grundlage sind Energiemanagement und betriebliche Klimabilanzierung.",
+                "ziele": [
+                    7,
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3,
+                    4
+                ],
+                "fachuebergreifend": true
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "oft Unfälle ereignen",
+                "Fahrphysik von 2 Rädern",
+                "moderne hybride Systeme mit Elektroantrieb"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Verkehrssicherheit klingt als Motivation an; die Inhalte behandeln überwiegend Technik und Fahrphysik. Der Bezug ist nicht als eigener Lerngegenstand verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fahrphysik von 2 Rädern"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Fahrphysik wird um fahrdynamische Sicherheitsgrenzen, Brems- und Kurvenstabilität sowie typische Unfallursachen bei Zweirädern ergänzt; dafür wird der technische Überblick umgewichtet. Fachliche Grundlage ist die fahrzeugtechnische Sicherheitsanalyse von Zweirädern.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Finite Elemente",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln FEM, Strukturmechanik und Ergebnisinterpretation ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Praktische Case-Studies aus dem Bereich des Maschinenbaus"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Eine bestehende Case-Study wird durch eine FE-Analyse zur materialeffizienten Bauteilauslegung ersetzt. Die FEM-Methodik bleibt gleich; zugleich wird Ressourceneffizienz als Anwendungskontext sichtbar.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Umwelt und Wirtschaftlichkeit",
+                "Verfahren guter Energieausnutzung",
+                "Umweltverträglichkeit",
+                "Machbarkeit und Wirtschaftlichkeit der Produktideen"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieausnutzung und Umweltverträglichkeit sind eigene Inhaltspunkte. In den Qualifikationszielen ist die Beurteilung von Fügeverfahren nicht ausdrücklich daran gebunden.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verfahren guter Energieausnutzung, Automatisierbarkeit/Wirtschaftlichkeit und Umweltverträglichkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einsatzmöglichkeit von Fügeverfahren beurteilt werden können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung von Fügeverfahren wird systematisch um Energiebedarf und Umweltverträglichkeit ergänzt; technische Verfahrensdetails werden innerhalb dieses Inhaltspunkts umgewichtet. Das Qualifikationsziel wird erweitert um „auch nach Energie- und Umweltkriterien“. Fachliche Grundlage sind energie- und emissionsbezogene Auswahlkriterien in der Fügetechnik.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Leichtbaus",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Leichtbauziele, Werkstoffe und Konstruktion ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ganzheitliche Betrachtung von Leichtbauprodukten"
+                ],
+                "andock_qualifikationsziele": [
+                    "Werkstoffauswahl für Leichtbau-Komponenten vornehmen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die ganzheitliche Betrachtung wird um Lebenszyklusenergie, Treibhausgaswirkungen und Recyclingfähigkeit von Leichtbauwerkstoffen ergänzt; bestehende Werkstoffvergleiche werden entsprechend umgewichtet. Das Qualifikationsziel wird erweitert um „unter Einbezug lebenszyklusbezogener Nachhaltigkeitskriterien“. Fachliche Grundlage sind Werkstoffauswahl und Ökobilanz im Leichtbau.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Konstruktion, Festigkeit und Wirtschaftlichkeit ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auswahl- und Bewertungsmethoden und Lösungsansätze, Gestaltungsregeln"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Konstruktionen nach wirtschaftlichen und technisch machbaren Kriterien entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Gestaltungsregeln und Bewertungsmethoden werden um materialeffiziente, langlebige und demontagegerechte Konstruktion ergänzt; bestehende Bewertungsbeispiele werden umgewichtet. Das Qualifikationsziel wird erweitert um „sowie ressourcen- und instandhaltungsgerechten Kriterien“. Fachliche Grundlage sind konstruktive Gestaltungsrichtlinien und Ecodesign-Prinzipien.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Maschinenelemente, Auslegung und Wirtschaftlichkeit ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Dimensionierung von Wälz- und Gleitlager"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Konstruktionen mit diesen ergänzenden Maschinenelementen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Lagerdimensionierung wird um Reibungsverluste, Wirkungsgrad und lebensdauerbezogene Materialnutzung ergänzt; bestehende Auslegungsaufgaben werden entsprechend umgewichtet. Das Qualifikationsziel wird erweitert um „unter Berücksichtigung energieeffizienter und langlebiger Auslegung“. Fachliche Grundlage sind Tribologie, Wirkungsgrad und Lebensdauerberechnung von Lagern.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Konstruktionsmethodik, Kosten und Produktbewertung ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Allgemein einsetzbare Lösungs- und Beurteilungsmethoden"
+                ],
+                "andock_qualifikationsziele": [
+                    "Produktbewertungen nach DIN und VDI-Richtlinien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilungsmethoden werden um recyclinggerechte, langlebige und ressourcenschonende Produktgestaltung ergänzt; bestehende Bewertungsbeispiele werden umgewichtet. Das Qualifikationsziel wird erweitert um „einschließlich lebenszyklusbezogener Nachhaltigkeitskriterien“. Fachliche Grundlage sind VDI-orientierte Produktentwicklung und Ecodesign.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

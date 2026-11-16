@@ -1,0 +1,327 @@
+[
+    {
+        "modulbezeichnung": "Forecasting and Control",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Prognosemethoden ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Medienproduktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kamera, Mikrofon und Software dienen der Medienproduktion, werden aber nicht als E&E-Lerngegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Informationstechnik in der Unternehmensinfrastruktur",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Implementierung und Konfigurierung von aktuellen Netzwerkkomponenten"
+                ],
+                "andock_qualifikationsziele": [
+                    "Aufbau und Betrieb von Netzwerken"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänzt wird die energieeffiziente Konfiguration von Netzwerkkomponenten, etwa Energy Efficient Ethernet sowie PoE- und Sleep-Modi. Dafür werden Konfigurationsdetails innerhalb dieses Inhaltspunkts umgewichtet; das Ziel wird um Aufbau und Betrieb unter Effizienzkriterien erweitert. Fachliche Grundlage sind Standards und Betriebspraxis energieeffizienter Netzwerke.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen in der Netzwerktechnik",
+                "Implementierung und Konfigurierung aktueller Netzwerkkomponenten",
+                "Sicherheit in Unternehmensnetzwerken",
+                "Aufbau und Betrieb von Netzwerken"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Netzwerktechnik und Netzwerkkomponenten sind eigene Lerngegenstände in Inhalten und Zielen und prägen das Modul. Der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Forensik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Netzwerkkommunikationsdaten erheben und analysieren",
+                "regelbasierte Network Intrusion Detection Systeme",
+                "Anomalien in der Netzwerkkommunikation",
+                "Netzwerkforensik"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Netzwerkforensik und NIDS sind eigene Lerngegenstände in Inhalten und Zielen, prägen das Forensikmodul mit, bilden aber nicht allein seinen Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Netzwerk-basierte Angriffsvektoren",
+                "Firewalls und VPN-Verbindungen",
+                "TLS-Protokoll und S/MIME-Ansatz",
+                "Public Key Infrastructures"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Netzwerksicherheit und Kommunikationsprotokolle sind in Inhalten und Zielen verankert. Sie prägen das IT-Sicherheitsmodul mit, bilden aber nicht allein den Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kurzfilm- und Contentproduktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug; Ressourcenmanagement ist hier nicht als Material- oder Energieeffizienz ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kamera-, Licht- und Tontechnik werden als Mittel der Filmproduktion genutzt, nicht als E&E-Lerngegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Programmierung R",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln R-Programmierung und Statistik ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Qualitätssicherung und Testen von Software",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen ausgewiesenen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Qualität (nach ISO25010)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Softwaretests anhand von Qualitätsmerkmalen zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänzt wird ressourcen- bzw. energiebezogenes Testen als Qualitätskriterium, etwa Profiling und Lasttests zur Senkung des Betriebsenergiebedarfs. Dafür werden andere Qualitätsmerkmale im ISO25010-Überblick knapper gewichtet; das Ziel wird um Energie- und Ressourceneffizienz erweitert. Fachliche Grundlage sind Performance-Efficiency und Green-Software-Testing.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Softwarequalität ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Statistical Modeling",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln statistische Modellierung ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Systemhärtung und Penetration-Testing",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Absicherung von vernetzten Geräten",
+                "Clients und Servern",
+                "Netzwerkinfrastrukturen",
+                "Internet of Things bzw. Industrie 4.0",
+                "Penetration-Testing-Werkzeug"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Absicherung vernetzter Geräte und Netzwerkinfrastrukturen ist in Inhalten und Zielen verankert und prägt das Modul. Der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

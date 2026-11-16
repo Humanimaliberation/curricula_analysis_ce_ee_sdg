@@ -1,0 +1,112 @@
+[
+  {
+    "modulbezeichnung": "Regelungstechnik",
+    "qualifikationsziele": "Die Studierenden lernen die Wirkungsweise von technischen Regelkreisen kennen. Sie erlernen die Analyse- und Modellbildung von Regelstrecken im Zeitbereich sowie die Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte. Sie können Regelkreise auf dem Digitalrechner simulieren. Sie können Standardregler parametrieren und sind in der Lage, Messungen an ausgeführten Regelungen durchzuführen. Sie können Messergebnisse und Simulationsergebnisse vergleichen und die Regelgüte ermitteln.",
+    "inhalte": "Die Einführung umfasst die grundlegenden Eigenschaften von Systemen, die Linearisierung für vorgegebene Arbeitspunkte und das Erkennen von zeitinvarianter Systeme. Es schließt sich die Analyse und Modellbildung von technischen Systemen im Zeit- und Frequenzbereich an. Dazu werden insbesondere die LaPlace-Transformation sowie die Analyse im Bodediagramm herangezogen. Die Technik der Signalflusspläne bildet eine wichtige Grundlage für die Arbeit mit einem grafisch-interaktiven Simulationssystem. Es werden elementare und zusammengesetzte Übertragungsglieder umfassend behandelt. Der Reglerentwurf und -realisierung, Optimierung von Regelkreisen, Faustformelverfahren werden mittels digitaler Simulation mit CAX-Systemen (z.B. Matlab/Simulink) in Laborübungen behandelt. Die Umsetzung an realen Regelstrecken wird im Labor mit einem SPS-System behandelt.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Studiengang: Elektrotechnik",
+      "Maschinenbau",
+      "Wirtschaftsingenieurwesen",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor"
+    ]
+  },
+  {
+    "modulbezeichnung": "Robotik",
+    "qualifikationsziele": "Das Modul “Robotik” ist ein seminaristisches Wahlpflichtfach und dient zur Vermittlung des Fachgebiets der Robotik. Es soll ein theoretisches und ein praktisches Verständnis von der allgemeinen räumlichen Bewegung geschaffen werden. Für komplexe Bewegungserzeugungsprobleme und deren steuerungs- und regelungstechnische Umsetzung wird eine fundierte Basis vermittelt. Einsatzmöglichen, Gestalt und Grenzen von Industrierobotern werden behandelt.\nMit Hilfe einer Simulationsumgebung werden verschiedene praktische Applikationsbeispiele beherrscht. Die Studierenden können außerdem wissenschaftliche Zusammenhänge anhand von Fachliteratur erarbeiten und Adressaten-gerecht präsentieren.",
+    "inhalte": "Das Gebiet der Industrieroboter wird umfassend behandelt. Beginnend mit der Definition einer allgemeinen Handhabungsaufgabe im Raum wird die Systematik des Aufbaus offener und geschlossener kinematischer Ketten behandelt. Die kinematische Analyse schließt sich an. Es werden einfache Modelle der Kinetostatik behandelt. Die steuerungstechnischen Aspekte einer Robotersteuerung (Führungsgrößenerzeugung, Transformation, Lageregelung) runden das Thema ab. Im Weiteren werden Aktoren und Sensoren von Robotern sowie die Sicherheitssysteme von Robotern erarbeitet. Es erfolgt der Aufbau einer eigenen automatisierten Roboterzelle in einer Simulationssoftware zur Offlineprogrammierung.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor"
+    ]
+  },
+  {
+    "modulbezeichnung": "Spritzgießwerkzeuge",
+    "qualifikationsziele": "Die Studierenden werden mit dem Thema Spritzgießwerkzeuge (Konstruktion, Auslegung) und Werkzeugbau bekannt gemacht. Mit diesem Thema kommt jeder Maschinenbau- und Wirtschaftsingenieur während seiner industriellen Tätigkeit in Kontakt, wenn er im Bereich der Kunststoffverarbeitung tätig ist. Auch konstruktionsinteressierte Studenten werden hier angesprochen und können sich die Basiskenntnisse in diesem Bereich aneignen. Die Studierenden können wissenschaftliche Zusammenhänge anhand von Fachliteratur erarbeiten und Adressaten-gerecht präsentieren.",
+    "inhalte": "Kunststoffe, Spritzgießprozess, werkstoffliche Grundlagen, verfahrensbedingte Grundlagen, Werkzeugarten, Dimensionierung und Auslegung von Spritzgießwerkzeugen, Werkzeugtechnik, Werkzeuganfertigungsprozess, Aufgaben und Funktionsweise eines Werkzeugbaus, Automatisation im Werkzeugbau Exkursion in ein Unternehmen des Formenbaus, welches eine Vielzahl verschiedener Werkzeuge anfertigt.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor"
+    ]
+  },
+  {
+    "modulbezeichnung": "Strömungsmechanik",
+    "qualifikationsziele": "Das Modul dient der Heranführung an die Grundlagen der Strömungsmechanik und der Strömungsmesstechnik und soll die Lernenden zur Lösung typischer strömungstechnischer Problemstellungen befähigen.\n- Die Lernenden nennen und erklären Begriffe, relevante physikalische Größen, Theorien und Grundgleichungen sowie Messmethoden der Strömungsmechanik und wenden diese Grundlagen in Kontroll- und Auslegungsberechnungen strömungstechnischer Aufgabenstellungen an.\n- Sie beschreiben Aufbau und Funktion fluidtechnischer Bauelemente.\n- Sie führen strömungstechnische Messaufgaben im Labor durch, werten diese aus und diskutieren Ergebnisse.\n- Die Studierenden bestimmen Betriebspunkte im Zusammenspiel von Rohrleitungen und Pumpen bei gegebenen\nKennlinien und wählen passende Pumpen aus.",
+    "inhalte": "- Einführung (Begriffe: Fluid, Fluidstatik, Fluiddynamik)\n- Stoffeigenschaften von Flüssigkeiten und Gasen\n- Fluidstatik: Hydrostatischer Druck, Druckbegriffe, Druckkräfte, Auftrieb\n- Inkompressible, reibungsfreie Strömung: Massenstrom, Volumenstrom, Beschleunigung, Kontinuitätsgleichung, Energiegleichung, Druckbegriffe im strömenden Fluid\n- Strömungsmesstechnik: Strömungsgeschwindigkeit, statischer Druck, Staudruck, Volumen- und Massenstrom, Viskosität (dazu begleitende Laborpraktika)\n- Reibungsbehaftete Strömung: Newtonsches Reibungsgesetz, Couette-Strömung, Ähnlichkeitsgesetze (geometrische und physikalische Ähnlichkeit), Dimensionslose Kennzahlen, Strömungsformen\n- Energiegleichung mit Reibung, Druckabfall in Rohrleitungen und Einbauten\n- Umströmte Körper: Strömungsformen, Grenzschicht, Widerstand und Auftrieb\n- Pumpen und deren Kennlinien: Bauarten, Volumenstrom-Förderhöhen-Charakteristik, Energiegleichung mit Reibung und Pumpe, Betriebspunkt\n- Impulssatz: Kräftebilanz, Kontrollraum, Strahlkräfte",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Maschinenbau",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor"
+    ]
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 1",
+    "qualifikationsziele": "Die Studierenden lernen das Themenfeld Statik starrer Körper der technischen Mechanik kennen und beherrschen deren Anwendung. Des Weiteren erlangen sie Kompetenzen zur Ermittlung der Belastungszustände statisch bestimmt gelagerter Konstruktionen aus Stäben, Balken, Rahmen und Bogenträgern und Seilen. Sie entwickelnd ein Verständnis für Bauteilbeanspruchen hinsichtlich Schnittkräfte und können grundlegende Aufgabenstellungen zur Statik interpretieren und lösen.",
+    "inhalte": "Statik starrer Körper\n1.Kräfte und zentrale Kräftegruppen\n2.Momente und ebene allgemeine Kräftegruppen\n3.Lagerreaktionen bei ebenen Systemen\n4.Momentenvektoren und räumliche allgemeine Kräftegruppen\n5.Lagerreaktionen bei räumlichen Systemen\n6.Ebene Fachwerke\n7.Schwerpunkt\n8.Haftung und Reibung inklusive Seilreibung\n9.Schnittgrößen bei Balken und Rahmen (Normal- und Querkraft, Torsions- und Biegemoment, Streckenlasten, Differenzialbeziehungen zwischen den Schnittgrößen).",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Studiengänge Maschinenbau",
+      "Wirtschaftsingenieurwesen",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor ↑"
+    ]
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 2",
+    "qualifikationsziele": "Im Modul Technische Mechanik 2 erwerben die Studierenden Grundkenntnisse der Elastostatik und Festigkeitslehre sowie der Kinematik und Kinetik. Um die Funktion von Maschinen und Anlagen zu gewährleisten, müssen ihre Bauteile den auftretenden Belastungen standhalten und dürfen sich nur in begrenztem Maße verformen. Man sagt, sie müssen ausreichend dimensioniert sein. Um dies zu erreichen, werden aus den auf ein Bauteil wirkenden Belastungen die Beanspruchung des Werkstoffs an den gefährdeten Stellen sowie die Verformung ermittelt. Als Einstieg in dieses Gebiet erlernen die Studierenden das Berechnen der Nennspannungen und Verformungen für stabförmige Bauteile bei Zug, Druck, Biegung und Torsion. Auf diesem Lernergebnis baut das Modul Konstruktionselemente 1 unmittelbar auf. In allen Maschinen gibt es bewegte Bauteile. Die Studierenden müssen deshalb Verständnis für Bewegungsvorgänge und die damit verbundenden Kräfte und Momente entwickeln und dieses mathematisch beschreiben können. Sie lernen zunächst die Begriffe Geschwindigkeit und Beschleunigung für die translatorische und rotatorische Bewegung eines Körpers parallel zu einer Ebene kennen. Im Weiteren lernen sie, wie Beschleunigungen und Winkelbeschleunigungen mit Kräften und Momenten zusammenhängen und erwerben die Fähigkeit, diese Zusammenhänge auf technische Fragestellungen anzuwenden. Abschließend werden Arbeit, Energie und Leistung behandelt. Bei den genannten Themen wenden die Studierenden die in den Modulen Ingenieurmathematik 1 und 2 gelehrten mathematischen Begriffe und Verfahren an (Vektoralgebra, Differenzial- und Integralrechnung, gewöhnliche Differenzialgleichungen) und vertiefen so deren Verständnis.",
+    "inhalte": "1.Einführung in Elastostatik und Festigkeitslehre\n1.1Spannungen, Verzerrungen, Stoffgesetz (Normal- und Schubspannungen, Dehnungen und Scherungen, Hookesches Gesetz, Wärmedehnung),\n1.2Zug und Druck (Normalspannung, Dehnung, Längenänderung)\n1.3Gerade Biegung (Bernoulli-Hypothese, Flächenmomente zweiten Grades, Spannungsverteilung, Biegedifferenzialgleichung, Biegelinie, Formeln für Standardfälle, Superposition),\n1.4Torsion von Wellen und Hohlwellen (Schubspannungen, Torsionswinkel), 1.5Mehrachsige Spannungszustände (Vergleichsspannungen),\n1.6Knicken von Stäben (Stabilität und Instabilität, Eulersche Knickfälle). 2.Einführung in Kinematik und Kinetik\n2.1Kinematik der translatorischen Bewegung (Ort, Geschwindigkeit, Beschleunigung, Bewegung auf gerader und gekrümmter Bahn, Bewegungen im Schwerefeld der Erde),\n2.2Kinematik der allgemeinen Bewegung parallel zu einer Ebene (Drehung, Winkelgeschwindigkeit, Winkelbeschleunigung, Grundformeln der Kinematik),\n2.3Kinetik der translatorischen Bewegung (Masse, Newtonsches Grundgesetz),\n2.4Kinetik der allgemeinen Bewegung parallel zu einer Ebene (Massenmomente zweiten Grades, Schwerpunktsatz und Momentensatz).\n2.5Arbeit, Energie, Leistung",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Studiengänge Maschinenbau",
+      "Wirtschaftsingenieurwesen",
+      "Wahlpflichtseminar Maschinenbau Bachelor ↑"
+    ]
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 3",
+    "qualifikationsziele": "Im Modul Technische Mechanik 2 haben die Studierenden Grundkenntnisse der Elastostatik und Festigkeitslehre sowie der Kinematik und Kinetik erworben. Diese Gebiete werden im Modul Technische Mechanik 3 vertieft und um die Grundlagen der Schwingungslehre ergänzt. Ins Gebiet der Festigkeitslehre fallen dabei die Kraft- und Spannungsermittlung in statisch unbestimmten Systemen, das Berechnen von Spannungen und Verformungen bei der Torsion von stabförmigen Bauteilen mit anderen als Kreis- und Kreisringquerschnitten und das Berechnen der Schubspannungsverteilung bei Querkraftschub.\nIm zweiten Teil wird die Kinematik wird um das Beschreiben der Bewegungen häufig vorkommender Mechanismen ergänzt, wodurch die Studierenden einen kleinen Einblick in die Getriebelehre erhalten. Aus der Kinetik kommen die Begriffe Impuls und Drall mit den zugehörigen Sätzen und deren Anwendung auf Stoßvorgänge hinzu. Dadurch gewinnen die Studierenden die Fähigkeit, Bewegungsvorgänge in Maschinen zu durchschauen und die grundlegenden Gesetze der Kinematik und Kinetik darauf anzuwenden. Im dritten Teil verstehen die Studierenden, was mechanische Schwingungen sind und wann Systeme überhaupt schwingungsfähig sind. Sie können solche Systeme in Kategorien einteilen und lernen, die Eigenschwingungen und die erzwungenen Schwingungen ein- und mehrläufiger Schwinger zu berechnen.",
+    "inhalte": "1.Vertiefung in Elastostatik und Festigkeitslehre\n1.1 Berechnung statisch unbestimmter elastischer Systeme aus Zug-Druck-Stäben, Torsionsstäben und Balken,\n1.2 Torsion (Saint-Venant- und Wölbkrafttorsion, Rechteckprofile, dünnwandige geschlossene und dünnwandige\noffene Profile, Schubspannungsverteilung und Verdrehwinkel),\n1.3 Querkraftschub und Schubmittelpunkt\n2.Vertiefung in Kinematik und Kinetik\n2.1 Kinematik ungleichförmig übersetzender Getriebe\n2.2Impuls und Drall (Impulssatz, Drallsatz, Stöße).\n3.Schwingungslehre\n3.1Lineare schwingungsfähige Systeme mit einem Freiheitsgrad\n3.2Lineare schwingungsfähige Systeme mit mehreren Freiheitsgraden",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor ↑"
+    ]
+  },
+  {
+    "modulbezeichnung": "Technische Thermodynamik",
+    "qualifikationsziele": "Die Studierenden kennen die Zustandsgrößen thermodynamischer Systeme und die Prozessgrößen thermodynamisch einfacher Systeme sowie mehrphasiger Einstoffsysteme. Sie können diese Systeme und ihre Zustände eindeutig beschreiben und durch Bilanzen für Energie, Masse, Entropie und Exergie systematisch analysieren, wobei durch die Quellterme für Entropie und Exergie auch die Prozessqualität beschrieben wird. Weiterhin sind rechts- und linksläufige Kreisprozesse und ihre Berechnung bekannt. Einfache Wärmeübertragungsprobleme durch Konduktion und Konvektion können berechnet werden und der Zusammenhang des 2. Hauptsatzes der Thermodynamik mit der Effizienz von Prozessen ist verstanden.",
+    "inhalte": "- System und Systemgrenze\n- Zustandsgrößen, Zustandsgleichungen und Zustandsdiagramme\n- Prozessgrößen Arbeit, technische Arbeit und Wärme\n- 1. Hauptsatz der Thermodynamik\n- Entropie und 2. Hauptsatz der Thermodynamik, Exergie\n- Isentropenexponent, Isentroper Wirkungsgrad\n- Carnot-Prozess, Wärmekraftmaschinen und Kältemaschinen / Wärmepumpen\n- Reale reine Stoffe mit Phasenübergang\n- Kompressions-Kaltdampf-Kältemaschine\n- Wärmeübertragung durch Wärmeleitung und Konvektion",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Studiengänge Maschinenbau",
+      "Wirtschaftsingenieurwesen",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor"
+    ]
+  },
+  {
+    "modulbezeichnung": "Umweltverfahrenstechnik/ Abwasserreinigung",
+    "qualifikationsziele": "Ziel ist es, die Fähigkeit zu entwickeln, unter Anwendung der gelernten Methoden und Verfahren Gesetzmäßigkeiten zu erkennen und selbstständig einen Lösungsweg für die jeweilige Problemstellung zu entwickeln. Die Studierenden können außerdem wissenschaftliche Zusammenhänge anhand von Fachliteratur erarbeiten und Adressatengerecht präsentieren. Sie erlangen eine Verständnis zur nachhaltigen Abwasserbehandlung und Kenntnisse zur Auslegung der einzelnen Prozessstufen.",
+    "inhalte": "Die Veranstaltung bietet eine Einführung in die Grundlagen der Abwasserbehandlung. Es werden die gängigen Verfahren zur kommunalen und industriellen Abwasserbehandlung behandelt. Die Berchnungs- und Auslegungsmethoden der einzelnen Prozessstufen werden vorgestellt und geübt.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Wahlpflichtkatalog: Wahlpflichtseminar Maschinenbau Bachelor ↑"
+    ]
+  },
+  {
+    "modulbezeichnung": "Umweltverfahrenstechnik/ Schwammstadt",
+    "qualifikationsziele": "Verständnis für nachhaltige Regenwasserbewirtschaftung vor dem Hintergrund der Folgen des Klimawandel. Kenntnisse zu BlusGrennStreet-Elementen (BDS Elemente) und Berechnungsmethoden zur Ermittlung der Verdunstungs- und Kühlleistung von BGS-Elementen. Kenntnisse zum nachhaltigen Gestalten von Urbanen Räumen zur Bewältigung der Folgen des Klimawandels im Urbanen Raum.",
+    "inhalte": "Nachhaltige Regenwasserbewirtschftung am Beispiel des \"Schwamm-Stadt-Konzepts\". Es werden die Grundlagen der Regenwasserbewirtschaftung vorgestellt und erarbeitet. Dazu gehören der Rückhalt, die Entsiegelung und Entkopplung, die Versickerung und Verdunstung. Als Reaktion auf den Klimawandel und die damit steigenden Temperaturen in Städten wird in neuartigen Konzepten das Regenwasser nicht mehr nur möglichst schnell abgeleitet, sondern zur Temperatur- und Feuchteregulierung eingesetzt. Neben der Erarbeitung der theoretischen Grundlagen werden die Verfahren vorgestellt und diskutiert. Die praktische Ausführung wird im Labor untersucht und im Rahmen einer Exkursion die städtebauliche Umsetzung besichtigt.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Bachelor Betriebswirtschaftslehre",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Maschinenbau Bachelor ↑"
+    ]
+  }
+]

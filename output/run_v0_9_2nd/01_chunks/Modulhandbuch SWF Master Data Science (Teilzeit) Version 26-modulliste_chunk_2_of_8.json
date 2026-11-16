@@ -1,0 +1,104 @@
+[
+  {
+    "modulbezeichnung": "Datensicherheit",
+    "qualifikationsziele": "Nach der Bearbeitung des Moduls sind die Studierenden für mögliche Gefährdungen der Datensicherheit sensibilisiert, können mögliche Angriffe auf IT-Infrastrukturen beschreiben und technische sowie organisatorische Maßnahmen zur angemessenen Behandlung erkannter Gefährdungen ableiten. Hierzu können die Studierenden die grundsätzlichen Ansätze kryptografischer Methoden darstellen und voneinander abgrenzen sowie deren Vor- und Nachteile diskutieren. Sie sind mit der Funktionsweise aktueller kryptografischer Verfahren vertraut und können diese beschreiben. Darüber hinaus können Anwendungen der kryptografischen Verfahren in ausgewählten Standardprotokollen (z.B. TLS) beschrieben werden.\nHinsichtlich des Schutzes vor netzwerkbasierten Angriffen können die Studierenden die Prinzipien von Firewalls beschreiben und unterschiedliche Arten von Firewalls voneinander abgrenzen und hinsichtlich des erreichten Sicherheitsniveaus bewerten. Ebenso können Ansätze zur Sicherung von Daten vor Datenverlust dargestellt und deren jeweiligen Einschränkungen diskutiert werden.\nDer Einsatz und die Bedeutung von digitalen Signaturen zur Gewährleistung der Authentizität gesendeter Daten sowie die damit einhergehenden digitalen Zertifikate und PKIs zur Ausstellung von Zertifikaten können von den Studierenden beschrieben werden.\nDie Studierenden können die gemäß ausgewählter Standards zu etablierenden Prozesse zur langfristigen Sicherstellung und kontinuierlichen Verbesserung der Datensicherheit beschreiben und kennen wichtige Standards aus dem Bereich der Einrichtung und Zertifizierung von Informationssicherheitsmanagementsystemen.",
+    "inhalte": "Es werden die Grundlagen aktueller kryptografischer Verfahren behandelt und hierauf aufbauend gezeigt, wie diese zur Sicherstellung der Vertraulichkeit und der Integrität von übertragenen und gespeicherten Daten eingesetzt werden. Außerdem wird auf die Anwendung kryptografischer Verfahren im Rahmen der Authentisierung\nvon Personen und Kommunikationsendpunkten eingegangen und in diesem Kontext die Funktionsweise und Bedeutung von digitalen Zertifikaten und Public Key Infrastrukturen (PKI) dargestellt.\nDa die Sicherheit von Daten und IT-Systemen einem ständigen Wandel unterliegt (bspw. aufgrund von organisatorischen Anpassungen, neuen Sicherheitslücken oder neuen Angriffsvektoren) kann diese nicht als Zustand angesehen werden. Vielmehr sind Prozesse zu etablieren, die den Fortbestand eines Sicherheitsniveaus gewährleisten und auch auf die kontinuierliche Verbesserung der Sicherheit abzielen. Abschließend wird daher im Modul auf die Ziele, die Einrichtung und den Betrieb von Informationssicherheitsmanagementsystemen (ISMS) eingegangen und Standards wie der BSI Grundschutz sowie der ISO 27000 behandelt.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Data Science Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Writing for Data Science and Engineering",
+    "qualifikationsziele": "Im Rahmen des Moduls lernen die Studierenden eigene Ideen zu wissenschaftlichen Fragestellungen zu entwickeln. Dafür werden Sie die für die Beantwortung dieser Fragen notwendige Literatur recherchieren und strukturiert für die Verwendung in Literaturstudien aufarbeiten. Mit Hilfe dieses Literaturkorpus werden anschließend gezielt Forschungslücken herausgearbeitet und für die Eignung der Bearbeitung im Rahmen einer wissenschafltichen Arbeit beurteilt. Vorschläge werden dabei explizit mit Hinblick auf die Einreichung in Journalen und auf wissenschaftlichen Konferenzen hin weiterentwickelt.\nDie Studierenden lernen zudem wissenschaftliche Literatur im Rahmen von Peer Review Prozessen zu beurteilen und wissenschafltiche Gutachten zu verfassen. Nach Abschluss des Moduls haben die Teilnehmer:innen einen vertieften Einblick in die für Sie relevante Data Science Literatur gewonnen, diese Literatur strukturiert gesichtet, Forschungslücken identifiziert und eine Themenstellung für eigene Arbieten erarbeitet und ausformuliert. In Kombination mit den Grundlagen des wissenschaftlichen Schreibens und dem Kennenlernen der technischen Werkzeuge für die Erstellung von wissenschaftlichen Aufsätzen bildet das Modul die Grundlage für wissenschaftliche Arbeiten im Studium oder die Abschlussarbeit.",
+    "inhalte": "- Erkenntnistheoretische Grundlagen\n- Darstellung mathematischer und algorithmischer Verfahren\n- Entwicklung von ersten eigenen Ideen zu Forschungsfragen\n- Durchführung strukturierter Literaturstudien\n- Technische Werkzeuge für reporduzierbare wissenschaftliche Arbeiten\n- Forschungs- und Publikationsprozesse\n- Peer Review Prozess und Verfassen wissenschaftlicher Gutachten",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Data Science",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Informatik/ Data Science Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Aktorik und Mechatronik",
+    "qualifikationsziele": "Die Studierenden sind nach erfolgreichem Abschluss des Moduls in der Lage:\n· Systemanalyse & Bewertung: Aufbau, Funktionsweise und Einsatzgrenzen moderner Sensoren und Aktoren tiefgreifend zu verstehen und deren Vor- und Nachteile für spezifische Applikationen kritisch gegeneinander abzuwägen.\n· Intelligente Konzeption: Mechatronische Systeme ganzheitlich zu konzipieren und dabei KI-basierte Ansätze zur Optimierung von Regelstrategien und zur vorausschauenden Wartung (Predictive Maintenance) zu integrieren.\n· Modellierung & Simulation: Komplexe mechatronische Zusammenhänge mathematisch zu modellieren und unter Einsatz moderner Softwaretools (z.B. MATLAB/Simulink) zu simulieren.\n· Engineering & Implementierung: Methoden des „Concurrent Engineering“ sicher anzuwenden, um Hardware- und Softwarekomponenten (inklusive Machine-Learning-Modellen) effizient zu einer funktionalen Einheit zu vernetzen.\n· Ganzheitliche Projektierung: Projekte im Bereich der Mechatronik nicht nur technisch, sondern auch ökonomisch und ökologisch zu bewerten – insbesondere im Hinblick auf Energieeffizienz, Lebenszykluskosten und Wartungsaufwand.\n· Transferfähigkeit: Die erlernten agilen Methoden auf neue, sich schnell ändernde Fragestellungen der Ingenieurwissenschaften selbstständig zu übertragen.",
+    "inhalte": "Im Zentrum dieses Moduls steht die kontinuierliche Weiterentwicklung mechatronischer Systeme hin zu autonomen, lernfähigen Einheiten, die durch das Zusammenspiel innovativer Aktorik und KI-gestützter Datenverarbeitung entstehen. Für dieses Modul kann kein starrer Modulinhalt fixiert werden, da sich die zu behandelnden Themenstellungen in den Sondergebieten der Ingenieurwissenschaften durch regelmäßige Aktualisierungen von Semester zu Semester dynamisch ändern. Bei der Auswahl der einzelnen Lehrinhalte werden dabei gleichermaßen die jeweiligen Interessen der Studierenden, konkrete Problemstellungen aus der Industriepraxis sowie die aktuelle Diskussion in Fachzeitschriften berücksichtigt. Diese inhaltliche Flexibilität ist insbesondere notwendig, um die erforderliche Aktualität der Lehre im Hinblick auf den jeweiligen Stand von Wissenschaft und Technik zu gewährleisten. Ein weiterer Fokus liegt hierbei auf der Integration von Methoden der Künstlichen Intelligenz (KI), um klassische mechatronische Systeme zu intelligenten, adaptiven Gesamtsystemen weiterzuentwickeln.\nDer Inhalt des Lehrmoduls wird im Wesentlichen die folgenden Themenbereiche abdecken:\n- Sensoren: Erfassung physikalischer Größen und deren Aufbereitung für datengetriebene Analysen.\n- Aktorik: (Elektromechanisch, Hydraulisch, Pneumatisch, mit mechanischen Zwischenelementen) sowie deren intelligente Ansteuerung.\n- Prinzipien der Regelung und der Prozessdatenverarbeitung: Erweiterung klassischer Regelkonzepte um KI-basierte Ansätze (z.B. Machine Learning zur Parameteroptimierung).\n- Modellierung mechatronischer Systeme: Einsatz von physikalischen Modellen und datengestützten \"Digital Twins\".\n- Design mechatronischer Systeme: Ganzheitliche Entwurfsmethodik unter Einbeziehung von Software-Intelligenz und Embedded AI.\n- Mikromechanische Systeme (MEMS): Integration mit mikroelektronischen Systemen und Ansätze zur dezentralen Signalverarbeitung.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Elktrotechnik Master",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Automatisierung und IOT 2",
+    "qualifikationsziele": "Die Studierenden erhalten einen Überblick in relevante Themen der Automatisierung und Digitalisierung in der Industrie sowie eine vertiefte Kenntnis in spezifisch ausgewählten Bereichen.\nDie Anwendung von CNC-Steuerungen in Bezug auf die Geometrie-Programmierung wird beherrscht.\nSie können sowohl klassische Feldbus-Systeme auslegen als auch Automationssysteme über IOT-Schnittstellen mit Webdiensten verknüpfen. Funktionsweisen der Industrie 4.0 und die Möglichkeiten der Digitalisierung im Produktionsumfeld sind verstanden.\nSie können automatisierungstechnische Systeme für die Steuerung und Datenerfassung an Anlagen mit einer Bedien- und Visualisierungsebene ergänzen.\nSicherheitstechnische Aspekte können eingeordnet und projektiert werden.\nDie Studierenden können außerdem wissenschaftliche Zusammenhänge anhand von Fachliteratur erarbeiten und Adressaten-gerecht präsentieren.",
+    "inhalte": "Im Rahmen der Vorlesung werden Inhalte seminaristisch und in Form industrienaher Projektaufgaben bearbeitet. Dies umfasst z.B. die Vernetzung von Automation und IT sowie Systemen zur flexiblen Datenerfassung.\nIn einer Simulationsumgebung wird die Anwendung der CNC-Programmierung nach DIN 66025 gelehrt. Die Vernetzung von Systemen mit verschiedenen Feldbussystemen sowie deren Auslegung und Projektierung wird erarbeitet. In Form von Projektaufgaben werden ausgewählte Themen in der Laborumgebung vertieft wie z.B.\n-Projektierung von Web-Visualisierungen z.B. mit Beckhoff TwinCat oder Node.Red.\n-Integration und Erweiterung neuer Funktionen (z.B. zur Energieerfassung) in eine bestehende Automationsumgebung auf Basis von Raspberry Pis oder anderer Edge Geräte\n-Projektierung von Schaltplänen und Projektmanagement\n-Entwurf und Planung der Sicherheitsfunktionen gemäß der Maschinenrichtlinie sowie Entwicklung und Validierung der funktionalen Sicherheit nach DIN EN ISO 13849 mit Sistema\n-Praxisnahe Erarbeitung und Präsentation von Projekten im Labor (u.a. Transfer Factory / 3D-Druck Roboterzelle)",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Betriebswirtschaftliche und rechtliche Aspekte der IT und TK",
+    "qualifikationsziele": "Nach erfolgreichem Absolvieren des Moduls sind die Studierenden mit den wesentlichen rechtlichen Regelungen im Bereich von Telekommunikationsnetzen, ihren Anwendungen sowie des Datenschutzes vertraut. Sie können darüber hinaus den Ordnungsrahmen mit der Strategiebildung von Unternehmen, die auf TK- und IT-Märkten tätig sind, der darauf basierenden Modellierung von Geschäftsplänen sowie der Kostenrechnung und des Kostenmanagements sowie deren Anwendung auf IT- und KT-Projekte verknüpfen. Die rechtlichen Aspekte im Bereich der Netzpolitik werden unmittelbar mit den daraus resultierenden betriebswirtschaftlichen Fragestellungen (u.a. Strategieprozess, Investitionsplanung, Kostenregulierung) verknüpft. Die Studierenden können selbstständig das rechtliche und betriebswirtschaftliche Instrumentarium auf neue und unvertraute Situationen anwenden und somit für konkrete praktische Probleme Lösungen (Strategie, Regulierung, Investitionen, Kosten) entwickeln. Fragen der rechtlichen Implikationen des Ordnungsrahmens, des Strategieprozesses sowie der Kostenkalkulation und des –managements können auf wissenschaftlichem Niveau diskutiert werden.",
+    "inhalte": "Die Veranstaltung gibt einen Überblick über die technischen und wirtschaftlichen Grundlagen der Telekommunikation. Dies beinhaltet die Darstellung der Regulierung im europäischen Mehrebenensystem sowie die Analyse der für die Strategiebildung und der Geschäftsplanung wesentlichen Regelungen im Telekommunikations-, Telemedien-, und Datenschutzgesetz. Ausgewählte Probleme der Netzpolitik bzw. Digitalisierung (z.B. Netzneutralität) werden ebenso behandelt, sofern sie betriebswirtschaftliche Implikationen haben. Daneben werden der Prozess und die Instrumente der Strategieformulierung, der Geschäftsplanung, der Investitionsplanung und der Kostenregulierung unter Berücksichtigung regulatorischer Anforderungen behandelt.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Elektronische Systeme",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung kennen und\nerläutern die Studierenden den Entwurfs- und Entstehungs­prozess elektronischer\nSysteme. Sie verstehen die Spezifikation und Realisierung elektronischer\nSysteme sowie die Umsetzung von Anforderungen(=requirements) in Produkte. Sie\nstrukturieren eine zu entwerfende Schaltung in Funktionseinheiten und verstehen\ndie schaltungstechnische Umsetzung mit Hilfe von Grund­schaltungen.\nSie verstehen den Einfluss\nder Umgebungsbedingungen auf elektronische Systeme am Beispiel von\nTemperatureinflüssen und stellen den Produktionsprozess elektronischer Systeme\ndar. Sie unterscheiden ver­schiedene Leiterplattentechnologien und benennen\nproduktionstechnisch und elektrisch bedingte Design Rules für gutes\nLeiterplattendesign.\nSie kennen und erläutern Funktion, Aufbau und\nVerwendung gängiger Grundschaltungen zur Signalver­arbeitung sowie zur Strom-\nund Spannungsstabilisierung. Bekannte und einfache unbekannte Schaltungen\nanalysieren sie im Zeit- und Frequenzbereich und legen sie aus. Als Hilfsmittel\nzu Analyse und Design setzen sie hierzu neben der Schaltungsberechnung auch die\nSimulation ein. Eventuelle Fehler im Schaltungsaufbau spüren sie systematisch\nauf. Sie beschreiben ihr Vorgehen und das Ergebnis mündlich und schriftlich.",
+    "inhalte": "Systems Engineering\n• Requirements Management\n• V-Modell, Vorgehensweise\nOperationsverstärker\n• Eigenschaften und Schaltungen, Innerer Aufbau\nSignalverarbeitung\n• Differenzierer mit OPs\n• Analoge Filterschaltungen\n• Oszillatorschaltungen\nThermische und ökonomische\nRandbedingungen\n• Leiterplattendesign\n• Thermomanagement elektronischer Geräte\n• Virtuelles Design, PSpice\n• Stromversorgungsschaltungen\n• Stromstabilisierung\n• Spannungsstabilisierung\n• Stromversorgungskonzepte",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Elektrotechnik Master",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master ↑"
+    ]
+  },
+  {
+    "modulbezeichnung": "Hochfrequenz-Schaltungen und Messsysteme",
+    "qualifikationsziele": "Die Studierenden erwerben fundierte Fachkenntnisse auf dem Gebiet der Hochfrequenztechnik. Sie kennen die Funktionsweise, die zugrundeliegenden Schaltungen und den Aufbau verschiedener Schaltungskomponenten (Filter, Koppler, Mischer, Phasenregelkreise, Oszillatoren) und sind mit entsprechenden Schaltungssimulationen vertraut. Sie können den Aufbau und die Funktionsweise von Netzwerkanalysatoren und Spektrumanalysatoren erläutern. Sie sind mit verschiedenen skalaren und vektoriellen Messverfahren der Hochfrequenztechnik vertraut und können eigenständig Messungen planen, durchführen und auswerten. Darüber hinaus sind sie mit möglichen Messfehlern vertraut, können diese erkennen und Verfahren zur Systemfehlerkorrektur anwenden. Durch die interaktive Zusammenarbeit lernen die Studierenden zudem, fachliche Inhalte adressatengerecht zu kommunizieren und zu diskutieren.",
+    "inhalte": "In der Vorlesung werden Schaltungen und Messsysteme der Hochfrequenztechnik und die zugehörigen Messgeräte behandelt. Ausgehend von den einzelnen Baugruppen und Grund-schaltungen werden der Aufbau und die Funktionsweise von Netzwerk- und Spektrumanalysatoren diskutiert. Des Weiteren werden Schaltungssimulationen, übliche Messszenarien, auftretende Messfehler und Verfahren zur Systemfehlerkorrektur behandelt und durch Messungen in Kleingruppen im Labor vertieft.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Industriekommunikation",
+    "qualifikationsziele": null,
+    "inhalte": null,
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Produktionscontrolling",
+    "qualifikationsziele": "Die Studierenden sind nach erfolgreicher Teilnahme in der Lage, die Gestaltungsbereiche des Produktionscontrollings zu beschreiben, exemplarische Fragestellungen im Rahmen der Planung, Steuerung und Kontrolle des Produktionsgeschehens und der dabei entstehenden Wertflüsse zu benennen, Ansätze einer zielorientierten Analyse zu identifizieren und einfache Instrumente des Controllings anzuwenden. Sie haben erkannt, dass das Controlling aller wertschöpfenden, aber auch nicht-wertschöpfenden Bereiche ein wichtiger Bestandteil einer erfolgreichen Unternehmensentwicklung ist.",
+    "inhalte": "Einer Einführung in die Bedeutung des Produktionscontrollings und des Kostenmanagements folgt die systematische Darstellung von Planungs-, Koordinations-, Kontroll- und Informationsinstrumenten für das Produktionscontrolling sowie die Bearbeitung von Anwendungsbeispielen aus der Logistik und kundenindividueller Problemlösungsangebote. Die Wertorientierung in der Produktion wird mit Hilfe von Wertstromkennzahlensystemen diskutiert. Schließlich werden Optimierungsmaßnahmen betrachtet.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master"
+    ]
+  },
+  {
+    "modulbezeichnung": "Radartechnik",
+    "qualifikationsziele": "Die Studierenden lernen verschiedene Radarsysteme kennen, können diese analysieren und sind mit dem Aufbau und der Funktionsweise der einzelnen Baugruppen vertraut. Die Studierenden können die spezifischen Anforderungen verschiedener Anwendungen einschätzen und die Baugruppen entsprechend auswählen und spezifizieren. Des Weiteren sind sie mit den Methoden der Radarsignalverarbeitung vertraut und können eigenständig Algorithmen zur Signalverarbeitung entwerfen und anwenden. Zudem sind die Studierenden in der Lage aktuelle Fragestellungen auf dem Gebiet der Radartechnik zu diskutieren und die Leistungsfähigkeit verwendeter Systeme einzuschätzen. Die Studierenden können außerdem wissenschaftliche Zusammenhänge anhand von Fachliteratur erarbeiten und Adressaten-gerecht präsentieren.",
+    "inhalte": "In der Vorlesung werden der Aufbau und die Funktionsweise verschiedener Radarsysteme sowie Konzepte der Radarsignalverarbeitung behandelt. Hierbei wird auf die Besonderheiten verschiedener Anwendungen wie Flughafenradar, KFZ-Radar oder industrielle Messtechnik eingegangen.\n•Radargleichung und Feldbetrachtungen\n•Rückstreuquerschnitt\n•Baugruppen\n•Koppler\n•Mischer\n•Phasenregelkreise\n•Synthesegeneratoren\n•Antennen\n•FMCW-Radar\n•Pulsradar\n•Radarsignalverarbeitung\n•Synthetische Apertur (SAR)\nDie Vorlesung wird von einem Laborpraktikum begleitet, in dem die Studierenden eigenständig Messungen mit FMCWRadarsystemen durchführen und die Signalauswertung selbst mit Hilfe von Matlab vornehmen.",
+    "fachbereich": "Ingenieur- und Wirtschaftswissenschaften",
+    "studiengaenge": [
+      "Master Data Science (Teilzeit)",
+      "Wahlpflichtcontainer: Wahlpflichtseminar Elektrotechnik Master"
+    ]
+  }
+]

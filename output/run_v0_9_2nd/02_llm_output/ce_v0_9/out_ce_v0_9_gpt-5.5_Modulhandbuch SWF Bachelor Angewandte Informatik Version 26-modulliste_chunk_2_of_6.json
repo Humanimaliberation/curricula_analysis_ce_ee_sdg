@@ -1,0 +1,365 @@
+[
+    {
+        "modulbezeichnung": "Programmieren Algorithmen Datenstrukturen 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Rechnerarchitekturen, Betriebssysteme und Rechnernetze",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Arbeitsweise von Prozessoren: Aufbau eines Prozessors"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Im Inhaltspunkt werden Leistungsaufnahme, Verlustleistung und einfache Architekturmaßnahmen zur Energieeffizienz ergänzt; dafür werden Detailanteile innerhalb des Prozessoraufbaus umgewichtet. Fachliche Grundlage ist die Leistungs- und Energiebetrachtung in der Rechnerarchitektur.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Komponenten von Computern: Prozessor, Speicher, Bussysteme",
+                "Arbeitsweise von Prozessoren",
+                "Speicher: Verschiedene Speichertypen",
+                "Grundlagen von Rechnernetzen",
+                "grundlegende Signalcodierung bzw. Modulation"
+            ],
+            "fachgebiete": [
+                1,
+                7,
+                12
+            ],
+            "begruendung": "Computerarchitekturen und Rechnernetze sind eigene Lerngegenstände und in Inhalten wie Zielen verankert. Sie prägen den Kern, ohne fachübergreifende Anlage.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsverfahren 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Einsatzmöglichkeiten bewerten",
+                "Kosten, Qualität, Energie oder Zeit"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energie ist als Bewertungskriterium in den Zielen verankert, aber in den Inhalten nicht als eigener Lerngegenstand ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auswahlkriterien von Fertigungsverfahren unter wirtschaftlichen oder qualitativen Aspekten"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einsatzmöglichkeiten bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Inhaltspunkt wird um Materialeffizienz, Ausschuss und Nutzung von Sekundärmetallen bei der Verfahrensauswahl ergänzt; wirtschaftlich/qualitative Kriterien werden entsprechend umgewichtet. Das Ziel „Einsatzmöglichkeiten bewerten“ wird um Ressourcen- und Energieeffizienz erweitert. Fachliche Grundlage ist die fertigungstechnische Verfahrensauswahl.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungsverfahren metallischer Bauteile werden allgemein behandelt; Inhalte und Ziele ohne E&E-spezifischen Produkt- oder Prozessbezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bewertungskriterien und Entscheidungsprozesse und -tools im Innovationsmanagement"
+                ],
+                "andock_qualifikationsziele": [
+                    "Innovationen von der ersten Idee bis zur Markteinführung zu analysieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Inhaltspunkt wird um zirkuläre Geschäftsmodelle wie Product-as-a-Service, Reparatur- und Rücknahmemodelle als Bewertungskriterien ergänzt; andere Kriterien werden umgewichtet. Das Ziel wird erweitert: Innovationen auch hinsichtlich Kreislaufpotenzial und Geschäftsmodellwirkung bewerten. Fachliche Grundlage ist nachhaltigkeitsorientiertes Innovationsmanagement.",
+                "r_strategien": [
+                    1,
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Innovationsmanagement wird branchenunabhängig beschrieben; Inhalte und Ziele ohne E&E-spezifischen Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Pneumatik und Hydraulik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Fluidmanagement und Verbrauchsreduzierung sind eigener Inhaltspunkt, aber in den Qualifikationszielen nicht ausdrücklich als CE-Kriterium verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Medien im Hinblick auf Einsatzmöglichkeiten zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der bestehende Nachhaltigkeitsinhalt wird durch Leckagevermeidung, bedarfsgerechte Druckluftnutzung und verlängerte Fluidstandzeiten vertieft; Systeme und Anwendungen werden entsprechend umgewichtet. Das Ziel wird erweitert: Medien auch nach Verbrauch, Wartungsaufwand und Verlusten bewerten. Fachliche Grundlage sind Fluidmanagement und Effizienz in pneumatischen/hydraulischen Anlagen.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [
+                    2,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Pneumatik und Hydraulik werden als fluidtechnische Systeme behandelt; Inhalte und Ziele ohne E&E-spezifischen Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Usability-Engineering und Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "HCI und Interfacedesign werden allgemein softwarebezogen beschrieben; Inhalte und Ziele ohne E&E-spezifische Produkte oder Komponenten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energie erscheint nur als elektrotechnische Grundgröße, nicht als Effizienz- oder Kreislaufthema.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistung und Energie im DC-Netzwerk"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um einfache Verlustleistungs- und Wirkungsgradbetrachtungen in Widerstandsnetzwerken ergänzt; dafür werden Rechenbeispiele innerhalb desselben Themenblocks umgewichtet. Fachliche Grundlage ist die Leistungs- und Energieanalyse in elektrischen Netzwerken.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "grundlegenden Begriffe der Elektrotechnik",
+                "einfache Widerstandsnetzwerke berechnen",
+                "Grundlagen der Wechselstromtechnik",
+                "Einfache Reihen- und Parallelschaltungen von R, L und C"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrotechnische Grundlagen sind eigene Lerngegenstände und in Inhalten wie Zielen verankert. Sie bilden den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Data Science",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verarbeiten und Visualisieren von Daten mit Python"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Als Übungsdatensatz werden statt eines fachneutralen Datensatzes Recyclingquoten oder Stoffströme genutzt; Python-Import, Analyse und Visualisierung bleiben unverändert. Der CE-Sachverhalt betrifft stoffliche Verwertung, ohne die Data-Science-Methoden zu ändern.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Data-Science-, Datenbank- und Cloud-Themen werden allgemein behandelt; Inhalte und Ziele ohne E&E-spezifischen Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Software Design"
+                ],
+                "andock_qualifikationsziele": [
+                    "Planung, Entwurf und Implementierung von komplexen Softwaresystemen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Inhaltspunkt wird um energieeffizientes Softwaredesign als Qualitätsattribut im Betrieb ergänzt; Entwurfsmuster werden entsprechend umgewichtet. Das Ziel wird erweitert: Softwaresysteme auch nach Energiebedarf im Betrieb planen und entwerfen. Fachliche Grundlage ist Green Software Engineering als Qualitäts- und Betriebsaspekt.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Software-Engineering wird allgemein beschrieben; Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IT-Sicherheit wird allgemein für IT-Systeme, Netze und Software behandelt; Inhalte und Ziele ohne E&E-spezifischen Produktbezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

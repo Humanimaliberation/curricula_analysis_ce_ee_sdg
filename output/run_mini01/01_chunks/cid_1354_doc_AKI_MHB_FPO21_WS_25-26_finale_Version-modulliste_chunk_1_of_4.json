@@ -1,0 +1,101 @@
+[
+  {
+    "modulbezeichnung": "Grundlagen der Künstlichen Intelligenz",
+    "qualifikationsziele": "Die Studierendenden festigen in diesem Modul mathematischen Begriffe und Methoden, die sie als Grundlage für die erfolgreiche Absolvierung der Module des Master-Studiengangs Angewandte Künstliche Intelligenz benötigen. Die mathematischen Kenntnisse der Studierenden in den Gebieten der linearen Algebra, der Wahrscheinlichkeitsrechnung und der Statistik sollen vertieft und angewendet werden. Nach dem erfolgreichen Abschluss des Moduls können die Studierenden rechnerisch und algorithmisch mit den Objekten der linearen Algebra umgehen. Sie beherrschen die wichtigsten Operationen der Wahrscheinlichkeitsrechnung, kennen die Grundzüge der Bayes-Statistik und können diese rechnerisch anwenden. Sie kennen die wichtigsten diskreten und stetigen Wahrscheinlichkeitsverteilungen und erfassen ihre Rolle in der mathematischen Statistik und der Künstlichen Intelligenz.",
+    "inhalte": "Angewandte Mathematik und Grundlagen des maschinellen Lernens: Lernalgorithmen, Über- und Unteranpassung, Hyperparameter, Trainings-, Validierungs- und Test-Daten, Bias/Variance Dilemma. Lineare Algebra: Vektoren, Matrizen, Graphen. Wahrscheinlichkeits- und Informationstheorie: Kolmogorow-Axiome, Kombinatorik, bedingte Wahrscheinlichkeit, Satz von Bayes, A-priori/A-posteriori-Wahrscheinlichkeit, stochastische Unabhängigkeit, Zufallsexperimente, Zufallsvariable, diskrete und stetige Wahrscheinlichkeitsverteilungen.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Systemsoftware",
+    "qualifikationsziele": "Die Studierenden haben die nötigen Kenntnisse erworben, um ein Linux-System einzurichten, aktuell zu halten, Software zu installieren und einfache Dateisystemaktivitäten sowie Systemverwaltungsaufgaben auszuführen. Sie können praktische Aufgabenstellungen am Rechner ausführen. Ergänzend dazu haben sie ein grundlegendes Verständnis für die Rolle von Linux (und anderen Betriebssystemen) als \"Vermittler\" zwischen Hard- und Software gewonnen und können die wichtigsten Probleme und Lösungsansätze in den Bereichen Scheduling, Speicherverwaltung, Dateisysteme und Synchronisation beschreiben und erläutern.",
+    "inhalte": "Linux installieren und aktuell halten; Linux auf der Shell: mit Dateien und Verzeichnissen arbeiten; Linux-Administration: Paketverwaltung, Benutzer und Gruppen, Prozesse und Jobs, Daemon-Programme; ausgewählte Standardanwendungen im Text- und Grafikmodus; Prozessmodell und Multitasking mit einem Scheduler; das Paging-Verfahren (Speicherverwaltung); Dateisystem-Konzepte; Synchronisation und Deadlocks",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Programmierung für KI",
+    "qualifikationsziele": "Die Studierenden erwerben die Grundlagen von Python und verschiedenen Paketen, die speziell für maschinelles Lernen und Data Science entwickelt wurden. Sie lernen die grundlegenden Funktionen der Programmiersprache Python, das Schreiben von prozeduralen, objektorientierten und funktionalen Programmen, wichtige Datenstrukturen und Algorithmen anhand von Python-Programmen, einige häufig verwendete Module der Python-Standardbibliothek, Grundlagen der Programmierung und von Entwurfsmustern, die Verwendung von Python-Bibliotheken für maschinelles Lernen sowie professionelle Programmiertechniken und guten Programmierstil. Nach erfolgreicher Teilnahme können sie Python-Programme mit imperativen Konstrukten entwickeln und bewerten, prozedurale, objektorientierte und funktionale Programmierkonstrukte einordnen und anwenden, geeignete Datenstrukturen, Algorithmen und Python-Bibliotheken auswählen und anwenden, modulare Python-Programme mit geeigneten Entwurfsmustern entwickeln sowie eigene Datenstrukturen für neue Problemstellungen entwerfen.",
+    "inhalte": "Einführung in die (Python-)Programmierung: Ausführen von Python-Code (interaktive Sitzungen, Befehlszeile, Jupyter Notebooks), grundlegende Sprachelemente (Datentypen und Operationen, Bezeichner, skalare und sequenzielle Datentypen, Kontrollfluss, String-Manipulation); Funktionen: Argumente, Rückgabewerte, Rekursion; Ein-/Ausgabe: Standardausgabe, Dateien; Modularisierung: Module und Pakete, Standardbibliothek; nicht-imperative Programmierparadigmen: Grundlagen der Objektorientierung (Klassen und Objekte, Attribute und Methoden, Vererbung und Polymorphismus), funktionale Programmierung (Lambda-Funktionen, Funktionen höherer Ordnung), aspektorientierte Programmierung (Dekoratoren); Programmierstil: Ausnahmebehandlung, Testen von Programmen, effiziente Programmierung, Laufzeiten messen/Benchmarking; ausgewählte Pakete der Standardbibliothek; numerische Berechnungen mit Numpy/Scipy; Web-Scraping mit Beautiful Soup; Bearbeitung tabellarischer Daten mit Pandas.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz"
+    ]
+  },
+  {
+    "modulbezeichnung": "Machine Learning",
+    "qualifikationsziele": "Machine Learning Verfahren gehören zu den mächtigsten Werkzeugen der Künstlichen Intelligenz. In diesem Modul werden die grundlegenden, modellbasierten Methoden des überwachten Lernens für Regressions- und Klassifikationsprobleme vorgestellt. Die Studierenden lernen die Vor- und Nachteile der jeweiligen Verfahren kennen und erproben die Anwendung anhand praktischer Beispiele. Sie kennen den grundlegenden Ablauf von Machine Learning Projekten, von der Aufbereitung der Daten, über die Auswahl und das Training geeigneter Modelle bis hin zur qualitativen Bewertung der Ergebnisse vertraut und sind in der Lage, diese Schritte auf einfache, neue Problemstellungen zu übertragen. Im Kontext der Fallbeispiele beschäftigen sich die Studierenden mit den ethischen Aspekten von datengetriebenen Verfahren, z.B. Explainable AI durch die Gegenüberstellung von erklärbaren Modellen und Black-Box-Modellen. Die Studierenden arbeiten sich selbständig oder in einer Kleingruppe in neue Anwendungsfälle ein, erarbeiten Lösungsstrategien und wenden diese an. Nach erfolgreicher Teilnahme kennen sie die wichtigsten modellbasierten Lernverfahren und können Stärken und Schwächen erklären, verschiedene Machine Learning Verfahren in Python mit gängigen Bibliotheken und Frameworks anwenden, neue Problemstellungen analysieren und geeignete Modelle auswählen und umsetzen, Ergebnisse qualitativ interpretieren und bewerten sowie Leistungsanforderungen an Hardware und geeignete Systemarchitekturen einschätzen.",
+    "inhalte": "Grundlagen: Klassifikation von Machine Learning Verfahren; Datenbeschaffung und Datenvorverarbeitung. Lineare Regression; Normalengleichung, Gradientenabstieg; polynomiale Regression; Modellauswahl; Regularisierung. Modellbasierte Klassifikation: binäre/multinomiale logistische Regression; Bewertung binärer Klassifikatoren (Konfusionsmatrix, Precision/Recall, Accuracy, ROC-Kurve); Entscheidungsbäume (ID3, CART). Ensemble-Methoden: Stacking; Bagging (Random Forrest); Boosting (AdaBoost, Gradient Boosting). Neuronale Netzwerke: Perzeptron; künstliches neuronales Netzwerk; Aktivierungsfunktionen; Trainingsalgorithmen; Lernkurve, Lernrate; mehrschichtige neuronale Netze (MLP); Backpropagation. Systemarchitekturen für Machine Learning.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Datenanalyse und Visualisierung",
+    "qualifikationsziele": "Die Studierenden kennen die wichtigsten Methoden um Daten zu aufzubereiten, zu beschreiben und darzustellen. Ihnen sind die Grundbegriffe der deskriptiven Statistik vertraut. Sie können statistische Kennwerte für Datensätze ermitteln und visualisieren. Sie erwerben die Fähigkeit, mit Hilfe von Verfahren der mathematischen Statistik Probleme zu analysieren, zu modellieren und zu lösen. Die Studierenden können Algorithmen für instanzbasiertes Lernen und zur Clusteranalyse erklären und mit geeigneten Werkzeugen umsetzen.",
+    "inhalte": "Deskriptive Statistik: Darstellung von Daten (Tabellen, Diagramme), Lageparameter (Modus, Median, Mittelwerte), Streuungsparameter (Spannweite, Standardabweichung, Varianz), Strukturparameter (Kovarianz, Korrelationskoeffizient), Kennwerte (Erwartungswert, Varianz, Standardabweichung, Kovarianz, …), Skalenniveau. Induktive Statistik: Likelihood/Maximum-Likelihood-Methode, Schätzer und Konfidenzintervalle, Hypothesentests, Markov Ketten, Hidden Markov Modelle, Bayes Klassifikator, Bayessches Netze. Instanzbasierte Klassifikation: K-NN, Kernelmethoden, SVM. Clusteranalyse: hierarchische Clusteranalyse, DBSCAN, k-Means. Merkmalsreduktion: PCA, SVD, t-SNE, Isomap.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Datenbankprogrammierung",
+    "qualifikationsziele": "Die Studierenden lernen im Modul Datenbankprogrammierung die Nutzung relationaler Datenbanken. Sie sind in der Lage, Anforderungen bedarfsorientiert zu analysieren und die Modelle des Entwurfsprozesses effizient zu entwickeln. Einen Schwerpunkt bildet das Erlernen der Anwendung relationaler Datenbanken mit der Programmiersprache SQL (DDL, DML, DQL).",
+    "inhalte": "Installation und Nutzung von Server und IDE (Client) einer RDB; Installation und Verwendung einer Applikation zur Modellierung von RDBs; objektorientiertes Design von RDBs; Implementieren von Tabellen und Beziehungen auf einem RDB-Server; Modifikation von Struktur und Inhalt einer RDB; Abfragen auf einzelne Tabellen (inkl. Spaltenfunktionen); Verbundabfragen auf mehrere Tabellen; geschachtelte Abfragen auf mehrere Tabellen; Benutzersichten und Rechtevergabe.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Softwaretechnik",
+    "qualifikationsziele": "Nach der Teilnahme an dem Modul sind die Studierenden in der Lage, Softwaresysteme systematisch und methodisch zu erstellen. Sie kennen wesentliche Vorgehensmodelle bei der Softwareentwicklung, von den klassischen Wasserfallmodellen bis hin zu agilen Vorgehensmodellen. Die Studierenden beherrschen wesentliche Phasen der industriellen Softwareentwicklung: Analyse/Definition, Entwurf, Implementierung, Testen und die Inbetriebnahme. Das Modul vermittelt Grundkenntnisse der Unified Modelling Language (UML) und den Übergang zwischen objektorientierten Modellen zu objektorientierten Programmiersprachen.",
+    "inhalte": "Grundlagen: wesentliche Methoden, Prinzipien und Werkzeuge der industriellen Softwareentwicklung; Vorgehensmodelle; statische und dynamische Modellierungsarten der UML; Requirementsengineering. Grundlagen der agilen Softwareentwicklung: Prinzipien und Werte; agiles Projektmanagement; Unsicherheiten und Risiken von großen Vorhaben; Werkzeuge für agile Softwareentwicklung; Release-Planung. Besonderheiten bei der Entwicklung von KI-Systemen: testgetriebene Softwareentwicklung mit Python.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Deep Learning",
+    "qualifikationsziele": "Ziel dieser Veranstaltung ist es, den Studierenden Einblicke in einige der wichtigsten Themen, Herausforderungen und aktuellen Entwicklungen im Bereich Deep Learning zu vermitteln. Am Ende der Veranstaltung kennen die Studierenden komplexe Lernprobleme und die zu ihrer Lösung entwickelten Deep Learning Algorithmen und können sie selbstständig zur Lösung konkreter Problemstellungen anwenden.",
+    "inhalte": "Deep Learning und Künstliche neuronale Netze (KNN); Trainingsalgorithmen für KNN; Bewertungsverfahren für die Modellgüte; Spezielle Typen von KNN: Convolutional Neural Networks, Recurrent Neural Networks; Anwendung und Training von CNNs; Anwendung und Training von RNNs (LSTM, GRU); Werkzeuge für Deep Learning",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "im Verbund B.Sc.-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Fairness in KI",
+    "qualifikationsziele": "Mit erfolgreichem Abschluss des Moduls sind die Studierenden in der Lage ethische Fragestellungen beim Einsatz von Methoden der KI zu verstehen, problematische Aspekte des Einsatzes von KI in konkreten Anwendungsfällen zu erkennen und diese inhaltlich zu bewerten und potentielle Schwachstellen zu benennen und Prozesse zum Umgang mit den Schwachstellen (Kommunikation & Dokumentation) zu erläutern.",
+    "inhalte": "Operationalisierung von gesellschaftlichen Konzepten; Theoretisch angeleitete Auswahl von Qualitäts- und Fairnessmaßen; Identifikation der möglichen Schwachstellen bei der Entwicklung von algorithmischen Entscheidungssystemen mit lernenden Komponenten; Ethische und rechtliche Aspekte von KI-Projekten",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Datenbanksysteme",
+    "qualifikationsziele": "Die Studierenden erhalten einen Überblick über verschiedene Konzepte zur Persistierung von Daten. Neben den relationalen Datenbanksystemen können die Studierenden die unterschiedlichen Konzepte von NoSQL-Datenbanken einschätzen und anwenden. Ferner kennen die Studierenden verschiedene Techniken zur Performancebeeinflussung von Datenbanksystemen.",
+    "inhalte": "Dokumentenorientierte DBs; Graph-DBs, Ontologie; In-Memory DBs; Skalierung",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "keine"
+    ]
+  }
+]

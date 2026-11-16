@@ -1,0 +1,127 @@
+[
+  {
+    "modulbezeichnung": "Finite Elemente Methode",
+    "qualifikationsziele": "Die Studierenden kennen Einsatzmöglichkeiten und Bedeutung der Finite Elemente Methode (FEM) im industriellen Produkt-Entwicklungsprozess. Sie gewinnen Klarheit darüber, dass durch Bauteildiskretisierung und Näherungsverfahren auf der Basis der Grundlagenfächer, insb. Technischen Mechanik 2, sowie algorithmisch orientierte Gleichungsformulierung, die Verformungen und Beanspruchungen (Spannungen) geometrisch komplexer realer Bauteile mit hoher Genauigkeit berechnet werden können. Sie erkennen auch, dass der FEM-Ansatz Arbeits- und Energiebilanzen benötigt, die einige Feldgrößen nur noch indirekt zugänglich macht (z.B. Druck). Im Bezug darauf, lernen sie durch die Formulierung einfacher nachvollziehbarer analytische Modelle sowie durch Softwareanwendung, die Genauigkeit von Modellierungen (durch Formelresultate und Simulationen) zu bewerten. Sie beherrschen die formale Beschreibung und Berechnung elastischer Systeme mit der Verschiebungsgrößenmethode sowie Besonderheiten der „schwachen Formulierung“ und können die relevanten Feldgrößen (Verschiebungsvektoren, mehraxiale Spannungsfelder, einaxiale Vergleichsspannungsfelder) ermitteln und praxisgerecht analysieren. Sie beherrschen die grundlegenden Handhabungstechniken für ein professionelles FEM-Programmsystem.",
+    "inhalte": "1. Übersicht: Modellbildung und numerische Simulation im Entwicklungsprozess, FEM-Anwendungen in der Industrie\n2. Wiederholung und Ergänzungen zur mehrdimensionalen Thermo-Elastomechanik\n3. Finite Elemente Methode (FEM) als Verschiebungsgrößenmethode in der Elastomechanik,\n4. FEM für Stabsysteme und Fachwerke (exakt berechenbare Systeme): Element-Steifigkeiten, Assemblierung des linearen Gleichungssystems F = K *u, Randbedingungen, Lösung des reduzierten linearen Gleichungssystems, Nachlaufrechnung,\n5. FEM als Näherungsverfahren: Schwache Formulierung (Galerkin-Verfahren, Methode der gewichteten Residuen), Berechnung von Elementmatrizen und Ersatz-Knotenkräften sowie von Verschiebungs- und Spannungsfunktionen für Stabsysteme im Fall mechanischer Einzel- und Streckenlasten, Temperaturlasten sowie bei Einbeziehung der Masseträgheit,\n6. Ansatzfunktionen (linear, quadratisch) und Elementtypen, Formfunktionen, iso-parametrischer Ansatz. Detaillierte analytische Behandlung anhand von Stäben, Verallgemeinerung für Balken und ebene Scheibenelemente,\n7. Diskretisierung und Vernetzungsregeln, inklusive Anwendungen aus dem Maschinenbau,\n8. Programmtechnische Realisierung: Einführung in ein professionelles FEM-Programmsystem am Beispiel von Abaqus,\n9. Anwendungen: Bearbeitung von Lehrbeispielen und anschließende Bearbeitung eines kleineren Projektes mit Abaqus",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027 Wahlpflichtmodul: Wirtschaftsingenieurwesen-Maschinenbau FPO 2022 (berufsbegleitender Verbundstudiengang)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Maschinenelemente Systeme",
+    "qualifikationsziele": "Die Studierenden kennen die weiterentwickelten, zukunftsorientierten Fertigungskonzepte, welche auf den ursprünglichen Fertigungsverfahren basieren. Sie können die Kombination der Fertigungskonzepte der generativen und ursprünglichen Fertigungsverfahren beschreiben, wie z. B. Hybridlösungen, Metall Spinning oder die Kombination der generativen und zerspanenden Fertigung. Sie kennen die konstruktive Gestaltung von Baugruppen und deren Berechnung hinsichtlich der Festigkeit und Lebensdauer der enthaltenen Maschinenelemente. Sie können das Zusammenwirken mehrerer Bauteile und Baugruppen erfassen und die Wirkzusammenhänge erkennen und auf neue Problemstellungen übertragen.",
+    "inhalte": "Fertigungskonzepte – Maschinentechnik – Gesamtsysteme – Hybridlösungen – Kupplungen – Bremsen – Getriebesysteme – Dichtungen – Führungen – Antriebsstränge – Besichtigung von Fertigungsmaschinen – Studentischer Seminarvortrag als Studienleistung zu der Funktion und der Belastung von Maschinen",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027"
+    ]
+  },
+  {
+    "modulbezeichnung": "Entwurf nachhaltiger Produkte",
+    "qualifikationsziele": "Die Studierenden sind in der Lage, Aufgabenstellungen zu analysieren und wesentliche Inhalte zu erfassen. Sie können Lösungsstrategien entwickeln und gelernte Hilfsmittel und Methodiken auf die Aufgaben übertragen und anwenden. Sie können in Teams diskutieren und gemeinsam Lösungswege erarbeiten. In anspruchsvollen Aufgaben können sie notwendige Entscheidungen treffen und diese argumentativ verteidigen. Die erzielten Ergebnisse können die Studierenden präsentieren und fachlichen in fachlichen Diskussionen kritisch hinterfragen. Sie sind in der Lage, ihre Arbeit selbstkritisch zu bewerten und Verbesserungsmöglichkeiten zu erarbeiten.",
+    "inhalte": "Pflichtenheft, Aufgabenanalyse, Produktideenfindung, Entwurf, Skizzen, konstruktive Ausarbeitung, Dimensionierung, Übertragung von Konstruktionsdetails in neue Zusammenhänge.",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2024",
+      "FPO 2027"
+    ]
+  },
+  {
+    "modulbezeichnung": "Betriebsfestigkeit",
+    "qualifikationsziele": "Die Studierenden können in den notwendigen Richtlinien Berechnungswege und Parameter recherchieren. Gegebene Aufgabenstellungen können sie analysieren und auf neue Aufgaben übertragen. Sie kennen die Berechnungswege für Lebensdauernachweise und können diese anwenden. Sie sind in der Lage, gemeinsam in einer Gruppe Lösungswege zu erarbeiten und zu präsentieren. Sie kennen die wichtigsten Methoden und Regeln für Ermüdungsfestigkeitsnachweise und können diese anwenden. Sie können die erreichten Ergebnisse kritisch hinterfragen und bewerten. Sie können mögliche Fehlerquellen ermitteln.",
+    "inhalte": "Zählverfahren, Kollektivbildung, Diskretisierung, Zeitverlaufsinterpretation, Zeitverlaufsermittlung, Bestandteile eines Betriebsfestigkeitsnachweises, sein Aufbau, seine Anwendung, Beurteilung der dynamisch belasteten Baugruppen, Belastungsdynamik, FKM-Richtlinie für Maschinenbauteile, Unterteilung der FKM-Richtlinie, Führung eines vollständigen Betriebsfestigkeitsnachweises, Betriebsfestigkeitsanalysen mittels Software",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027 Wahlpflichtmodul: Wirtschaftsingenieurwesen-Maschinenbau FPO 2022 (berufsbegleitender Verbundstudiengang)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Fertigungssysteme",
+    "qualifikationsziele": "Die Studierenden kennen die unterschiedlichen Bauformen von Werkzeugmaschinen. Sie sind in der Lage, Werkzeugmaschinen und Maschinensysteme im Hinblick auf ihre Einsatzmöglichkeiten zu bewerten und können Maschinen für definierte Fertigungsaufgaben auswählen und spezifizieren.\nDie Studierenden kennen konstruktive Merkmale und alternative Maschinenelemente, können diese bewerten und exemplarisch Elemente von Werkzeugmaschinen auslegen und dimensionieren. Sie kennen die wesentlichen Grundlagen numerischer Steuerungen und der Antriebstechnik.",
+    "inhalte": "Vorlesung:\n• Konstruktion von Sonder- und Werkzeugmaschinen • Gestelle und Gestellbauteile • Gestellwerkstoffe • Hauptbeanspruchungen von Maschinen • Führungen und Lagerungen in Werkzeugmaschinen • Antriebe in Sonder- und Werkzeugmaschinen • Steuerung von Sonder- und Werkzeugmaschinen\n• Werkzeugmaschinen • Werkzeugmaschinen mit geometrisch bestimmter Schneide • Werkzeugmaschinen mit geometrisch unbestimmter Schneide • Kühlschmierung bei der spanenden Bearbeitung • Erodiermaschinen • Wasserstrahlschneidanlagen\n• Laserfertigungssysteme • Grundlagen der Lasertechnik • Beschreibung von Laserstrahlung • Erzeugung von Laserstrahlung • Laserstrahlführung und Lasersicherheit • Prozesse der Lasermaterialbearbeitung\nÜbung:\n• Konstruktion von Werkzeugmaschinen\n• Anwendung von Werkzeugmaschinen\n• Grundlagen der Lasertechnik\n• Anwendung von Laserfertigungsprozessen\n• Berechnung von kaufmännischen Kennzahlen der Fertigungstechnik (z.B. Maschinenstundensatz)\n• Herstellung typischer Bauteile des Maschinenbaus\n• Kalkulation von Bauteilkosten\nPraktikum:\n• Versuche zu Zerspanungskräften bei der spanenden Bearbeitung\n• Versuche zum Schwingungsverhalten von Maschinen\n• Versuche zur Fertigungsmesstechnik",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027 Wahlpflichtmodul: Wirtschaftsingenieurwesen FPO 2020",
+      "FPO 2027"
+    ]
+  },
+  {
+    "modulbezeichnung": "Produktionsmanagement",
+    "qualifikationsziele": "Die Studierenden haben ein grundlegendes Wissen über den Aufbau moderner Produktionsunternehmen bzw. Produktionsnetzwerken und deren Wertschöpfungsketten für variantenreiche Mehrproduktproduktionen wie z.B. Autos, PC oder Flugzeuge. Darüber hinaus kennen und verstehen sie die den Unterschied zwischen einer ressourcenorientierten und flussorientierten operativen Produktionsplanung und -steuerung. Vor- und Nachteile beider unterschiedlichen Steuerungsmethoden sind bekannt und die Studierenden sind in der Lage das erlangte Wissen auf praktische Auslegungsaufgaben einer Produktionsplanung und -steuerung zu übertragen. Darüber hinaus erkennen sie die Auswirkungen der neuen Denkweise „Lean“ und können diese auf andere komplexe Problemstellungen übertragen.\nDurch das praktische Anwenden des Wissens im Fluss-Planspiel werden weitere Kompetenzen im Bereich Kommunikation, Mitarbeit und Selbstreflexion geschult. Die Studierenden arbeiten im Fluss-Planspiel in Teams, können fachlich diskutieren, prüfen ihre Ergebnisse und leiten Verbesserungen selbständig ab bzw. übernehmen Verantwortung.",
+    "inhalte": "• Historische Entwicklung von der Industrie 1.0 bis 4.0\n• Begriffserklärung: Produktionsmanagement\n• Aufbau und Organisation eines Produktionsunternehmens bzw. Produktionsnetzwerkes\n• mit der zentralen Frage: Eigen- oder Fremdherstellung.\n• Beispiele verschiedener Wertschöpfungsprozesse\n• Ziele und Kennzahlen eines Produktionsunternehmens\n• Abgrenzung strategische, taktische und operative Planung\n• Klassische PPS – Push Steuerung oder Ressourcenoptimierung\n• Grenzen und Probleme der klassischen PPS\n• Historische Entwicklung der Lean Philosophie und Gründe für das Umdenken bei Toyota bzw. Porsche\n• Praxisbeispiel Porsche AG\n• Funktionsweise der Lean PPS – Pull Steuerung oder Flussoptimierung\n• Wichtige Elemente des technischen Systems (7 Arten der Verschwendung, 5s,\n• One Piece Flow, JIT, Kanban – Supermarkt – System, Losgrößenreduktion, Rüstzeitoptimierung, Taktzeitbestimmung, Nivellierung der Produktion, Hejunka-Box)\n• Wichtige weitere Elemente (Menschenbild, Respekt, Standardisierung, KVP, Shop Floor Management, Lieferantenmanagement, usw. )\n• Toyota Produktionssystem sowie Beispiel weiterer Produktionssysteme in anderen Branchen\nPraktische Anwendung: Flussplanspiel – Transformation von Push nach Pull",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Pflichtmodul: Design- und Projektmanagement FPO 2022",
+      "FPO 2027 Wirtschaftsingenieurwesen FPO 2027 (FB EET) Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027 Wahlpflichtmodul: Maschinenbau FPO 2019",
+      "FPO 2027 Digitale Technologien (Bachelor) FPO 2022 Angewandte Informatik FPO 2026",
+      "FPO 2027 Elektrotechnik FPO 2020 (FB EET) Wirtschaftsingenieurwesen FPO 2020 (FB EET)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Digitale Produktion",
+    "qualifikationsziele": "Die Studierenden kennen die wesentlichen Eigenschaften von Industrie 4.0 und können das Marktumfeld produzierender Unternehmen beschreiben. Sie können die technischen Anforderungen an Maschinen beschreiben sowie die Folgen zunehmender Variantenvielfalt für produzierende Unternehmen darlegen. Dabei beherrschen die Studierenden den Transfer auf aktuelle Aufgaben im Bereich der Digitalisierung in der Produktion sowie die Erhebung und Auswertung von Produktionsdaten für Ihre Anwendungsfälle.",
+    "inhalte": "Vorlesung\n• Einführung zu Industrie 4.0\n• Retrofit von Maschinen\n• Flexibilität für Veränderungsprozesse\n• Digitales Arbeiten\n• Clouddienste (im Privaten und der Industrie)\n• Mobile Datenübertragung\n• Datensicherheit für die Industrie\n• Automatisierung in der Produktion\n• Cyber-Physische-Systeme\n• MES als Informationsdrehscheibe\n• BIG Data in der Industrie\n• Entwicklung zum Predictive Maintenance\n• Digitaler Zwilling\n• VR/AR in der Industrie\n• Betreibermodelle von Maschinen und On-Demand-Nutzung\n• Künstliche Intelligenz in der Industrie\nPraktikum & Seminar:\n• KI und maschinelles Lernen bei der Bildverarbeitung\n• Kommunikationssysteme in der Produktion\n• Aufnahme und Auswertung von Fertigungsdaten\n• Anwendungen zur flexiblen Automatisierung\n• Automatisierung manueller Tätigkeiten",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027 Wirtschaftsingenieurwesen FPO 2020",
+      "FPO 2027"
+    ]
+  },
+  {
+    "modulbezeichnung": "Fertigungsautomatisierung",
+    "qualifikationsziele": "Den Studierenden werden vertiefende Kenntnisse im Bereich der Fertigungstechnik und -automatisierung vermittelt. Dabei lernen die Studierenden moderne Fertigungssysteme und deren Automatisierungstechnik (z.B. automatisierte Anlagen, Werkzeugmaschine, Handhabungstechnik / Robotern) kennen. Dabei stehen die Komponenten der Automatisierungstechnik sowie die Steuerungsaufgaben in automatisierten Fertigungsprozessen im Mittelpunkt. Darauf aufbauend können die Studierenden Fertigungssysteme planen und die erforderlichen Komponenten auswählen. Zusätzlich werden die Studierenden einüben, ihre Arbeitsergebnisse strukturiert zu präsentieren und die entwickelte Lösung kritisch zu hinterfragen.",
+    "inhalte": "• Einführung zu flexiblen Fertigungssystemen\n• manuelle Fertigungssysteme • Prinzipien von Fertigungssystemen • Materialbereitstellung in Fertigungssystemen • Ergonomie von manuellen Fertigungssystemen\n• Robotik und Handhabungstechnik\n• verkettete und automatische Fertigungssysteme\n• flexible Fertigungssysteme • hybride und flexible Fertigungssysteme • LCIA – Low Cost Intelligent Automatization\n• Vorrichtungen in der Montage\n• Steuerungen in Fertigungssystemen",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Pflichtmodul: Digitale Technologien (Bachelor) FPO 2022 Studienrichtungsmodul: Maschinenbau FPO 2019 Maschinenbau FPO 2024 Wirtschaftsingenieurwesen FPO 2020 Wahlpflichtmodul: Maschinenbau FPO 2019 Maschinenbau FPO 2024"
+    ]
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren 2",
+    "qualifikationsziele": "Aufbauend auf den Grundlagen des Moduls Fertigungsverfahren 1 haben die Studierenden durch das Modul Fertigungsverfahren 2 ein grundlegendes Wissen über weitere wichtige Fertigungsverfahren der industriellen Produktion mit den 6 Hauptgruppen nach DIN 8580 vor allem von metallischen Werkstoffen. Die Studierenden erkennen und verstehen die technischen Vor- und Nachteile bzw. Grenzen der vorgestellten Fertigungsverfahren und können mit Hilfe weiterer Aspekte (wie z.B. Kosten, Qualität, Energie oder Zeit) Einsatzmöglichkeiten bewerten. Darüber hinaus sind sie in der Lage neue Ideen zu praxisorientierten Fragestellungen zu entwickeln. Wechselwirkungen zu anderen Fachdisziplinen wie Werkstoffkunde oder Konstruktion werden verstanden.",
+    "inhalte": "Der Fokus dieses Moduls liegt im Gegensatz zum Modul Fertigungsverfahren 1 vor allem auf dünnwandigen Metallbauteilen (z.B. Tiefziehen, Beschichten, etc.). Darüber hinaus werden weitere wichtige Themenfelder z.B. 3D-Druck, Herstellung von Kunststoffen sowie die Herstellung von Elektronikschaltungen ergänzt. Die Module Fertigungsverfahren 1 und 2 legen die Grundlage für das Verstehen von Wertschöpfungsprozessen zur Herstellung physikalischer Erzeugnisse.\nTeil I (Theorie)\n1. Von der Produktidee zur Serieneinführung\n2. Erweiterung der Verfahren zur Bearbeitung metallischer Werkstoffe\n• Beschichten von Metallblechen\n• Trennen – Abtragende Verfahren\n• Trennen – Zerteilen & Fügen von Blech\n• Profilumformen Aluminium\n• Blechumformen\n3. Herstellung von komplexen Dauerwerkzeugen (Formenbau)\n4. Zukunftstechnologie 3D-Druck oder additive Fertigungsverfahren\n5. Kunststoffherstellung, Kleben\n6. Fertigung von Elektronikschaltungen und Löten\nTeil II (Praktikum)\nVersuche :\n• Drahterodieren\n• Schweißen\nWerksbesichtigungen:\n• Profilumformen Aluminium\n• Tiefziehen und Beschichten\nDurch die ausgewählten Praktikumsversuche können die praktische Erfahrungen aus Fertigungsverfahren 1 erweitert werden.\nDarüber hinaus werden durch zwei Werksbesichtigung weitere praktische Einblicke in die Industrie gegeben.",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPR 2027 Wirtschaftsingenieurwesen FPO 2020",
+      "FPO 2027 Wahlpflichtmodul: Angewandte Informatik FPO 2027"
+    ]
+  },
+  {
+    "modulbezeichnung": "Logistik",
+    "qualifikationsziele": "Die Studierenden kennen die wesentlichen Grundlagen der industriellen Logistik. Sie kennen und verstehen die zentralen Prinzipien und Methoden zur Gestaltung logistischer Prozesse, sowie die dafür entscheidenden Erfolgsfaktoren. Die Studierenden können die erlernten Inhalte auf betriebliche Aufgabenstellungen übertragen und sind in der Lage, die Ergebnisse kritisch zu reflektieren.",
+    "inhalte": "1. Grundlagen der Logistik\n• Entwicklung der Logistik\n• Begriffe, Definitionen, Abgrenzungen\n• Ziele der Logistik\n• Simulation in der Logistik\n2. Physische Kernprozesse der Logistik\n• Lagern\n• Fördern\n• Kommissionieren\n3. Beschaffungslogistik\n• Grundlagen\n• Materialbedarfsrechnung\n• Lagerhaltungsstrategien\n• Bestellmengenplanung\n4. Produktionslogistik\n• Grundlagen der Produktionsplanung und -steuerung\n• „Moderne“ Produktionsplanung und -steuerung\n5. Distributionslogistik\n• Güterverkehrssysteme\n• Distributionsstrategien\n• Tourenplanung\n6. Supply Chain Management\n• Grundlagen\n• Informations- und Kommunikationssysteme\n• Qualitätsmanagement und Controlling",
+    "fachbereich": "Maschinenbau-Automatisierungstechnik",
+    "studiengaenge": [
+      "Bachelor Maschinenbau",
+      "Pflichtmodul: Design- und Projektmanagement FPO 2019",
+      "FPO 2022 Studienrichtungsmodul: Maschinenbau FPO 2019",
+      "FPO 2024",
+      "FPO 2027 Wirtschaftsingenieurwesen FPO 2027 Wahlpflichtmodul: Design- und Projektmanagement FPO 2027 Digitale Technologien (Bachelor) FPO 2022 Angewandte Informatik 2026 Angewandte Informatik FPO 2027 Elektrotechnik FPO 2020",
+      "FPO 2027 Wirtschaftsingenieurwesen FPO 2020"
+    ]
+  }
+]

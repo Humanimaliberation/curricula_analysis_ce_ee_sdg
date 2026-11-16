@@ -1,0 +1,92 @@
+[
+  {
+    "modulbezeichnung": "Grundlagen der Informatik",
+    "qualifikationsziele": "Erlernen des algorithmischen Denkens; Entwickeln der Fähigkeit, einfache informationstechnische Problemstellungen zu strukturieren; Erlangen der Kompetenz, geeignete Datenstrukturen zur Lösung gegebener Problemstellungen auszuwählen; Erwerben der Fähigkeit, die Effizienz verschiedener Lösungen (Algorithmen) für diese Problemstellungen zu bestimmen und zu vergleichen",
+    "inhalte": "Grundbegriffe; Algorithmen; Datenstrukturen; Sortier- und Graph-Algorithmen",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Programmierung 1",
+    "qualifikationsziele": "Erlernen der Programmiersprache C; Erlangen eines Überblicks über die Möglichkeiten der strukturierten Programmierung; Erwerben von Kompetenz im Umgang mit der projektorientierten Programmerstellung durch Modularisierung",
+    "inhalte": "Selbststudium und Präsenzlehre: Einführung in die Programmiersprache C; Variablentypen; Genereller Aufbau eines C-Programms; Funktionen für die Ein- und Ausgabe; Kontrollstrukturen; Grundrechenarten und mathematische Funktionen; Funktionen; Vektoren und Zeiger; Bezugsrahmen von Variablen; Felder; Dynamische Speicherplatzverwaltung; Strings; Präprozessordirektiven; Bitweise Operatoren; Datei Handling; Rekursion / Iteration; Modulare Programmierung, Programmiertechniken; Strukturen; Einfach verkettete Listen. Praktikum: Elementare Datentypen; Implementierung einer Anwendung aus dem Bankenumfeld; Anwendung von Operatoren; Implementierung einer Entfernungstabelle; Zusammengesetzte Datenstrukturen; Implementierung einer Funktionsbibliothek; Aufbereitung von Produktdateien für das Internet; Simulation von Labyrinthdurchläufen",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Programmierung 2",
+    "qualifikationsziele": "Erlernen der Programmiersprache C++; Kennen lernen der ereignisgesteuerten Denkweise grafischer Benutzeroberflächen; Sammeln von Erfahrungen in der objektorientierten Programmierung",
+    "inhalte": "Selbststudium und Präsenzlehre: Übergang von C zu C++: die nicht objektorientierten Eigenschaften von C++; Klassen und Objekte; Objektorientierte Programmierung - eine Einführung; Arbeiten mit Klassen und Objekten; Streams; Vererbung; Templates; STL Algorithmen; Container; Einführung in GUI. Praktikum: Grundlagen Bücherverwaltung; Implementierung von Klassen; Klassen deklarieren und implementieren; Operatorfunktionen und Überladen von Operatoren; Vererben und Polymorphie; Dateiverarbeitung; Ausnahmebehandlung; Anwendung der STL",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Programmierung 3",
+    "qualifikationsziele": "Kennen lernen der plattformunabhängigen Programmiersprache Java; Erlangen der Fähigkeit, (objektorientierte) Lösungen für technische Problemstellungen zu entwickeln; Erwerben der Kompetenz zur Appletprogrammierung; Sammeln von Erfahrungen in der Abwicklung (kleiner) Programmierprojekte",
+    "inhalte": "Selbststudium und Präsenzlehre: Was ist Java?; Java als prozedurale Programmiersprache; Umsetzung der Konzepte der objektorientierten Programmierung in Java; Erstellung von Java-Anwendungen (Applications); Erstellung von Applets. Praktikum: HTML-Seiten erstellen; Arbeiten mit Klassen; Arbeiten mit grafischen Elementen; Interaktive Grafiken; Grafische Benutzeroberflächen mit dem AWT; Benutzeroberflächen mit Swing-Klassen; Entwicklung einer Java Bean",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Digitaltechnik",
+    "qualifikationsziele": "Sicherer Umgang mit Zahlensystemen; Verstehen der Grundlagen der Schaltalgebra; Begreifen der Funktion und des Einsatzes von logischen Bausteinen; Erwerben der Kompetenz für Analyse und Entwurf einfacher digitaler Schaltungen",
+    "inhalte": "Zahlensysteme und Codes; BOOLEsche Schaltalgebra; logische Grundbausteine; Kippstufen (Flipflops, Monoflops); Analyse und Synthese einfacher digitaler Schaltnetze und Schaltwerke",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Digitale Systeme",
+    "qualifikationsziele": "Begreifen der Funktion programmierbarer Logikbausteine; Kennenlernen von Entwicklungssystemen für digitale Schaltungen; Aneignen von Kenntnissen der von der Industrie zum Design digitaler Schaltungen eingesetzten Hardware-Beschreibungssprache VHDL; Erlangen der Fähigkeit, einfache Schaltungen aus der Digitaltechnik zu entwickeln",
+    "inhalte": "Selbststudium und Präsenzlehre: Aufbau und Anwendung programmierbarer Logikbausteine wie PLDs, CPLDs, FPGAs etc.; Beschreibung und Einsatz von Entwicklungssystemen wie Quartus II; Grundkenntnisse der Hardware-Entwicklungssprache VHDL; Konstruktion von Schaltnetzen unter VHDL. Praktikum: Darstellung und Beschreibung von Gatterlogik; Schaltnetze; Digitale Speicherelemente; Schaltwerke",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Elektronische Bauelemente und Schaltungen 1",
+    "qualifikationsziele": "Erwerben der Fähigkeit, das Verhalten von elektronischen Bauelementen im Zeit- und Frequenzbereich zu beschreiben; Verstehen der Physik von Halbleitern; Begreifen der Funktion und der schaltungstechnischen Bedeutung von Halbleiterdioden; Erwerben der Kompetenz zur Entwicklung und Analyse einfacher Schaltungen mit Dioden",
+    "inhalte": "Frequenzgänge: Frequenzverhalten passiver Bauelemente; Frequenzgang und Bodediagramm von RC-, RL-Gliedern; Sprungantworten von RC-, RL-Gliedern. Grundlagen der Halbleiterelektronik: Energiebändermodell; Eigenleitung, Fremdleitung; Homogene Halbleiter. Physik der Sperrschicht: Diffusion; Betriebszustände von PN-Übergängen. Dioden: I-U-Kennlinie; Analyse von Diodenschaltungen; Diodenkenngrößen; typische Schaltungen mit Dioden.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Elektronische Bauelemente und Schaltungen 2",
+    "qualifikationsziele": "Erwerben der Fähigkeit, das Verhalten von elektronischen Bauelementen im Zeit- und Frequenzbereich zu beschreiben; Verstehen des physikalischen Aufbaus von Bipolar- und Feldeffekttransistoren; Begreifen der Funktion und der schaltungstechnischen Bedeutung sowie Anwendung dieser Transistoren.",
+    "inhalte": "Bipolartransistoren: mathematische Beschreibung, physikalische Funktion, Transistorkennlinien, Vierpolparameter, Betriebsarten von Bipolartransistoren, Transistorverstärker für Niederfrequenz, Transistoren in linearen Schaltungen als Schalter und Leistungsverstärker. Feldeffekttransistoren: Kenngrößen und Grundschaltungen von Sperrschicht-FETs, Betriebsarten, Arbeitsweise und Anwendungen von FETs mit isoliertem Gate. Logikschaltungen: schaltungstechnische Realisierung der Grundfunktionen, Vergleich der Logikschaltungen. Praktikum: DSO, Relais, Vierpol, Dioden, Simulation.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Elektronische Bauelemente und Schaltungen 3",
+    "qualifikationsziele": "Erwerben grundlegender Kenntnisse der Funktionsweise von aktiven Halbleitern; Kennen lernen der Eigenschaften von Operationsverstärkern; Anwenden von Operationsverstärkern in Grundschaltungen; Verstehen des physikalischen Aufbaus und der Eigenschaften von Leistungshalbleitern; Erwerben der Kenntnis von parasitären Eigenschaften elektronischer Bauelemente; Aneignen von Kompetenz zum Einsatz technischer Grundbauelemente in Schaltungen",
+    "inhalte": "Operationsverstärker: Grundschaltungen und ihre Eigenschaften; Eigenschaften und Kenngrößen; Innerer Aufbau von Operationsverstärkern; Signalverarbeitung und -erzeugung mit Operationsverstärkern. Leistungshalbleiter: Aufbau und Anwendung von Thyristoren und Triacs; Physikalische Funktion und Anwendungen von Leistungstransistoren. Parasitäre Eigenschaften und Anwendung technischer Grundbauelemente: Eigenschaften und Bauformen von technischen Kondensatoren; Eigenschaften und Bauformen von Widerständen; Schaltungen und Eigenschaften von Induktivitäten und Relais. Praktikum: Transistoren; OP; FET; Integrierte Digitalschaltungen",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Messtechnik 1",
+    "qualifikationsziele": "Erwerben der grundlegenden Kenntnisse über Definition, Berechnung und Messung elektrischer Messgrößen; Erlangen der Fähigkeit zur Analyse von Messwerten und Bewertung von Messfehlern; Erlernen des Aufbaus und der Bedienung wichtiger elektrischer Messgeräte",
+    "inhalte": "Grundlagen zum Messen elektrischer Größen; Definitionen und Berechnungen zeitlicher Mittelwerte; Messabweichungen und Messunsicherheiten; Aufbau, Funktion und Eigenschaften analoger elektrischer Messgeräte; Analogoszilloskop; Digitale Speicheroszilloskope; Digitale Zeit und Frequenzmessung; Messung von Frequenzspektren; Leistungs- und Energiemessung",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Elektrotechnik"
+    ]
+  }
+]

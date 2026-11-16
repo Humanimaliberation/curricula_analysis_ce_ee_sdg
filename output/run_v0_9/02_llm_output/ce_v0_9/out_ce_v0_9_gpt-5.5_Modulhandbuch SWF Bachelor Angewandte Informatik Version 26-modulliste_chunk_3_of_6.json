@@ -1,0 +1,413 @@
+[
+    {
+        "modulbezeichnung": "Betriebliche Informationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Informationssysteme und Geschäftsprozesse ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Geschäftsprozesse, Geschäftsprozessmodellierung mit BPMN"
+                ],
+                "andock_qualifikationsziele": [
+                    "Entscheidungskriterien unter Betrachtung unternehmensspezifischer Anforderungen anwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Prozessmodellierung und Systemauswahl werden Rücknahme- und Recyclingprozesse als Anforderungen an ERP-/Informationssysteme ergänzt; andere Prozessbeispiele werden entsprechend umgewichtet. Das Ziel wird erweitert um Entscheidungskriterien zur Unterstützung von Rückverfolgbarkeit und Rücknahmelogistik, fachlich gestützt durch ERP-/BPM-Praxis.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    7,
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Informationssysteme und Geschäftsprozesse ohne E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Maschinen und Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiebilanz von Antriebssystemen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energiebilanz wird als eigener Inhalt behandelt, ist in den Zielen aber nicht ausdrücklich verankert; sie ist nicht Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": true,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Antriebsphysik: Struktur von Antriebssystemen, Bewegungsdifferentialgleichung, Betriebsquadranten, Energiebilanz"
+                ],
+                "andock_qualifikationsziele": [
+                    "für eine Antriebsaufgabe den geeigneten Maschinentyp auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Energiebilanz wird um Wirkungsgrad- und Verlustbetrachtungen bei Maschine, Umrichter und Betriebsquadranten ergänzt; andere Detailbeispiele werden umgewichtet. Das Auswahlziel wird erweitert: geeignete Maschinentypen auch nach Energieeffizienz bewerten. Grundlage ist die übliche Auslegung elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Maschinen",
+                "Leistungselektronische Bauelemente und Grundschaltungen",
+                "Antriebstechnik und Stromversorgung",
+                "Drehzahlstellung und -regelung",
+                "Sensorsysteme und Kommunikationsschnittstellen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "E&E ist in Inhalten und Zielen verankert und prägt Titel sowie Gesamtausrichtung; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik und elektrische Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Elektronik und Messtechnik ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Feldeffekttransistoren: Aufbau und Wirkungsweise, Kennlinien, Verstärkergrundschaltungen und Schaltverhalten"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Beim Schaltverhalten werden Verlustleistung und energieeffiziente Schaltzustände ergänzt; andere Detailanteile dieses Inhaltspunkts werden umgewichtet. Fachliche Grundlage ist die etablierte Betrachtung von Verlusten und Wirkungsgrad in elektronischen Schaltungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterphysikalische Grundlagen",
+                "Dioden, Transistoren und Operationsverstärker",
+                "Schaltungsanalyse und Kennlinien",
+                "Strom-, Spannungs- und Leistungsmessungen",
+                "Messgeräte und Oszilloskope"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                8
+            ],
+            "begruendung": "E&E ist in Inhalten und Zielen verankert und prägt Titel sowie Gesamtausrichtung; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik und Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Sensorik und Signalverarbeitung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Sensoren im Industrie 4.0-Umfeld"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um Sensorik für Zustandsüberwachung und vorausschauende Wartung ergänzt; andere Industrie-4.0-Beispiele werden umgewichtet. Fachliche Grundlage ist Condition Monitoring als etablierter Anwendungsfall industrieller Sensorik.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensoren im Industrie 4.0-Umfeld",
+                "Messprinzipien und Sensoren",
+                "Analoge Signalaufbereitung",
+                "Elektrische Messschaltungen",
+                "Digitale Filter und FFT/DFT"
+            ],
+            "fachgebiete": [
+                7,
+                8
+            ],
+            "begruendung": "E&E ist in Inhalten und Zielen verankert und prägt Titel sowie Gesamtausrichtung; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Agiles Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln agile Vorgehensmodelle ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Projektmanagement ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Steuerungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Steuerungstechnik ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "SPS-Programmierung mit CodeSys V3"
+                ],
+                "andock_qualifikationsziele": [
+                    "Programme für einfache bis mittlere Steuerungsaufgaben mit CodeSys erstellen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "In SPS-Aufgaben werden energieeffiziente Betriebszustände, Abschaltlogiken oder Standby-Sequenzen ergänzt; andere Übungsdetails werden umgewichtet. Das Programmierziel wird erweitert um Steuerungsprogramme, die Energiebedarf im Anlagenbetrieb berücksichtigen. Grundlage ist Energieoptimierung als Praxisfeld der Automatisierungstechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "SPS-Programmierung mit CodeSys",
+                "SPS-Aufbau im WAGO-System",
+                "Sensoren und Aktoren integrieren",
+                "Visualisierungen und GUIs",
+                "Steuerungsaufgaben implementieren"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "E&E ist in Inhalten und Zielen verankert und prägt die Steuerungs- und Automatisierungsausrichtung; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Applications",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energie als Randbedingung mobiler Anwendungen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist als Umsetzungskriterium im Ziel verankert, in den Inhalten aber nicht ausgeführt; sie ist nicht Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anforderungen an mobile Anwendungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Speicher, Rechenzeit, Energie und Vernetzung analysieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Anforderungen werden um energieeffiziente App-Architekturen, sparsame Hintergrundprozesse und netzwerkschonende Datenübertragung ergänzt; andere Anforderungsbeispiele werden umgewichtet. Das Ziel wird auf Analyse und Umsetzung unter Energieeffizienz als Kriterium erweitert. Grundlage ist Energieverbrauch als etablierte Randbedingung mobiler Entwicklung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Frameworks für Mobil-Devices",
+                "Speicher, Rechenzeit, Energie und Vernetzung"
+            ],
+            "fachgebiete": [],
+            "begruendung": "E&E klingt nur über Mobil-Devices als Nutzungskontext an; Inhalte und Ziele bauen keine elektrotechnische Kompetenz auf.",
+            "bezug": 1,
+            "unsicher": true
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Fertigungssysteme und Automatisierung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Materialbereitstellung in Fertigungssystemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Fertigungssysteme planen und die erforderlichen Komponenten auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Materialbereitstellung wird um abfallarme Materialflüsse, Ausschussvermeidung und energieeffiziente Automatisierung ergänzt; andere Beispiele werden umgewichtet. Das Planungsziel wird erweitert um Komponenten- und Systemauswahl nach Ressourcen- und Energieeffizienz. Grundlage ist Effizienzbewertung in der Fertigungsautomatisierung.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Automatisierungstechnik moderner Fertigungssysteme",
+                "Robotik und Handhabungstechnik",
+                "verkettete und automatische Fertigungssysteme",
+                "Steuerungen in Fertigungssystemen",
+                "Komponenten der Automatisierungstechnik auswählen"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Automatisierungstechnik ist in Inhalten und Zielen verankert und prägt die Gesamtausrichtung; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Embedded Systems 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Embedded Systems ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vergleich von Mikrocontrollerfamilien"
+                ],
+                "andock_qualifikationsziele": [
+                    "Eigenschaften von Mikroprozessor- und Mikrocontrollerarchitekturen sowie IO-Interfaces und Peripheriemodulen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Vergleich von Mikrocontrollerfamilien wird um Energiebedarf, Low-Power-Modi und periphere Abschaltstrategien ergänzt; andere Vergleichskriterien werden umgewichtet. Das Bewertungsziel wird erweitert um Energieeffizienz als Kriterium. Grundlage ist Low-Power-Design als etablierter Bestandteil eingebetteter Systeme.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mikroprozessor- und Mikrocontrollerarchitekturen",
+                "IO-Interfaces und Peripheriemodule",
+                "Softwareentwicklung für Embedded Systeme",
+                "ADC, Timer, Interrupts, LCD",
+                "Kommunikation: USART, I2C, SPI, CAN"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "E&E ist in Inhalten und Zielen verankert und prägt Titel sowie Gesamtausrichtung; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Maschinelles Lernen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln maschinelles Lernen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine ML-Methoden ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

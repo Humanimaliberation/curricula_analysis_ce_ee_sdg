@@ -1,0 +1,179 @@
+[
+  {
+    "modulbezeichnung": "Mechatronikprojekt-Automation",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "6 SWS",
+    "qualifikationsziele": "Befähigung zur durchgängigen und systematischen Entwicklung komplexer mechatronischer Automatisierungssysteme von der Planung bis zur Inbetriebnahme und Optimierung einer kompletten Anlage. Fachübergreifende, praxisnahe Vertiefung von Elektrotechnik und Elektronik, Mess-, Steuerungs- und Regelungstechnik, elektromechanischen und elektrohydraulischen Systemen sowie elektrischen Antrieben/Aktorik und Robotertechnik. Praktische Erfahrungen in Planung und Konzeption mit UML-Statecharts und Timing-Diagrammen, strukturierter STEP7-Programmierung mit GRAPH7 und SCL unter Verwendung von Prozesssimulationssoftware, Implementierung von HMI-Geräten und Konfiguration von Bussystemen. Wissensgrundlage sind einschlägige Normen und Standards (ICE 61131). Förderung von Teamfähigkeit, eigenverantwortlichem Arbeiten, systematischer ingenieurmäßiger Herangehensweise und fachübergreifendem Systemdenken.",
+    "inhalte": "Konzeption, Programmierung mit Ablaufsimulation, Inbetriebnahme und Prozessoptimierung einer kompletten Shuttletransport- und Montageanlage auf Basis dezentraler SPS-Steuerung und Profibuskommunikation. Möglichkeiten und Grenzen zentraler und dezentraler Steuerungskonzepte; strukturierte Programmierung dezentraler Hardware vorrangig in GRAPH7 und SCL; Ablaufsimulation und -optimierung mit Prozesssimulationssoftware; Profi-Bus- und AS-I-Feldbustechnologie; Programmierung und Einbindung von Gelenkarm- und Scara-Robotern; Konfiguration und Programmierung von HMI-Geräten; Betriebseigenschaften elektrischer und pneumatischer Transport- und Handlingsysteme, verschiedener Sensoren und eines flexiblen Shuttle-Transportsystems; Erkennen und Beeinflussen von Toleranz- und Justageproblemen bei Montageprozessen.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Mechatronik (Präsenz- und Verbundstudiengang)."
+    ]
+  },
+  {
+    "modulbezeichnung": "Mechatronikprojekt (Embedded Systems)",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "6",
+    "qualifikationsziele": "Die Studierenden lernen, als Teil eines Teams an einem komplexen Projekt zu arbeiten. Neben dem technischen Verständnis werden die Abstimmung von Gruppen innerhalb eines Teams, die Spezifikation des Gesamtprojekts sowie die Gliederung in Unterprojekte mit zugehörigen Schnittstellendefinitionen trainiert. Dabei werden aktuelle Trends bei der Hardware-Auswahl und den Software-Tools berücksichtigt. Die Projektaufteilung ermöglicht die individuelle Förderung insbesondere leistungsstarker Studierender.",
+    "inhalte": "Vorlesung: Aufbau eingebetteter Systeme; Entwurfsstrategien für Hard- und Software und Versionsmanagement; Abstraktion und Modularisierung von Software in C und C++; Systemmodellierung mittels SysML. Praktikum: wechselnde aktuelle Mechatronikprojekte, beispielsweise Quadkopter, Wheelie, Hexapod oder Balancing Prisma; Entwicklung und Programmierung eines eingebetteten Mikrocontrollersystems, etwa Raspberry Pi, STM32, AVR oder Beaglebone; Anbindung von Sensoren und Aktoren über Schnittstellen wie SPI und I2C; Entwicklung von Steuer- und Regelalgorithmen. Kurze Präsentation des Projektfortschritts am Ende jedes Termins. Seminar: kurzer vertiefender Vortrag jedes Studierenden über ein Themenfeld aus dem Praktikum und Diskussion des Projektfortschritts.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Das Modul wird in ähnlicher Form im Verbundstudiengang Mechatronik angeboten."
+    ]
+  },
+  {
+    "modulbezeichnung": "Mikrocomputerprogrammierung",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Nach erfolgreicher Teilnahme kennen die Studierenden die Baugruppen und wesentlichen Funktionsabläufe eines Mikrocomputers. Sie lernen die hardwarenahe Programmierung und können einfache Steuer- und Regelungsaufgaben mithilfe der Sprache C in einem Mikrocomputer implementieren.",
+    "inhalte": "C-Programmierung: Toolchain, Schnellkurs und ausführliche Behandlung. Mikrocomputer-Grundlagen: Systemaufbau, Speicherarchitekturen, Register, Besonderheiten der Microchip AVR-Serie, Stack und Heap. Digitale I/O-Ports, Programmierung und externe Beschaltungsbeispiele. Zeitgeber, Zähler, Interrupts und PWM. Serielle Schnittstellen: USART/RS-232, SPI und TWI. Arbeitsweise einer CPU: Adressierung, Rechen- und Bitoperationen, Carry/Status-Register, 16/32-Bit-Operationen, Darstellung von Gleitkommazahlen, bedingte Sprünge und Unterroutinen mit Assembler-Beispielen. Bootloader, Energiesparmodi, erweiterte Funktionen und Einblick in weitere Prozessorfamilien. Im Praktikum zunächst Programmierübungen unter Eclipse und MinGW (gcc), anschließend Gruppenarbeit an unterschiedlichen Teilen eines Softwareprojekts mit Eclipse, gcc-avr, Zumo-Roboter und Atmel-AVR-Prozessoren.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Das Modul wird in ähnlicher Form im Verbundstudiengang Mechatronik angeboten."
+    ]
+  },
+  {
+    "modulbezeichnung": "Mess-, Steuerungs- und Regelungstechnik",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "6 SWS",
+    "qualifikationsziele": "Die Studierenden verfügen über grundlegende und vertiefende Kenntnisse über Inhalte, Zusammenhänge und technische Anwendungen der Mess-, Steuerungs- und Regelungstechnik. Die Modulinhalte dienen als Basis zum Verständnis der Anwendung und Entwicklung automatisierungstechnischer Systeme in den Ingenieurtätigkeitsfeldern.",
+    "inhalte": "Messtechnik: Grundbegriffe der Messtechnik; Sensoren in der industriellen Messtechnik. Steuerungstechnik: Einführung zur Steuerungs- und Automatisierungstechnik; Grundlagen der Digitaltechnik; Entwicklung der industriellen Steuerungstechnik; Aufbau und Arbeitsweise speicherprogrammierbarer Steuerungen (SPS); strukturierte Programmierung nach IEC 61131; Programmiersprachen für Automatisierungssysteme; funktionale Sicherheit. Regelungstechnik: Grundbegriffe der Regelungstechnik; Verhalten von Regelstrecken.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Pflichtmodul im Grundstudium der Studiengänge Automotive",
+      "Fertigungstechnik",
+      "Kunststofftechnik und Mechatronik sowie im Hauptstudium des Studiengangs Produktentwicklung/Konstruktion."
+    ]
+  },
+  {
+    "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Grundlegende und vertiefende Kenntnisse und Kompetenzen zu Inhalten und Zusammenhängen der Beschichtung von Bauteilen aus Thermoplasten sowie Kenntnisse zur Prüftechnik. Insbesondere Kenntnisse bezüglich Qualität, Wirtschaftlichkeit und Auswahl der Beschichtungsverfahren.",
+    "inhalte": "1. Einleitung\n2. Grundlagen zur Oberflächenbeschichtung von Kunststoffen: Verfahren, Materialien, Anwendungen und Randbedingungen; Oberflächengestaltung bei der Herstellung des Kunststoffbauteils (Narbung, IMD, FIM, Dekorstoffe) und nach der Herstellung (Bedruckungstechniken, Lackieren, Galvanik, PVD, Sonderverfahren und sonstige); Verfahrenskombinationen.\n3. Haftung und Benetzung: Oberflächenenergie (hydrophil, hydrophob, olephob), Vorbehandlungsverfahren (Reinigung, Aktivierung).\n4. Prüftechnik: Oberflächencharakterisierung (Farbe, Glanz, Rauhigkeit), Schichtdickenmessung, Qualitätsprüfungen für beschichtete Bauteile.\n5. Fehlervermeidung und Schadensanalytik: Grundlagen, beschichtungsgerechte Formteilkonstruktion, Einfluss von Formteilfehlern auf die Beschichtung, Materialauswahl von Kunststoff und Beschichtungswerkstoff, besondere Prüfverfahren, Vorgehensweise und Methodik zur Schadensanalyse an beschichteten Formteilen.\n6. Grundlagen zur Nanotechnik in der Beschichtungstechnologie: Kratz- und Abriebsoptimierung, easy-to-clean, Lotus-Effect®.\n7. Systematische Vorgehensweise zur Auswahl von Beschichtungsverfahren.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion"
+    ]
+  },
+  {
+    "modulbezeichnung": "Physik",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4",
+    "qualifikationsziele": "Die Studierenden lernen die grundsätzliche Denk- und Arbeitsweise der Physik als Wechselspiel zwischen experimenteller Untersuchung und Beobachtung sowie physikalischer Modellbildung mit mathematischen Werkzeugen kennen. Sie werden mit dem SI-System vertraut und können physikalische Größen und Einheiten sicher umformen; grundlegende physikalische Zusammenhänge insbesondere bei ingenieurwissenschaftlichen Anwendungen erkennen; einfache kinematische und dynamische Aufgaben mithilfe der Grundgleichungen lösen; physikalische Erhaltungssätze und deren Anwendung verstehen; grundlegende Phänomene der Schwingungs- und Wellenlehre und das Wesen physikalischer Messprozesse verstehen; sowie physikalische Experimente im Team durchführen, auswerten und angemessen dokumentieren.",
+    "inhalte": "Arbeitsbereich, Zielsetzung und Methodik der Physik; physikalische Größen und Einheiten, SI-System; mathematische Beschreibung physikalischer Größen, Skalare, Vektoren, Koordinatensysteme, Korrelation und Kausalität, Genauigkeit; Messprozesse, Messunsicherheiten, Fehlerrechnung und Fehlerfortpflanzung; Kinematik von Translation und Rotation; Dynamik mit Newtonschen Axiomen, Massenträgheit, Grundkräften, Feldern, Reibung und Scheinkräften; Arbeit, Energie, Leistung, Effizienz, Wirkungsgrad und Energieerhaltung; Impuls und Drehimpuls sowie deren Erhaltung; elementare Schwingungslehre; elementare Wellenlehre einschließlich Interferenz, Beugung, Transmission, Reflexion und Absorption sowie optischer und akustischer Anwendungen; technische Optik mit Brechung, Totalreflexion, geometrischer Optik, optischer Abbildung und einfachen optischen Instrumenten.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Fertigungstechnik",
+      "Kunststofftechnik",
+      "Mechatronik",
+      "Produktentwicklung/Konstruktion",
+      "Automotive"
+    ]
+  },
+  {
+    "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4",
+    "qualifikationsziele": "Die Studierenden verfügen über grundlegende Kenntnisse zum Ablauf der Produktentstehung eines Fahrzeugs mit Ausnahme der Produktion. Sie können insbesondere die Phase von der Konzeption über Elemente des Simultaneous Engineering und der Simulation bis zum Package und zur ständigen Verfeinerung des Grundkonzeptes unter Einbeziehung aller Baugruppen und Anforderungen beurteilen und ihre Grundkenntnisse in der Praxis anwenden.",
+    "inhalte": "Produktentstehungs- und Packageprozess: simultanes Engineering, simultaner Entwicklungsprozess, Vorentwicklung, Serienentwicklung, frühe Entwicklungsphase von der Idee zum Lastenheft, Berechnung und Simulation, Organisation, Methoden und Verfahren, Mess- und Versuchstechnik.\nFahrzeugkonzepte: Einführung und Definitionen, Gestaltung von Fahrzeugkonzepten, Einflussfaktoren, Gesetze und Vorschriften, aktive und passive Sicherheitsaspekte, Entwicklung der Fahrzeugkonzepte, konzeptbeeinflussende Maßketten, Beispiele ausgewählter Konzepte.\nVirtuelle Verfahren in der Fahrzeugentstehung: Simulationsverfahren und ausgewählte Beispiele.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion"
+    ]
+  },
+  {
+    "modulbezeichnung": "Praxisphase",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Heranführen der Studierenden an die berufliche Tätigkeit des Ingenieurs durch konkrete Aufgabenstellungen und praktische ingenieurähnliche Mitarbeit in Betrieben der Berufspraxis. Anwendung der im Studium erworbenen Kenntnisse und Fähigkeiten sowie Reflexion und Auswertung der bei der praktischen Tätigkeit gemachten Erfahrungen.",
+    "inhalte": "Im Praxissemester werden die Studierenden durch eine dem Ausbildungsstand angemessene Aufgabe mit ingenieurmäßiger Arbeitsweise vertraut gemacht. Sie bearbeiten diese nach Einführung selbstständig, allein oder in der Gruppe, unter fachlicher Anleitung. In Zusammenarbeit mit Industrieunternehmen, Forschungseinrichtungen oder Behörden kommen abhängig vom Studienschwerpunkt insbesondere folgende Tätigkeitsbereiche in Betracht: Projektierung, Planung, Konstruktion, Entwicklung, Produktion, Fertigung, Montage, Instandsetzung, Vertriebswesen, Qualitätswesen, Sicherheitswesen und Forschung.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Automotive",
+      "Fertigungstechnik",
+      "Kunststofftechnik",
+      "Mechatronik und Produktentwicklung/Konstruktion"
+    ]
+  },
+  {
+    "modulbezeichnung": "Produktionsmaschinen und -systeme",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden kennen die grundlegenden technischen und wirtschaftlichen Konzepte moderner Produktionsmaschinen und Vorrichtungen für spanende Fertigungsverfahren unter Berücksichtigung verschiedener Maschinenbauformen und Automatisierungsmöglichkeiten (Materialflussverkettungen). Sie können die notwendigen Produktionsmaschinen und -systeme in der beruflichen Praxis planen, auswählen und betriebsgerecht einführen.",
+    "inhalte": "Aufgaben, Funktionen und prinzipieller Aufbau von Produktionsmaschinen und -systemen (PM+PS) für spanende Fertigungsverfahren; Beispiele aus der Automotive-Industrie; Anforderungen an die Produktkonstruktion, Einflüsse von Geometrie, Toleranzen und Oberfläche, Herstellkosten und fertigungsgerechte Teilegestaltung; Planung von PM+PS, Pflichtenheft, Baukastensysteme, Standardisierung und Handhabungsfreundlichkeit; Fertigung von PM+PS, Fertigungsverfahren, Maschinen und Material im Werkzeugmaschinenbau; Inbetriebnahme, Wartung, Lagerung und Verwaltung; automatisierungsgerechte PM+PS; Kostenkalkulation für Lösungsbeispiele.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Im Studiengang Fertigungstechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Produktionsplanung und -steuerung",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden kennen Ziele und Aufgaben der Fertigungssteuerung sowie die Grundlagen der wesentlichen Teilaufgaben der Arbeitsplanung. Sie können Teilaufgaben der Material-, Zeit- und Kapazitätswirtschaft selbstständig durchführen. Durch praktische Übungen zur Steuerung von Arbeitsabläufen mit PPS- bzw. ERP-Systemen sind sie grundsätzlich zur Mitarbeit in der Fertigungssteuerung befähigt und kennen typische Bedienungsvorgänge und benötigte Grunddaten. Sie haben einen Überblick über neuere Methoden der Ablauforganisation, etwa KANBAN, belastungsorientierte Auftragsfreigabe und Just-in-Time-Produktion, und kennen Vorgehensweisen zur Auswahl und Einführung moderner PPS- bzw. ERP-Systeme sowie deren Funktionsumfang und Integrationsbreite.",
+    "inhalte": "Integration der Fertigungssteuerung in die Arbeitsvorbereitung; Aufgaben der Fertigungssteuerung: Produktionsprogrammplanung, Materialwirtschaft mit Mengenplanung, Materialdisposition und Materialplanung, Termin- und Kapazitätsplanung und Kapazitätsabstimmung, Auftragsfreigabe, Werkstattsteuerung, Belegungsplanung und Betriebsdatenerfassung; Grundstrukturen und Grunddaten in PPS-Systemen; Überblick und Anwendung von PPS-Systemen sowie deren Auswahl und Einführung; moderne Methoden der Produktionsplanung und -steuerung, darunter KANBAN, belastungsorientierte Auftragsfreigabe und Fortschrittszahlen, sowie Integration in ERP-Systeme; Praktikum mit ausgewählten Übungen an PPS-Systemen und Multimedia-Lernsystemen zur PPS-Anwendung.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Automotive; Fertigungstechnik; Kunststofftechnik; Mechatronik; Produktentwicklung/Konstruktion",
+      "Pflichtfach in den Bachelorpräsenzstudiengängen Fertigungstechnik und Kunststofftechnik."
+    ]
+  }
+]

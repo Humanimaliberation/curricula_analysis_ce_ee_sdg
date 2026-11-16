@@ -1,0 +1,434 @@
+[
+    {
+        "modulbezeichnung": "Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "ökologische Betrachtung der Verwendung von Kunststoffen",
+                "Nachhaltigkeitsaspekte: energetisch, stofflich, CO2-Fußabdruck",
+                "Werkstoffauswahl für Komponenten"
+            ],
+            "r_strategien": [
+                2,
+                10
+            ],
+            "handlungsfelder": [
+                1,
+                2,
+                8
+            ],
+            "begruendung": "Nachhaltigkeitsbewertung ist eigener Lerngegenstand in Inhalten und Zielen; Kunststofftechnik bleibt Kern. Fachübergreifend nur ökologisch angedeutet.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische Betrachtung der Verwendung von Kunststoffen",
+                    "Grundzüge der konstruktiven Gestaltung von Komponenten aus Polymeren",
+                    "Verwendung und Formgebungsverfahren der verschiedenen Polymerwerkstoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "Werkstoffauswahl für eine zu realisierende Komponente",
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten"
+                ],
+                "eingriffstiefe": 4,
+                "vorschlag": "Der Schwerpunkt kann zu „Kunststofftechnik und Kreislaufwirtschaft“ erweitert werden: Rezyklateinsatz, recyclinggerechte Polymer- und Bauteilauslegung sowie Energiebedarf der Formgebung werden stärker gewichtet. Dafür werden Sorten- und Anwendungsbeispiele umgewichtet. Die Ziele werden um Werkstoffauswahl auch nach Rezyklierbarkeit, Rezyklatfähigkeit und Energieaufwand erweitert; dies gehört zur Kunststofftechnik und Kunststoffverarbeitungspraxis.",
+                "r_strategien": [
+                    2,
+                    8,
+                    10
+                ],
+                "handlungsfelder": [
+                    1,
+                    2,
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Servo-Antriebstechnik"
+                ],
+                "andock_qualifikationsziele": [
+                    "typischen mechatronischen Systementwurf nach dem V-Modell"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Servo-Antriebstechnik kann die energieeffiziente Auslegung inklusive Verlustminimierung und Rückspeisefähigkeit ergänzt werden; andere Auslegungsaspekte werden nur umgewichtet. Das Ziel zum Systementwurf wird erweitert um den Entwurf auch nach Energiebedarf. Grundlage ist die übliche Auslegung elektrischer Servoachsen in der Automatisierungstechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Servo-Antriebstechnik",
+                "PLCopen-Realisierung",
+                "Einzelachs- und CNC-Bewegungserzeugung",
+                "Automatisierungstechnik und mechatronischer Systementwurf"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                12
+            ],
+            "begruendung": "Mechatronik, Antriebe und Automatisierung sind eigene Lerngegenstände in Inhalten und Zielen. Sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Allgemeine Messprinzipien und deren Anwendung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt kann um Zustandsmessung und Fehlerdiagnose an technischen Baugruppen ergänzt werden; allgemeine Anwendungsbeispiele werden entsprechend gekürzt. Damit wird Reparatur durch messtechnische Diagnose vorbereitet. Grundlage ist die etablierte Rolle der Messtechnik in Instandhaltung und Fehlersuche.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektrische Messprinzipien",
+                "Oszilloskop und Spektrumsanalyse",
+                "Operationsverstärker und A/D-Umsetzer",
+                "elektromagnetische Verträglichkeit"
+            ],
+            "fachgebiete": [
+                1,
+                3,
+                7,
+                8,
+                10
+            ],
+            "begruendung": "Elektrische Mess- und Sensortechnik ist in Inhalten und Zielen verankert. Sie bildet den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug; elektrische Antriebe werden nicht als Effizienzstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrische und teil-elektrische Antriebe (Hydridantriebe)"
+                ],
+                "andock_qualifikationsziele": [
+                    "führen Auslegungs- und Nachweisberechnungen durch"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei elektrischen und teil-elektrischen Antrieben kann die energieeffiziente Auslegung inklusive Rekuperation ergänzt werden; andere Antriebsvergleiche werden umgewichtet. Das Ziel zu Auslegungs- und Nachweisberechnungen wird um Energiebedarf und Rückgewinnung erweitert. Grundlage ist die übliche Fahrantriebsstrang-Auslegung mobiler Maschinen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektrische Antriebe",
+                "teil-elektrische Antriebe",
+                "Fahrantriebsstrang"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe sind in den Inhalten und über die Auslegung von Baugruppen in den Zielen verankert. Sie prägen das Modul nicht insgesamt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Statistiken zum Verbrauch und zur Erzeugung von Energie"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energieverbrauch klingt nur als Grundlagenbeispiel in den Inhalten an; keine Effizienz- oder Kreislaufstrategie ist ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energie und Leistung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Im Abschnitt Energie und Leistung kann Wirkungsgrad, Energieverlust und einfache Effizienzrechnung technischer Systeme ergänzt werden; Energiebeispiele werden entsprechend umgewichtet. Grundlage ist der physikalische Fachkanon zu Energieumwandlung und Leistung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrostat. Anziehung",
+                "Magnetische Kräfte",
+                "Elektrische Energie",
+                "Leitfähigkeit",
+                "Energiebänder in Festkörpern"
+            ],
+            "fachgebiete": [
+                1,
+                2
+            ],
+            "begruendung": "Elektro- und Festkörperaspekte sind eigene Inhalte, aber in den Zielen nur allgemein physikalisch gefasst. Sie prägen das Modul nicht.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fotometrie"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der Fotometrie kann die Lichtausbeute und Energieeffizienz von Lichtquellen ergänzt werden; einzelne Anwendungsbeispiele werden umgewichtet. Grundlage ist die etablierte photometrische Bewertung technischer Beleuchtung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektromagnetische Wellen",
+                "Lichtwellenleiter",
+                "Opt. Schalter, LCD",
+                "LASER: Funktionsweise, Typen, Anwendungen",
+                "Ausbreitung von Mikrowellen"
+            ],
+            "fachgebiete": [
+                7,
+                9,
+                10
+            ],
+            "begruendung": "Photonik-, Wellen- und Hochfrequenzaspekte sind in Inhalten und technischen Zielen verankert. Sie prägen das Physikmodul mit, aber nicht allein.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die verbindlichen Vorgaben zu Fertigungstechnik und Projektarbeit enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Eine Aufgabe der Fertigungstechnik wird bearbeitet"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Als mögliche Projektaufgabe kann ein ressourcen- oder energieeffizienter Fertigungsprozess gewählt werden; die verbindlichen Vorgaben bleiben unverändert. Grundlage ist die Berufspraxis der Fertigungsmittelentwicklung und Produktionstechnik.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die verbindlichen Vorgaben enthalten keinen Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Optimierung von Regelkreisen kann Energiebedarf als zusätzliches Auslegungskriterium ergänzt werden; Regelgüteverfahren werden entsprechend umgewichtet. Das Ziel zur Auswahl und Dimensionierung von Reglern wird um energieeffiziente Regelung erweitert. Grundlage ist die etablierte energieoptimierte Regelung technischer Systeme.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "technische Regelkreise",
+                "Reglerentwurf und -realisierung",
+                "SPS-System",
+                "Messungen an ausgeführten Regelungen"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Regelungs- und Automatisierungstechnik sind in Inhalten und Zielen verankert. Sie bilden den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aufbau einer eigenen automatisierten Roboterzelle"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Beim Aufbau der simulierten Roboterzelle kann der Energiebedarf von Bewegungsabläufen und Wartezeiten ergänzt werden; andere Applikationsdetails werden umgewichtet. Grundlage ist die übliche energiebezogene Optimierung industrieller Roboterzellen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "steuerungs- und regelungstechnische Umsetzung",
+                "Aktoren und Sensoren von Robotern",
+                "Robotersteuerung",
+                "automatisierte Roboterzelle"
+            ],
+            "fachgebiete": [
+                6,
+                8,
+                12
+            ],
+            "begruendung": "Robotik mit Steuerung, Regelung, Sensoren und Aktoren ist in Inhalten und Zielen verankert. Sie bildet den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spritzgießwerkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Dimensionierung und Auslegung von Spritzgießwerkzeugen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Spritzgießwerkzeuge (Konstruktion, Auslegung)"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Dimensionierung und Auslegung kann materialeffiziente Werkzeug- und Prozessgestaltung sowie Verarbeitung von Rezyklaten ergänzt werden; andere Auslegungsbeispiele werden umgewichtet. Das Ziel zu Konstruktion und Auslegung wird um Materialeffizienz und Rezyklatverarbeitung erweitert. Grundlage ist die Praxis der kunststoffverarbeitenden Werkzeug- und Prozesstechnik.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

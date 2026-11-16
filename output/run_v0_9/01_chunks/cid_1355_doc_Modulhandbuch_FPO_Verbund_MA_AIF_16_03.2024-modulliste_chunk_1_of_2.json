@@ -1,0 +1,102 @@
+[
+  {
+    "modulbezeichnung": "Kryptographie",
+    "qualifikationsziele": "Die Lehrveranstaltung vermittelt Kenntnisse über häufig eingesetzte moderne kryptographische Verfahren und über deren mathematische Grundlagen. Auf der Basis dieser Kenntnisse sind die Studierenden in der Lage geeignete kryptographische Verfahren auszuwählen, um IT-Schutzziele wie Vertraulichkeit, Authentizität und Integrität in IT-Systemen umzusetzen.",
+    "inhalte": "Einführung: Schutzziele; historische Verfahren (Cäsar, Substitutionschiffren, Skytale, …); Modulo-Arithmetik. Symmetrische Chiffren: Stromchiffren am Beispiel des A5/1; Blockchiffren am Beispiel des DES, 3DES und AES; Betriebsmodi von Blockchiffren (u.a. ECB, CBC, OFB, CFB, …). Asymmetrische Chiffren: Diskrete Logarithmus Problem; Public Key Kryptographie, RSA. Digitale Signatur (RSA, DSA). Elliptische Kurven: mathematische Grundlagen (Verknüpfungen in R und Z/nZ); Kryptoverfahren (ECDLP, ECDH, ECDSA). Hashverfahren: mathematische Grundlagen (Einwegfunktion); Kryptoverfahren (SHA-1, MD5, …). Message Authentication Code. Schlüsselvereinbarung und Authentifizierung (Diffie Hellmann, Man in the Middle, Zertifikat, …).",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "IT-Vertragsrecht",
+    "qualifikationsziele": "Die Vorlesung zielt auf den praktischen Umgang mit IT-rechtsrelevanten Sachverhalten. Die Studierenden werden mit den Gesetzesgrundlagen und der vertragsrechtlichen Situation im Bereich des IT-Rechts und des Online-Rechts vertraut gemacht. Besonders wird auf den für die Wirtschaft relevanten Vertragsbereich des IT-Rechts eingegangen. Aus Sicht der Anbieter wie auch der nachfragenden Wirtschaft werden rechtliche Probleme, Fallstricke und Strukturen erläutert. Die Teilnehmer sollen nach Abschluss des Lehrgangs in der Lage sein, die verschiedenen rechtlichen Möglichkeiten zur Beschaffung und zum Betrieb von Hardware und Software zu unterscheiden.",
+    "inhalte": "Die Veranstaltung orientiert sich in erster Linie an dem Rechts- und Vertragsbedarf der Wirtschaft. Immer wiederkehrende Fälle, Probleme und Fallstricke, mit denen sich Unternehmen konfrontiert sehen, werden zum Gegenstand der Vorlesung gemacht und rechtlich erörtert und analysiert.\n\nI. IT-Recht:\n- Beschaffung von Software, Systemen (Kauf, Leasing, ASP, SAS, Cloudlösungen)\n- Projektverträge inkl. Projektordnung und Escrow-Verträgen\n- Pflegeverträge inkl. Service Level Agreement\n- Schnittstellen zu anderen Rechtsbereichen, nämlich:\n  - Urheberrecht (insbesondere Lizenzmodelle, GPL, Nutzungsverträge)\n  - Arbeitsrecht (insbesondere Besonderheiten des Arbeitsrechtes im IT-Recht)\n  - Markenrecht (Schutz von Software-Produkten)\n  - Patentrecht (Software als Gegenstand des Patentschutzes)\n  - Vertriebsrecht (vertriebsrechtliche Systeme und kartellrechtliche Fragestellungen)\n\nII. Onlinerecht:\n- Handelsplattformen\n- Recht der Provider\n- Domainrecht (insbesondere mit Schnittstellen zum Markenrecht)\n- Website-Betreuung, Linking-Vertrag\n- Musik-Homepagevertrag, Video-Film-Onlinelizenzverträge und Animations-Onlinelizenzverträge\n- Kundenbindungs- und Werbeverträge\n- Suchmaschinenmarketing (SEM)\n- Fernabsatz, b2b/b2c, inkl. komplexen Plattformlösungen\n- Social Media (inkl. Schnittstelle Arbeitsrecht, Markenrecht und Allgemeines Zivilrecht)",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Spezielle Algorithmen",
+    "qualifikationsziele": "Die Teilnehmer der Veranstaltung können komplexe Algorithmen verstehen, diese in Programme umsetzen und die Ergebnisse bewerten.",
+    "inhalte": "Grundlagen der Mustererkennung; Klassifikationsalgorithmen: Nachbarschaftsklassifikation, Diskriminante, Clusteralgorithmen, Statische Klassifikation; Algorithmen zur Spracherkennung; Grundlagen der Sprachverarbeitung; DTW (Dynamic Time Warping); HMM (Hidden Markoff Model).",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Modellgetriebene Softwareentwicklung",
+    "qualifikationsziele": "Die Studierenden haben einen umfassenden Überblick über die Techniken der modellgetriebenen Softwareentwicklung erhalten. Sie sind in die Lage versetzt worden, die Techniken der MDSD in eigenen Projekten einzusetzen.",
+    "inhalte": "Modellierung mit der UML, domänenspezifische Sprachen (DSLs), MDSD-taugliche Zielarchitekturen, Codegeneratoren und Interpreter, Testen, aktuelle MDSD-Tools.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Vertiefung Software Engineering",
+    "qualifikationsziele": "Die Studierenden haben fortgeschrittene Techniken des Softwareengineering kennen gelernt und können diese anwenden. Sie sind in der Lage, bekannte Techniken wie z.B. Softwaretests von einem übergeordneten Standpunkt aus zu betrachten und sie in den Entwicklungsprozess neu einzuordnen (z.B. Softwarewartung).",
+    "inhalte": "Es werden zentrale Themen des Software Engineerings aufgegriffen und detailliert bearbeitet. Dabei erhält der Studierende einen vertieften Einblick in die Themenbereiche: Konfigurationsmanagement; Softwaremetriken; Softwaretest und Integration; Softwareentwurfsmodelle (funktions-/daten-/objektorientiert); Architektur- und Entwurfsmuster.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Effiziente Algorithmen",
+    "qualifikationsziele": "Die Teilnehmer lernen fortgeschrittene Methoden für den Entwurf und die Analyse effizienter Algorithmen kennen und können diese anwenden. Sie sind in der Lage, effiziente Algorithmen für typische Einsatzszenarien auszuwählen, zu implementieren und ihre Leistungsfähigkeit abzuschätzen. Kompetenzen: Vertiefung zum algorithmischen Denken, Methodenkompetenz, Analysefähigkeit, Synthesefähigkeit.",
+    "inhalte": "Dynamische Programmierung; Greedy Algorithmen; Vertiefung zu Graphalgorithmen (Kürzeste Wege, Flussalgorithmen); Effiziente zahlentheoretische Algorithmen (mit Anwendungen auf Kryptographie / Anschluss an Modul \"Kryptographie\"); Approximationsalgorithmen für komplexe Probleme.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "NoSQL Datenbanken",
+    "qualifikationsziele": "Die Studierenden haben unterschiedliche Konzepte nicht relationaler Datenbanken kennen gelernt und können diese anwenden. Sie sind in der Lage, die dort eingesetzten Techniken, z.B. das MVCC Protokoll, von einem übergeordneten Standpunkt aus zu betrachten und sie in den Entwicklungsprozess neu einzuordnen (z.B. Softwarewartung).",
+    "inhalte": "Einführung in die theoretischen Grundlagen; CAP Theorem, BASE-Konzept, MVCC Protokoll, Map/Reduce-Technik; Kategorien für NoSQL Datenbanksysteme; Wide Column Stores, Document Stores, Key/Value-Stores; Anwendungen an Beispielsystemen, etwa CouchDB; HADOOP Technik; optional Einführung in spezielle Programmiersprachen für diese Systeme, z.B. JavaScript.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "IT-Management",
+    "qualifikationsziele": "Die Studierenden können aus der Unternehmensstrategie und den Geschäftsanforderungen sowie aus den Geschäftsprozessen in einem kontinuierlichen Prozess die Anforderungen an eine IT-Organisation bestimmen. Hieraus leiten die Studierenden die Ziele einer IT-Organisation ab und entwickeln die IT-Strategie eines Unternehmens. Die Studierenden besitzen die Kompetenz, aus der IT-Strategie die strategische Planung der IT-Architektur für ein Unternehmen durchzuführen. Sie sind in der Lage, ein auf Kennzahlen basierendes Controllingsystem für ein Unternehmen aufzubauen und können eine IT-Organisation damit strategisch und operativ steuern. Im zweiten Teil der Lehrveranstaltung steht das operative Management der IT-Landschaft sowie die Organisation und Führung der IT-Organisation eines Unternehmens im Vordergrund. Die Studierenden kennen die grundlegenden Strukturen und Prozesse zum operativen Management der IT-Services. Die Studierenden sind in der Lage, unterschiedliche Rollen im IT-Service Management einzunehmen und können eine IT-Infrastruktur effektiv und effizient betreiben. In diesem Zusammenhang berücksichtigen sie auch die Grundlagen des IT-Risikomanagements und des IT-Sicherheitsmanagements. Darüber hinaus wissen die Studierenden, wie die IT-Service-Management-Zertifizierung eines Unternehmens durchgeführt werden kann.",
+    "inhalte": "Analyse und Dokumentation von Geschäftsprozessen; Von der Geschäftsstrategie zur IT-Strategie (Business Alignment); Enterprise Architecture Management; Wirtschaftlichkeitsbeurteilung von IT-Investitionen, IT-Projekten und IT-Einsatz; IT-Controlling (Kennzahlensysteme und Scorecards sowie deren Messgrößen); IT-Service-Management Frameworks am Beispiel von ITIL und CobiT (inkl. Risiko- und Sicherheitsmanagement); Prozessreifegrad am Beispiel von CMMI; IT-Service-Management Zertifizierung gemäß ISO/IEC 20000; IT-Sicherheits-Zertifizierung gemäß ISO/IEC 27001",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Netzökonomie",
+    "qualifikationsziele": "Die Studenten können den Betrieb von Software aus verschiedenen Blickwinkeln heraus in einem unternehmensnahen, stark vernetzten Umfeld unter betriebswirtschaftlichen Aspekten einzuschätzen und angemessene Schlußfolgerungen für den praktischen Einsatz daraus ziehen.",
+    "inhalte": "Netzwerktheorie: Mathematik und Algorithmik (Graphentheorie, Netzwerkstukturen und Small-World-Phänomen); Netzwerkeffekte (Externalitäten und Braess-Paradoxon, Diffusion in Netzwerken, Kaskaden und Viralität); Geschäftsmodelle der digitalen Wirtschaft (Big Data und Information als Ware, Social Media und Soziale Netzwerke, Online-Marketing); Statistische Analyseverfahren und Data Mining; Cybersicherheit",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  },
+  {
+    "modulbezeichnung": "Projekt",
+    "qualifikationsziele": "Erweiterung und Vertiefung der Inhalte einzelner Veranstaltungen; Erarbeitung eigene Beiträge zu laufenden Forschungs- und Entwicklungsarbeiten; Lösung komplexer Aufgabenstellungen im Team oder in Einzelarbeit; Heranführung an selbständiges und forschungsbezogenes Arbeiten",
+    "inhalte": "Durchführung von Einzel- oder Gruppenprojekten; Die Aufgabenstellungen kommen aus den Bereichen der Lehrgegenstände des Master-Studienganges und den laufenden Forschungs- und Entwicklungsarbeiten des Fachbereiches.",
+    "fachbereich": "Informatik",
+    "studiengaenge": [
+      "Master Verbund-Studiengang Angewandte Informatik",
+      "-"
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "modulbezeichnung": "Prozedurale Programmierung",
+    "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen kennen die Studierenden die prozedurale Programmiersprache C. Sie können einfache Programme erklären sowie Fehler mittels des Debuggers auffinden und beheben. Die Studierenden verstehen einfache Aufgabenstellungen und können diese in eigene Lösungsansätze abbilden. Sie sind in der Lage Programmablaufpläne zu erstellen, um daraus eigenständig strukturierte und modularisierte Programme zu entwickeln.",
+    "inhalte": "Grundlagen der prozeduralen Programmierung in C; Programmaufbau; Debugger; Einfache Datentypen; Ein- und Ausgabe; Kontrollstrukturen: if - else, switch - case, Schleifen; Strukturen; Felder, Strings; Funktionen; Zeiger; Speicherplatzverwaltung; Dateihandling; Programmiertechniken",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Rechnerkommunikation",
+    "qualifikationsziele": "Die Studierenden kennen den grundsätzlichen Aufbau von Schichtenmodellen zur Kommunikation zwischen Rechnern. Sie sind mit den physikalischen Grundlagen der Rechnerkommunikation vertraut und kennen den Unterschied zwischen Bussystemen und Rechnernetzen. Sie kennen grundlegende serielle und parallele Bussysteme und deren Eigenschaften. Sie sind in der Lage, solche Bussysteme zu bewerten und verwenden. Die Studierenden haben die allgemeinen Grundlagen des Internets und internetbasierender Netzwerke verstanden. Sie sind in der Lage, Teilnehmernetze zu realisieren und in das Internet zu integrieren. Sie sind mit den Grundlagen netzwerkbasierter Anwendungen vertraut und können einfache TCP/IP-Anwendungen erstellen. Die Studierenden organisieren sich im Rahmen des Praktikums in Zweiergruppen und arbeiten kooperativ und kollegial an praktischen Problemstellungen. Sie übernehmen dabei für sich und die Gruppe Verantwortung.",
+    "inhalte": "Allgemeine Grundlagen und Begriffsdefinitionen; Schichtenmodelle der Kommunikation; Physikalische Grundlagen der Kommunikation; Paketformate und Zugriffsverfahren; Bussysteme vs. Rechnernetze; Serielle und parallele Bussysteme; Netzwerkschicht und Routingverfahren; Aufbau, Funktion und Realisierung von Transportprotokollen; Anwendungsprotokolle für verteilte Anwendungen; IP-basierte Anwendungen",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 1",
+    "qualifikationsziele": "Die Studierenden erläutern was eine Regelung ist, warum diese häufig notwendig ist und was die Regelung von einer Steuerung unterscheidet. Die Studierenden stellen Modelle dynamischer Systeme in der Form von Strukturbildern auf, um diese anschließend zu linearisieren und zu einer Übertragungsfunktion zu reduzieren. Die Studierenden können Übertragungsfunktionen hinsichtlich ihrer Eigenschaften untersuchen und in einfachen Fällen die Parameter identifizieren. Die Studierenden wenden einfache Verfahren zur Auslegung von Reglern an. Die Studierenden können die oben genannten methodischen Vorgehensweisen auf praktische Beispielsysteme an Hand einer Versuchsanleitung anwenden. Die Studierenden diskutieren ihre Vorgehensweisen und Ergebnisse in der Gruppe und führen Praktikumsversuche in 2er Gruppen durch. Die Studierenden werten Versuchsergebnisse an Hand von vorgegebenen Aufgabenstellungen aus.",
+    "inhalte": "Notwendigkeit der Regelung; Aufbau und Wirkungsweise einer Steuerung, Regelung, Zwei-Freiheitsgrade-Regelung und Störgrößenaufschaltung; Beispiele von Regelungen; Beschreibung von dynamischen Systemen mit DGL und Laplace-Transformation; Modellbildung mittels Strukturbildern; Elementare, einfache und zusammengesetzte Übertragungsglieder; Linearisierung im Arbeitspunkt; Blockschaltbildalgebra; Eigenschaften von Regelkreisen; Synthese von Regelkreisen mit einfachen Verfahren",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik: Pflichtmodul; Medizintechnik: Pflichtmodul; Medieninformatik: siehe Containerliste; Technische Informatik: siehe Containerliste; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 2",
+    "qualifikationsziele": "Die Studierenden skizzieren und zeichnen Ortskurven und Bode-Diagramme. Die Studierenden wenden das Nyquistkriterium in unterschiedlichen Varianten an. Die Studierenden wenden das Frequenzkennlinienverfahren zum Entwurf einschleifiger Regelkreise auf unterschiedliche Beispielsysteme an. Die Studierenden können die Wurzelortskurve zeichnen und zum Reglerentwurf anwenden, um Anforderungen im Zeitbereich zu erfüllen. Die Studierenden können die Grundlagen der digitalen Regelung erläutern und PID-Regler in digitaler Form realisieren. Die Studierenden beherrschen die oben genannten Kompetenzen sowohl manuell als auch mit regelungstechnischen Programmsystemen wie z.B. MATLAB. Die Studierenden wenden die methodischen Vorgehensweisen im Praktikum auf Beispielsysteme weitgehend selbstständig an. Ergebnisse werden ohne detaillierte Aufgabenstellung analysiert und diskutiert. Die Studierenden diskutieren Vorgehensweisen und Ergebnisse in der Gruppe (bis zu 16 Teilnehmende). Die Studierenden stimmen die Vorbereitung, Durchführung und Auswertung in der Kleingruppe (2 Teilnehmende) ab.",
+    "inhalte": "Ortskurve und Frequenzgang; Nyquist-Kriterium; Frequenzkennlinienverfahren; Wurzelortskurvenverfahren; Grundlagen der digitalen Regelung",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik: Pflichtmodul; Medieninformatik: siehe Containerliste; Medizintechnik: Pflichtmodul; Robotik: Pflichtmodul in der Medizinrobotik; Technische Informatik: siehe Containerliste; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Seminar",
+    "qualifikationsziele": "Die Studierenden präsentieren vor einem Auditorium beispielhaft Anwendungsfelder ihres Studiengangs und deren technische Grundlagen nach weitgehend eigenständiger Einarbeitung, diskutieren in der Gruppe die Vortragsinhalte, beantworten die Fragen der Mitstudierenden und Lehrenden, geben den Mitstudierenden wertschätzendes Feedback zu deren Vorträgen und verfassen eine kurze verständliche Dokumentation, die den Grundzügen des wissenschaftlichen Arbeitens entspricht.",
+    "inhalte": "Es werden jeweils aktuelle Themenbereiche aus den gewählten Studiengängen in Vorträgen der Studierenden behandelt und mit den Seminarteilnehmenden diskutiert.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik: Pflichtmodul; Medieninformatik: Pflichtmodul; Robotik: Pflichtmodul; Technische Informatik: Pflichtmodul"
+    ]
+  },
+  {
+    "modulbezeichnung": "Sensorsysteme",
+    "qualifikationsziele": "Die Studierenden kennen den Aufbau und die Eigenschaften eines Sensorsystems und können die Eignung eines Sensorsystems für eine Anwendung beurteilen. Sie konzipieren ein einfaches Sensorsystem und sind in der Lage, ein eigenes Sensorsystem zu entwickeln. Hierzu wenden Sie Kenntnisse der analogen und digitalen Sensorsignalverarbeitung und Methoden zur Korrektur von typischen nicht-idealen Eigenschaften von Messfühlern an. Sie sind in der Lage, ein kleines Projekt aus dem Themengebiet der Sensorsysteme im Team zu planen, umzusetzen und zu dokumentieren. Sie reflektieren den Projektfortschritt und entwickeln daraus Handlungsmöglichkeiten.",
+    "inhalte": "Grundlagen und der Aufbau eines Sensorsystems zur Erfassung physikalischer Größen. Reale Eigenschaften von Elementarsensoren und deren Korrektur (z.B. Linearisierung, Nullpunktkorrektur, Skalenfaktorkorrektur, Beseitigung von Querempfindlichkeiten). Typische Aufgaben der analogen und digitalen Signalverarbeitung in Sensorsystemen. Beispiele für Sensorsysteme (z.B. laufzeitbasierte Sensoren, induktive und kapazitive Näherungssensoren, Neigungssensoren). Im Praktikum wird unter Verwendung eines Elementarsensors ein Sensorsystem entwickelt.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik: Pflichtmodul; Medieninformatik: siehe Containerliste; Medizintechnik: siehe Containerliste; Robotik: Pflichtmodul; Technische Informatik: siehe Containerliste; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Sicherheitsanforderungen in der Medizin",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung benennen die Studierenden die allgemeinen Anforderungen an die Sicherheit medizinischer Produkte sowie die Besonderheiten einzelner Gerätegruppen. Sie führen geeignete Sicherheitsmaßnahmen für medizinische Produkte auf und bewerten Sicherheitsmaßnahmen hinsichtlich ihrer Zweckmäßigkeit. Sie führen regulatorische Aspekte auf und beurteilen diese hinsichtlich ihrer Relevanz für die einzelnen Gerätegruppen. Sie erstellen unter Anleitung eine Risikoanalyse und beschreiben grundlegende Konzepte des Qualitätsmanagements. Sie erläutern anhand von Beispielen den Zweck und die Anwendungsbereiche klinischer Studien und stellen die dabei anfallenden Prozesse dar. Sie schildern die Gefahren von ionisierender Strahlung, (statischer) Magnet-, Gradienten-, und Hochfrequenzfelder der MRT, sowie Laserstrahlung und deren biochemische und biologische Wirkung. Sie bewerten diese Gefahren durch quantitative Berechnungen. Sie skizzieren die physikalischen und technologischen Grundlagen zur Erzeugung von ionisierender Strahlung und Laserstrahlung, sowie (statischer) Magnet-, Gradienten-, und Hochfrequenzfelder und berechnen Aufgaben die sich hierauf beziehen.",
+    "inhalte": "Gesetzliche Grundlagen und Normen: Medizinproduktegesetz; Datenschutzgesetz, EN 93/42, DIN ISO 13485\nQualitätsmanagement, DIN ISO 14155 Klinische Prüfung\nLaserschutz: Wirkung von Laserstrahlung, Schutzmaßnahmen\nStrahlenschutz: Wirkung ionisierender Strahlung, Schutzmaßnahmen\nSicherheit in der MRT: Risiken im Umgang mit starken Magnetfeldern, Gradientenfeldern und Hochfrequenzfeldern, Schutzmaßnahmen",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Technisches Englisch",
+    "qualifikationsziele": "Die Studierenden besitzen allgemeine mündliche und schriftliche Kommunikationsfertigkeiten im Englischen und beherrschen fachsprachliches Vokabular. Sie beschreiben technische Produkte und Produktionsprozesse, extrahieren relevante Informationen aus technischen Texten, verfassen arbeitsbedingte E-Mails auf englischer Sprache und halten Präsentationen in englischer Sprache. Das Niveau der Sprachkenntnisse ist vergleichbar mit dem GER für Sprachen B2.",
+    "inhalte": null,
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+    "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen verstehen die Studierenden Verteilte Systeme und das Paradigma des Internet of Things (IoT). Sie können verteilte Architekturen und IoT-Plattformen beschreiben. Die Studierenden sind in der Lage die kennengelernten Technologien und Protokolle anhand Ihrer Eigenschaften zu beurteilen, auszuwählen und für den Entwurf von Anwendungen einzusetzen.",
+    "inhalte": "Grundlagen verteilter Systeme und Internet of Things (IoT); Basisarchitekturen; Kommunikationsmodelle; Paradigma: Internet of Things; Anwendungen z.B. aus den Bereichen Vernetzte Systeme, Industrie 4.0, Smart Home/Building, Medieninformatik und Medizintechnik; Einführung in eingebettete Sensornetze und cyber-physikalische Systeme; Betrachtung von IoT-Plattformen (Hardware/Software); Von intelligenten Objekten zu verteilten und vernetzten Systemen; ausgewählte Protokolle und Standards: RPC, MQTT, CoAP, LoRaWAN, IEEE 802.15.4, ZigBee, Bluetooth LE, Z-Wave, 6LoWPAN; Ausblick: technologische Trends.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik: siehe Containerliste; Medieninformatik: Pflichtmodul; Medizintechnik: siehe Containerliste; Technische Informatik: Pflichtmodul; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Advanced Control Systems",
+    "qualifikationsziele": "Die Studierenden beschreiben lineare Mehrgrößensysteme und legen Entkopplungsregler für den Zweigrößenfall aus. Die Studierenden stellen Zustandsraummodelle auf und analysieren diese auf ihre Eigenschaften wie z.B. Steuerbarkeit und Beobachtbarkeit. Die Studierenden entwerfen lineare Zustandsregelungen mittels Eigenwertvorgabe und nach Riccati. Die Studierenden entwerfen Beobachterstrukturen nach Lünberger oder Kalman. Die Studierenden erläutern die grundlegenden Unterschiede zwischen linearen und nichtlinearen Systemen. Die Studierenden entwerfen modellprädiktive Regelungen mit einfachen Optimierungsverfahren. Die Studierenden wenden die oben genannten methodischen Vorgehensweisen vollkommen selbstständig auf Beispielsysteme an und nutzen dabei regelungstechnische Programmsysteme. Hierzu stimmen sich die Studierenden in Gruppen von bis zu 16 Studierenden untereinander ab und verteilen die Aufgaben.",
+    "inhalte": "Überblick über Mehrgrößensysteme und den Reglerentwurf mittels Entkopplung; Aufstellen von Zustandsraummodellen; Analyse von Zustandsraummodellen; Entwurf von linearen Zustandsregelungen; Entwurf von linearen Zustandsbeobachtern; Überblick über nichtlineare Systeme; Nichtlineare Modellprädiktive Regelung",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor Robotik",
+      "Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik: siehe Containerliste; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  }
+]

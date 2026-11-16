@@ -1,0 +1,116 @@
+[
+  {
+    "modulbezeichnung": "Regelungstechnik 1",
+    "qualifikationsziele": "Die Studierenden erläutern was eine Regelung ist, warum diese häufig notwendig ist und was die Regelung von einer Steuerung unterscheidet. Die Studierenden stellen Modelle dynamischer Systeme in der Form von Strukturbildern auf, um diese anschließend zu linearisieren und zu einer Übertragungsfunktion zu reduzieren. Die Studierenden können Übertragungsfunktionen hinsichtlich ihrer Eigenschaften untersuchen und in einfachen Fällen die Parameter identifizieren. Die Studierenden wenden einfache Verfahren zur Auslegung von Reglern an. Die Studierenden können die oben genannten methodischen Vorgehensweisen auf praktische Beispielsysteme an Hand einer Versuchsanleitung anwenden. Die Studierenden diskutieren ihre Vorgehensweisen und Ergebnisse in der Gruppe und führen Praktikumsversuche in 2er Gruppen durch. Die Studierenden werten Versuchsergebnisse an Hand von vorgegebenen Aufgabenstellungen aus.",
+    "inhalte": "Notwendigkeit der Regelung; Aufbau und Wirkungsweise einer Steuerung, Regelung, Zwei-Freiheitsgrade-Regelung und Störgrößenaufschaltung; Beispiele von Regelungen; Beschreibung von dynamischen Systemen mit DGL und Laplace-Transformation; Modellbildung mittels Strukturbildern; Elementare, einfache und zusammengesetzte Übertragungsglieder; Linearisierung im Arbeitspunkt; Blockschaltbildalgebra; Eigenschaften von Regelkreisen; Synthese von Regelkreisen mit einfachen Verfahren",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medizintechnik",
+      "Robotik; Medieninformatik und Technische Informatik: siehe Containerliste"
+    ]
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 2",
+    "qualifikationsziele": "Die Studierenden skizzieren und zeichnen Ortskurven und Bode-Diagramme. Die Studierenden wenden das Nyquistkriterium in unterschiedlichen Varianten an. Die Studierenden wenden das Frequenzkennlinienverfahren zum Entwurf einschleifiger Regelkreise auf unterschiedliche Beispielsysteme an. Die Studierenden können die Wurzelortskurve zeichnen und zum Reglerentwurf anwenden, um Anforderungen im Zeitbereich zu erfüllen. Die Studierenden können die Grundlagen der digitalen Regelung erläutern und PID-Regler in digitaler Form realisieren. Die Studierenden beherrschen die oben genannten Kompetenzen sowohl manuell als auch mit regelungstechnischen Programmsystemen wie z.B. MATLAB. Die Studierenden wenden die methodischen Vorgehensweisen im Praktikum auf Beispielsysteme weitgehend selbstständig an. Ergebnisse werden ohne detaillierte Aufgabenstellung analysiert und diskutiert. Die Studierenden diskutieren Vorgehensweisen und Ergebnisse in der Gruppe (bis zu 16 Teilnehmende). Die Studierenden stimmen die Vorbereitung, Durchführung und Auswertung in der Kleingruppe (2 Teilnehmende) ab.",
+    "inhalte": "Ortskurve und Frequenzgang; Nyquist-Kriterium; Frequenzkennlinienverfahren; Wurzelortskurvenverfahren; Grundlagen der digitalen Regelung",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medizintechnik: Pflichtmodul; Medieninformatik: siehe Containerliste; Robotik: siehe Containerliste; Technische Informatik: siehe Containerliste; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Seminar",
+    "qualifikationsziele": "Die Studierenden präsentieren vor einem Auditorium beispielhaft Anwendungsfelder ihres Studiengangs und deren technische Grundlagen nach weitgehend eigenständiger Einarbeitung, diskutieren in der Gruppe die Vortragsinhalte, beantworten die Fragen der Mitstudierenden und Lehrenden, geben den Mitstudierenden wertschätzendes Feedback zu deren Vorträgen und verfassen eine kurze verständliche Dokumentation, die den Grundzügen des wissenschaftlichen Arbeitens entspricht.",
+    "inhalte": "Es werden jeweils aktuelle Themenbereiche aus den gewählten Studiengängen in Vorträgen der Studierenden behandelt und mit den Seminarteilnehmenden diskutiert.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Sensorsysteme",
+    "qualifikationsziele": "Die Studierenden kennen den Aufbau und die Eigenschaften eines Sensorsystems und können die Eignung eines Sensorsystems für eine Anwendung beurteilen. Sie konzipieren ein einfaches Sensorsystem und sind in der Lage, ein eigenes Sensorsystem zu entwickeln. Hierzu wenden sie Kenntnisse der analogen und digitalen Sensorsignalverarbeitung und Methoden zur Korrektur von typischen nicht-idealen Eigenschaften von Messfühlern an. Sie sind in der Lage, ein kleines Projekt aus dem Themengebiet der Sensorsysteme im Team zu planen, umzusetzen und zu dokumentieren. Sie reflektieren den Projektfortschritt und entwickeln daraus Handlungsmöglichkeiten.",
+    "inhalte": "Grundlagen und der Aufbau eines Sensorsystems zur Erfassung physikalischer Größen; reale Eigenschaften von Elementarsensoren und deren Korrektur (z.B. Linearisierung, Nullpunktkorrektur, Skalenfaktorkorrektur, Beseitigung von Querempfindlichkeiten); typische Aufgaben der analogen und digitalen Signalverarbeitung in Sensorsystemen; Beispiele für Sensorsysteme (z.B. laufzeitbasierte Sensoren, induktive und kapazitive Näherungssensoren, Neigungssensoren). Im Praktikum wird unter Verwendung eines Elementarsensors ein Sensorsystem entwickelt.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medieninformatik: siehe Containerliste; Medizintechnik: siehe Containerliste; Technische Informatik: siehe Containerliste; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Signale und Systeme",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung sind die Studierenden in der Lage, die Eigenschaften von zeitkontinuierlichen und zeitdiskreten Signalen oder Systemen mathematisch zu beschreiben und auf Basis dieser Beschreibung das Systemverhalten eines LTI Systems bei verschiedenen Eingangssignalen vorherzusagen; die Eigenschaften eines Systems anhand der Lage der Pol- und Nullstellen einzuschätzen; Spektralanalysen von kontinuierlichen und diskreten Signalen durchzuführen; den Prozess des Abtastens und Digitalisierens aus systemtheoretischer Sicht zu beschreiben und Parameter wie die Abtastrate festzulegen; die in diesem Modul vermittelten Methoden in der Simulationssoftware Matlab zu implementieren.",
+    "inhalte": "Einführung in lineare zeitinvariante Systeme und deterministische Signale; Zeitkontinuierliche Signale und LTI Systeme: im Zeitbereich (Differentialgleichungen, Impuls- bzw. Sprungantwort), im Bildbereich (Laplacetransformation), im Frequenzbereich (Fouriertransformation); Abtastung und Abtasttheorem; Zeitdiskrete Signale und LTI Systeme: im Zeitbereich (Differenzengleichungen, Signalflussgraphen, Impuls- bzw. Sprungantwort), im Bildbereich (z-Transformation), im Frequenzbereich (Diskrete Fouriertransformation).",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Technisches Englisch",
+    "qualifikationsziele": "Die Studierenden besitzen allgemeine Englischkenntnisse und beherrschen fachsprachliches Vokabular. Sie können technische Produkte und Produktionsprozesse beschreiben, relevante Informationen schnell aus technischen Texten auf Englisch extrahieren, Präsentationen und Vorträge in englischer Sprache halten sowie arbeitsbedingte E-Mails auf Englisch verfassen. Das Niveau der Sprachkenntnisse ist vergleichbar mit dem GER für Sprachen B2.",
+    "inhalte": null,
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Advanced Control Systems",
+    "qualifikationsziele": "Die Studierenden beschreiben lineare Mehrgrößensysteme und legen Entkopplungsregler für den Zweigrößenfall aus. Die Studierenden stellen Zustandsraummodelle auf und analysieren diese auf ihre Eigenschaften wie z.B. Steuerbarkeit und Beobachtbarkeit. Die Studierenden entwerfen lineare Zustandsregelungen mittels Eigenwertvorgabe und nach Riccati. Die Studierenden entwerfen Beobachterstrukturen nach Lünberger oder Kalman. Die Studierenden erläutern die grundlegenden Unterschiede zwischen linearen und nichtlinearen Systemen. Die Studierenden entwerfen modellprädiktive Regelungen mit einfachen Optimierungsverfahren. Die Studierenden wenden die oben genannten methodischen Vorgehensweisen vollkommen selbstständig auf Beispielsysteme an und nutzen dabei regelungstechnische Programmsysteme. Hierzu stimmen sich die Studierenden in Gruppen von bis zu 16 Studierenden untereinander ab und verteilen die Aufgaben.",
+    "inhalte": "Überblick über Mehrgrößensysteme und den Reglerentwurf mittels Entkopplung; Aufstellen von Zustandsraummodellen; Analyse von Zustandsraummodellen; Entwurf von linearen Zustandsregelungen; Entwurf von linearen Zustandsbeobachtern; Überblick über nichtlineare Systeme; Nichtlineare Modellprädiktive Regelung",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik (jeweils siehe Containerliste); Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Elektrische Antriebe 2",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung kennen die Studierenden unterschiedliche Möglichkeiten der Drehzahlregelung elektrischer Antriebssysteme sowie des einphasigen Betriebs elektrischer Maschinen. Darüber hinaus verstehen sie die Unterschiede zwischen stationärem und dynamischem Betriebsverhalten von Antrieben mit Drehstrom-Asynchronmaschinen und verfügen über eigene praktische Erfahrungen mit modernen Auslegungs- und Simulationstools.",
+    "inhalte": "Einphasiger Betrieb elektrischer Maschinen; Möglichkeiten der Drehzahlregelung elektrischer Antriebe; Dynamisches Verhalten von Antrieben mit Drehstrom-Asynchronmaschinen; Anwendung numerischer Berechnungsverfahren bei Design und Berechnung elektrischer Antriebssysteme",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik (jeweils siehe Containerliste); Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "Elektronische Systeme",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung kennen und erläutern die Studierenden den Entwurfs- und Entstehungsprozess elektronischer Systeme. Sie verstehen die Spezifikation und Realisierung elektronischer Systeme sowie die Umsetzung von Anforderungen (=requirements) in Produkte und wenden die Regeln des Systems Engineering in einer Hausarbeit an. Sie strukturieren eine zu entwerfende Schaltung in Funktionseinheiten und verstehen die schaltungstechnische Umsetzung mit Hilfe von Grundschaltungen. Sie verstehen den Einfluss der Umgebungsbedingungen auf elektronische Systeme am Beispiel von Temperatureinflüssen und ROHs und stellen den Produktionsprozess elektronischer Systeme dar. Sie unterscheiden verschiedene Leiterplattentechnologien und benennen produktionstechnisch bedingte Design Rules für gutes Leiterplattendesign.",
+    "inhalte": "Systems Engineering am Beispiel elektronischer Geräte; Requirements Management für elektronische Systeme; V-Modell; Schnittstellendefinitionen; Umgebungsbedingungen und Produktion elektronischer Systeme; Thermomanagement; ROHs; Layout; Leiterplattentechnologien; Virtuelles Design; Beispiele für Komponenten elektronischer Systeme; Beispiele aus der Medizintechnik, der Automatisierungstechnik und der Lichttechnik.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik; Wirtschaftsingenieurwesen Energie und Gebäude: -"
+    ]
+  },
+  {
+    "modulbezeichnung": "LED in Connected Lighting Anwendungen",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung kennen und erläutern die Studierenden den Aufbau von LED-Leuchten und ihrer Komponenten. Die Studierenden verstehen die Grundlagen des LED-Leuchtenbaus und können diese anwenden. Die Teilsysteme Thermomanagement, LED-Modul, Treiber und Ansteuerung sowie die daraus resultierenden Anforderungen an das Leuchtengehäuse können sie theoretisch und praktisch beurteilen und verschiedene Systeme vergleichen. So können sie auch LED-Leuchten bzgl. ihres Aufbaus bewerten. Außerdem können sie mithilfe der gewonnenen Erkenntnisse z.B. Farbmetrik die Lichtqualität bewerten. Sie verstehen die Möglichkeiten gängiger Lichtsteuerungen aus der Theorie und der Anwendung im Praktikum; z.B. DALI und DMX und können sie anwendungsabhängig auswählen.",
+    "inhalte": "Anwendungsbeispiele Connected Lighting; Lichttechnische Grundgrößen, Licht und Farbe; LED: Halbleiterphysik, elektrische, thermische und weitere Eigenschaften; LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer; LED-Module: Leiterplattentechnologien, Zhaga; Thermomanagement: Grundlagen, Beispiele, Maßnahmen zur Wärmeableitung; LED-Ansteuerung: Leistungselektronikkonzepte, Konzepte zur Steuerung von Lichtstrom, Lichtspektrum und Lichtfarbe, circardiane Lichtsteuerung; Bussysteme in der Lichttechnik, Lichtsteuerung, Vernetzung von Leuchten, Leuchten im IoT.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Bachelor-Studiengang Elektrotechnik",
+      "Medieninformatik",
+      "Medizintechnik",
+      "Robotik",
+      "Technische Informatik"
+    ]
+  }
+]

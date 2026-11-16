@@ -1,0 +1,427 @@
+[
+    {
+        "modulbezeichnung": "Operatives Marketing",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Marketinginstrumente ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entscheidungen der Produktpolitik"
+                ],
+                "andock_qualifikationsziele": [
+                    "Interpretation und Bewertung von Marketingaktivitäten realer Unternehmen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "In der Produktpolitik werden kreislauffähige Angebote wie langlebige, reparierbare oder aufbereitete Produkte integriert; dafür werden Beispiele zu Produktvariationen umgewichtet. Das Ziel wird erweitert um die Bewertung von Marketingaktivitäten auch nach Eignung für zirkuläre Angebote. Fachliche Grundlage sind Produktpolitik und Green-Marketing im operativen Marketing.",
+                "r_strategien": [
+                    1,
+                    3,
+                    4,
+                    5
+                ],
+                "handlungsfelder": [
+                    4,
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeines Marketing ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Praxisprojekt 3",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themen werden individuell vergeben; verbindliche CE-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themen werden individuell vergeben; verbindliche E&E-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Schaltungen ohne CE- oder Effizienzbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Reale Eigenschaften (Stabilität, Offsetspannung, Biasstrom, Slew Rate)"
+                ],
+                "andock_qualifikationsziele": [
+                    "geeignete Bauelemente und Komponenten auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei realen Bauelementeigenschaften wird die Auswahl energiearmer Operationsverstärker und HF-Komponenten ergänzt; dafür wird die Behandlung einzelner Parameter umgewichtet. Das Ziel wird erweitert um Auswahl nach Leistungsaufnahme und Verlusten. Fachliche Grundlage ist die Bauelementauswahl in der analogen Schaltungstechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektronische Schaltungen berechnen und simulieren",
+                "Operationsverstärker-Schaltungen",
+                "hochfrequente Schaltungen",
+                "Bauelemente und Komponenten auswählen",
+                "Schaltungen aufbauen"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Analoge und hochfrequente Schaltungen sind eigener Lerngegenstand in Inhalten und Zielen und bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Methoden ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Informations- und Kommunikationstechnik",
+                "Anwendungen in der Elektrotechnik",
+                "Abtasttheorem",
+                "Diskrete Fourier-Transformation",
+                "Systemtheorie"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "E&E-Anwendungen sind in Inhalten und Zielen verankert, prägen aber nicht den mathematischen Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Antennenentwicklung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kenngrößen von Antennen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Antennenstrukturen in der Simulationsumgebung eigenständig zu entwerfen und zu optimieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Antennenkenngrößen werden Strahlungswirkungsgrad und materialarme planare Strukturen als Optimierungskriterien ergänzt; dafür werden Anwendungsbeispiele umgewichtet. Das Ziel wird erweitert um Optimierung nach Effizienz und Materialeinsatz. Fachliche Grundlage sind Antennenkennwerte und EM-Simulation im Antennendesign.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Antennenentwicklung",
+                "3D elektromagnetische Feldsimulation",
+                "Mobilfunk, Fahrerassistenzsysteme oder Radartechnik",
+                "eigene planare Antennen",
+                "Messverfahren"
+            ],
+            "fachgebiete": [
+                7,
+                10
+            ],
+            "begruendung": "Antennenentwicklung und EM-Simulation sind in Inhalten und Zielen verankert und bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Signalverarbeitung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Digitale Filtertechnik"
+                ],
+                "andock_qualifikationsziele": [
+                    "deren Implementierungsaufwand zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Beim Filterentwurf wird die ressourcen- und energieeffiziente Implementierung auf eingebetteter Hardware ergänzt; dafür werden Filterstrukturen umgewichtet. Das Ziel wird erweitert um die Bewertung des Implementierungsaufwands auch nach Rechenressourcen und Leistungsaufnahme. Fachliche Grundlage ist hardwarebezogenes DSP-Design.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Verarbeitung zeitdiskreter Signale",
+                "A/D- und D/A-Wandlung",
+                "Digitale Filtertechnik",
+                "hochfrequente Datenverarbeitung",
+                "Hardwarenahe Umsetzung"
+            ],
+            "fachgebiete": [
+                7,
+                12
+            ],
+            "begruendung": "Digitale Signalverarbeitung und hardwarenahe Umsetzung sind in Inhalten und Zielen verankert und bilden den Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Minimierungsverfahren effizient zu optimieren",
+                "Schaltungsvereinfachung"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsvereinfachung und effiziente Optimierung klingen als Ressourcenaspekt an; sie sind nicht als CE-Lerngegenstand ausgewiesen.",
+            "bezug": 1,
+            "unsicher": true,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schaltungssynthese für Schaltnetze"
+                ],
+                "andock_qualifikationsziele": [
+                    "Minimierungsverfahren effizient zu optimieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Schaltungssynthese werden ressourcen- und energiearme Logikentwürfe, etwa geringe Gatterzahl und FPGA-Ressourcennutzung, ergänzt; dafür werden Übungsanteile zur Vereinfachung umgewichtet. Das Ziel wird erweitert um Optimierung nach Hardwarebedarf und Leistungsaufnahme. Fachliche Grundlage ist ressourcenorientiertes Digitaldesign.",
+                "r_strategien": [
+                    2,
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen der Digitaltechnik",
+                "Logikschaltungen",
+                "VHDL und grafische Methoden",
+                "EDA-Tools",
+                "FPGA/CPLD"
+            ],
+            "fachgebiete": [
+                1,
+                3,
+                12
+            ],
+            "begruendung": "Digitaltechnik, Logikentwurf und Hardwareimplementierung sind in Inhalten und Zielen verankert und bilden den Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektronische Bauelemente und Schaltungen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gleichrichter & Schaltnetzteile"
+                ],
+                "andock_qualifikationsziele": [
+                    "Schaltungskomponenten für verschiedene Anwendungen auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Gleichrichtern und Schaltnetzteilen werden verlustarme Topologien und Bauteilauswahl ergänzt; dafür werden Beispiele innerhalb der Leistungselektronik umgewichtet. Das Ziel wird erweitert um Auswahl nach Wirkungsgrad und Verlustleistung. Fachliche Grundlage ist Effizienzbewertung in der Leistungselektronik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "nichtlineare Bauelemente",
+                "Dioden",
+                "Transistoren",
+                "Operationsverstärker",
+                "Leistungselektronik"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                4,
+                11
+            ],
+            "begruendung": "Elektronische Bauelemente, Schaltungen und Platinenbezug sind in Inhalten und Zielen verankert und bilden den Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Verbindlicher Rahmen ist Elektrotechnik; CE-Kriterien oder R-Strategien sind nicht vorgegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "konkrete Problemstellungen aus der Industriepraxis"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Einzelne Seminarthemen können CE-Probleme der Elektrotechnik behandeln, etwa Reparaturdiagnose elektronischer Baugruppen oder Recycling von Elektroaltgeräten. Dies ersetzt andere aktuelle Industriethemen, ohne verbindliche Ziele zu ändern.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "aktuelles Gebiet der Elektrotechnik",
+                "konkrete Problemstellungen aus der Industriepraxis",
+                "Stand von Wissenschaft und Technik"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Elektrotechnik ist verbindlicher Themenrahmen in Inhalt und Ziel und bildet den Kern; konkrete Teilgebiete wechseln themenoffen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrotechnische Grundlagen ohne CE- oder Effizienzbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "elektrische Energie/Leistung"
+                ],
+                "andock_qualifikationsziele": [
+                    "bewerten die thermische Belastbarkeit von Bauteilen und Leitungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei elektrischer Energie und Leistung werden Verlustleistung und einfache Wirkungsgradbetrachtungen in Leitungen und Widerständen ergänzt; dafür werden Rechenbeispiele umgewichtet. Das Ziel wird erweitert um Bewertung thermischer Belastbarkeit auch unter Energieeffizienzaspekten. Fachliche Grundlage ist die Leistungs- und Verlustrechnung der Elektrotechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "physikalische Grundgrößen der Elektrotechnik",
+                "Gleich- und Wechselstromschaltungen",
+                "elektrische und magnetische Felder",
+                "Induktionsgesetz",
+                "Wechselstromtechnik"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Grundlagen der Elektrotechnik sind in Inhalten und Zielen verankert und bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

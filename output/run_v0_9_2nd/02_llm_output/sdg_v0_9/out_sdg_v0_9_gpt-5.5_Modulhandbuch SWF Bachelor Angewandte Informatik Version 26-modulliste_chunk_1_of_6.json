@@ -1,0 +1,263 @@
+[
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Thema und Inhalte richten sich nach der Bachelorarbeit; verbindliche SDG-bezogene Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Bachelorarbeit",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Verbindliche Vorgaben betreffen wissenschaftliches Arbeiten und strategisch-ökonomische Strukturierung; ein SDG-Gegenstand wird nicht festgelegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "selbst gewählte Aufgabe aus einem Themenfeld des Studiengangs"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Bei der Themenvergabe werden einzelne Aufgaben zu energie- oder ressourceneffizienten digitalen Lösungen angeboten; sie ersetzen keine Vorgabe, sondern nutzen den bestehenden Themenrahmen. Fachliche Grundlage sind Nachhaltigkeitsanforderungen in betrieblichen IT- und Automatisierungsprojekten.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mathematik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen; Finanzmathematik ist kein spezifischer SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Programmieren Algorithmen Datenstrukturen 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Programmier- und Algorithmengrundlagen ohne SDG-bezogenen Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Laufzeitanalyse von Algorithmen: Das O-Kalkül."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Laufzeitanalyse wird um Speicherbedarf und exemplarischen Energieverbrauch einfacher Algorithmen ergänzt; dafür werden innerhalb dieses Inhaltspunkts einzelne Laufzeitvergleiche gekürzt. Fachliche Grundlage sind Effizienzmetriken und Green-IT-Praktiken der Informatik.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Werkstofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Werkstoffe und Prüfverfahren werden fachlich behandelt, aber ohne Ressourcen-, Umwelt- oder soziale Nachhaltigkeitsaspekte.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkstoffe: Eisenmetalle, Leichtmetalle, Kupfermetalle, Kunststoffe"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Werkstoffgruppen werden um Recyclingfähigkeit, Sekundärrohstoffe und treibhausgasrelevante Herstellungsunterschiede ergänzt; dafür werden Detailanteile einzelner Werkstoffbeispiele umgewichtet. Fachliche Grundlage sind Werkstoffauswahl, Kreislaufwirtschaft und CO2-intensive Grundstoffproduktion.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Technischen Mechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Mechanik wird als Berechnungs- und Simulationsgrundlage behandelt; ein SDG-Gegenstand ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Festigkeitsauslegung gegen die Streckgrenze"
+                ],
+                "andock_qualifikationsziele": [
+                    "Produkte besser und schneller herstellen bzw. bewerten zu können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Festigkeitsauslegung wird um materialeffiziente Bemessung bei gleicher Sicherheit ergänzt; dafür werden Beispiele innerhalb der Auslegung umgewichtet. Das Qualifikationsziel wird erweitert: Produkte besser, schneller und ressourcenschonend bewerten; fachliche Grundlage sind Leichtbau- und Auslegungsregeln der Mechanik.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Betriebswirtschaftslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Betriebswirtschaftliche Funktionen werden beschrieben; Nachhaltigkeit, Arbeitsbedingungen oder ressourcenschonendes Wirtschaften sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Lieferketten"
+                ],
+                "andock_qualifikationsziele": [
+                    "rationale Entscheidungen zur Problemlösung zu treffen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Inhaltspunkt Lieferketten wird um soziale und ökologische Sorgfaltspflichten ergänzt; dafür werden Beschaffungsaspekte umgewichtet. Das Qualifikationsziel wird erweitert: rationale Entscheidungen auch unter Lieferketten-, Arbeits- und Umweltkriterien treffen; fachliche Grundlage sind CSR/ESG und Lieferkettensorgfalt in der BWL.",
+                "ziele": [
+                    8,
+                    12
+                ],
+                "kompetenzfelder": [
+                    4,
+                    5,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktion 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Technisches Zeichnen, Maschinenelemente und CAD werden ohne dokumentierte Nachhaltigkeits- oder SDG-Aspekte behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Berechnungsmodule, Grundlagen FEM, Wellengenerator, einfache Simulationen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei Berechnungsmodulen und einfachen Simulationen wird material- und gewichtsoptimierte Auslegung ergänzt; dafür werden Übungsanteile innerhalb dieses Inhaltspunkts umgewichtet. Fachliche Grundlage sind CAD/FEM-gestützte Leichtbau- und Ressourceneffizienzprinzipien der Konstruktion.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen und technische Anwendungen ohne SDG-bezogenen Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Mechanik, Energie und Wellen werden als physikalische Grundlagen behandelt; Energieversorgung oder Effizienz sind nicht als SDG-Gegenstand verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energie und Arbeit"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt Energie und Arbeit wird um Wirkungsgrad und Energieverluste mechanischer Systeme ergänzt; dafür werden Anwendungsbeispiele innerhalb dieses Inhaltspunkts umgewichtet. Fachliche Grundlage sind Energieerhaltung, Reibungsverluste und Effizienzbetrachtungen der technischen Physik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]
