@@ -25,6 +25,7 @@ scripts/
   00_auswahl_modulhandbuecher.py
   01_preprocess.py
   02_process.py
+  02_batch.py               # Alternative zu 02_process.py über die Batch API (asynchron, ca. 50 % günstiger)
   03_postprocess.py
   04_dashboard.py
   anknuepfung_v0_9.py
@@ -58,6 +59,7 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 | `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen und Metadaten aus der Datenbank ergänzen                                                                                    |
 | `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
 | `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
+| `scripts/02_batch.py`                    | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                        |
 | `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output/run_<run-tag>/03_modules_enhanced/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
 | `scripts/04_dashboard.py`                | `output/run_<run-tag>/03_modules_enhanced/`                                | `output/run_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
 
@@ -75,6 +77,30 @@ Schritt 0 (`00_auswahl_modulhandbuecher.py`) ist optional (`--steps 0,1,2,3,4`),
 `modules/selection/` meist schon aktuell ist. `--dry-run` zeigt die geplanten Aufrufe, ohne sie
 auszuführen; `--steps 4` mit demselben `--run-tag` baut z.B. nur das Dashboard für einen
 bestehenden Lauf neu. `python run.py --help` für alle Optionen.
+
+**Batch-Modus (OpenAI Batch API,** `scripts/02_batch.py`**)**:
+
+Schritt 2 lässt sich statt synchron (`02_process.py`) über die Batch API ausführen: Anfragen werden
+als Datei hochgeladen und beim Anbieter innerhalb von 24 h abgearbeitet, typischerweise zum halben Preis.
+Währenddessen muss nichts laufen; der Stand liegt in `02_llm_output/<prompt-tag>/_batches/` (Manifest
+mit Batch-IDs, Request-, Output- und Error-Dateien).
+
+```bash
+# über run.py: --run-tag ist Pflicht, derselbe Befehl wird später wiederholt
+python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
+# später (holt fertige Batches ab, reicht nur fehlende Chunks neu ein, dann Schritte 3/4):
+python run.py --run-tag full --batch --steps 2,3,4 --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
+
+# oder einzeln:
+python scripts/02_batch.py submit  -i output/run_full/01_chunks -o output/run_full/02_llm_output/ce_v0_9 --prompt prompts/prompt_ce_v0_9.md --tag ce_v0_9 --model gpt-5.5
+python scripts/02_batch.py status  -o output/run_full/02_llm_output/ce_v0_9
+python scripts/02_batch.py collect -o output/run_full/02_llm_output/ce_v0_9
+```
+
+Hinweise: Prompt-Entwicklung besser synchron (schnelles Feedback), Batch für Vollläufe mit fester
+Prompt-Version. Chunks ohne Ergebnis lassen sich mit `submit` erneut einreichen oder synchron mit
+`02_process.py` nachholen (gleiche `-o/--tag/--model`); Chunks in noch offenen Batches überspringen
+beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Admins fragen).
 
 **XML → JSON (**`scripts/00_xml2json.py`**)**:
 
@@ -274,6 +300,10 @@ Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk ge
 # Changelog
 
 ###########
+
+[17.11.26] Batch API: neues `scripts/02_batch.py` (submit/status/collect/cancel) und `run.py --batch`.
+Anfrageaufbau und Antwortprüfung von `02_process.py` nach `_common.py` verschoben, damit beide Wege
+identisch prompten; `02_process.py` überspringt Chunks, die noch in einem offenen Batch stecken.
 
 [16.11.26] Datenquelle aktualisiert: 
 - Alle Modulhandbücher als JSON in `modules/json/` 

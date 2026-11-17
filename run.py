@@ -33,10 +33,19 @@ actual prompt file; step 3 only needs the tag to find the matching
 02_llm_output/<prompt-tag>/ subfolder, e.g. when re-running steps 3-4 with the
 same --run-tag as an earlier invocation that already ran step 2).
 
+Batch mode (--batch): step 2 uses scripts/02_batch.py (OpenAI Batch API, typically
+50 % cheaper, results within 24 h) instead of scripts/02_process.py. The run then
+spans several invocations of the same command (same --run-tag, which is
+required): each call first collects finished batches, then submits only chunks
+that still have no result and aren't pending, and runs steps 3/4 only once
+nothing is pending anymore. Nothing needs to keep running in between.
+
 Examples:
-  python run.py --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
+  python run.py --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-6-luna
   python run.py --run-tag demo --prompt prompts/prompt_ce_v0_9.md --stop-after 5 --dry-run
   python run.py --run-tag demo --steps 4   # rebuild just the dashboard for an existing run
+  python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md
+  python run.py --run-tag full --batch --steps 2,3,4 --prompt ...   # later: collect, then steps 3/4
 
 Step 2 spends real API budget, so it asks for confirmation first (showing how many chunks
 are about to be sent) unless -y/--yes is given - handy for unattended/scripted runs.
@@ -45,6 +54,7 @@ are about to be sent) unless -y/--yes is given - handy for unattended/scripted r
 from __future__ import annotations
 
 import argparse
+import shlex
 import subprocess
 import sys
 import time
@@ -53,7 +63,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from _common import derive_prompt_id, write_run_info  # noqa: E402
+from _common import derive_prompt_id, pending_batch_files, write_run_info  # noqa: E402
 
 SCRIPTS_DIR = REPO_ROOT / "scripts"
 ALL_STEPS = (0, 1, 2, 3, 4)
@@ -112,7 +122,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--model", metavar="MODEL",
-        help="Step 2 only: LLM model used for the API calls, e.g. 'gpt-5.5' or 'gpt-5-mini' "
+        help="Step 2 only: LLM model used for the API calls, e.g. 'gpt-6-luna' or 'gpt-5-mini' "
              "(default: scripts/02_process.py's own default).",
     )
     parser.add_argument(
@@ -175,6 +185,17 @@ def parse_args() -> argparse.Namespace:
         help="Step 0 only: path to the database file (default: modules/studiengaenge.db).",
     )
     parser.add_argument(
+        "--batch", action="store_true",
+        help="Step 2 via the Batch API (scripts/02_batch.py) instead of synchronous calls: "
+             "typically 50 %% cheaper, results within 24 h. Needs --run-tag; repeat the same "
+             "command later to collect the results and continue with steps 3/4.",
+    )
+    parser.add_argument(
+        "--batch-routing", choices=["none", "header", "managed"], metavar="MODE",
+        help="Step 2 with --batch only: forwarded as 02_batch.py --routing (how a LiteLLM "
+             "proxy routes uploaded batch files: none | header | managed).",
+    )
+    parser.add_argument(
         "--dry-run", action="store_true",
         help="Print the planned command for each step without running it.",
     )
@@ -203,6 +224,15 @@ def parse_args() -> argparse.Namespace:
 
     if 2 in args.steps and not args.prompt:
         parser.error("--prompt is required when step 2 is included")
+    if args.batch and not args.run_tag:
+        parser.error("--batch needs an explicit --run-tag: the same command is repeated later "
+                     "to collect the results into the same output/run_<run-tag>/ folder")
+    if args.batch and args.overwrite:
+        parser.error("--overwrite can't be combined with --batch (repeating the command would "
+                     "resubmit everything each time); use a new --run-tag instead, or call "
+                     "scripts/02_batch.py submit --overwrite directly")
+    if args.batch_routing and not args.batch:
+        parser.error("--batch-routing only applies together with --batch")
     if (2 in args.steps or 3 in args.steps) and not prompt_tags:
         parser.error("need at least one of --prompt / --prompt-tag when step 2 or 3 is included")
 
@@ -237,7 +267,8 @@ def _run(cmd, dry_run):
         raise SystemExit(f"Command failed (exit {result.returncode}): {printable}")
 
 
-def _confirm_step_2(dir_chunks: Path, n_prompts: int, stop_after, model, assume_yes: bool, dry_run: bool):
+def _confirm_step_2(dir_chunks: Path, n_prompts: int, stop_after, model, assume_yes: bool, dry_run: bool,
+                    batch: bool = False):
     """Asks for confirmation before step 2 (the only step spending API budget), unless
     --dry-run (nothing will run anyway) or -y/--yes (explicitly pre-approved) was given."""
     if dry_run or assume_yes:
@@ -249,6 +280,9 @@ def _confirm_step_2(dir_chunks: Path, n_prompts: int, stop_after, model, assume_
     print(f"Step 2 will send up to {per_stage} chunk(s) per prompt to the LLM API "
           f"({n_prompts} prompt(s) -> up to {per_stage * n_prompts} call(s) total, "
           f"model: {model or 'scripts/02_process.py default'}).")
+    if batch:
+        print("Batch mode: finished batches are collected first; only chunks without a result "
+              "and not already pending are submitted (Batch API pricing, results within 24 h).")
     if stop_after is None:
         print("No --stop-after given, so this is NOT limited to a small test batch.")
     print("This spends real API budget.")
@@ -258,6 +292,25 @@ def _confirm_step_2(dir_chunks: Path, n_prompts: int, stop_after, model, assume_
                           "Pass -y/--yes to proceed without prompting.")
     if input("Proceed? [y/N]: ").strip().lower() not in ("y", "yes"):
         raise SystemExit("Aborted.")
+
+
+def _rerun_command(steps) -> str:
+    """The current command line with --steps replaced, API key masked: printed as the next call in batch mode."""
+    argv, skip_next = [], False
+    for arg in sys.argv[1:]:
+        if skip_next:
+            skip_next = False
+            continue
+        if arg in ("--steps", "--openai-api-key"):
+            skip_next = True
+            if arg == "--openai-api-key":
+                argv += [arg, "***"]
+            continue
+        if arg.startswith("--steps="):
+            continue
+        argv.append(arg)
+    argv += ["--steps", ",".join(str(s) for s in steps)]
+    return "python run.py " + " ".join(a if a == "***" else shlex.quote(a) for a in argv)
 
 
 def main():
@@ -296,7 +349,38 @@ def main():
         _run(cmd, args.dry_run)
         print()
 
-    if 2 in args.steps:
+    if 2 in args.steps and args.batch:
+        _confirm_step_2(dir_chunks, len(args.prompt), args.stop_after, args.model, args.yes, args.dry_run,
+                        batch=True)
+        if args.max_workers:
+            print("Note: --max-workers has no effect with --batch (the provider schedules the requests).")
+        for prompt_path, tag in zip(args.prompt, args.prompt_tags):
+            common = ["-o", str(dir_llm_output / tag)]
+            if args.openai_api_key:
+                common += ["--openai-api-key", args.openai_api_key]
+            if args.base_url:
+                common += ["--base-url", args.base_url]
+            # 1) collect whatever has finished since the last call (no-op without pending batches)
+            _run([sys.executable, str(SCRIPTS_DIR / "02_batch.py"), "collect", *common], args.dry_run)
+            # 2) submit chunks that still have no result and aren't pending (no-op if none)
+            cmd = [
+                sys.executable, str(SCRIPTS_DIR / "02_batch.py"), "submit", *common,
+                "-i", str(dir_chunks),
+                "--prompt", prompt_path,
+                "--tag", tag,
+            ]
+            if args.model:
+                cmd += ["--model", args.model]
+            if args.stop_after:
+                cmd += ["--stop-after", str(args.stop_after)]
+            if args.save_raw:
+                cmd += ["--save-raw"]
+            if args.batch_routing:
+                cmd += ["--routing", args.batch_routing]
+            _run(cmd, args.dry_run)
+            print()
+
+    elif 2 in args.steps:
         _confirm_step_2(dir_chunks, len(args.prompt), args.stop_after, args.model, args.yes, args.dry_run)
         for prompt_path, tag in zip(args.prompt, args.prompt_tags):
             cmd = [
@@ -323,7 +407,32 @@ def main():
             _run(cmd, args.dry_run)
             print()
 
-    if 3 in args.steps:
+    # Results still out at the Batch API: steps 3/4 would work on incomplete data.
+    pending = {}
+    if not args.dry_run and (3 in args.steps or 4 in args.steps):
+        pending = {tag: len(pending_batch_files(dir_llm_output / tag)) for tag in args.prompt_tags}
+        pending = {tag: n for tag, n in pending.items() if n}
+    deferred = []
+    if pending:
+        summary = ", ".join(f"{tag}: {n} chunk(s)" for tag, n in pending.items())
+        if args.batch:
+            deferred = [s for s in args.steps if s in (3, 4)]
+            print(f"Batches still in progress ({summary}). Steps {','.join(map(str, deferred))} "
+                  "deferred until all results are in.")
+            print("This machine may be switched off now. Check progress with:")
+            for tag in pending:
+                print(f"  python scripts/02_batch.py status -o {_display(dir_llm_output / tag)}")
+            print("Continue later (collects the results, then runs the remaining steps):")
+            print(f"  {_rerun_command([2] + deferred)}")
+            if args.openai_api_key:
+                print("  (replace *** with your API key, or set OPENAI_API_KEY instead)")
+            print()
+        else:
+            print(f"WARNING: Batch API results still pending ({summary}); "
+                  "steps 3/4 will see incomplete data. Use --batch to collect them first.")
+            print()
+
+    if 3 in args.steps and 3 not in deferred:
         cmd = [
             sys.executable, str(SCRIPTS_DIR / "03_postprocess.py"),
             "-d", *[str(dir_llm_output / tag) for tag in args.prompt_tags],
@@ -336,7 +445,7 @@ def main():
         _run(cmd, args.dry_run)
         print()
 
-    if 4 in args.steps:
+    if 4 in args.steps and 4 not in deferred:
         cmd = [
             sys.executable, str(SCRIPTS_DIR / "04_dashboard.py"),
             "-i", str(dir_enhanced),
@@ -360,6 +469,8 @@ def main():
             ],
             "model": args.model,
             "chunksize": args.chunksize,
+            "llm_mode": "batch" if args.batch else "sync",
+            "steps_deferred": deferred,
         })
         print(f"run_info.json geschrieben nach: {output_root / 'run_info.json'}")
 

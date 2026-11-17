@@ -3,7 +3,8 @@ Shared helpers for the module_fhswf pipeline scripts (scripts/NN_*.py).
 
 Not a pipeline step itself - imported by the numbered scripts for a consistent
 -i/--input handling, path defaults that work regardless of the caller's current
-working directory, and the shared run_info.json manifest writer used by run.py.
+working directory, the shared run_info.json manifest writer used by run.py, and
+the request/response handling shared by 02_process.py and 02_batch.py.
 """
 
 from __future__ import annotations
@@ -121,3 +122,125 @@ def write_run_info(output_dir, info: dict) -> Path:
     long_path(fp).parent.mkdir(parents=True, exist_ok=True)
     long_path(fp).write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     return fp
+
+
+# ---------------------------------------------------------------------------
+# LLM step: shared by 02_process.py (synchronous) and 02_batch.py (Batch API)
+#
+# Both scripts build the request and handle the response with exactly these
+# functions, so a chunk gets the same prompt and the same validation either
+# way, and both write the same 'out_<tag>_<model>_<filename>' files that
+# 03_postprocess.py expects.
+# ---------------------------------------------------------------------------
+
+BATCH_DIR_NAME = "_batches"  # subfolder of a 02 output dir holding 02_batch.py manifests
+
+
+def llm_output_paths(filename, output_dir, tag, model, save_raw):
+    """Returns (output dir, parsed result path, raw response path or None) for one chunk file."""
+    fp_dir_out = Path(output_dir).resolve()
+    fp_out = fp_dir_out / f"out_{tag}_{model}_{filename}"
+    fp_raw_out = None
+    if save_raw:
+        fp_raw_out = fp_dir_out / "_raw" / f"out_{tag}_{model}_{filename.replace('.json', '_raw.json')}"
+    return fp_dir_out, fp_out, fp_raw_out
+
+
+def llm_output_exists(filename, output_dir, tag, model, save_raw, overwrite) -> bool:
+    """True if the chunk is skipped because its (raw) output already exists and --overwrite is not set."""
+    if overwrite:
+        return False
+    _, fp_out, fp_raw_out = llm_output_paths(filename, output_dir, tag, model, save_raw)
+    return long_path(fp_out).exists() or (fp_raw_out is not None and long_path(fp_raw_out).exists())
+
+
+def build_llm_request(fp_in, systemprompt):
+    """
+    Reads one module-chunk JSON file and builds the chat messages for it.
+
+    Returns (messages, expected_count). The user message embeds the chunk file
+    as raw text, so the model sees exactly what 01_preprocess.py wrote.
+    """
+    filename = Path(fp_in).name
+    module_text = long_path(fp_in).read_text(encoding="utf-8")  # read module JSON file as raw text
+    input_modules = json.loads(module_text)
+    if not isinstance(input_modules, list):
+        raise ValueError(f"Input file must contain a JSON array of modules: {filename}")
+
+    expected_count = len(input_modules)
+    module_names = [m.get("modulbezeichnung", "<ohne modulbezeichnung>") for m in input_modules]
+
+    message = (
+        "Bitte analysiere die Module aus der folgenden Modulliste.\n"
+        f"Die Antwort muss exakt {expected_count} Einträge enthalten (genau ein Eintrag pro Modul, gleiche Reihenfolge).\n"
+        f"Modulnamen im Chunk: {module_names}\n\n"
+        f"Modulliste:\n{module_text}"
+    )
+    messages = [
+        {"role": "system", "content": systemprompt},
+        {"role": "user", "content": message},
+    ]
+    return messages, expected_count
+
+
+def save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out=None) -> list:
+    """
+    Saves one model response: the raw text first (if fp_raw_out is given, kept
+    even when parsing fails, for debugging), then the parsed and validated
+    module list as 'out_...' file. Raises ValueError if the response is not
+    a JSON array (or an object with key 'modules') with expected_count entries.
+    Returns the parsed module list.
+    """
+    long_path(Path(fp_out).parent).mkdir(parents=True, exist_ok=True)
+    if fp_raw_out is not None:
+        long_path(Path(fp_raw_out).parent).mkdir(parents=True, exist_ok=True)
+        # Save model text as-is for easier debugging (no extra JSON escaping).
+        long_path(fp_raw_out).write_text(raw, encoding="utf-8")
+
+    parsed = json.loads(raw)
+    if isinstance(parsed, dict) and isinstance(parsed.get("modules"), list):
+        parsed_modules = parsed["modules"]
+    elif isinstance(parsed, list):
+        parsed_modules = parsed
+    else:
+        raise ValueError(
+            "Model output is not a JSON array. "
+            "Expected either a root array or an object with key 'modules' containing an array."
+        )
+
+    if len(parsed_modules) != expected_count:
+        raise ValueError(
+            f"Incomplete output in {filename}: expected {expected_count} modules, got {len(parsed_modules)}. "
+            "Inspect raw output for truncation or prompt non-compliance "
+            "(rerun with --save-raw to keep the raw response for inspection)."
+        )
+
+    long_path(fp_out).write_text(json.dumps(parsed_modules, indent=4, ensure_ascii=False), encoding="utf-8")
+    return parsed_modules
+
+
+def pending_batch_files(output_dir, tag=None, model=None) -> set:
+    """
+    Chunk filenames that 02_batch.py has submitted to the Batch API for this
+    output dir but not yet collected (read from <output_dir>/_batches/batch_*.json),
+    optionally only for batches of the given tag and/or model.
+    Used by 02_batch.py to avoid paying twice for the same chunk and by run.py
+    to decide whether steps 3/4 can run yet.
+    """
+    pending = set()
+    dir_batches = Path(output_dir) / BATCH_DIR_NAME
+    if not long_path(dir_batches).is_dir():
+        return pending
+    for fp in sorted(long_path(dir_batches).glob("batch_*.json")):
+        try:
+            manifest = json.loads(fp.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if (tag is not None and manifest.get("tag") != tag) or (model is not None and manifest.get("model") != model):
+            continue
+        for part in manifest.get("parts", []):
+            # A part counts as pending until 'collect' has processed it, or if it
+            # was never accepted by the API (no batch_id: submit failed half-way).
+            if part.get("batch_id") and not part.get("collected"):
+                pending.update(manifest["requests"][cid]["file"] for cid in part.get("custom_ids", []))
+    return pending

@@ -8,18 +8,22 @@ the raw, unparsed model response is only saved if --save-raw is given, under
 <output>/_raw/. Existing output files are skipped unless --overwrite is set.
 
 Run `python scripts/02_process.py --help` for the full list of command line options.
+For the asynchronous, 50 %-discounted Batch API variant see scripts/02_batch.py;
+both build requests and validate responses with the same functions (_common.py).
 """
 
 import argparse
 import os
-import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from openai import OpenAI
 from pathlib import Path
 
-from _common import collect_input_paths, long_path
+from _common import (
+    build_llm_request, collect_input_paths, llm_output_exists, llm_output_paths,
+    long_path, pending_batch_files, save_llm_result,
+)
 
-DEFAULT_MODEL = "gpt-5-mini"  # e.g. "gpt-5.5" / "gpt-5-mini" / "gpt-4o" / "anthropic/claude-opus-4-8"
+DEFAULT_MODEL = "gpt-6-luna"  # e.g. "gpt-5.5" / "gpt-5-mini" / "gpt-4o"
 DEFAULT_BASE_URL = "https://hub.ki.fh-swf.de/v1"
 
 # ---------------------------------------------------------------------------
@@ -125,22 +129,13 @@ def parse_args() -> argparse.Namespace:
 # Hilfsfunktionen
 # ---------------------------------------------------------------------------
 
-def api_call(model, api_key, base_url, systemprompt, message):
+def api_call(model, api_key, base_url, messages):
     client = OpenAI(api_key=api_key, base_url=base_url)
     raw_response = client.chat.completions.with_raw_response.create(
         model=model,
         #temperature=0,
         timeout=180,
-        messages=[
-            {
-                "role":"system",
-                "content":systemprompt
-            },
-            {
-                "role":"user",
-                "content":message
-            }
-        ]
+        messages=messages,  # built by _common.build_llm_request (same as 02_batch.py)
     )
     response = raw_response.parse()
     call_cost, key_spend = _extract_budget(raw_response.headers)
@@ -192,26 +187,10 @@ def _format_budget_usage(call_cost, key_spend):
     return "BUDGET was: " + " ".join(parts)
 
 
-def _output_paths(filename, output_dir, tag, model, save_raw):
-    fp_dir_out = Path(output_dir).resolve()
-    fp_out = fp_dir_out / f"out_{tag}_{model}_{filename}"
-    fp_raw_out = None
-    if save_raw:
-        fp_raw_out = fp_dir_out / "_raw" / f"out_{tag}_{model}_{filename.replace('.json', '_raw.json')}"
-    return fp_dir_out, fp_out, fp_raw_out
-
-
-def _would_skip_file(filename, output_dir, tag, model, save_raw, overwrite):
-    if overwrite:
-        return False
-    _, fp_out, fp_raw_out = _output_paths(filename, output_dir, tag, model, save_raw)
-    return long_path(fp_out).exists() or (fp_raw_out is not None and long_path(fp_raw_out).exists())
-
-
 def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
                         save_raw, overwrite, systemprompt):
     filename = fp_in.name
-    fp_dir_out, fp_out, fp_raw_out = _output_paths(filename, output_dir, tag, model, save_raw)
+    _, fp_out, fp_raw_out = llm_output_paths(filename, output_dir, tag, model, save_raw)
 
     if long_path(fp_out).exists() and not overwrite:
         print(f"SKIP: {filename} \n-> output already exists: {fp_out}\n(use --overwrite to force)")
@@ -221,49 +200,10 @@ def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
         print(f"SKIP: {filename} \n-> raw output already exists: {fp_raw_out}\n(use --overwrite to force)")
         return None
 
-    module_text = long_path(fp_in).read_text(encoding="utf-8") # read module JSON file as raw text
-    input_modules = json.loads(module_text)
-    if not isinstance(input_modules, list):
-        raise ValueError(f"Input file must contain a JSON array of modules: {filename}")
+    messages, expected_count = build_llm_request(fp_in, systemprompt)
 
-    expected_count = len(input_modules)
-    module_names = [m.get("modulbezeichnung", "<ohne modulbezeichnung>") for m in input_modules]
-
-    message = (
-        "Bitte analysiere die Module aus der folgenden Modulliste.\n"
-        f"Die Antwort muss exakt {expected_count} Einträge enthalten (genau ein Eintrag pro Modul, gleiche Reihenfolge).\n"
-        f"Modulnamen im Chunk: {module_names}\n\n"
-        f"Modulliste:\n{module_text}"
-    )
-
-    long_path(fp_dir_out).mkdir(parents=True, exist_ok=True)
-    if fp_raw_out is not None:
-        long_path(fp_raw_out).parent.mkdir(parents=True, exist_ok=True)
-
-    raw, usage_line, call_cost = api_call(model, api_key, base_url, systemprompt, message)
-    if fp_raw_out is not None:
-        # Save model text as-is for easier debugging (no extra JSON escaping).
-        long_path(fp_raw_out).write_text(raw, encoding="utf-8")
-
-    parsed = json.loads(raw)
-    if isinstance(parsed, dict) and isinstance(parsed.get("modules"), list):
-        parsed_modules = parsed["modules"]
-    elif isinstance(parsed, list):
-        parsed_modules = parsed
-    else:
-        raise ValueError(
-            "Model output is not a JSON array. "
-            "Expected either a root array or an object with key 'modules' containing an array."
-        )
-
-    if len(parsed_modules) != expected_count:
-        raise ValueError(
-            f"Incomplete output in {filename}: expected {expected_count} modules, got {len(parsed_modules)}. "
-            "Inspect raw output for truncation or prompt non-compliance "
-            "(rerun with --save-raw to keep the raw response for inspection)."
-        )
-
-    long_path(fp_out).write_text(json.dumps(parsed_modules, indent=4, ensure_ascii=False), encoding="utf-8")
+    raw, usage_line, call_cost = api_call(model, api_key, base_url, messages)
+    parsed_modules = save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out)
 
     print(f"OK ({len(parsed_modules)} Module analysiert): {filename}")
     print(f"Output saved to: {fp_out}")
@@ -309,14 +249,23 @@ def main():
     if not input_files:
         raise SystemExit(f"No JSON files found in: {args.input_paths}")
 
+    # Chunks submitted via 02_batch.py and not yet collected are skipped, so they're never paid twice.
+    pending = pending_batch_files(args.output, tag=args.tag, model=args.model)
+
     selected = input_files
     if args.stop_after is not None and args.ignore_processed_files:
         selected = [
             fp for fp in input_files
-            if not _would_skip_file(fp.name, args.output, args.tag, args.model, args.save_raw, args.overwrite)
+            if not llm_output_exists(fp.name, args.output, args.tag, args.model, args.save_raw, args.overwrite)
+            and fp.name not in pending
         ]
     if args.stop_after is not None:
         selected = selected[:args.stop_after]
+
+    for fp in selected:
+        if fp.name in pending:
+            print(f"SKIP: {fp.name} \n-> pending in a Batch API job (see: scripts/02_batch.py status -o {args.output})")
+    selected = [fp for fp in selected if fp.name not in pending]
 
     if not selected:
         print("No files selected for processing.")
