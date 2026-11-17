@@ -880,7 +880,8 @@ def _parse_args():
     """ Kommandozeilenoptionen. Ohne Angaben gelten die EINSTELLUNGEN oben. """
 
     parser = argparse.ArgumentParser(
-        description="Baut aus den bewerteten Modulhandbüchern (*_rated.json, Schema ab v0.7) ein eigenständiges HTML-Dashboard."
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter
     )
 
     parser.add_argument("-i", "--input", dest="input_paths", nargs="+", required=True,

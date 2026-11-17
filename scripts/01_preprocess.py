@@ -139,7 +139,7 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
 
     chunks = (len(modules) + chunksize - 1) // chunksize  # Berechnung der Gesamtzahl der Chunks
     for chunk, i in enumerate(range(0, len(modules), chunksize), start=1):
-        chunk_modules = modules[i:i + CHUNKSIZE]
+        chunk_modules = modules[i:i + chunksize]
         file_out = f"{basename}_chunk_{chunk}_of_{chunks}.json"
         fp_out = os.path.abspath(os.path.join(dir_out, file_out))
 
@@ -191,8 +191,8 @@ def modules_to_dataframe(fp_in: str):
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Zerlegt die Modullisten von Modulhandbüchern in Chunks und filtert die Einträge.",
-        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
     )
     parser.add_argument(
         "-i", "--input",

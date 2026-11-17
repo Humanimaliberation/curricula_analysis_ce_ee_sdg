@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
 """
-00_auswahl_modulhandbuecher.py
-=======================
-
-Selects the *current* module handbook per study programme from ``studiengaenge.db``
-and enriches the corresponding ``*-modulliste.json`` with programme-level metadata
-(block ``studiengang_meta``). Module data is not touched.
+Selects the *current* module handbook per study programme from `studiengaenge.db`
+and enriches the corresponding `*-modulliste.json` with programme-level metadata
+(block `studiengang_meta`). Module data is not touched.
 
 Selection rule (taken from the DB, no heuristics):
     modulhandbuch.is_default = 1  AND  studiengang.is_expired = 0
@@ -15,7 +12,7 @@ Metadata and sources
 fachbereich   derived from FH SWF URL path segments (fb_eet, fbiw, e___i, tbw_neu, ...),
               in a fixed priority order (handbook URL > PO URLs > ...), fallback:
               programmes sharing the same PO publication, then the module field
-              ``fachbereich`` in the JSON. The source is stored in ``fachbereich_quelle``.
+              `fachbereich` in the JSON. The source is stored in `fachbereich_quelle`.
 standort      studiengang.locations
 abschluss     studiengang.degree (+ short form, + Bachelor/Master)
 po_*          PO of the handbook (modulhandbuch.fpo_label) AND PO currently in force
@@ -28,14 +25,10 @@ Usage
     python3 scripts/00_auswahl_modulhandbuecher.py \
         --db modules/studiengaenge.db \
         --json-dir modules/json \
-        --out-dir modules/selection
-
-    --in-place          write into --json-dir instead of --out-dir
-    --his-stand DATE    retrieval date of the HISinOne extraction (YYYY-MM-DD)
-    --manifest PATH     CSV overview (default: <out-dir>/aktuelle_modulhandbuecher.csv)
+        --output modules/selection
 
 Standard library only (Python >= 3.9). The script is idempotent: an existing
-``studiengang_meta`` block is replaced.
+`studiengang_meta` block is replaced.
 """
 from __future__ import annotations
 
@@ -495,14 +488,15 @@ def build(args) -> int:
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--db", default="modules/studiengaenge.db")
-    ap.add_argument("--json-dir", default="modules/json")
-    ap.add_argument("--out-dir", default="modules/selection")
-    ap.add_argument("--in-place", action="store_true")
-    ap.add_argument("--his-stand", default=None, help="YYYY-MM-DD")
-    ap.add_argument("--manifest", default=None)
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default="modules/studiengaenge.db", help="path to the SQLite database containing study programs and metadata")
+    ap.add_argument("--json-dir", default="modules/json", help="directory containing JSON module files")
+    ap.add_argument("-o", "--output", default="modules/selection", help="directory to write the selected module handbooks into")
+    ap.add_argument("--in-place", action="store_true", help="write into --json-dir instead of --output")
+    ap.add_argument("--his-stand", default=None, help="date of the HISinOne snapshot (format: YYYY-MM-DD)")
+    ap.add_argument("--manifest", default=None, help="CSV overview (default: <output>/aktuelle_modulhandbuecher.csv)")
     a = ap.parse_args()
-    if not a.in_place and not a.out_dir:
-        a.out_dir = str(Path(a.json_dir).parent / "modulliste_aktuell")
+    if not a.in_place and not a.output:
+        a.output = str(Path(a.json_dir).parent / "modulliste_aktuell")
     sys.exit(build(a))

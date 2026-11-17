@@ -1,0 +1,312 @@
+[
+  {
+    "modulbezeichnung": "Elektronik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Funktion, Aufbau und Verwendung elektronischer Grundbauelemente und Grundschaltungen",
+        "Analyse kleiner linearer und nichtlinearer Schaltungen",
+        "Halbleiterphysik, Dioden und Transistoren",
+        "Design und Aufbau elektronischer Schaltungen"
+      ],
+      "fachgebiete": [1, 2, 3],
+      "begruendung": "Elektronische Bauelemente, Halbleiter und Schaltungen sind Lerngegenstände in Inhalten und Zielen. Sie bilden den fachlichen Kern; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrotechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Wirkungsgrad und Anpassung"
+      ],
+      "r_strategien": [10],
+      "handlungsfelder": [],
+      "begruendung": "Der Wirkungsgrad wird als Inhaltspunkt genannt, aber in den Qualifikationszielen nicht aufgegriffen. Effizienzmaßnahmen sind nicht ausgewiesen; der Aspekt bildet nicht den Kern.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Elektrische Strömungsfelder und elektrische Grundstromkreise",
+        "Berechnung elektrischer Stromkreise und linearer Netzwerke",
+        "Elektrische Energie und elektrische Leistung",
+        "Eigenschaften und Dimensionierung von Kondensatoren"
+      ],
+      "fachgebiete": [1],
+      "begruendung": "Elektrische Felder, Netzwerke und Kondensatoren sind in Inhalten und Zielen verankert. Sie bilden den fachlichen Kern; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrotechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Magnetische Felder und das Induktionsgesetz",
+        "Berechnung einfacher Wechselstromnetze",
+        "Aufbau einfacher Gleich- und Wechselstromschaltungen",
+        "Messung von Spannungen und Strömen"
+      ],
+      "fachgebiete": [1],
+      "begruendung": "Magnetische Felder und Wechselstromnetzwerke sind in Inhalten und Zielen verankert. Sie bilden den fachlichen Kern; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Ereignisbasierte Systeme",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Software- und Ereignisverarbeitung ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Funktionale Sicherheit",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Behandelt werden Softwareentwicklung und Softwarequalität, jedoch ohne dokumentierten Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Entwurf von Schaltnetzen und Schaltwerken mit VHDL",
+        "Funktionsweise programmierbarer Logikblöcke",
+        "PLDs, CPLDs, FPGAs und ASICs"
+      ],
+      "fachgebiete": [3],
+      "begruendung": "Entwurf digitaler Schaltungen und programmierbarer Logik ist in Inhalten und Zielen verankert. Dies bildet den fachlichen Kern; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Integrierte Schaltungen",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele enthalten keinen ausgewiesenen CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Schaltungsauslegung auf Layoutebene inkl. Schaltungsextraktion daraus und Vergleich mit Schaltplan"
+        ],
+        "andock_qualifikationsziele": [
+          "bewerten verschiedene Optionen zur Optimierung einer Schaltung"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Schaltungsoptimierung wird um den Energiebedarf als Bewertungskriterium erweitert. Die zitierten Entwurfs- und Optimierungsinhalte werden entsprechend umgewichtet; das Qualifikationsziel umfasst damit auch die Bewertung der Energieeffizienz. Energieeffizienz ist ein fachüblicher Entwurfsaspekt integrierter Schaltungen.",
+        "r_strategien": [10],
+        "handlungsfelder": [2],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Entwurf integrierter Schaltungen mit Entwicklungswerkzeugen",
+        "Bipolar-, CMOS- und BiCMOS-Schaltungen",
+        "Schaltungsdimensionierung digitaler CMOS-Schaltungen",
+        "Schaltungsauslegung auf Layoutebene und Verifikation"
+      ],
+      "fachgebiete": [3],
+      "begruendung": "Entwurf und Optimierung integrierter Schaltungen sind in Inhalten und Zielen verankert. Sie bilden den fachlichen Kern; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "IT-Sicherheit",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine IT-Sicherheit ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Kolloquium",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Die Arbeitsthemen sind individuell; verbindliche CE-Vorgaben oder CE-Bewertungskriterien fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Themen der Bachelorarbeiten sind individuell; verbindliche E&E-Bezüge oder entsprechende Bewertungskriterien fehlen.",
+      "bezug": null,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Lernstrategien und Einführung in die Technische Informatik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Einführung in die Technische Informatik nennt keine E&E-Produkte, Komponenten oder Prozesse als Lerngegenstand.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

@@ -40,7 +40,8 @@ def parse_args() -> argparse.Namespace:
     has_key = "set" if os.getenv("OPENAI_API_KEY") else "NOT set"
 
     parser = argparse.ArgumentParser(
-        description="Send module JSON files with a system prompt to the LLM API for SDG/CE relevance evaluation."
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
     )
     parser.add_argument(
         "-i", "--input",

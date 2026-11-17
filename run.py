@@ -283,7 +283,7 @@ def main():
         if args.json_dir_in:
             cmd += ["--json-dir", args.json_dir_in]
         if args.selection_dir:
-            cmd += ["--out-dir", args.selection_dir]
+            cmd += ["--output", args.selection_dir]
         _run(cmd, args.dry_run)
         print()
 

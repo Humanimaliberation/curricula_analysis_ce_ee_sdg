@@ -14,6 +14,8 @@ Für CE und SDG werden zudem Anknüpfungspunkte zu den jeweiligen Themenbereiche
 
 ##########
 
+## Projekt Struktur
+
 ```
 run.py                     # ein Aufruf für den kompletten Durchlauf
 README.md
@@ -42,6 +44,8 @@ output/run_<run-tag>/       # ein kompletter Lauf (Default: Zeitstempel, siehe `
   04_dashboard/
 archive/legacy_runs/        # Läufe von vor der Umstellung auf run.py, nicht mehr gepflegt
 ```
+
+## Anwendung der Skripte
 
 Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 
@@ -88,7 +92,11 @@ Abdeckung der JSON-Felder:
 
 Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise abgetrennt (z.B. „LL.M.“, „LfbA“ bleiben im `full_name`). Ob die Zusatzfelder in `01_preprocess` stören, ist ungetestet.
 
-# Überlegungen
+# Sonstiges
+
+##########
+
+## Überlegungen
 
 **Hürden, fehlerhafte Inputdaten, etc.**:
 
@@ -102,7 +110,7 @@ Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise ab
   + Theoretisch für statistische Auswertungen, wenn z.B. nach Fachbereichen oder über alle Module hinweg ausgewertet werden soll, braucht es Infos wie:
     * Dict mit Studiengängen, Fachbereichen, Standorten (ggf. standortübergreifend!), und ein eindeutiges Mapping welche Module in welchen Studiengängen vorkommen. Letzteres ist nicht wirklich machbar, ohne eindeutige Kennung der Module. (Prüfungsnummer???) (Feld `fachbereich` vorhanden, aber oft `null` als Wert, zum Teil inkorrekte Angaben in Input Daten? Beispiel `"fachbereich": "Logistik und Supply Chain Management"` in `cid_20672_doc_Modulhandbuch_WiPsy_Master_berufsbegleitend_2026_05-modulliste.json`)
 
-# Logs
+## Logs
 
 ###### 
 
@@ -110,6 +118,32 @@ Hinweis: Die Logs unten sind ein historisches, chronologisches Protokoll - die d
 verwendeten Skriptpfade/Ordnernamen (`00_xml2json.py`, `00_modulliste_all_20261109/`,
 `systemprompt_ce_v0_8.md`, ...) entsprechen dem Stand VOR der Umstrukturierung vom
 10.11.26 (siehe oben) und werden hier nicht nachträglich umgeschrieben.
+
+## Full Run 17.11.2026, prompts v0.9, gpt-6-luna, modules/selection/
+
+Budget aufgestockt. Anfang: 13,41 $. 
+
+
+
+## Run 17.11.2026, prompts v0.9, gpt-6-luna, eigene Selektion von MHBs
+
+In `modules/demo_selection/`:
+```
+cid_898_his_10937-modulliste.json
+cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste.json
+cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste.json
+cid_20096_his_17252-modulliste.json
+```
+
+Bei den ersten 5 Chunks nicht auf die Kosten geachtet. 
+Beim zweiten Anlauf mit den restlichen Chunks:
+```
+Summary: 29 file(s), 279 module(s) processed, total budget used: $0.0000 (incomplete: budget info missing for some calls)
+Summary: 29 file(s), 279 module(s) processed, total budget used: $0.0000 (incomplete: budget info missing for some calls)
+```
+Credit balance von 3,63 USD runter auf 3,41 USD runter. 
+22 ct für 279 Module und beide Prompts. --> 0,07885 ct pro Modul für beide Prompts. 
+(statt ca. 6,00 ct pro Modul mit gpt-5.5 und beiden prompts v0_9)
 
 ## Run 10.11.2026, prompt v0.8, gpt-5.5 xml2json (exa) + pdfjson datasource selection
 
@@ -235,11 +269,11 @@ Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk ge
 - relativ konstant (Dauer und Kosten je Chunk alle ähnlich)
 - grob Überschlagen: ca. 70 $ für 4000 Module (nur CE & EE Bewertung, ohne SDG)
 
+
+
 # Changelog
 
 ###########
-
-
 
 [16.11.26] Datenquelle aktualisiert: 
 - Alle Modulhandbücher als JSON in `modules/json/` 

@@ -43,7 +43,8 @@ MUSTER_OUT_CHUNK = re.compile(r"^(.+)_chunk_(\d+)_of_(\d+)\.json$") # Erfasst Ba
 # ============================================================
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument(
         "-i", "--input",
         dest="input_paths",
