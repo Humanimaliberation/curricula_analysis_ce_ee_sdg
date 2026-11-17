@@ -1,0 +1,238 @@
+[
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Elektronik und Schaltungsdesign werden behandelt, aber kein Gegenstand eines SDGs; Inhalte und Qualifikationsziele enthalten keinen ausgewiesenen Nachhaltigkeitsaspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlegendes zu Design und Aufbau elektronischer Schaltungen."
+                ],
+                "andock_qualifikationsziele": [
+                    "Analyse und Design setzen sie neben der Schaltungsberechnung auch die Simulation ein."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Energiebedarf und Leistungsverluste werden als zusätzliche Kriterien beim Entwurf und der Simulation elektronischer Schaltungen berücksichtigt; andere Entwurfsaspekte werden dafür umgewichtet. Das bestehende Qualifikationsziel wird um die Berücksichtigung der Energieeffizienz erweitert, ein fachübliches Kriterium des Elektronikdesigns.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wirkungsgrad und Anpassung"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Wirkungsgrad klingt als eigener Inhaltspunkt an; er ist nur in den Inhalten, nicht in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": true,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsgrad und Anpassung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um die Berechnung von Verlusten und Energieeffizienz elektrischer Netzwerke ergänzen; andere Aspekte des Inhaltspunkts werden dafür umgewichtet. Verluste und Wirkungsgrad sind fachübliche Betrachtungsgrößen der Netzwerkanalyse.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Elektrische und magnetische Felder sowie Wechselstromnetzwerke sind technische Grundlagen; ein SDG-Gegenstand oder Nachhaltigkeitsaspekt ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ereignisbasierte Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Ereignisverarbeitung, Architekturen und Anwendungen werden behandelt, aber kein Gegenstand eines SDGs oder Nachhaltigkeitsaspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Zuverlässige und sicherheitskritische Software wird behandelt; ein konkreter SDG-Gegenstand wie Gesundheitsschutz oder Arbeitssicherheit ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Hardwareentwurf und rekonfigurierbare Logik sind technische Fachgegenstände; ein Nachhaltigkeitsaspekt ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Entwurf und Optimierung integrierter Schaltungen sind technische Inhalte; ein Nachhaltigkeitsgegenstand ist nicht ausdrücklich verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf von einfachen Gatterschaltungen mittels Schaltplaneingabe"
+                ],
+                "andock_qualifikationsziele": [
+                    "bewerten verschiedene Optionen zur Optimierung einer Schaltung und deren Umsetzung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Beim Entwurf wird der Energiebedarf als zusätzliches Optimierungskriterium berücksichtigt; andere Optimierungsaspekte werden dafür umgewichtet. Das Qualifikationsziel wird um die Bewertung der Energieeffizienz erweitert, ein fachübliches Kriterium des integrierten Schaltungsentwurfs.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IT-Sicherheit, Kryptografie und Angriffsmodelle werden behandelt, aber kein bestimmter SDG-Gegenstand oder Nachhaltigkeitsaspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Das Kolloquium bezieht sich auf individuell gewählte Bachelorarbeiten; verbindliche Vorgaben zu SDG-Themen oder Nachhaltigkeitskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Lernstrategien und Einführung in die Technische Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Lernstrategien und wissenschaftliches Arbeiten sind Inhalte des Moduls; Bildung selbst wird nicht als SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "modulbezeichnung": "Digitale Produktion",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele fehlen; ein SDG-Bezug ist nicht belegbar.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrische Antriebe",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Umweltfreundliche Energieerzeugung und verlustarme Energieumformung",
+        "Windkraft als Beispiel ökologischer Stromerzeugung"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [],
+      "begruendung": "Windkraft und verlustarme Energieumformung stehen in den Qualifikationszielen, werden in den Inhalten aber nicht ausgeführt und bleiben Beispiele.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Leistungs- und Energiebeziehungen vermittelt."],
+        "andock_qualifikationsziele": ["der stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Behandlung der Leistungs- und Energiebeziehungen können Verluste und Wirkungsgrad als Kriterium für Betrieb und Auslegung ergänzt werden. Das Qualifikationsziel wird um die Berücksichtigung der Energieeffizienz erweitert; sie gehört fachlich zur Auslegung elektrischer Maschinen.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Energieeffizienz in der Produktion",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Energieverbrauchsstrukturen analysieren und Energiemanagementsystemen zuordnen",
+        "Abwärmenutzung und Koppelprozesse",
+        "Prozesswärme und Wärmerückgewinnung",
+        "Energieeffiziente Komponenten"
+      ],
+      "ziele": [7, 12],
+      "kompetenzfelder": [2, 3],
+      "begruendung": "Energieeffizienz und Abwärmenutzung sind zentrale Gegenstände in Inhalten und Qualifikationszielen und prägen die Gesamtausrichtung; der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Messung und Analyse energietechnischer Größen"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Messung und Analyse energietechnischer Größen kann um die Ermittlung der damit verbundenen Treibhausgasemissionen ergänzt werden. Dafür werden Aspekte innerhalb dieses Inhaltspunkts umgewichtet; die Bilanzierung gehört fachlich zum Energiemanagement in Produktionsbetrieben.",
+        "ziele": [13],
+        "kompetenzfelder": [3],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Unfallrisiken durch Fehleinschätzung von Technik und Fahrphysik"
+      ],
+      "ziele": [3],
+      "kompetenzfelder": [],
+      "begruendung": "Unfallrisiken werden in den Qualifikationszielen als Motivation erwähnt, nicht als Inhaltspunkt oder Kompetenzziel ausgeführt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Fahrphysik von 2 Rädern"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Fahrphysik kann um die Betrachtung von Bremsverhalten und Stabilität unter dem Aspekt der Unfallvermeidung ergänzt werden; andere Aspekte dieses Inhaltspunkts werden dafür umgewichtet. Verkehrssicherheit gehört fachlich zur Fahrzeugtechnik.",
+        "ziele": [3],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Finite Elemente",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln FEM und mechanische Berechnungen, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["FE-Ergebnisauswertung und FE-Interpretation"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Ergebnisauswertung kann um die Beurteilung der Ermüdungslebensdauer von Bauteilen ergänzt werden; dafür wird der Inhaltspunkt umgewichtet. Lebensdauerbetrachtungen gehören fachlich zur strukturmechanischen Bauteilauslegung.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Verfahren guter Energieausnutzung",
+        "Umweltverträglichkeit im betrieblichen Einsatz",
+        "Wirtschaftlichkeit von Fügeverfahren"
+      ],
+      "ziele": [7, 9, 12],
+      "kompetenzfelder": [2],
+      "begruendung": "Energieausnutzung und Umweltverträglichkeit werden in den Inhalten behandelt, aber in den Qualifikationszielen nicht ausdrücklich als Kriterien verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Verfahren guter Energieausnutzung, Automatisierbarkeit/Wirtschaftlichkeit und Umweltverträglichkeit gelegt."],
+        "andock_qualifikationsziele": ["Einsatzmöglichkeit von Fügeverfahren beurteilt werden können."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Beurteilung der Einsatzmöglichkeiten werden Energieausnutzung und Umweltverträglichkeit als Auswahlkriterien ergänzt; dafür wird der Inhaltspunkt umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Auswahl von Fügeverfahren gehören.",
+        "ziele": [7, 9, 12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen des Leichtbaus",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Leichtbau, Werkstoffauswahl und Kostenmodelle sind beschrieben, aber kein SDG-Gegenstand; aus Leichtbau allein folgt kein Nachhaltigkeitsbezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Kriterien für deren Auswahl."],
+        "andock_qualifikationsziele": ["eine Werkstoffauswahl für Leichtbau-Komponenten vornehmen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Werkstoffauswahl kann um Recyclingfähigkeit und den Einsatz von Sekundärmaterial ergänzt werden; dafür werden Auswahlkriterien umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Werkstoffauswahl im Produktentwurf gehören.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionselemente 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Konstruktionsmethoden, Festigkeitslehre und Maschinenelemente sind beschrieben, aber kein Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Gestaltungsregeln und kostengerechtes Konstruieren"],
+        "andock_qualifikationsziele": ["einfache Konstruktionen nach wirtschaftlichen und technisch machbaren Kriterien entwickeln"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Gestaltungsregeln können um Reparierbarkeit und eine lange Nutzungsdauer als Kriterien ergänzt werden; dafür wird der Inhaltspunkt umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Konstruktion von Maschinenelementen gehören.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionselemente 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Maschinenelemente und Konstruktionskriterien werden behandelt, aber kein Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Dimensionierung von Wälz- und Gleitlager"],
+        "andock_qualifikationsziele": ["einfache Konstruktionen mit diesen ergänzenden Maschinenelementen nach wirtschaftlichen und technisch machbaren Kriterien entwickeln"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Dimensionierung von Lagern können Wartungsfreundlichkeit und Nutzungsdauer als Kriterien ergänzt werden; dafür wird der Inhaltspunkt umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Auslegung von Maschinenelementen gehören.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionslehre",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Bionik, Leichtbau und Produktbewertung sind genannt, aber kein SDG-Gegenstand wird als Lerngegenstand behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Methoden zur Produktplanung und Aufgabenklärung"],
+        "andock_qualifikationsziele": ["die Grundprinzipien des Konstruierens sowie die Gestaltoptimierung der Produkte"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Produktplanung kann um Anforderungen an Reparierbarkeit und Recyclingfähigkeit ergänzt werden; dafür werden Aspekte innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Produktentwicklung gehören.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "modulbezeichnung": "Softwareprojekt",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Projektthemen sind nicht verbindlich festgelegt; Vorgaben mit SDG-Bezug fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Stochastik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Technisches Englisch",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Qualifikationsziele betreffen Sprachfertigkeiten und technische Kommunikation; Inhalte sind nicht angegeben, ein SDG-Gegenstand ist nicht erkennbar.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "IoT-Anwendungen und technische Protokolle werden behandelt, ohne einen SDG-Gegenstand ausdrücklich zu thematisieren.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Einführung in eingebettete Sensornetze und cyber-physikalische Systeme"
+        ],
+        "andock_qualifikationsziele": [
+          "beurteilen, auszuwählen und für den Entwurf von Anwendungen einzusetzen."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Erweitere die Auswahl und den Entwurf von IoT-Anwendungen um den Energieverbrauch als Kriterium; dafür wird der Inhaltspunkt entsprechend umgewichtet. Energiebedarf ist bei eingebetteten Sensornetzen und der Auswahl von Kommunikationsprotokollen ein fachliches Gestaltungskriterium.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Ausfallsichere Systeme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Zuverlässigkeit und Fehlertoleranz werden als technische Systemthemen behandelt, aber nicht auf SDG-Gegenstände bezogen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierungssysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Grundlagen der Maschinensicherheit",
+        "Grundverständnis der Thematik Maschinensicherheit"
+      ],
+      "ziele": [
+        8
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Maschinensicherheit ist in Inhalten und Qualifikationszielen verankert; sie ist ein Teilthema, nicht der Kern des Moduls.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Grundlagen der Maschinensicherheit"
+        ],
+        "andock_qualifikationsziele": [
+          "Automatisierungssysteme zu entwerfen, zu programmieren und zu testen."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Erweitere den Entwurf um Maschinensicherheit als Gestaltungskriterium; der Inhaltspunkt wird entsprechend gewichtet. Die sichere Auslegung von Automatisierungssystemen gehört zur fachlichen Praxis und unterstützt sichere Arbeitsbedingungen.",
+        "ziele": [
+          8
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Energieeffiziente Integrierte Schaltungen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Entwurf energieeffizienter integrierter Schaltungen",
+        "Senkung statischer und dynamischer Verlustleistung",
+        "Identifikation von Einsparpotentialen und Optimierung der Verlustleistung"
+      ],
+      "ziele": [
+        7
+      ],
+      "kompetenzfelder": [
+        2
+      ],
+      "begruendung": "Energieeffizienz und Verlustleistungssenkung sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Ethisches Hacking",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Hackerparagraph und rechtliche Verantwortung beim Entwickeln von Hacking-Werkzeugen",
+        "Ethische Verantwortung beim Entwickeln von Hacking-Werkzeugen"
+      ],
+      "ziele": [
+        16
+      ],
+      "kompetenzfelder": [
+        6,
+        7
+      ],
+      "begruendung": "Rechtliche und ethische Verantwortung ist in den Qualifikationszielen verankert, aber in den Inhalten nicht ausgeführt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fast Data: Verarbeitung von Ereignisströmen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Patient Monitoring als Anwendungsbeispiel"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [],
+      "begruendung": "Patientenüberwachung klingt als Anwendungsbeispiel in den Inhalten an; die Qualifikationsziele verankern keinen Gesundheitsbezug.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Kompetitive Programmierung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Programmiermethoden und Optimierungsverfahren werden ohne Bezug zu einem SDG-Gegenstand behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]
