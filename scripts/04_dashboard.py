@@ -25,6 +25,15 @@ wird anhand der Daten selbst erkannt (Funktion `_erkenne_bereiche`) und über
 `meta.bereiche` ans Dashboard durchgereicht. Die Vorlage zeigt dann nur die
 dazu passenden Ansichten.
 
+Metadaten des Studiengangs:
+
+Fachbereich, Standort(e), CID und EXA-ID stammen aus dem Feld
+`studiengang_meta` auf Dateiebene (Anreicherung aus studiengaenge.db, siehe
+`_studiengang_metadaten`). Das Dashboard zeigt sie im Modulblatt und bietet
+die vorkommenden Fachbereiche im Schlagwortfilter an; eine feste Liste der
+Fachbereiche gibt es nicht. Abweichende Schreibweisen lassen sich über
+FACHBEREICH_ALIASE vereinheitlichen; die Konsole listet dazu alle Fachbereiche.
+
 Visualisierungen im Dashboard:
 
 A) Module (einzelner Studiengang oder alle Studiengänge):
@@ -111,6 +120,16 @@ Benötigt nur die Python-Standardbibliothek.
 # geprüft (siehe anknuepfung_v0_9.py, eingebunden in _anknuepfung_v09).
 # Ob ein Modul im Schema bis v0.8 oder ab v0.9 vorliegt, wird je ce/sdg-Objekt
 # anhand der vorhandenen Felder erkannt; beide Formate lassen sich mischen.
+#
+# 17.11.26: (Claude) v0.9 - Metadaten des Studiengangs aus `studiengang_meta`:
+# Fachbereich, Standort(e), CID (`course_id`) und EXA-ID (EXA_ID_FELDER) je
+# Studiengang exportiert (neue Funktion _studiengang_metadaten). Der Fachbereich
+# kam bisher aus dem Modulfeld `fachbereich`; das ist meist leer und nennt
+# vereinzelt den Studiengang. Es dient nur noch als Rückfallebene, wenn
+# `studiengang_meta` fehlt, und nur, wenn mindestens die Hälfte der Module
+# denselben Wert nennt. Neu: FACHBEREICH_ALIASE, Übersicht der Fachbereiche in
+# der Konsole, Hinweis bei abweichender CID. Die Seite im Modulhandbuch wird
+# nicht mehr exportiert.
 
 
 import os
@@ -141,6 +160,10 @@ PROMPT_VERSION = "ce v0.8 / sdg v0.8"      # Version(en) des Bewertungsprompts, 
 
 PLATZHALTER_DATEN = "__DASHBOARD_DATEN__"  # Stelle in der Vorlage für die Moduldaten (JSON)
 PLATZHALTER_TITEL = "__TITEL__"            # Stelle in der Vorlage für den Seitentitel
+
+# Metadaten des Studiengangs (Feld `studiengang_meta` auf Dateiebene)
+EXA_ID_FELDER = ("exa_id", "his_id")       # Schlüssel der EXA-ID (HISinOne-Exa); der erste belegte gilt
+FACHBEREICH_ALIASE = {}                    # Schreibweisen vereinheitlichen, z. B. {"E&I": "Elektrotechnik und Informationstechnik"}
 
 # Erlaubte Werte und Codebereiche laut prompt_ce_v0_8.md / prompt_sdg_v0_8.md
 BEWERTBARKEITEN = ["vollstaendig", "eingeschraenkt", "themenoffen"]
@@ -523,7 +546,6 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
     eintrag = {
         "sg": sg_index,
         "name": name,
-        "seite": m.get("seite") if isinstance(m.get("seite"), int) else None,
         "credits": _zahl(m.get("credits")),
         "semester": _text(m.get("studiensemester")),
         "pflicht": pflicht if isinstance(pflicht, bool) else None,
@@ -600,6 +622,55 @@ def _kennung(fp, vergeben):
     return kennung
 
 
+def _studiengang_metadaten(meta, module, fp, meldungen):
+    """
+    Metadaten des Studiengangs für Modulblatt und Schlagwortfilter:
+    Fachbereich, Standort(e), CID und EXA-ID.
+
+    Quelle ist das Feld "studiengang_meta" der Datei. Fehlt dort der
+    Fachbereich, gilt der Wert, den mindestens die Hälfte der Module im Feld
+    "fachbereich" nennt; vereinzelte Angaben dort sind oft Extraktionsfehler
+    (z. B. der Name des Studiengangs). Fehlt die CID, gilt die Nummer im
+    Dateinamen. Standort und EXA-ID haben keine Rückfallebene.
+
+    Rückgabe: dict mit fachbereich, standort (Liste), cid, exa_id
+    """
+
+    meta = meta if isinstance(meta, dict) else {}
+    treffer = re.search(r"cid_(\d+)", os.path.basename(fp))
+    cid_datei = treffer.group(1) if treffer else None
+
+    if not meta:
+        _melde(meldungen, fp, "kein Feld 'studiengang_meta': Standort und EXA-ID fehlen, "
+                              "Fachbereich aus den Modulangaben, CID aus dem Dateinamen")
+
+    fachbereich = _text(meta.get("fachbereich"))
+
+    if not fachbereich:
+        haeufigster = Counter(fb for fb in (_text(m.get("fachbereich")) for m in module) if fb).most_common(1)
+        if haeufigster and 2 * haeufigster[0][1] >= len(module):
+            fachbereich = haeufigster[0][0]
+
+    fachbereich = FACHBEREICH_ALIASE.get(fachbereich, fachbereich)
+
+    if not fachbereich:
+        _melde(meldungen, fp, "kein Fachbereich bekannt; im Schlagwortfilter unter 'ohne Angabe'")
+
+    cid = _text(meta.get("course_id"))
+
+    if cid and cid_datei and cid != cid_datei:
+        _melde(meldungen, fp, f"studiengang_meta.course_id {cid} weicht von der CID im Dateinamen ({cid_datei}) ab")
+
+    standort = meta.get("standort")
+
+    return {
+        "fachbereich": fachbereich,
+        "standort": _texte(standort if isinstance(standort, list) else [standort]),
+        "cid": cid or cid_datei,
+        "exa_id": next((w for w in (_text(meta.get(k)) for k in EXA_ID_FELDER) if w), None),
+    }
+
+
 def _altes_format(module):
     """
     Erkennt Bewertungen im Format vor v0.7 (z.B. `anknuepfpotenzial`, `liste`,
@@ -627,7 +698,7 @@ def _erkenne_bereiche(roh):
 
     ce = sdg = False
 
-    for _fp, _studiengang, module, _nicht_gefunden in roh:
+    for _fp, _studiengang, module, _nicht_gefunden, _meta in roh:
         for m in module:
             ce = ce or isinstance(m.get("ce"), dict) or isinstance(m.get("ee_industrie"), dict)
             sdg = sdg or isinstance(m.get("sdg"), dict)
@@ -695,7 +766,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
             _melde(meldungen, fp, f"Feld 'studiengang' weicht bei {sum(abweichend.values())} von {len(module)} Modulen "
                                   f"vom Namen des Modulhandbuchs ab (z.B. '{beispiel}'); alle Module zählen zu '{studiengang}'")
 
-        roh.append((fp, studiengang, module, daten.get("modules_not_found") or []))
+        roh.append((fp, studiengang, module, daten.get("modules_not_found") or [], daten.get("studiengang_meta")))
 
     bereiche = _erkenne_bereiche(roh)
 
@@ -709,7 +780,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
     studiengaenge = []
     alle_module = []
 
-    for sg_index, (fp, studiengang, module, nicht_gefunden) in enumerate(roh):
+    for sg_index, (fp, studiengang, module, nicht_gefunden, meta) in enumerate(roh):
 
         kennung = _kennung(fp, vergeben)
 
@@ -717,8 +788,6 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
 
         if doppelt:
             _melde(meldungen, fp, "Modulnamen mehrfach vorhanden: " + ", ".join(str(d) for d in doppelt))
-
-        fachbereiche = Counter(fb for fb in (_text(m.get("fachbereich")) for m in module) if fb)
 
         nicht_erfasst = [
             n for n in (_text(x.get("modulbezeichnung")) if isinstance(x, dict) else _text(x) for x in nicht_gefunden) if n
@@ -728,7 +797,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
             "id": kennung,
             "name": f"{studiengang} ({kennung})" if haeufigkeit[studiengang] > 1 else studiengang,
             "datei": os.path.basename(fp),
-            "fachbereich": fachbereiche.most_common(1)[0][0] if fachbereiche else None,
+            **_studiengang_metadaten(meta, module, fp, meldungen),   # fachbereich, standort, cid, exa_id
             "nicht_erfasst": nicht_erfasst,
         })
 
@@ -804,6 +873,20 @@ def _uebersicht(studiengaenge, module, bereiche):
             werte += [_anteil(ist), _anteil(ziel), sum(m.get(b + "_t") == 4 for m in teil)]
 
         zeilen.append(zeile(werte))
+
+    return "\n".join(zeilen)
+
+
+def _fachbereiche(studiengaenge):
+    """
+    Fachbereiche mit der Zahl ihrer Studiengänge, so wie sie im Schlagwortfilter
+    des Dashboards erscheinen. Abweichende Schreibweisen desselben Fachbereichs
+    fallen hier auf und lassen sich über FACHBEREICH_ALIASE vereinheitlichen.
+    """
+
+    zaehlung = Counter(sg["fachbereich"] or "ohne Angabe" for sg in studiengaenge)
+    zeilen = [f"Fachbereiche im Schlagwortfilter ({len(zaehlung)}), mit Zahl der Studiengänge:"]
+    zeilen += [f"  {n:>4}  {fb}" for fb, n in sorted(zaehlung.items(), key=lambda e: e[0].casefold())]
 
     return "\n".join(zeilen)
 
@@ -923,6 +1006,8 @@ if __name__ == "__main__":
         sys.exit(1)
 
     print(_uebersicht(studiengaenge, module, bereiche))
+    print()
+    print(_fachbereiche(studiengaenge))
 
     if meldungen:
         print(f"\nAuffälligkeiten ({len(meldungen)}):")
