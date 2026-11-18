@@ -1,0 +1,227 @@
+[
+  {
+    "modulbezeichnung": "Elektrotechnisches Seminar",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Themen werden semesterweise individuell ausgewählt; verbindliche SDG-bezogene Vorgaben für alle Teilnehmenden sind nicht dokumentiert.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Gefährdungen durch Elektrizität und Sicherheitsroutinen"
+      ],
+      "ziele": [3],
+      "kompetenzfelder": [5],
+      "begruendung": "Elektrische Gefährdungen und Sicherheitsroutinen werden in den Qualifikationszielen genannt, nicht in den Inhalten ausgeführt; sie sind kein Modulschwerpunkt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Realer und idealer Widerstand, Ohmsches Gesetz und Temperaturabhängigkeit."],
+        "andock_qualifikationsziele": ["Sie bewerten die thermische Belastbarkeit von Bauteilen und Leitungen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Temperaturabhängigkeit wird um sichere Betriebsgrenzen und thermische Gefährdungen ergänzt. Das Qualifikationsziel wird um die Bewertung der elektrischen Sicherheit erweitert; thermische Belastbarkeit und sichere Betriebsbedingungen gehören zur elektrotechnischen Praxis.",
+        "ziele": [3],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Energie- und Leistungsberechnungen sind elektrotechnische Grundlagen; Energieeffizienz wird nur in einer separaten Nachhaltigkeitsangabe genannt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Komplexe Leistungsanpassung und Resonanzkreise"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Betrachtung der Leistungsanpassung wird um Energieverluste und Effizienz ergänzt; andere Aspekte dieses Inhaltspunkts werden entsprechend umgewichtet. Energieeffizienz ist ein fachlicher Maßstab bei der Analyse elektrischer Systeme.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Hochfrequenztechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Schaltungen, Bauelemente und Simulation werden ohne Bezug zu einem SDG-Gegenstand behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Kommunikationsnetze 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Netzwerktechnik und Infrastruktur werden behandelt, ohne nachhaltige Infrastruktur oder Energieeffizienz als Gegenstand auszuweisen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Industriekommunikation"],
+        "andock_qualifikationsziele": ["Lösungsarchitekturen für die Vernetzung technischer Systeme vergleichend beurteilen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Beim Vergleich von Kommunikationsarchitekturen wird der Energiebedarf als Beurteilungskriterium ergänzt. Das Qualifikationsziel wird entsprechend erweitert; Energieeffizienz ist ein fachlicher Aspekt der Auslegung und Bewertung von Kommunikationssystemen.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Sensorik und Automatisierung",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [
+        "energieeffiziente Systeme gestalten",
+        "nachhaltige Systeme gestalten"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Energieeffiziente Gestaltung steht in den Qualifikationszielen, ist aber in den konkreten Inhalten nicht ausgeführt; sie ist kein Modulschwerpunkt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Konzeption und Realisierung moderner Sensorsysteme"],
+        "andock_qualifikationsziele": ["Systeme autonomer, energieeffizienter und nachhaltiger zu gestalten."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Konzeption von Sensorsystemen wird deren Energiebedarf als Gestaltungskriterium aufgenommen. Das Qualifikationsziel wird um die gezielte Bewertung und Verringerung des Energiebedarfs erweitert; Energieeffizienz gehört zur fachlichen Systemauslegung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Aluminiumwerkstoffe",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Werkstoffauswahl energetisch, stofflich und nach CO₂-Fußabdruck bewerten"
+      ],
+      "ziele": [7, 12, 13],
+      "kompetenzfelder": [3],
+      "begruendung": "Die Nachhaltigkeitsbewertung ist in den Qualifikationszielen, nicht aber in den Inhalten verankert; sie ergänzt den Werkstoffschwerpunkt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Herstellung von Aluminium"],
+        "andock_qualifikationsziele": ["unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Aluminiumherstellung wird um den Vergleich von Primär- und Recyclingaluminium hinsichtlich Energie- und Materialeinsatz sowie CO₂-Fußabdruck ergänzt. Das Qualifikationsziel wird um Recyclingfähigkeit als Bewertungskriterium erweitert; diese Aspekte gehören fachlich zur Werkstoffherstellung und -auswahl.",
+        "ziele": [7, 12, 13],
+        "kompetenzfelder": [3],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Angewandte Strömungsmechanik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Windkraftanlagen, Leistung und Wirkungsgrad"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Windkraftanlagen und ihre Leistungsmerkmale werden in Inhalten und Qualifikationszielen behandelt; sie sind ein Teilbereich, nicht der Modulschwerpunkt.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Windkraftanlagen: Grundlagen, Leistung, Leistungsfaktor, Wirkungsgrad, Betzsches Gesetz"],
+        "andock_qualifikationsziele": ["legen strömungstechnische Anlagen aus."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Auslegung strömungstechnischer Anlagen wird die Energieeffizienz als Kriterium ergänzt, insbesondere bei Windkraftanlagen. Das Qualifikationsziel wird entsprechend erweitert; Effizienz ist ein fachlicher Maßstab der Auslegung von Windkraftanlagen.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Antriebswirkungsgrade und technische Auswahl werden behandelt, ohne Energieeffizienz als Nachhaltigkeitsgegenstand auszuweisen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Wirkungsgrade"],
+        "andock_qualifikationsziele": ["eine fertigungstechnische Anlage zu planen und umzusetzen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Planung einer fertigungstechnischen Anlage wird Energieeffizienz als Auswahl- und Auslegungskriterium ergänzt. Das Qualifikationsziel wird entsprechend erweitert; Wirkungsgrade sind ein fachlicher Maßstab für die Auswahl von Antrieben.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [
+        "Arbeitsschutz und Gefährdungsbeurteilung",
+        "Gefahrstoffe und biologische Gefährdungen",
+        "Immissionsschutz und Luftreinhaltung",
+        "Klimaerwärmung und Feinstaub",
+        "Rechtsgrundlagen des Arbeits- und Umweltschutzes"
+      ],
+      "ziele": [3, 8, 12, 13],
+      "kompetenzfelder": [2, 5, 6],
+      "begruendung": "Arbeits- und Gesundheitsschutz sowie Umweltbelastungen sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; Zielkonflikte werden nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

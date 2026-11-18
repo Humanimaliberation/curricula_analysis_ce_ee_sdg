@@ -1,0 +1,322 @@
+[
+    {
+        "modulbezeichnung": "Mathematik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Methoden ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronik Projekt Automation 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automation, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "SPS-Programmierung und Hardware-/Buskonfiguration",
+                "Steuerungsprogramme für Technologiestationen",
+                "Montageroboter für den Montageprozess programmieren"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "SPS, Hardwarekonfiguration und Roboterprogrammierung stehen in Inhalten und Zielen; sie prägen das fachspezifische Automatisierungsmodul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronik Projekt Automation 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automation, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "ASI-Bus-, ProfiBus-, Ethernet-Strukturen",
+                "Hardware-/Buskonfigurationen",
+                "Steuerungsprogramme und HMI-Systeme implementieren"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Buskonfiguration, Steuerungsprogramme und HMI stehen in Inhalten und Zielen; sie prägen das fachspezifische Automatisierungsmodul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronikprojekt Embedded Systems",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Verbindliche Projektvorgaben behandeln eingebettete Systeme, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau/Inbetriebnahme eines kompletten Eingebetteten Systems",
+                "Programmierung des eingebetteten Systems",
+                "Messung und Analyse an Inter-Chip-Bus-Systemen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme und ihre Programmierung sind verbindliche Projektgegenstände und werden als Vorkenntnisse vertieft; sie bilden den fachlichen Schwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocomputertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiespar-Modi bei Mikrocomputern"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energiespar-Modi sind als Inhalt genannt, aber nicht in den Zielen verankert; Energieeffizienz ist kein Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bootloader, Energiespar-Modi."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt um die Auswahl und Umsetzung von Energiespar-Modi zur Senkung des Energiebedarfs eingebetteter Systeme ergänzen und innerhalb dieses Themenpunkts umgewichten. Energieeffizienz gehört fachlich zur Entwicklung von Mikrocomputersystemen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Baugruppen und Funktionsabläufe eines Mikrocomputers",
+                "Mikroprozessoren und Peripheriebausteine",
+                "Hardwarenahe Steuer- und Regelungsaufgaben implementieren"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocomputer, Prozessoren und hardwarenahe Programmierung stehen in Inhalten und Zielen und bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modelle und Methoden der Simulation im Betrieb",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungssimulation ist behandelt, aber weder Ressourcen- noch Energieeffizienz als Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Simulation von Fertigungsprozessen wird branchenübergreifend beschrieben, ohne E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Beschichtung, Materialauswahl und Fehlervermeidung sind genannt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Modul behandelt Kunststoffbauteile und Beschichtungen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Operations Research",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Optimierungsverfahren und Produktionsplanung werden behandelt, aber ohne Kreislaufstrategie als Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsplanung und Transportoptimierung sind branchenunabhängig beschrieben, ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Personalmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Personalmanagement und Personalführung sind ohne Bezug zu einer Kreislaufstrategie beschrieben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Personalmanagement wird branchenübergreifend behandelt, ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Definition von Energie, Leistung, Effizienz und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz und Wirkungsgrad werden in den Inhalten genannt, aber nicht als CE-Kompetenz in den Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine physikalische Grundlagen und Messungen werden behandelt, ohne spezifischen E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

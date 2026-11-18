@@ -1,0 +1,217 @@
+[
+  {
+    "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Messtechnik und Sensorik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mobile Arbeitsmaschinen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz",
+        "Ganzkörper- und Hand-Arm-Schwingungen"
+      ],
+      "ziele": [3, 8],
+      "kompetenzfelder": [5],
+      "begruendung": "Ergonomie und Arbeitsschutz sind eigener Inhaltspunkt, aber nicht ausdrücklich in den Qualifikationszielen verankert; sie bilden nicht den Modulschwerpunkt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz (Ganzkörper- und Hand-Arm-Schwingungen)"],
+        "andock_qualifikationsziele": ["grundlegenden Auslegung von mobilen Arbeitsmaschinen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergonomische Belastungen und Arbeitsschutz werden als Kriterien der Auslegung aufgenommen; das bestehende Ziel zur grundlegenden Auslegung wird entsprechend erweitert. Arbeitsschutz und Ergonomie sind etablierte Kriterien der Arbeitsmaschinenkonstruktion.",
+        "ziele": [3, 8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Physik 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Akustik und Schallmessungen sind physikalische Fachgegenstände; gesundheitliche Wirkungen werden nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Physiologische und psychologische Akustik"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Der Inhaltspunkt kann um gesundheitliche Wirkungen von Lärm ergänzt und innerhalb des bestehenden Akustikthemas umgewichtet werden. Die gesundheitliche Wirkung von Schall gehört zum fachlichen Gegenstand der Akustik.",
+        "ziele": [3],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Projektaufgabe ist nicht thematisch festgelegt; verbindliche Nachhaltigkeitsvorgaben oder -kriterien fehlen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Eine Aufgabe der Fertigungstechnik wird bearbeitet"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 1,
+        "vorschlag": "Bei der unverbindlichen Themenvergabe können auch Aufgaben zu ressourcenschonender Fertigung gewählt werden; die übrigen Projektaufgaben bleiben möglich. Ressourceneffizienz ist ein fachlicher Gegenstand der Fertigungstechnik.",
+        "ziele": [12],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Regelungsanalyse und -entwurf sind beschrieben, Energieeffizienz jedoch nicht in Inhalten oder Qualifikationszielen verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Optimierung von Regelkreisen"],
+        "andock_qualifikationsziele": ["Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Energieeffizienz kann als weiteres Kriterium der Regelkreisoptimierung aufgenommen und das bestehende Ziel zur Reglerauswahl und -dimensionierung entsprechend erweitert werden. Energieeffiziente Regelung ist ein fachliches Auslegungskriterium der Regelungstechnik.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Robotik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Sicherheitssysteme von Robotern"
+      ],
+      "ziele": [8],
+      "kompetenzfelder": [2],
+      "begruendung": "Sicherheitssysteme von Robotern sind als eigener Inhaltspunkt genannt, aber nicht ausdrücklich in den Qualifikationszielen verankert; sie bilden nicht den Modulschwerpunkt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Sicherheitssysteme von Robotern"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Der Inhalt zu Sicherheitssystemen kann um Schutzmaßnahmen und Risikominderung bei Roboteranwendungen ergänzt und innerhalb dieses Themenpunkts umgewichtet werden. Robotersicherheit ist ein etablierter Gegenstand der industriellen Robotik.",
+        "ziele": [8],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Spritzgießwerkzeuge",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Kunststoffe, Spritzgießen und Werkzeugauslegung sind Fachgegenstände; ein Nachhaltigkeitsaspekt wird nicht ausdrücklich behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Kunststoffe, Spritzgießprozess, werkstoffliche Grundlagen"],
+        "andock_qualifikationsziele": ["Spritzgießwerkzeuge (Konstruktion, Auslegung)"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Auslegung kann um Anforderungen an die Verarbeitung von Rezyklaten ergänzt und das bestehende Ziel zur Konstruktion und Auslegung entsprechend erweitert werden. Werkstoffverarbeitung und Werkzeugauslegung gehören zum Fachgebiet des Spritzgießens.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Strömungsmechanik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Strömungsberechnungen und Pumpenkennlinien sind beschrieben; Energieeffizienz ist nicht ausdrücklich in Inhalten oder Qualifikationszielen verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Pumpen und deren Kennlinien"],
+        "andock_qualifikationsziele": ["wählen passende Pumpen aus."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Energieeffizienz kann als Kriterium der Pumpenauswahl ergänzt und das bestehende Ziel zur Auswahl passender Pumpen erweitert werden. Wirkungsgrad und Energiebedarf sind fachübliche Kriterien der Pumpenauslegung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

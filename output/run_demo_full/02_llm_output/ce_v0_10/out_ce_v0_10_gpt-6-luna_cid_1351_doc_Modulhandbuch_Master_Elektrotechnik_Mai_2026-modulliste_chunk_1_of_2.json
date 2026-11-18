@@ -1,0 +1,300 @@
+[
+    {
+        "modulbezeichnung": "Computer Aided Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln CAD- und FEM-Werkzeuge, aber keine CE-Strategie. Eine mögliche Ressourcensenkung durch deren Nutzung ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "CAD und FEM werden als allgemeine Ingenieurwerkzeuge behandelt; ein Bezug zu E&E-Produkten, -Komponenten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Signalverarbeitungsverfahren, aber keine CE-Strategie. Eine mögliche Energie- oder Ressourcensenkung ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitale Signalverarbeitung, Filterentwurf und Signalverarbeitungsprozesse"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung und Filter werden in Inhalten und Zielen als fachliche Kompetenzen behandelt. Sie prägen das Modul, ohne dass weitere fachübergreifende Perspektiven ausgewiesen sind.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Embedded Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Entwurf und Ausfallsicherheit eingebetteter Systeme, aber keine CE-Strategie oder Kreislaufwirkung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurf, Architektur und Ausfallsicherheit eingebetteter Systeme"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme sind in Inhalten und Zielen als eigener Lerngegenstand verankert und bilden den Kern. Eine fachübergreifende Ausrichtung ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Höhere Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Methoden und deren Anwendungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Signalverarbeitung und Systemtheorie werden als Anwendungsbeispiele mathematischer Methoden genannt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kommunikationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Kommunikationssysteme und Übertragungstechniken, aber keine CE-Strategie oder Kreislaufwirkung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Drahtgebundene und drahtlose Kommunikationssysteme",
+                "Modulations-, Multiplex- und Codierungsverfahren",
+                "Mobilfunk, WLAN und 5G"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationssysteme und zugehörige Übertragungsverfahren sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt. Eine fachübergreifende Ausrichtung ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Masterarbeit incl. Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Themenwahl ist offen; verbindliche CE-Vorgaben oder Bewertungskriterien für alle Arbeiten sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bekanntes Thema aus der Elektrotechnik unter neuen Aspekten"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnik wird als möglicher Themenbereich genannt; die individuelle Themenwahl verankert keine Kompetenz in einem bestimmten E&E-Fachgebiet.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Personalführung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Personalführung und Führungsinstrumente, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Personalführung wird allgemein behandelt; ein Bezug zu E&E-Produkten, -Komponenten, -Prozessen oder deren Wertschöpfungskette ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Praxisprojekt",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die konkrete Projektaufgabe ist individuell; verbindliche CE-Vorgaben oder CE-bezogene Bewertungskriterien für alle Projekte sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Projektaufgabe ist individuell und nur allgemein ingenieurwissenschaftlich festgelegt; verbindliche E&E-Themen oder -Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Qualitätsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Qualitätsmanagement und Prozesskontrolle, aber keine CE-Strategie. Eine Verringerung von Ausschuss oder Materialeinsatz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Qualitätsmanagement wird allgemein behandelt; ein Bezug zu E&E-Produkten, -Komponenten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Themen sind individuell; verbindliche CE-Vorgaben oder Bewertungskriterien für alle Seminararbeiten sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Themen aus elektronischen oder elektrotechnischen Systemen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektronische und elektrotechnische Systeme sind mögliche Themenbereiche in Inhalten und Zielen; die individuelle Themenwahl legt kein bestimmtes E&E-Fachgebiet fest.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "modulbezeichnung": "Advanced Manufacturing im Kontext von Industrie 4.0",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": ["Umwelt- und Arbeitsschutz im Bereich AM"],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Umweltschutz wird nur allgemein in den Inhalten genannt; eine R-Strategie oder ein CE-Aspekt in den Zielen fehlt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Grundlagen des 'Additive Manufacturing (AM)'"],
+        "andock_qualifikationsziele": ["ausgewählte innovative Fertigungsprozesse technisch und wirtschaftlich zu beurteilen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die AM-Grundlagen um materialeffiziente Prozessgestaltung und die Verringerung von Materialausschuss. Erweitere die Beurteilungskompetenz um den Materialeinsatz; dafür werden Aspekte innerhalb des bestehenden Inhaltspunkts umgewichtet. Materialeffizienz ist eine fachübliche Bewertungsdimension additiver Fertigungsverfahren.",
+        "r_strategien": [2],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Fertigungsverfahren und AM sind allgemein beschrieben, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Angewandte Statistik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln statistische Methoden und technische Aufgabenstellungen ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Technische Aufgabenstellungen und Datenanalyse werden allgemein behandelt; ein Bezug zur E&E-Industrie ist nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierung in der Kunststoffverarbeitung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Qualitätsüberwachung und Kunststoffverarbeitung werden behandelt, aber keine Kreislaufstrategie als eigener Lerngegenstand oder Ziel ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Automatisierungsbereiche der Kunststoffverarbeitung (Handhabungstechnik/Robotik, Materialtransport und Qualitätsüberwachung)"],
+        "andock_qualifikationsziele": ["Automatisierungslösungen für unterschiedliche Bereiche der Kunststoffverarbeitung aufzubauen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Qualitätsüberwachung um die Verringerung materialbedingter Ausschüsse in Kunststoffprozessen; gewichte dafür den bestehenden Inhaltspunkt um. Erweitere die Kompetenz zum Aufbau von Automatisierungslösungen um das Kriterium Materialeinsatz. Ausschussvermeidung ist eine fachübliche Ressourceneffizienzdimension der Kunststoffverarbeitung.",
+        "r_strategien": [2],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Sensoren und Aktorik in Automatisierungssystemen", "Steuerungen, Regler und Bussysteme", "Automatisierung und Qualitätsüberwachung in Kunststoffprozessen"],
+      "fachgebiete": [6, 8],
+      "begruendung": "Sensoren, Aktorik und Automatisierungssysteme stehen in Inhalten und Zielen; sie sind ein Teil, nicht der Kern der Kunststoffverarbeitung.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierungstechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Sensorik, Steuerung und Programmierung werden ohne Bezug zu einer Kreislaufstrategie behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Sensoren und deren Anbindung an SPSen", "Digitaltechnik und programmierbare Steuerungen", "Messung mechanischer Größen und Temperatur"],
+      "fachgebiete": [6, 8],
+      "begruendung": "Sensorik und Steuerungstechnik sind in Inhalten und Zielen verankert und prägen das Modul; ein branchenübergreifender Fokus ist nicht ausgewiesen.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierungstechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Wartbarkeit von Programmcode und funktionale Sicherheit werden behandelt, aber nicht mit einer Kreislaufstrategie verknüpft.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Automatisierungssysteme und SPS-Programmierung", "Funktionale Sicherheit von Maschinensteuerungen"],
+      "fachgebiete": [6],
+      "begruendung": "Automatisierungssysteme und Maschinensteuerungen sind in Inhalten und Zielen verankert; sie prägen das Modul, ohne einen ausdrücklich branchenübergreifenden E&E-Fokus.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Bachelorarbeit",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Das Thema wird individuell festgelegt; verbindliche thematische Vorgaben mit CE-Bezug sind nicht genannt.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Das Thema wird individuell festgelegt; verbindliche thematische Vorgaben mit Bezug zur E&E-Industrie sind nicht genannt.",
+      "bezug": null,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "CAD 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Modellierung, Baugruppen und Produktdaten werden behandelt, ohne eine Kreislaufstrategie als Lerngegenstand oder Ziel auszuweisen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "CAD, Baugruppenmodellierung und Produktdaten sind allgemein beschrieben, ohne Bezug zu E&E-Produkten oder deren Fertigung.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "CAD 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Baugruppen, Blechteile und Produktfertigungsinformationen werden behandelt, aber nicht unter Kreislaufgesichtspunkten.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die CAD-Methoden und Produktdokumentation sind branchenneutral beschrieben; ein Bezug zur E&E-Industrie fehlt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Cyber Physische Systeme",
+    "bewertbarkeit": "eingeschraenkt",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Produktlebenszyklen werden als geplanter Themenbereich genannt, aber nicht mit einer Kreislaufstrategie verbunden.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Geplante CPS-, Vernetzungs- und KI-Themen nennen keine konkreten E&E-Produkte, Komponenten oder Prozesse; die Ziele bleiben allgemein.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Digitale Bildverarbeitung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Industrielle Bildverarbeitung und Komponentenauswahl werden behandelt, ohne Bezug zu Kreislaufstrategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Auswahl von Kamera, Optik und Beleuchtung", "Kamera- und Objektivtypen für industrielle Bildverarbeitung"],
+      "fachgebiete": [8],
+      "begruendung": "Kamera- und Bildverarbeitungskomponenten stehen in Inhalten und Zielen; die Auswahlkompetenz ist Teil, nicht Kern des Moduls.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  }
+]

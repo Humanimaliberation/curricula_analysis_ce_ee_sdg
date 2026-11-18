@@ -1,0 +1,172 @@
+[
+  {
+    "modulbezeichnung": "Computer Aided Engineering",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "3 SWS (2 SWS Vorlesung und 1 SWS Übung)",
+    "qualifikationsziele": "Die Studierenden können mit einem CAD-Programm und einem Finite-Elemente-Programm umgehen, selbstständig rechnergestützte Modelle erstellen und Berechnungs- und Analysemöglichkeiten wissenschaftlich fundiert auf Ingenieurfragestellungen anwenden. Sie können die Grenzen der verfügbaren Tools beurteilen und die Relevanz durchgeführter Analysen begründet darstellen und bewerten.",
+    "inhalte": "Historie des Computer Aided Engineering; Übersicht der gebräuchlichsten Tools; Bedienung und Nutzungsumfang von CAD-Tools; Grundlagen der Finite-Elemente-Verfahren; Bedienung und Nutzungsumfang von FEM-Tools; Interpretation und Weiterverwendung ermittelter Informationen.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": "Pflichtmodule",
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "Keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Digitale Signalverarbeitung",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "3 SWS (2 SWS Vorlesung und 1 SWS Übung)",
+    "qualifikationsziele": "Absolventinnen und Absolventen verstehen die Grundlagen der digitalen Signalverarbeitung und entwickeln eigenständig praxisrelevante Anwendungen. Sie generieren und visualisieren diskrete Signale im Zeit- und Frequenzbereich mit MATLAB und verstehen das Unschärfe- und Symmetrieprinzip sowie lineare und nichtlineare Prozesse und Übertragungsstrecken. Sie kennen anspruchsvolle Verfahren wie die Kurzzeitspektralanalyse und deren Einsatz, reflektieren deren Ergebnisse kritisch und leiten wissenschaftlich fundierte Maßnahmen ab. Komplexe Signalverarbeitungsprozesse wie Digitalisierung, Fourier-Transformation, Fensterung, Filterung, Korrelation und Modulation werden anwendungsorientiert mit MATLAB und SIMULINK nachgebildet und simuliert. Digitale Filter werden methodisch entworfen und eingesetzt. Die Absolventinnen und Absolventen eignen sich selbstgesteuert neues Wissen und Können an.",
+    "inhalte": "- MATLAB und zeitdiskrete Signale: transiente Signale, periodische Funktionen, Rauschsignale, Tonleitern und Hüllkurvenbewertungen, Aufnahme und Wiedergabe ein- und mehrkanaliger Audiosignale.\n- Ideale Abtastung: Deltafunktion, Deltakamm, Abtasttheorem, Über- und Unterabtastung, Quantisierungsrauschen.\n- Diskrete Fourier-Transformation (DFT): Eigenschaften, Leakage-Effekte, Gibbsches Phänomen, FFT-Algorithmen, Zero-Padding, Fensterfunktionen.\n- Kurzzeitspektralanalyse: Klirrfaktor, nichtlineare Übertragungssysteme, Spektralauflösung, Spektrogramm, Anwendungen und Beispiele.\n- Stochastische Signale: Zufallsprozesse, Auto- und Kreuzkorrelation, Kovarianzfunktionen, Methoden der Spektralanalyse.\n- Faltung und Anwendung in LTI-Systemen: Formen der Faltung, lineare zeitinvariante Systeme, Z-Transformation und ihre Darstellung, digitale Filter.\n- Konstruktion und Eigenschaften rekursiver und nicht rekursiver Filter: FIR- und IIR-Filter, direkte Formen, Serien- und Parallelformen, Systeme zweiter Ordnung, minimal- und linearphasige Systeme, Allpässe, spezielle IIR-Filter.\n- Rechnerunterstütztes Filterdesign mit MATLAB FilterDesigner: Entwurfsmethoden, Stabilitätsverhalten, Pol- und Nullstellenverteilung, Impuls- und Sprungantworten, Signallaufzeiten, Rechengenauigkeit.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "Keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Embedded Systems",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "2 SWS Vorlesung und 1 SWS Übung (als Lehrbrief); Übung in Präsenz",
+    "qualifikationsziele": "Die Studierenden kennen die Einsatzgebiete von eingebetteten Systemen, insbesondere solchen mit Echtzeitanforderungen und/oder beschränkten Systemressourcen, und die daraus resultierenden Anforderungen an deren Entwurf. Sie kennen die grundlegenden Software-Strukturen solcher Systeme und können sie je nach Anforderungsprofil einsetzen. Sie bewerten eingebettete Systeme hinsichtlich ihrer Ausfallsicherheit und entwerfen Ansätze zur Verbesserung.",
+    "inhalte": "Grundlagen von Echtzeitsystemen; Entwurfstechniken und Modellierung eingebetteter Systeme; Architektur und Eigenschaften von Echtzeitbetriebssystemen; Tasks und Taskscheduling unter Echtzeitbedingungen; Ressourcen- und Aktivitätensynchronisation, Verklemmungsfreiheit; Interrupts unter Echtzeitbedingungen; Echtzeitkommunikation (lokal und verteilt); Grundlagen der Ausfallsicherheit.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "Keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Höhere Mathematik",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "2 SWS Vorlesung und 1 SWS Übung (als Lehrbrief)",
+    "qualifikationsziele": "Die Studierenden verfügen über vertiefte Kenntnisse der Ingenieurmathematik und sind in der Lage, Methoden der höheren Mathematik sinnvoll anzuwenden. Sie können komplexe ingenieurwissenschaftliche Aufgabenstellungen selbstständig mathematisch lösen und die Ergebnisse kritisch hinterfragen.",
+    "inhalte": "Vertiefung der elementaren Wahrscheinlichkeitsrechnung; Fourier-Transformationen mit Anwendungen in der digitalen und statistischen Signalverarbeitung; Laplace-Transformationen mit Anwendungen in der Systemtheorie.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Kommunikationssysteme",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "2 SWS Vorlesung und 1 SWS Übung als Lehrbrief; 1 SWS Übung in Präsenz; Praktikum à 2 h",
+    "qualifikationsziele": "Die Studierenden verstehen und wenden die Begriffe und Grundlagen drahtgebundener und drahtloser Kommunikationssysteme an und können sie teilweise analysieren. Sie kennen Eigenschaften und Verhalten leitungsgebundener und drahtloser Übertragungsstrecken und nutzen sie anwendungsbezogen. Sie verstehen Formen, Strukturen und Einsatzgebiete analoger und insbesondere digitaler Kommunikationssysteme. Sie kennen und nutzen analoge und insbesondere digitale Modulationsverfahren und Multiplextechniken und passen diese selbstständig an konkrete Forschungsfragestellungen an.",
+    "inhalte": "Übertragungsmedien: Kupferleitungen in Telekommunikation und Rechnernetzen, Hohlleiter, Lichtwellenleiter, Ausbreitungsbedingungen und Antennen bei drahtloser Übertragung. Übertragungstechniken: Gabelübertrager, Multiplex-, Modulations- und Codierungsverfahren, plesiochrone und synchrone digitale Hierarchie. Mobilfunk-Kommunikation: GSM, UHF-Mobilfunkkanal, zellulare Netze, Sicherheitsdienste, Burstformen, Verbindungsabläufe. UMTS: Systemarchitektur, Spreizspektrumtechnik, Scrambling, Signalsynthese, Übertragungsmodi. LTE: mobile Datennetze wie GPRS, EDGE, HSPA und HSPA+, OFDMA, Mehrantennensysteme, Scheduling, LTE Advanced. WLAN: Standards, ISM-Band, Modulationsverfahren, Physical Layer, Medium Access Layer, MIMO-Systeme, 5. WLAN-Generation. 5G: Ausblicke.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "Keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Masterarbeit incl. Kolloquium",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Die Masterarbeit zeigt, dass die Kandidatin oder der Kandidat befähigt ist, innerhalb einer vorgegebenen Frist eine Aufgabe aus dem Bereich der angewandten, industriellen Forschung und Entwicklung selbstständig mit anwendungsbezogenen wissenschaftlichen und fachpraktischen Methoden zu bearbeiten. Die Studierenden haben Fähigkeiten zur Analyse und Strukturierung komplexer technischer Aufgabenstellungen. Sie können selbstständig unter Anwendung wissenschaftlicher Erkenntnisse und Methoden Problemlösungen für technische Projekte entwickeln und die erzielten Ergebnisse prägnant nach wissenschaftlichen Grundsätzen schriftlich darstellen. Im Kolloquium werden erarbeitete Ergebnisse, ihre fachlichen und fachübergreifenden Grundlagen und Zusammenhänge sowie ihre Bedeutung für die Praxis mündlich dargestellt. Das Kolloquium ergänzt die Masterarbeit und wird selbstständig bewertet.",
+    "inhalte": "Die Masterarbeit ist eine eigenständige Untersuchung oder betrachtet ein bekanntes Thema aus der Elektrotechnik unter neuen Aspekten. Sie soll zeigen, dass das im Studium vermittelte Wissen sowie wissenschaftliche Erkenntnisse und Methoden vorzugsweise anwendungsbezogen und ingenieurmäßig in verwertbare technische Ergebnisse umgesetzt werden können. Üblicherweise handelt es sich um eine anwendungsorientierte Arbeit; auch die Bearbeitung einer theoretischen Fragestellung ist möglich. Die Thesis sollte folgende Teilelemente beinhalten: Einführung in die Aufgabenstellung; physikalisch-technische Grundlagen und aktueller Stand der Technik; Analyse und konzeptioneller Lösungsansatz; Systemmodellierung; Realisierung; Verifikation und messtechnische Überprüfung; Bewertung der Ergebnisse. Die Arbeit wird in einer nach wissenschaftlichen Grundsätzen erstellten Dokumentation beschrieben. Umfang: etwa 50 Seiten à 50 Zeilen, ohne Bilder, Tabellen und Anhänge.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Personalführung",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "3 SWS (2 SWS Vorlesung und 1 SWS Übung)",
+    "qualifikationsziele": "Die Studierenden können Personalführung definieren, kritisch reflektieren und von Unternehmensführung abgrenzen. Sie erläutern Grundlagen von Kommunikationsprozessen und wenden diese in Führungssituationen zielgerichtet an. Sie erläutern und nutzen Führungsinstrumente und Führungsmodelle, wenden Ansätze und Ergebnisse der Führungsforschung auf praktische Führungsfälle an und lösen anspruchsvolle Führungsfälle anhand der theoretischen Grundlagen der Führungslehre. Sie reflektieren ihre Ergebnisse kritisch, erleben und praktizieren kollegiale Beratung und entwickeln ein eigenes Führungsverständnis auf der Basis ethischer Überlegungen.",
+    "inhalte": "Bedeutung von Personalführung; begriffliche Grundlegung Personalführung und Personallebenszyklus; Rollenverständnis Personalführung einschließlich ethischer Grundlagen; menschliche Motivation; Personalbeschaffung; Personalführungsinstrumente; Personalführungsmodelle; Personalführungsverhalten; Personalführungstheorien; Personalentwicklung.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "Keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Praxisprojekt",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Die Studierenden bearbeiten und lösen im Praxisprojekt technisch-wissenschaftliche Aufgabenstellungen. Dabei weisen sie Methoden- und Lösungskompetenz für anwendungsbezogene, ingenieurwissenschaftliche, industrielle Forschungs- und Entwicklungsaufgaben nach. Der fachliche Inhalt des Projekts orientiert sich am späteren beruflichen Tätigkeitsbereich.",
+    "inhalte": "Bearbeitung einer ingenieurwissenschaftlichen Aufgabenstellung in einem Unternehmen oder einer Institution unter Anwendung grundlegender wissenschaftlicher Erkenntnisse und Methoden aus der industriellen Forschung und Entwicklung. Monatliche Zwischenberichte von etwa 5 Seiten à 50 Zeilen sowie ein Abschlussbericht von etwa 40 Seiten à 50 Zeilen, jeweils ohne Bilder, Tabellen und Anhänge.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "keine"
+    ]
+  },
+  {
+    "modulbezeichnung": "Qualitätsmanagement",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "3 SWS",
+    "qualifikationsziele": "Die Studierenden können vertieftes Fachwissen zu Zielen, Aufbau und Einführung eines Qualitätsmanagementsystems nach ISO 9000ff erläutern und anwenden. Sie kennen die grundlegenden Zusammenhänge zwischen Qualität und Kosten. Sie können den Einsatz grundlegender Werkzeuge und Methoden des Qualitätsmanagements, unter anderem aus der statistischen Prozesskontrolle und Prüfmittelüberwachung, weitgehend selbständig planen und durchführen. Sie kennen die Grundlagen von Total Quality Management und Six Sigma.",
+    "inhalte": "Selbststudium: Qualität und Kosten; Prozessorientierung und ISO 9001, Zertifizierung; statistische Prozesskontrolle und Anforderungen an Prüfmittel; Tools des Qualitätsmanagements; Total Quality Management und Six Sigma. Präsenzlehre: Diskussion der Begrifflichkeiten; Beispiele zur Prozess- und Messmittelanalyse und Dokumentation; Problemlösungen aus der Praxis der Studierenden; Entwicklung des Ablaufs einer typischen Auditierung bzw. Zertifizierung.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "Bachelorstudiengänge Verbundstudium Wirtschaftsingenieurwesen und Maschinenbau"
+    ]
+  },
+  {
+    "modulbezeichnung": "Seminar",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Die Studierenden haben sich selbständig unter Anwendung wissenschaftlicher und fachpraktischer Grundlagen und Methoden in ein aktuelles Thema aus mindestens einem der Bereiche industrieller Forschung und Entwicklung elektronischer, medizintechnischer, automatisierungstechnischer oder elektrotechnischer Systeme eingearbeitet. Sie haben dazu eine kompakte Dokumentation erarbeitet und diese in einem Vortrag präsentiert. Dabei haben sie Kompetenz zur Analyse komplexer technischer Zusammenhänge sowie Handlungs- und Entscheidungskompetenz entwickelt. Zudem haben die Studierenden Kommunikations-, Präsentations- und Teamfähigkeiten verbessert sowie komplexe technische Aufgabenstellungen strukturiert und konzeptioniert.",
+    "inhalte": "Aktuelle technische Themenbereiche aus der industriellen Forschung und/oder Entwicklung elektronischer, medizintechnischer, automatisierungstechnischer oder elektrotechnischer Systeme werden erarbeitet und diskutiert. Teilschritte der Seminararbeit: Einarbeitung, Analyse, aktueller Stand der Technik, Strukturierung, Konzeptionierung, Dokumentation und Vortrag.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Masterstudiengang Elektrotechnik (berufsbegleitendes Verbundstudium)",
+      "keine"
+    ]
+  }
+]

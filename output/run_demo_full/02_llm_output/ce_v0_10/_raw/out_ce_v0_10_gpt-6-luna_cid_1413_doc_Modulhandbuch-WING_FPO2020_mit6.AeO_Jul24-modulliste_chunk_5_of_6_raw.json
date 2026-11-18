@@ -1,0 +1,282 @@
+[
+  {
+    "modulbezeichnung": "Fertigungsverfahren 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Energie wird als Bewertungsaspekt genannt, aber keine Energieeffizienz oder andere R-Strategie behandelt. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Erweiterung der Verfahren zur Bearbeitung metallischer Werkstoffe"],
+        "andock_qualifikationsziele": ["Einsatzmöglichkeiten bewerten"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Bewertung metallischer Fertigungsverfahren um Materialeffizienz und Ausschussreduktion; andere Aspekte des Inhaltspunkts werden umgewichtet. Erweitere das Ziel um diese Bewertungskriterien, die in der Fertigungstechnik fachlich etabliert sind.",
+        "r_strategien": [2],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Fertigung von Elektronikschaltungen und Löten"],
+      "fachgebiete": [11],
+      "begruendung": "Die Fertigung von Elektronikschaltungen ist ein eigener Inhaltspunkt, aber nicht in den Qualifikationszielen verankert. Sie bildet nicht den Kern des Moduls.",
+      "bezug": 2,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Elektrische Systeme, Maschinen und Leistungsbeziehungen sind Fachgegenstände, aber keine CE-Strategie wird behandelt. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Wechselstrom- und Drehstromnetze", "Transformatoren und elektrische Maschinen", "Leistungsbeziehungen in Wechselstromnetzen"],
+      "fachgebiete": [1, 4, 5],
+      "begruendung": "Elektrotechnische Systeme und Maschinen sind in Inhalten und Zielen verankert. Sie prägen das Modul, das fachlich auf Elektrotechnik ausgerichtet ist.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Innovationsmanagement",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Innovation und deren betriebswirtschaftliche Verwertung werden behandelt, jedoch ohne Bezug zu einer R-Strategie. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Technologische Trends und Innovationsmanagement werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Interkulturelles Management",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Globalisierung, Kultur und internationales Geschäft werden behandelt, ohne Bezug zu einer CE-Strategie. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die genannten Unternehmensfallstudien weisen keinen dokumentierten Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen auf.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Internationales Management",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Internationales und strategisches Management werden allgemein behandelt; eine R-Strategie wird nicht genannt. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Internationale Unternehmensführung und Strategie sind branchenübergreifend beschrieben, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Internationales Projektmanagement",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Internationale Projekte und branchenspezifische Aspekte werden allgemein behandelt, ohne benannte R-Strategie. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Das Modul behandelt internationale Projekte allgemein; ein Bezug zur Elektro- und Elektronikindustrie ist nicht festgelegt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktion 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Kosteneinsparungen, Konstruktion und 3D-Druck werden behandelt, aber keine Kreislaufstrategie. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Vorgehensweise zur systematischen Erstellung von Konstruktionen"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Ergänze den Inhaltspunkt um reparatur- und demontagegerechte Konstruktionsentscheidungen; andere Aspekte werden innerhalb des Punkts umgewichtet. Reparierbarkeit und Demontagegerechtigkeit sind anerkannte Anforderungen der Produktkonstruktion.",
+        "r_strategien": [4, 8],
+        "handlungsfelder": [2],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Konstruktionsinhalte betreffen Maschinenelemente und Konstruktionen allgemein; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Marketing-Management 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Marketinginstrumente und Leistungspolitik werden allgemein behandelt, ohne Bezug zu einer R-Strategie. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Leistungspolitik"],
+        "andock_qualifikationsziele": ["für praktische Anwendungen erste Gestaltungsempfehlungen zu geben"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Leistungspolitik um die Vermarktung langlebiger und reparierbarer Produkte; andere Aspekte werden innerhalb des Inhaltspunkts umgewichtet. Erweitere das Ziel um entsprechende Gestaltungskriterien, die zum fachlichen Gegenstand der Marketing-Leistungspolitik gehören.",
+        "r_strategien": [4],
+        "handlungsfelder": [4],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Marketinginstrumente werden branchenübergreifend behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Messtechnik im Maschinenbau",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Messverfahren, elektrische Größen und Sensoren werden behandelt, aber keine CE-Strategie. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Messung elektrischer Größen", "Grundschaltungen berechnen und experimentelle Messungen durchführen", "Sensoren im Maschinenbau"],
+      "fachgebiete": [8],
+      "begruendung": "Elektrische Messungen und Sensoren sind in Inhalten und Zielen verankert. Sie bilden einen Teil des Moduls, dessen Schwerpunkt Messtechnik im Maschinenbau ist.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Planungs- und Entscheidungstechniken",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Entscheidungstheorie und Optimierungsverfahren werden allgemein behandelt; eine R-Strategie ist nicht ausgewiesen. Daher kein CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Planungs- und Entscheidungsmethoden sowie Operations Research sind allgemein beschrieben, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

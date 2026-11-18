@@ -1,0 +1,247 @@
+{
+  "format": "02_batch/1",
+  "created": "2026-11-17T18:27:04+01:00",
+  "tag": "ce_v0_10",
+  "model": "gpt-6-luna",
+  "base_url": "https://api.openai.com/v1",
+  "endpoint": "/v1/chat/completions",
+  "completion_window": "24h",
+  "routing": "none",
+  "prompt_file": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/prompts/prompt_ce_v0_10.md",
+  "prompt_sha256": "368e3b937c09409a3654a05e0cc30957c37ccceed9cb6d6422899b1c896e9cca",
+  "save_raw": true,
+  "overwrite": false,
+  "requests": {
+    "r00001": {
+      "file": "cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_1_of_5.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_1_of_5.json",
+      "expected_count": 10
+    },
+    "r00002": {
+      "file": "cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_2_of_5.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_2_of_5.json",
+      "expected_count": 10
+    },
+    "r00003": {
+      "file": "cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_3_of_5.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_3_of_5.json",
+      "expected_count": 10
+    },
+    "r00004": {
+      "file": "cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_4_of_5.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_4_of_5.json",
+      "expected_count": 10
+    },
+    "r00005": {
+      "file": "cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_5_of_5.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste_chunk_5_of_5.json",
+      "expected_count": 2
+    },
+    "r00006": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_1_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_1_of_8.json",
+      "expected_count": 10
+    },
+    "r00007": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_2_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_2_of_8.json",
+      "expected_count": 10
+    },
+    "r00008": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_3_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_3_of_8.json",
+      "expected_count": 10
+    },
+    "r00009": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_4_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_4_of_8.json",
+      "expected_count": 10
+    },
+    "r00010": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_5_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_5_of_8.json",
+      "expected_count": 10
+    },
+    "r00011": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_6_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_6_of_8.json",
+      "expected_count": 10
+    },
+    "r00012": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_7_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_7_of_8.json",
+      "expected_count": 10
+    },
+    "r00013": {
+      "file": "cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_8_of_8.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste_chunk_8_of_8.json",
+      "expected_count": 4
+    },
+    "r00014": {
+      "file": "cid_20096_his_17252-modulliste_chunk_10_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_10_of_18.json",
+      "expected_count": 10
+    },
+    "r00015": {
+      "file": "cid_20096_his_17252-modulliste_chunk_11_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_11_of_18.json",
+      "expected_count": 10
+    },
+    "r00016": {
+      "file": "cid_20096_his_17252-modulliste_chunk_12_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_12_of_18.json",
+      "expected_count": 10
+    },
+    "r00017": {
+      "file": "cid_20096_his_17252-modulliste_chunk_13_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_13_of_18.json",
+      "expected_count": 10
+    },
+    "r00018": {
+      "file": "cid_20096_his_17252-modulliste_chunk_14_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_14_of_18.json",
+      "expected_count": 10
+    },
+    "r00019": {
+      "file": "cid_20096_his_17252-modulliste_chunk_15_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_15_of_18.json",
+      "expected_count": 10
+    },
+    "r00020": {
+      "file": "cid_20096_his_17252-modulliste_chunk_16_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_16_of_18.json",
+      "expected_count": 10
+    },
+    "r00021": {
+      "file": "cid_20096_his_17252-modulliste_chunk_17_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_17_of_18.json",
+      "expected_count": 10
+    },
+    "r00022": {
+      "file": "cid_20096_his_17252-modulliste_chunk_18_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_18_of_18.json",
+      "expected_count": 6
+    },
+    "r00023": {
+      "file": "cid_20096_his_17252-modulliste_chunk_1_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_1_of_18.json",
+      "expected_count": 10
+    },
+    "r00024": {
+      "file": "cid_20096_his_17252-modulliste_chunk_2_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_2_of_18.json",
+      "expected_count": 10
+    },
+    "r00025": {
+      "file": "cid_20096_his_17252-modulliste_chunk_3_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_3_of_18.json",
+      "expected_count": 10
+    },
+    "r00026": {
+      "file": "cid_20096_his_17252-modulliste_chunk_4_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_4_of_18.json",
+      "expected_count": 10
+    },
+    "r00027": {
+      "file": "cid_20096_his_17252-modulliste_chunk_5_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_5_of_18.json",
+      "expected_count": 10
+    },
+    "r00028": {
+      "file": "cid_20096_his_17252-modulliste_chunk_6_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_6_of_18.json",
+      "expected_count": 10
+    },
+    "r00029": {
+      "file": "cid_20096_his_17252-modulliste_chunk_7_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_7_of_18.json",
+      "expected_count": 10
+    },
+    "r00030": {
+      "file": "cid_20096_his_17252-modulliste_chunk_8_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_8_of_18.json",
+      "expected_count": 10
+    },
+    "r00031": {
+      "file": "cid_20096_his_17252-modulliste_chunk_9_of_18.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_20096_his_17252-modulliste_chunk_9_of_18.json",
+      "expected_count": 10
+    },
+    "r00032": {
+      "file": "cid_898_his_10937-modulliste_chunk_1_of_3.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_898_his_10937-modulliste_chunk_1_of_3.json",
+      "expected_count": 10
+    },
+    "r00033": {
+      "file": "cid_898_his_10937-modulliste_chunk_2_of_3.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_898_his_10937-modulliste_chunk_2_of_3.json",
+      "expected_count": 10
+    },
+    "r00034": {
+      "file": "cid_898_his_10937-modulliste_chunk_3_of_3.json",
+      "input": "/home/ingwerle/nextcloud/KreisEL/share_KreisEL_fhswf/module_fhswf/output/run_demo2batch/01_chunks/cid_898_his_10937-modulliste_chunk_3_of_3.json",
+      "expected_count": 9
+    }
+  },
+  "parts": [
+    {
+      "name": "batch_20261117_182704_p01",
+      "requests_file": "batch_20261117_182704_p01_requests.jsonl",
+      "bytes": 1906402,
+      "custom_ids": [
+        "r00001",
+        "r00002",
+        "r00003",
+        "r00004",
+        "r00005",
+        "r00006",
+        "r00007",
+        "r00008",
+        "r00009",
+        "r00010",
+        "r00011",
+        "r00012",
+        "r00013",
+        "r00014",
+        "r00015",
+        "r00016",
+        "r00017",
+        "r00018",
+        "r00019",
+        "r00020",
+        "r00021",
+        "r00022",
+        "r00023",
+        "r00024",
+        "r00025",
+        "r00026",
+        "r00027",
+        "r00028",
+        "r00029",
+        "r00030",
+        "r00031",
+        "r00032",
+        "r00033",
+        "r00034"
+      ],
+      "input_file_id": "file-W3YDK7nz8skLV8xyNV9CBg",
+      "batch_id": "batch_6afc8e6a32d081908040706ece9ed40c",
+      "status": "completed",
+      "collected": true,
+      "submitted_at": "2026-11-17T18:27:07+01:00",
+      "request_counts": {
+        "total": 34,
+        "completed": 34,
+        "failed": 0
+      },
+      "output_file_id": "file-WSsbpCnEpiaie2tdareQJd",
+      "error_file_id": null,
+      "checked_at": "2026-11-18T10:09:28+01:00",
+      "collected_at": "2026-11-18T10:09:29+01:00",
+      "ok": 34,
+      "failed": {},
+      "not_processed": [],
+      "skipped_existing": []
+    }
+  ]
+}

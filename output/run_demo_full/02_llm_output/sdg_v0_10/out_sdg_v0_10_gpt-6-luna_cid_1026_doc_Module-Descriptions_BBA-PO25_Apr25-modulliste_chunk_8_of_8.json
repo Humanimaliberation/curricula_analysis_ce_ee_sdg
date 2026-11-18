@@ -1,0 +1,203 @@
+[
+    {
+        "modulbezeichnung": "ERP Configuration",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln ERP-Konfiguration und Geschäftsprozesse, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "ERP Lab Exercises",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "ERP-Systeme, Geschäftsprozesse und Beratung sind fachliche Gegenstände, behandeln aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Introduction to Programming (Python)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmierung, Datenanalyse und maschinelles Lernen sind Gegenstände des Moduls; ein SDG-Gegenstand wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Net Economy",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sustainability",
+                "EcoInnovation"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Nachhaltigkeit und EcoInnovation sind als Inhalte genannt, aber keinem konkreten SDG-Gegenstand zugeordnet und nicht in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "EcoInnovation"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um zirkuläre Geschäftsmodelle und Ressourcenschonung im E-Commerce konkretisieren; andere Aspekte des Inhaltspunkts entsprechend umgewichten. Kreislaufwirtschaft und zirkuläre Geschäftsmodelle sind etablierte Gegenstände nachhaltiger Unternehmenspraxis.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Programming",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmiergrundlagen und objektorientierte Konzepte sind Gegenstände des Moduls, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "SAP Analytics Cloud",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenanalyse, Reporting und betriebliche Planungsprozesse sind dokumentiert; ein SDG-Gegenstand wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Socio-Technical Topics in IS",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Human bias in artificial intelligence",
+                "Digital diversity"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Digitale Diversität behandelt Ungleichheit und Teilhabe; Lernziele zu Implikationen und Verbesserungen sozial-technischer Systeme stützen den Bezug, der aber nicht den Modulkern bildet.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "digital diversity"
+                ],
+                "andock_qualifikationsziele": [
+                    "Utilise socio-technical concepts to propose improvements in information technology and development"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Digitale Diversität um Kriterien inklusiver Teilhabe konkretisieren und das Qualifikationsziel um die Berücksichtigung dieser Kriterien bei Verbesserungsvorschlägen erweitern. Inklusive Gestaltung gehört zur fachlichen Praxis sozial-technischer Informationssysteme.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Understanding Artificial Intelligence",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "KI-Ethik ist dokumentiert, aber ohne ausgewiesenen Bezug zu einem konkreten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ethical Implication of Artificial Intelligence"
+                ],
+                "andock_qualifikationsziele": [
+                    "critically question ethical parameters of AI projects"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Den Inhaltspunkt um algorithmische Verzerrungen und diskriminierende Auswirkungen ergänzen; das Qualifikationsziel um die kritische Prüfung auf faire Behandlung erweitern. Fairness und Diskriminierungsrisiken sind etablierte Gegenstände der KI-Ethik.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

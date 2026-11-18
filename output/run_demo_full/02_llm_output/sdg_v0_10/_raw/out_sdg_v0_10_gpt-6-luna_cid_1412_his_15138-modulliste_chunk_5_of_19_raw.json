@@ -1,0 +1,295 @@
+[
+  {
+    "modulbezeichnung": "Hochfrequenztechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Schaltungen und ihre Analyse, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Kommunikationsnetze 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Netzwerktechnik und Industriekommunikation sind Fachgegenstände; ein SDG-Gegenstand wird nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Sensorik und Automatisierung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Systeme autonomer, energieeffizienter und nachhaltiger gestalten"
+      ],
+      "ziele": [
+        7
+      ],
+      "kompetenzfelder": [
+        2
+      ],
+      "begruendung": "Energieeffiziente Systemgestaltung ist als Qualifikationsziel genannt, aber nicht als Inhalt ausgeführt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Intelligente Messtechnik: Erfassung elektrischer und nicht-elektrischer Größen"
+        ],
+        "andock_qualifikationsziele": [
+          "Systeme autonomer, energieeffizienter und nachhaltiger zu gestalten."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Messtechnik wird um den Energiebedarf von Sensoren und Aktoren sowie Möglichkeiten zu dessen Verringerung ergänzt; andere Aspekte des Inhaltspunkts werden entsprechend umgewichtet. Das Qualifikationsziel wird um die gezielte Optimierung dieses Energiebedarfs erweitert, ein fachüblicher Aspekt der Gestaltung technischer Systeme.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Aluminiumwerkstoffe",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Werkstoffe unter Energie-, Stofflichkeits- und CO2-Fußabdruckaspekten bewerten"
+      ],
+      "ziele": [
+        12,
+        13
+      ],
+      "kompetenzfelder": [
+        3
+      ],
+      "begruendung": "Die Nachhaltigkeitsbewertung nach Energie-, Stofflichkeits- und CO2-Aspekten steht in den Qualifikationszielen, nicht in den Inhalten.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Herstellung von Aluminium"
+        ],
+        "andock_qualifikationsziele": [
+          "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Aluminiumherstellung wird um die Betrachtung ihres Energie- und Materialeinsatzes sowie ihres CO2-Fußabdrucks ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um die Bewertung dieser Herstellungsaspekte erweitert, die zum fachlichen Vergleich von Werkstoffen gehören.",
+        "ziele": [
+          12,
+          13
+        ],
+        "kompetenzfelder": [
+          3
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Angewandte Strömungsmechanik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Grundlagen der Tragflügel und der Windkraftanlagen",
+        "Windkraftanlagen: Grundlagen, Leistung, Leistungsfaktor, Wirkungsgrad"
+      ],
+      "ziele": [
+        7
+      ],
+      "kompetenzfelder": [
+        2
+      ],
+      "begruendung": "Windkraft wird in Inhalten und Qualifikationszielen behandelt, ist aber ein ergänzender Teil neben Strömungsmaschinen und Anlagen.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Zusammenwirken von Pumpe und Verbraucher: Kennlinien, Arbeitspunkte, Druckverlust in Einbauten"
+        ],
+        "andock_qualifikationsziele": [
+          "legen strömungstechnische Anlagen aus."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Auslegung von Pumpensystemen wird um deren Energiebedarf und dessen Verringerung ergänzt; der Inhaltspunkt wird entsprechend umgewichtet. Das Qualifikationsziel wird um die energieeffiziente Auslegung erweitert, ein fachüblicher Aspekt der Strömungsmechanik und Pumpentechnik.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Wirkungsgrade und der Vergleich von Antriebsarten werden behandelt, aber nicht ausdrücklich als Energieeffizienz oder SDG-Gegenstand ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Wirkungsgrade"
+        ],
+        "andock_qualifikationsziele": [
+          "zu entscheiden, ob eine hydraulische Lösung zum Ziel führt"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Der Vergleich der Antriebslösungen wird um ihren Energiebedarf und ihre Energieeffizienz ergänzt; der Inhaltspunkt wird entsprechend umgewichtet. Das Qualifikationsziel wird um dieses Auswahlkriterium erweitert, das fachlich zur Auslegung und Auswahl von Antrieben gehört.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [
+        "Arbeitsschutz und Verantwortung betrieblicher Führungskräfte",
+        "Gefährdungsbeurteilung nach dem Arbeitsschutzgesetz",
+        "Gefahrstoffe und Grundlagen des Immissionsschutzes",
+        "Luftreinhaltetechnik und Abluftreinigungstechnik",
+        "Sonderthemen wie Klimaerwärmung und thermische Abfallverwertung"
+      ],
+      "ziele": [
+        3,
+        8,
+        12,
+        13
+      ],
+      "kompetenzfelder": [
+        5,
+        6
+      ],
+      "begruendung": "Arbeits- und Umweltschutz sind in Inhalten und Qualifikationszielen zentral; die konkrete Ausgestaltung variiert nach Interessen und Praxisaufgaben.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierung in der Fertigung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+      ],
+      "ziele": [
+        3,
+        8
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Ergonomische Arbeitsplatzgestaltung ist ein eigener Inhaltspunkt, aber in den Qualifikationszielen nicht als Kompetenz verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+        ],
+        "andock_qualifikationsziele": [
+          "Ablauf einer Produktion mit der erlangten Kompetenz wirtschaftlich zu gestalten."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die ergonomische Arbeitsplatzgestaltung wird als Kriterium für die Gestaltung von Produktionsabläufen berücksichtigt; der Inhaltspunkt wird entsprechend umgewichtet. Das Qualifikationsziel wird um eine ergonomische und gesundheitsgerechte Gestaltung erweitert, ein fachlicher Aspekt der Arbeits- und Produktionsgestaltung.",
+        "ziele": [
+          3,
+          8
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierung und IOT 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Automatisierung, Digitalisierung und IoT werden behandelt, aber ohne erkennbaren Bezug zu einem SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Digitale Produktion",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Außer dem Modultitel sind keine Inhalte oder Qualifikationsziele dokumentiert; daraus lässt sich kein SDG-Bezug ableiten.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

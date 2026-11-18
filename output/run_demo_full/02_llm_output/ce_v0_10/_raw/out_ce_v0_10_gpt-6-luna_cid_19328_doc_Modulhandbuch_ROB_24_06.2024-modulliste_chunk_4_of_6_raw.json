@@ -1,0 +1,330 @@
+[
+  {
+    "modulbezeichnung": "Prozedurale Programmierung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "C-Programmierung und Programmiertechniken sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Rechnerkommunikation",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Physikalische Grundlagen der Kommunikation",
+        "Serielle und parallele Bussysteme",
+        "Netzwerkschicht und Routingverfahren"
+      ],
+      "fachgebiete": [
+        7
+      ],
+      "begruendung": "Bussysteme und Rechnerkommunikation werden in Inhalten und Zielen behandelt; sie sind Teil des Moduls, aber nicht ausdrücklich E&E-spezifisch.",
+      "bezug": 3,
+      "unsicher": true
+    }
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Modellbildung dynamischer Systeme",
+        "Eigenschaften von Regelkreisen",
+        "Synthese von Regelkreisen mit einfachen Verfahren"
+      ],
+      "fachgebiete": [
+        6
+      ],
+      "begruendung": "Regelungstechnik und Regelkreise sind in Inhalten und Zielen verankert; sie prägen das Modul, ohne dass ein E&E-Anwendungsbereich genannt wird.",
+      "bezug": 3,
+      "unsicher": true
+    }
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Grundlagen der digitalen Regelung",
+        "PID-Regler in digitaler Form realisieren",
+        "Frequenzkennlinienverfahren zum Entwurf von Regelkreisen"
+      ],
+      "fachgebiete": [
+        6
+      ],
+      "begruendung": "Digitale Regelung und Reglerentwurf sind in Inhalten und Zielen verankert; sie bilden den fachlichen Kern, ohne E&E-Anwendungen ausdrücklich zu benennen.",
+      "bezug": 3,
+      "unsicher": true
+    }
+  },
+  {
+    "modulbezeichnung": "Seminar",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Aktuelle Themen werden individuell gewählt; verbindliche CE-Vorgaben fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Studierende wählen aktuelle Themen selbst; verbindliche E&E-Vorgaben fehlen.",
+      "bezug": null,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Sensorsysteme",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Sensorsysteme, aber keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Aufbau und Eigenschaften eines Sensorsystems",
+        "Analoge und digitale Sensorsignalverarbeitung",
+        "Induktive und kapazitive Näherungssensoren",
+        "Entwicklung eines Sensorsystems"
+      ],
+      "fachgebiete": [
+        8
+      ],
+      "begruendung": "Sensorik und Sensorsystementwicklung sind in Inhalten und Zielen verankert und bilden den fachlichen Kern des Moduls.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Sicherheitsanforderungen in der Medizin",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Sicherheit und Regulierung, aber keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Sicherheit medizinischer Produkte",
+        "Wirkung und Schutzmaßnahmen bei Laserstrahlung",
+        "Risiken und Schutzmaßnahmen in der MRT",
+        "Technologische Grundlagen zur Erzeugung von Strahlung und Feldern"
+      ],
+      "fachgebiete": [
+        9,
+        10
+      ],
+      "begruendung": "Laser- und MRT-Technologien sowie medizinische Produkte werden in Inhalten und Zielen behandelt; der Schwerpunkt liegt auf Sicherheit, nicht auf E&E-Technik.",
+      "bezug": 3,
+      "unsicher": true
+    }
+  },
+  {
+    "modulbezeichnung": "Technisches Englisch",
+    "bewertbarkeit": "eingeschraenkt",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Die Ziele nennen technische Produkte und Prozesse allgemein; CE-bezogene R-Strategien sind nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Ziele beziehen sich allgemein auf technische Produkte und Produktionsprozesse, nicht ausdrücklich auf E&E.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "IoT und verteilte Systeme werden behandelt, aber keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Internet of Things und IoT-Plattformen",
+        "Eingebettete Sensornetze und cyber-physikalische Systeme",
+        "IoT-Plattformen (Hardware/Software)",
+        "Ausgewählte Protokolle und Standards"
+      ],
+      "fachgebiete": [
+        7,
+        12
+      ],
+      "begruendung": "IoT-Technologien, Protokolle und Hardwareplattformen stehen in Inhalten und Zielen; eingebettete Systeme sind ein Teil des breiter angelegten Moduls.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Advanced Control Systems",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Regelungsverfahren, aber keine CE-bezogenen R-Strategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Mehrgrößensysteme und Reglerentwurf",
+        "Zustandsraummodelle analysieren",
+        "Lineare Zustandsregelungen entwerfen",
+        "Nichtlineare modellprädiktive Regelung"
+      ],
+      "fachgebiete": [
+        6
+      ],
+      "begruendung": "Regelungs- und Zustandsregelungsverfahren sind in Inhalten und Zielen verankert; sie bilden den Modulschwerpunkt, ohne E&E-Anwendungen ausdrücklich zu nennen.",
+      "bezug": 3,
+      "unsicher": true
+    }
+  }
+]

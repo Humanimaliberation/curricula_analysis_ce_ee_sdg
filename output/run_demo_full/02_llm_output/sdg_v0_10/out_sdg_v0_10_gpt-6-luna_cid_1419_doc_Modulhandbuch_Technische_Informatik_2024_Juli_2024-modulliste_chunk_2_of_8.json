@@ -1,0 +1,228 @@
+[
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Elektrische Energie, Leistung und Wirkungsgrad sind als elektrotechnische Grundlagen aufgeführt, nicht als Energieeffizienz im Sinne eines SDG.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektrotechnische Grundlagen ohne einen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ereignisbasierte Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Ereignisverarbeitung, Systemarchitekturen und GUIs werden ohne SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ethische und rechtliche Verantwortung beim Entwickeln sicherheitskritischer Softwaresysteme"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Ethische und rechtliche Verantwortung wird allgemein genannt, ohne einen bestimmten SDG-Gegenstand zu behandeln; sie steht nur in den Qualifikationszielen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Technischer Entwurf, rekonfigurierbare Logik und Teamarbeit behandeln keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Schaltungsentwurf und Optimierung sind technische Gegenstände; ein Nachhaltigkeits- oder SDG-Aspekt ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einführung in die Grundlagen der Schaltungsdimensionierung von digitalen Schaltungen in CMOS"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden bewerten verschiedene Optionen zur Optimierung einer Schaltung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die CMOS-Dimensionierung wird um den Energieverbrauch als Optimierungskriterium ergänzt. Das Qualifikationsziel wird entsprechend um den Vergleich der Optionen auch hinsichtlich ihres Energieverbrauchs erweitert; dafür erfolgt eine Umgewichtung innerhalb der bestehenden Inhalte. Energieeffiziente Schaltungsoptimierung gehört fachlich zum Entwurf integrierter Schaltungen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IT-Sicherheit und Kryptographie werden als technische Fachgegenstände behandelt, ohne einen Gegenstand eines SDGs auszuführen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Das Kolloquium bezieht sich auf individuell gewählte Bachelorarbeiten; verbindliche Vorgaben legen keinen SDG-Gegenstand oder Nachhaltigkeitskriterien fest.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Lernstrategien und Einführung in die Technische Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Lernstrategien, Selbststeuerung und Gestaltung des Studiums"
+            ],
+            "ziele": [
+                4
+            ],
+            "kompetenzfelder": [
+                8
+            ],
+            "begruendung": "Lernen und Lernstrategien sind eigener Lerngegenstand und stehen in Inhalten und Qualifikationszielen; sie bilden neben Technischer Informatik einen Teil des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

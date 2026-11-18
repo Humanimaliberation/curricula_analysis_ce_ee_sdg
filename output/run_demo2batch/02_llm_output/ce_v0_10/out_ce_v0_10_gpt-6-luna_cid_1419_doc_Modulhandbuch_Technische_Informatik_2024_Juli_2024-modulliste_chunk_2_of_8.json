@@ -1,0 +1,332 @@
+[
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektronische Bauelemente und Schaltungen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektronische Grundbauelemente und Grundschaltungen",
+                "Halbleiterphysik, Dioden und Transistoren",
+                "Design und Aufbau elektronischer Schaltungen",
+                "Schaltungen aufbauen und Messgeräte einsetzen"
+            ],
+            "fachgebiete": [
+                1,
+                3,
+                8
+            ],
+            "begruendung": "Elektronische Bauelemente und Schaltungen sind zentrale Lerngegenstände in Inhalten und Zielen; sie bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad und Anpassung"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird als Inhaltspunkt genannt, aber nicht in den Qualifikationszielen verankert; eine Umsetzungskompetenz ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Gleichstromnetzwerke berechnen und analysieren",
+                "Elektrische Feldgrößen und Kondensatoren",
+                "Elektrische Energie und elektrische Leistung"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Felder, Netzwerke und Kondensatoren sind zentrale Lerngegenstände in Inhalten und Zielen; sie bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische und magnetische Felder sowie Wechselstromnetzwerke, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Magnetische Felder und Induktionsgesetz",
+                "Wechselstromnetzwerke berechnen",
+                "Gleich- und Wechselstromschaltungen praktisch aufbauen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische und magnetische Zusammenhänge sowie Wechselstromschaltungen sind zentrale Lerngegenstände in Inhalten und Zielen; sie bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Ereignisbasierte Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Ereignisverarbeitung und Softwareanwendungen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Softwarearchitekturen und Anwendungen ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln sichere Softwareentwicklung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Firmwarestandards (Misra, CERT-C)"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Firmwarestandards werden als Inhaltspunkt genannt; die Ziele verankern sichere Softwareentwicklung allgemein, nicht Firmware gesondert.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln digitale Hardwareentwicklung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "VHDL-Entwürfe für Schaltnetze und Schaltwerke",
+                "Programmierbare Logikblöcke und rekonfigurierbare Logik",
+                "PLDs, CPLDs, FPGAs und ASICs"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Entwurf und Funktionsweise programmierbarer Logik sowie VHDL sind in Inhalten und Zielen verankert und prägen den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsoptimierung wird behandelt, aber weder Energieeffizienz noch eine andere Kreislaufstrategie ausdrücklich benannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einführung in die Grundlagen der Schaltungsdimensionierung von digitalen Schaltungen in CMOS"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden bewerten verschiedene Optionen zur Optimierung einer Schaltung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die CMOS-Schaltungsdimensionierung kann um den Vergleich des Energiebedarfs ergänzt und andere Aspekte des Inhaltspunkts entsprechend umgewichtet werden. Das Ziel zur Schaltungsoptimierung wird um Energieeffizienz als Bewertungskriterium erweitert; Energieeffizienz ist ein fachüblicher Entwurfsaspekt integrierter Schaltungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "CMOS-, Bipolar- und BiCMOS-Schaltungen",
+                "Entwurf integrierter Schaltungen mit Entwicklungswerkzeugen",
+                "Schaltungsauslegung auf Layoutebene"
+            ],
+            "fachgebiete": [
+                2,
+                3
+            ],
+            "begruendung": "Entwurf und Dimensionierung integrierter Schaltungen sind in Inhalten und Zielen verankert und bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln IT-Sicherheit und Kryptografie, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Softwaresicherheit und Kryptografie ohne Bezug zu elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Verbindlich sind Darstellung und Einordnung der individuellen Bachelorarbeit; CE-spezifische Vorgaben fehlen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Verbindlich sind allgemeine Anforderungen an die Präsentation der individuellen Arbeit; E&E-spezifische Vorgaben fehlen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Lernstrategien und Einführung in die Technische Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Lernstrategien und Technische Informatik, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Technische Informatik allgemein; ein Bezug zu E&E-Produkten, Komponenten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,276 @@
+[
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Der Reglerentwurf und -realisierung, Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Regleroptimierung wird um Energieeffizienz als Auswahl- und Auslegungskriterium ergänzt; dafür erfolgt eine Umgewichtung innerhalb des genannten Inhaltspunkts. Das Qualifikationsziel wird um die Berücksichtigung des Energieverbrauchs erweitert, entsprechend der fachlichen Praxis energieeffizienter Regelung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sicherheitssysteme von Robotern"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Sicherheitssysteme sind ein eigener Inhaltspunkt; ein entsprechendes Qualifikationsziel ist nicht ausgewiesen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Sicherheitssysteme von Robotern"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Sicherheitssysteme werden um den Schutz von Beschäftigten beim Einsatz von Industrierobotern ergänzt; dafür erfolgt eine Umgewichtung innerhalb des Inhaltspunkts. Arbeitsschutzanforderungen und Maschinensicherheit gehören zur fachlichen Praxis der Robotik.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Spritzgießwerkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kunststoffe und Spritzgießprozess werden behandelt, aber Ressourcen- oder Umweltaspekte sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Spritzgießprozess"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Spritzgießprozess wird um Materialeinsatz und Ausschussvermeidung als Aspekte ressourcenschonender Produktion ergänzt; dafür erfolgt eine Umgewichtung innerhalb des Inhaltspunkts. Materialeinsatz und Ausschuss sind fachliche Aspekte der Prozessauslegung im Spritzgießen.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Pumpen, Kennlinien und Energiegleichungen sind fachliche Inhalte; eine Ausrichtung auf Energieeffizienz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pumpen und deren Kennlinien"
+                ],
+                "andock_qualifikationsziele": [
+                    "bestimmen Betriebspunkte im Zusammenspiel von Rohrleitungen und Pumpen bei gegebenen Kennlinien und wählen passende Pumpen aus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Pumpenauswahl wird um Energieeffizienz am Betriebspunkt als Kriterium ergänzt; dafür erfolgt eine Umgewichtung innerhalb des Inhaltspunkts. Das Qualifikationsziel wird entsprechend erweitert, da Kennlinien und Betriebspunkte fachliche Grundlagen energieeffizienter Pumpenauslegung sind.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mechanische Grundlagen ohne ausgewiesenen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Belastungen, Beanspruchungen und Verformungen sind fachliche Inhalte; Ressourcenschonung oder Klimaschutz sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Zug und Druck (Normalspannung, Dehnung, Längenänderung)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Berechnung stabförmiger Bauteile wird um Materialeinsatz bei vorgegebenen Belastungen als Aspekt ressourcenschonender Auslegung ergänzt; dafür erfolgt eine Umgewichtung innerhalb des Inhaltspunkts. Materialeffiziente Dimensionierung gehört zur fachlichen Praxis der Festigkeitslehre.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 3",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Festigkeitslehre, Kinematik, Kinetik und Schwingungslehre sind ohne ausgewiesenen SDG-Bezug beschrieben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Thermodynamik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Prozesseffizienz und Wirkungsgrade sind fachliche Inhalte, aber nicht ausdrücklich auf Energieeffizienz als SDG-Gegenstand ausgerichtet.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Carnot-Prozess, Wärmekraftmaschinen und Kältemaschinen / Wärmepumpen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Behandlung von Wärmekraftmaschinen und Wärmepumpen wird um Energieeffizienz und Prozessverluste ergänzt; dafür erfolgt eine Umgewichtung innerhalb des Inhaltspunkts. Wirkungsgrade und Energieflüsse sind fachliche Grundlagen der thermodynamischen Prozessanalyse.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Abwasserreinigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Kommunale und industrielle Abwasserbehandlung",
+                "Nachhaltige Abwasserbehandlung und Auslegung von Prozessstufen"
+            ],
+            "ziele": [
+                6
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Abwasserbehandlung ist ein eigener, zentraler Inhalt; nachhaltige Behandlung ist auch in den Qualifikationszielen verankert.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Schwammstadt",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nachhaltige Regenwasserbewirtschaftung",
+                "Klimawandel und steigende Temperaturen in Städten",
+                "Verdunstungs- und Kühlleistung von BGS-Elementen"
+            ],
+            "ziele": [
+                6,
+                11,
+                13
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Regenwasserbewirtschaftung und Klimaanpassung prägen Inhalte und Qualifikationsziele; sie bilden den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

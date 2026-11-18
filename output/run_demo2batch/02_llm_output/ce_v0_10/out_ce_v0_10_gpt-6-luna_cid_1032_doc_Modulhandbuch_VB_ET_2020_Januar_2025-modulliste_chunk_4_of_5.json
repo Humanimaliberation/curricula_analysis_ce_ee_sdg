@@ -1,0 +1,329 @@
+[
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele nennen Robotik, aber keine CE-Strategie oder Kreislaufwirkung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Industrieroboter und deren Komponenten",
+                "Industrieroboter-Steuerungen",
+                "Antriebe und Messsysteme"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                8
+            ],
+            "begruendung": "Robotik, Steuerungen, Antriebe und Messsysteme sind Inhalte und Ziele des Moduls. Sie prägen den fachlichen Kern; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in die Lichttechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Materialkennziffern und Wirkungsgrade",
+                "Berechnung lichttechnischer Kenngrößen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade sind in den Inhalten genannt, aber nicht als Energieeffizienzkompetenz in den Zielen verankert. Eine CE-Strategie bildet nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "einfache lichttechnische Planung für den Innenraum und Außenbeleuchtung"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Beleuchtungssysteme mit ganzheitlichem Verständnis des Lichts zu planen, zu messen und zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Planung und Bewertung einfacher Beleuchtungssysteme um Energieeffizienz als Kriterium und gewichte dafür bestehende Aspekte um. Erweitere das Qualifikationsziel entsprechend; Energieeffizienz ist ein fachüblicher Bewertungsmaßstab der Lichtplanung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bewertung von Lampen und Leuchten",
+                "Lampen und Leuchten",
+                "Lichtmesstechnik und Farbmetrik"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Lampen, Leuchten und ihre messtechnische Bewertung sind in Inhalten und Zielen verankert. Lichttechnik prägt den Modulschwerpunkt; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "GUI-Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Programmierung und grafische Oberflächen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Kommunikation mit externer Hardware bleibt allgemein und ist nicht auf E&E-Produkte, Komponenten oder Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Industrielle Kommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Industrielle Kommunikation und Automatisierung werden behandelt, aber keine CE-Strategie oder Kreislaufwirkung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hard- und Softwarestrukturen verteilter Automatisierungssysteme",
+                "industrieller Kommunikation und OSI-Schichtenmodell",
+                "Feldbussysteme und deren Protokolle",
+                "Projektierung von Bus- und Automatisierungssystemen"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Automatisierungssysteme und industrielle Kommunikation sind in Inhalten und Zielen verankert. Sie prägen den fachlichen Kern; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Fachsprache und Kommunikation ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fachsprache und Bildverarbeitungsprojekte sind nicht auf E&E-Produkte, Komponenten oder Prozesse konkretisiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spezielle Gebiete der Automatisierung",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Der verbindliche Rahmen nennt aktuelle Automatisierungsthemen, aber keine CE-Themen oder -Kriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "aktuelle Themen aus dem Bereich der Automatisierung"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Der verbindliche Themenrahmen ist Automatisierung; das allgemeine Ziel verweist auf den behandelten Lehrstoff. Der E&E-Bezug bleibt auf das Fachgebiet begrenzt und ist nicht spezifisch für die E&E-Industrie ausgeführt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spezielle Gebiete der Elektrotechnik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Der verbindliche Rahmen nennt aktuelle Elektrotechnikthemen, aber keine CE-Themen oder -Kriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aktuelle Themen aus dem Bereich der Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Der verbindliche Themenrahmen nennt Elektrotechnik, aber kein konkretes technisches Fachgebiet der E&E-Industrie. Die Bezugnahme bleibt allgemein und ist nicht als spezifische Kompetenz ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spezielle Gebiete der Energietechnik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Der verbindliche Rahmen nennt aktuelle Energietechnikthemen, aber keine CE-Strategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aktuelle Themen aus dem Bereich der Energietechnik"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Energietechnik ist im verbindlichen Themenrahmen und über das allgemeine Lernziel zum behandelten Lehrstoff verankert. Der Bezug bleibt auf das technische Fachgebiet begrenzt und ist nicht fachübergreifend ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spezielle Gebiete der Informatik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Der verbindliche Rahmen nennt aktuelle Informatikthemen, aber keine CE-Themen oder -Kriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Der verbindliche Informatikrahmen nennt keinen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Der verbindliche Rahmen verlangt aktuelle Elektrotechnikthemen, aber keine CE-Themen oder -Bewertungskriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "aktuellen Thema der Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Der Themenrahmen nennt Elektrotechnik, aber kein konkretes E&E-Fachgebiet oder Produkt. Der Bezug bleibt eine allgemeine Rahmennennung ohne spezifischen Kompetenzaufbau.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    }
+]

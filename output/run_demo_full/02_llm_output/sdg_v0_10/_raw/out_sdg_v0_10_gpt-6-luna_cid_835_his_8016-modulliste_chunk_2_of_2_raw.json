@@ -1,0 +1,162 @@
+[
+  {
+    "modulbezeichnung": "Schlüsselkompetenzen für Führungskräfte",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Führung, Personalmanagement und Zusammenarbeit sind Fachgegenstände, behandeln aber keinen SDG-Gegenstand; Ethik und Verantwortung bleiben allgemein.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Grundsätze moderner Personalführung"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Faire Arbeitsbedingungen und Beteiligung werden als Kriterien moderner Personalführung ergänzt; der Inhaltspunkt wird dafür umgewichtet. Personalführung und Arbeitsbeziehungen gehören zum fachlichen Kern des Managements.",
+        "ziele": [8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Digitalisierung in Technik und Automatisierung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Digitalisierung und Automatisierung sind Fachgegenstände, aber Nachhaltigkeitswirkungen werden weder in Inhalten noch Qualifikationszielen behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Automatisierung von manueller Arbeit"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Automatisierung manueller Arbeit wird um Folgen für Arbeitsbedingungen und menschengerechte Arbeitsgestaltung ergänzt; der Inhaltspunkt wird dafür umgewichtet. Arbeitsgestaltung gehört zur Fachpraxis der Automatisierung.",
+        "ziele": [8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Kostenbewusstes Konstruieren",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Produktkosten und technische Gestaltung sind Fachgegenstände, aber ohne ausgewiesene Nachhaltigkeitsdimension; ein SDG-Gegenstand ist nicht erkennbar.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["konstruktive Einflussmöglichkeiten auf die Kosten"],
+        "andock_qualifikationsziele": ["systematisch die Entwicklung neuer oder die Optimierung bestehender Produkte angehen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Produktentwicklung und -optimierung wird Ressourceneinsatz als Gestaltungskriterium ergänzt; der Inhaltspunkt wird dafür umgewichtet. Das Kriterium ressourcenschonender Produktgestaltung gehört zur Konstruktionspraxis.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Nachhaltigkeit im Unternehmen mit Hilfe der Klimabilanz",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Klimawandel, Treibhausgase und Klimabilanzierung",
+        "Erneuerbare Energien und Energiewende in mehreren Sektoren",
+        "Ressourceneffizienz, nachhaltige Materialien und Prozesse",
+        "Kreislaufwirtschaft und Lebenszyklusanalyse",
+        "Soziale und wirtschaftliche Dimensionen unternehmerischer Nachhaltigkeit"
+      ],
+      "ziele": [7, 9, 12, 13],
+      "kompetenzfelder": [1, 2, 3, 7],
+      "begruendung": "Nachhaltigkeit, Klimabilanzierung und Energiewende prägen Inhalte und Qualifikationsziele als Kern; soziale und wirtschaftliche Dimensionen sind in den Zielen benannt, aber nicht gleichrangig ausgeführt.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Optimierung und Reduktion der CO2e Klimabilanz"],
+        "andock_qualifikationsziele": ["umweltfreundliche Entscheidungen während des gesamten Lebenszyklus eines Produktes zu treffen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Optimierung des Unternehmensbeispiels wird zusätzlich nach sozialen Folgen für Arbeitsbedingungen und wirtschaftlicher Tragfähigkeit betrachtet; der bestehende Inhalt wird dafür umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die zur Nachhaltigkeitsbewertung unternehmerischer Produktionsentscheidungen gehören.",
+        "ziele": [8, 12, 13],
+        "kompetenzfelder": [3, 4, 5],
+        "fachuebergreifend": true
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Unternehmensplanspiel General Management",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Ökologie und Wertanalyse in Forschung und Entwicklung",
+        "Ökologische Produktion in der Fertigung"
+      ],
+      "ziele": [12],
+      "kompetenzfelder": [],
+      "begruendung": "Ökologie und ökologische Produktion klingen in den Inhalten an, werden aber nicht näher ausgeführt; Qualifikationsziele verankern keinen entsprechenden SDG-Aspekt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["ökologische Produktion"],
+        "andock_qualifikationsziele": ["notwendigen Maßnahmen zur Steuerung beurteilen und deren Wirkung abschätzen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Produktionsentscheidungen berücksichtigen zusätzlich Ressourcenverbrauch und Emissionen; die Simulation wird dafür umgewichtet. Das Qualifikationsziel wird um die Beurteilung dieser Umweltwirkungen erweitert, die zur Steuerung ökologischer Produktionsprozesse gehören.",
+        "ziele": [12, 13],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Unternehmensrecht",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Individual- und Kollektivarbeitsrecht",
+        "Arbeitnehmervertretungen und Mitbestimmungsrechte",
+        "Gerechte Lohnfindung im Entgeltrahmenabkommen"
+      ],
+      "ziele": [8],
+      "kompetenzfelder": [5, 6],
+      "begruendung": "Arbeitsrecht, Mitbestimmung und gerechte Lohnfindung behandeln SDG-8-Gegenstände in Inhalten und Qualifikationszielen; sie sind ein Teilbereich des breiter angelegten Moduls.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Grundzüge des Individual – und Kollektivarbeitsrechts"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Der arbeitsrechtliche Inhalt wird um Arbeitsschutz und die rechtlichen Grundlagen sicherer Arbeitsbedingungen ergänzt; der Inhaltspunkt wird dafür umgewichtet. Arbeitsschutz gehört zum fachlichen Gegenstand des Arbeitsrechts.",
+        "ziele": [3, 8],
+        "kompetenzfelder": [5, 6],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Innovationsmanagement",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Innovation und ihre gesellschaftlichen Implikationen werden allgemein behandelt, aber ohne Bezug zu einem bestimmten SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Produktentstehungsprozess"],
+        "andock_qualifikationsziele": ["Innovationen von der ersten Idee bis zur Markteinführung zu analysieren, zu bewerten"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Analyse und Bewertung von Innovationen werden Ressourcenverbrauch und Emissionen als Kriterien ergänzt; der Inhaltspunkt wird dafür umgewichtet. Das Qualifikationsziel wird entsprechend erweitert, da ökologische Produktgestaltung zur fachlichen Bewertung von Innovationen gehört.",
+        "ziele": [12, 13],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

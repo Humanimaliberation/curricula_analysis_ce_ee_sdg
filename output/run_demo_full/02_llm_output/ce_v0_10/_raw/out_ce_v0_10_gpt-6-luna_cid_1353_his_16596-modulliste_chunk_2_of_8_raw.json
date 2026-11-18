@@ -1,0 +1,354 @@
+[
+  {
+    "modulbezeichnung": "Datensicherheit",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Datensicherheit, nicht Kreislaufstrategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele behandeln IT-Sicherheit ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Writing for Data Science and Engineering",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln wissenschaftliches Arbeiten ohne Bezug zu Kreislaufstrategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Data-Science-Literatur und wissenschaftliches Schreiben sind ohne E&E-Bezug beschrieben.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Aktorik und Mechatronik",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [
+        "KI-basierte Ansätze zur vorausschauenden Wartung integrieren",
+        "Energieeffizienz, Lebenszykluskosten und Wartungsaufwand"
+      ],
+      "r_strategien": [
+        4,
+        10
+      ],
+      "handlungsfelder": [
+        6
+      ],
+      "begruendung": "Wartung und Energieeffizienz sind in den Zielen, nicht als CE-Aspekte in den Inhalten verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Design mechatronischer Systeme: Ganzheitliche Entwurfsmethodik unter Einbeziehung von Software-Intelligenz und Embedded AI."
+        ],
+        "andock_qualifikationsziele": [
+          "Mechatronische Systeme ganzheitlich zu konzipieren"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Entwurfsmethodik um reparatur- und wartungsgerechte Gestaltung ergänzen und die Konzeption auch an Reparierbarkeit und Wartungsfreundlichkeit ausrichten. Das gehört fachlich zur mechatronischen Systementwicklung und Instandhaltung.",
+        "r_strategien": [
+          4
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Sensoren und Aktoren",
+        "Mechatronische Systeme ganzheitlich konzipieren",
+        "MEMS: Integration mit mikroelektronischen Systemen",
+        "Embedded AI"
+      ],
+      "fachgebiete": [
+        6,
+        8,
+        12
+      ],
+      "begruendung": "Sensorik, Aktorik und mechatronische Systeme stehen in Inhalten und Zielen; sie prägen das Modul fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierung und IOT 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Energieerfassung wird genannt, aber nicht als Senkung des Energiebedarfs oder Effizienzmaßnahme behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Integration und Erweiterung neuer Funktionen (z.B. zur Energieerfassung) in eine bestehende Automationsumgebung"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Energieerfassung um die Auswertung von Verbrauchsdaten zur Identifikation und Verringerung von Energieverlusten in Produktionsprozessen erweitern. Energieüberwachung und -optimierung sind fachlich etablierte Anwendungen der industriellen Automatisierung.",
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          3
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Automatisierung und Digitalisierung in der Industrie",
+        "Feldbus-Systeme auslegen",
+        "Automationssysteme über IOT-Schnittstellen verknüpfen",
+        "Automatisierungssysteme für Steuerung und Datenerfassung"
+      ],
+      "fachgebiete": [
+        6
+      ],
+      "begruendung": "Automatisierungssysteme und Feldbusse sind in Inhalten und Zielen verankert und prägen das Modul fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Betriebswirtschaftliche und rechtliche Aspekte der IT und TK",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Regulierung und Geschäftsplanung beziehen sich auf IT und Telekommunikation, nicht auf Kreislaufstrategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Rechtliche Regelungen im Bereich von Telekommunikationsnetzen",
+        "Strategiebildung von Unternehmen auf TK- und IT-Märkten",
+        "Geschäftsplanung und Kostenregulierung"
+      ],
+      "fachgebiete": [
+        13
+      ],
+      "begruendung": "Telekommunikationsnetze und TK-Märkte sind in Inhalten und Zielen verankert; der Bezug ist nicht der Kern des breiteren IT/TK-Moduls.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektronische Systeme",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Thermische und ökonomische Randbedingungen sowie Produktionsprozesse werden ohne Kreislaufstrategien behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Entwurfs- und Entstehungsprozess elektronischer Systeme",
+        "Schaltungstechnische Umsetzung mit Grundschaltungen",
+        "Leiterplattentechnologien und Design Rules",
+        "Produktionsprozess elektronischer Systeme"
+      ],
+      "fachgebiete": [
+        3,
+        11
+      ],
+      "begruendung": "Schaltungsentwurf, Leiterplattentechnologien und elektronische Produktion stehen in Inhalten und Zielen und prägen das Modul.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Hochfrequenz-Schaltungen und Messsysteme",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Schaltungen und Messverfahren der Hochfrequenztechnik werden ohne Kreislaufstrategien behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Schaltungen und Messsysteme der Hochfrequenztechnik",
+        "Netzwerk- und Spektrumanalysatoren",
+        "Skalare und vektorielle Messverfahren",
+        "Schaltungssimulationen und Systemfehlerkorrektur"
+      ],
+      "fachgebiete": [
+        3,
+        8,
+        10
+      ],
+      "begruendung": "Hochfrequenzschaltungen und Messsysteme sind in Inhalten und Zielen verankert und bilden den fachspezifischen Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Industriekommunikation",
+    "bewertbarkeit": "eingeschraenkt",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele fehlen; ein CE-Bezug ist nicht dokumentiert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Industriekommunikation"
+      ],
+      "fachgebiete": [],
+      "begruendung": "Nur der Modultitel nennt Industriekommunikation; Inhalte und Ziele fehlen, sodass kein Kompetenzaufbau belegt ist.",
+      "bezug": 1,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Produktionscontrolling",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Wertflüsse, nicht-wertschöpfende Bereiche und Optimierungsmaßnahmen sind nicht auf Kreislaufstrategien bezogen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Produktionscontrolling und Anwendungsbeispiele sind branchenübergreifend beschrieben, ohne Bezug zur E&E-Industrie.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Radartechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Die dokumentierten Inhalte und Ziele behandeln Radarsysteme und Signalverarbeitung ohne Kreislaufstrategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Aufbau und Funktionsweise verschiedener Radarsysteme",
+        "Baugruppen, Koppler, Mischer und Antennen",
+        "Radarsignalverarbeitung",
+        "Messungen mit FMCW-Radarsystemen"
+      ],
+      "fachgebiete": [
+        7,
+        8,
+        10
+      ],
+      "begruendung": "Radarsysteme, Hochfrequenzbaugruppen, Signalverarbeitung und Messungen stehen in Inhalten und Zielen und prägen das Modul.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  }
+]

@@ -147,9 +147,35 @@ verwendeten Skriptpfade/Ordnernamen (`00_xml2json.py`, `00_modulliste_all_202611
 
 ## Full Run 17.11.2026, prompts v0.9, gpt-6-luna, modules/selection/
 
-Budget aufgestockt. Anfang: 13,41 $. 
+Nochmal mit v0.9, weil bei v0.10 kein einziges mal Eingriffstiefe 4 vorgeschlagen wurde. 
+Kein Vorschlag mit Ist-Bezug 3 und Ziel-Bezug 4. (nur 3->3, 4->4 und 5->5, jeweils mit oder ohne Vorschlag.)
 
+Kaum CE-Bewertungen mit 4 oder höher. Auch nicht z.B. Energieeffizienz/Stoffkreisläufe (nur CE 3). 
 
+Vermutung bei v0.10: CE-Bewertung fokussiert zu sehr auf R-Strategien.
+Auch wenn es um Stoffkreisläufe geht gibt das noch nicht automatisch einen hohen CE-Bezug. Hm... 
+
+ToDo: Vorerst nicht umgesetzt.
+
+## Demo Run 17.11.2026, prompts v0.10, gpt-6-luna, modules/demo_selection/, Batch-API
+
+Von ce 5/34 und sdg 27/34 bei 9,78 $
+Zu ce 34/34 und sdg 34/34 bei 9,72 $
+
+ca: 36 Module für 6 ct, ca. 0,16667 ct/Modul pro Prompt, bzw. ca. 0,08333 ct/Modul für beide Prompts. (Sogar leicht teurer als synchron???)
+
+## Full Run 17.11.2026, prompts v0.10, gpt-6-luna, modules/selection/
+
+Budget aufgestockt. 
+Anfang: 13,16 $. (Hintergrund Batch: ???)
+Danach: 9,78 $. (Hintergrund Batch: ce 5/34 und sdg 27/34 done)
+
+Call mit: 
+```bash
+python run.py --modules modules/selection/ --prompt prompts/prompt_ce_v0_10.md prompts/prompt_sdg_v0_10.md --run-tag demo_full --max-workers 50 --model gpt-6-luna -y --save-raw
+```
+
+Achtung: Im Hintergrund läuft noch Batch-API Call mit `modules/demo_selection/` als Input... 
 
 ## Run 17.11.2026, prompts v0.9, gpt-6-luna, eigene Selektion von MHBs
 

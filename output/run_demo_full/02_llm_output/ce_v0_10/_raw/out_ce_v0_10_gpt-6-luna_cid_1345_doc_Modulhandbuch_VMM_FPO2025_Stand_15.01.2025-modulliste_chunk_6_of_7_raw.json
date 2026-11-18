@@ -1,0 +1,320 @@
+[
+  {
+    "modulbezeichnung": "Simulation technischer Systeme",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele nennen keine Kreislaufstrategie; Produktoptimierung allein belegt keinen CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Elektromechanische Baugruppen als Simulationsbeispiele"
+      ],
+      "fachgebiete": [],
+      "begruendung": "Elektromechanische Baugruppen werden nur als Beispiel genannt; ein E&E-Fachgebiet ist nicht Lerngegenstand oder Zielkompetenz.",
+      "bezug": 1,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Softwareentwicklung für Echtzeitsysteme",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Echtzeitsoftware, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Echtzeitprogrammierung und mögliche Anwendungsfelder sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Sondergebiete der Form- und Gießverfahren",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Prozessverbesserung und Anlagenwirksamkeit werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Gießverfahren für Eisen- und Nichteisenlegierungen sind Gegenstand; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Sonderverfahren der Umformtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Ressourcenschonende Fertigung",
+        "Kosten- und energieoptimierte Fertigungstechnik",
+        "Ressourcenschonung und Energieeinsparung in der Fertigung"
+      ],
+      "r_strategien": [
+        2,
+        10
+      ],
+      "handlungsfelder": [
+        3
+      ],
+      "begruendung": "Ressourcenschonung und Energieeinsparung stehen in Inhalten und Zielen; sie sind verbindliche Aspekte, aber nicht der Kern der Umformtechnik.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Ressourcenschonung und Energieeinsparung in der Fertigung"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Den Inhaltspunkt um Materialeinsatz und Energiebedarf ausgewählter Umformprozesse konkretisieren und dabei bestehende Aspekte dieses Inhaltspunkts umgewichten. Material- und Energieeffizienz sind fachübliche Kriterien der Fertigungstechnik.",
+        "r_strategien": [
+          2,
+          10
+        ],
+        "handlungsfelder": [
+          3
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Umformverfahren und Werkstoffe werden behandelt, jedoch ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Spezialgebiete der Aktorik und Mechatronik",
+    "bewertbarkeit": "eingeschraenkt",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Die wechselnden Themenfelder benennen keine Kreislaufstrategie; Inhalte und Ziele bleiben hierzu ohne Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Aktorik und Mechatronik als Kompetenzfelder",
+        "Elektromechanische Aktorik",
+        "Integration mit mikroelektronischen Systemen"
+      ],
+      "fachgebiete": [
+        4
+      ],
+      "begruendung": "Aktorik und Mechatronik stehen in Inhalten und Zielen; elektromechanische Aktorik ist ein technischer Teilbereich, aber nicht der Modulschwerpunkt.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Technisches Englisch",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Technische, wirtschaftliche und juristische Fachsprache wird allgemein behandelt; ein Bezug zu Kreislaufstrategien fehlt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Technische Kommunikation und Fachtexte sind nicht auf elektrotechnische oder elektronische Produkte und Prozesse bezogen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Theoretische Grundlagen der Umformtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Werkstoffverhalten und Umformprozesse werden theoretisch behandelt, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Inhalte behandeln metallphysikalische und plastizitätstheoretische Grundlagen ohne E&E-Bezug.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Werkzeugtheorie der Blechumformung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Werkstoffausnutzung bei der Stanzstreifengestaltung"
+      ],
+      "r_strategien": [
+        2
+      ],
+      "handlungsfelder": [
+        3
+      ],
+      "begruendung": "Werkstoffausnutzung ist ein eigener Inhaltsaspekt, aber in den Qualifikationszielen nicht verankert; sie betrifft die Fertigung.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Werkzeuge und Aufbau- und Aktivteile hinsichtlich eines entsprechenden Umformprozesses auszulegen"
+        ],
+        "andock_qualifikationsziele": [
+          "Werkzeuge und Aufbau- und Aktivteile hinsichtlich eines entsprechenden Umformprozesses auszulegen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Auslegungskompetenz um die Bewertung der Werkstoffausnutzung und die Verringerung des Materialeinsatzes bei der Blechumformung erweitern. Das bestehende Ziel wird um dieses Kriterium ergänzt; Werkstoffausnutzung gehört fachlich zur Auslegung von Blechumformwerkzeugen.",
+        "r_strategien": [
+          2
+        ],
+        "handlungsfelder": [
+          3
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Blechumformwerkzeuge und Fertigung von Blechformteilen sind behandelt, jedoch ohne E&E-Bezug.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Werkzeugwerkstoffe",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Werkstoffauswahl richtet sich nach Beanspruchung und Anwendung; Materialkreisläufe oder Ressourceneinsatz werden nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Werkzeugwerkstoffe für verschiedene Fertigungsverfahren werden behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Wahlpflichtmodul 1",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele fehlen; es sind keine verbindlichen thematischen Vorgaben dokumentiert.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Qualifikationsziele fehlen; es sind keine verbindlichen thematischen Vorgaben dokumentiert.",
+      "bezug": null,
+      "unsicher": false
+    }
+  }
+]

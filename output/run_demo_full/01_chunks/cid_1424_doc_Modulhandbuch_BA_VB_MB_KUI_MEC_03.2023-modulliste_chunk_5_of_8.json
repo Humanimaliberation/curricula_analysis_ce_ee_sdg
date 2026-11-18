@@ -1,0 +1,96 @@
+[
+  {
+    "modulbezeichnung": "Mathematik 3",
+    "qualifikationsziele": "Die Studierenden sind in der Lage, die Lösung verschiedener einfacher Typen von Differentialgleichungen sowie von Systemen linearer Differentialgleichungen zu berechnen; partielle Ableitungen, Gradient und Richtungsableitung von Funktionen mehrerer Veränderlicher zu bestimmen; relative Extrema sowie Extrema unter Nebenbedingungen von Funktionen mehrerer Veränderlicher zu ermitteln; die behandelten Methoden in der Ausgleichs- und Fehlerrechnung anzuwenden.",
+    "inhalte": "Gewöhnliche Differentialgleichungen: Einführung und Definitionen, Differentialgleichungen 1. Ordnung, geometrische Deutung, separable Differentialgleichungen, Integration einer Differentialgleichung durch Substitution, lineare Differentialgleichungen 1. Ordnung, Variation der Konstanten, lineare Differentialgleichungen n-ter Ordnung mit konstanten Koeffizienten, Überlagerungssatz, Produktansatz, Fundamentalsysteme, Exponentialansatz, charakteristische Gleichung, Schwingungen, Bestimmung der speziellen Lösung der inhomogenen Gleichung, Systeme linearer Differentialgleichungen mit konstanten Koeffizienten. Differentialrechnung für Funktionen mehrerer Veränderlicher: Einführung der Funktionen mehrerer Veränderlicher, Darstellungsformen, Stetigkeit, partielle Ableitung, das totale Differential, implizite Differentiation, Gradient und Richtungsableitung, der Taylorsche Satz, relative Extrema, Extrema unter Nebenbedingungen, Anwendungen in der Ausgleichs- und Fehlerrechnung.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)",
+      "Verwendung auch in den Bachelor Präsenzstudiengängen"
+    ]
+  },
+  {
+    "modulbezeichnung": "Mechatronik Projekt Automation 1",
+    "qualifikationsziele": "Der/die Studierende ist nach erfolgreichem Besuch der aufeinander aufbauenden Module Mechatronikprojekt Automation 1 und 2 in der Lage, im Rahmen der durchgängigen und systematischen Entwicklung komplexer mechatronischer Systeme, die Bereiche Planung und Konzeption, IEC 61131 konforme SPS-Programmierung, Prozesssimulation, Hardware-konfiguration und Programmimplementierung fachkompetent zu beherrschen. In Modul 1 werden sie insbesondere befähigt: Pflichtenhefte und strukturierte Lösungskonzepte unter Verwendung moderner Werkzeuge (UML) zu erarbeiten; notwendige Hardwarekonfigurationen vorzunehmen; Steuerungsprogramme unter Anwendung der IEC 61131-konformen Sprachen S7-Graph und/oder S7 SCL zu programmieren und über PLC-SIM zu testen; eigenverantwortlich, ingenieurmäßig systematisch und teamfähig zu handeln; fachübergreifendes Systemdenken anzuwenden.",
+    "inhalte": "Aufbau, Grundstrukturen und Einsatzfelder mechatronischer Systeme; Mechatronik in der Produktionstechnik sowie in Produkten und Geräten; Entwurf mechatronischer Systeme; Entwicklungsmethodik nach VDI 2206; Steuerungseinrichtungen; Steuerungskonzepte bei der Produkt- und Anlagenautomatisierung; Bussysteme; Grundlagen der Programmiertechniken mit STEP7 im Bereich Automation (vorzugsweise Graph7 und SCL); schrittweise Darstellung eines Entwicklungsbeispiels einer SPS-gesteuerten automatischen Dosenbefüllungsanlage. Praktikumsinhalte: Konzeption, Modellbildung, SPS-Programmierung und anschließende Ablaufsimulation der Steuerungsprogramme für die einzelnen Technologiestationen einer komplexen Montageanlage. Vermittlung und Vertiefung folgender Fähigkeiten und Kenntnisse: Möglichkeiten und Grenzen zentraler und dezentraler Steuerungskonzepte; Erarbeitung der Lösungskonzepte; Hardware-/Buskonfiguration und strukturierte Programmierung der Technologiestationen in S7-Graph und/oder S7 SCL an vernetzten PC-Systemen; Programmierung zweier Montageroboter unterschiedlicher Kinematik (Gelenkarm- und Scara-Roboter) für den Montageprozess; Modellbildung, Ablaufsimulation und -optimierung mit Hilfe geeigneter Prozesssimulationssoftware.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)",
+      "Dieses Modul wird in ähnlicher Form als Pflichtmodul im Präsenzstudiengang Mechatronik angeboten."
+    ]
+  },
+  {
+    "modulbezeichnung": "Mechatronik Projekt Automation 2",
+    "qualifikationsziele": "Der/die Studierende ist nach erfolgreichem Besuch der aufeinander aufbauenden Module Mechatronikprojekt Automation 1 und 2 in der Lage, im Rahmen der durchgängigen und systematischen Entwicklung komplexer mechatronischer Systeme, die Bereiche Planung und Konzeption, IEC 61131 konforme SPS-Programmierung, Prozesssimulation, Hardware-Konfiguration und Programmimplementierung fachkompetent zu beherrschen. In diesem Modul 2 werden sie insbesondere befähigt: verschiedene Bussysteme (ASI-, Profi-, Ethernetbus) zu konfigurieren und zu betreiben; HMI-Geräte zum Bedienen und Beobachten zu programmieren; Melde- und Sicherheitskonzepte einzusetzen; eigenverantwortlich, ingenieurmäßig systematisch und teamfähig zu handeln; fachübergreifendes Systemdenken anzuwenden.",
+    "inhalte": "Mechatronische Systeme in automatisierten Montageanlagen; Transfer- bzw. Transporteinrichtungen; Rundtaktmaschinen; asynchrone Montagelinien; Zubringeeinheiten; Handhabungseinrichtungen; Steuerungseinrichtungen. Ausführliche Beschreibung der vollautomatischen Getriebemontageanlage: Struktur, konstruktiver Aufbau, Steuerungsprinzipe und Vernetzung des Gesamtsystems; Besonderheiten des flexiblen Shuttletransportsystems; Robotereinsatz, Kommunikationsregeln, Sicherheitsvorschriften; HMI-Geräte; vorliegende ASI-Bus-, ProfiBus-, Ethernet-Strukturen. Einführung in das Prozesssimulationssystem. Aufgaben und Funktionsprinzipe der einzelnen Technologiestationen; Hinweise zur Programmierung und Inbetriebnahme; Lastenhefte, Verdrahtungslisten. Inhalte der Laborpraktika: Implementierung der Steuerungsprogramme und Inbetriebnahme der gesamten Montageanlage; Hardware-/Buskonfigurationen; Programmimplementierung, Programmanpassung/-optimierung an die realen Prozessabläufe; Programmierung und Einbindung von HMI-Systemen; Einbindung von Meldesystemen und Fehlerbehandlungsroutinen.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)",
+      "Dieses Modul wird in ähnlicher Form als Pflichtmodul im Präsenzstudiengang Mechatronik angeboten."
+    ]
+  },
+  {
+    "modulbezeichnung": "Mechatronikprojekt Embedded Systems",
+    "qualifikationsziele": "Die Studierenden lernen, als Teil eines Teams an einem komplexen Projekt zu arbeiten. Sie können eigenverantwortlich ingenieurmäßig arbeiten (z.B. Vereinbarung/Einhaltung von Spezifikationen). Die in den Modulen Mikrocomputertechnik und 'Embedded Systems 1' erworbenen Erkenntnisse werden erweitert und vertieft. Weiterhin sind die Studierenden in der Lage, die erzielten Ergebnisse zu präsentieren.",
+    "inhalte": "In diesem Projekt steht die enge Vernetzung von Theorie und Praxis im Vordergrund. Ein Lehrbrief in Form eines Readers erläutert Grundzüge und wesentliche Bestandteile der eingesetzten Systeme, ergänzt durch Datenblätter/Spezifikationen sowie Beschreibungen der individuell neu aufgesetzten durchzuführenden Projektarbeiten. Diese müssen ebenfalls von den Studierenden durchgearbeitet werden, um ein lauffähiges System zu erhalten. Schwerpunkte: Aufbau/Inbetriebnahme eines kompletten Eingebetteten Systems; Programmierung des eingebetteten Systems; Messung und Analyse an Inter-Chip-Bus-Systemen (z.B. I2C / SPI-Bus); Vernetzung Eingebetteter Systeme; Fehlersuche/Debugging.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Mikrocomputertechnik",
+    "qualifikationsziele": "Die Studierenden kennen die Baugruppen und wesentlichen Funktionsabläufe eines Mikrocomputers. Sie können einfache hardwarenahe Steuer- und Regelungsaufgaben mithilfe der Sprache C in einem Mikrocomputer implementieren und entsprechende Peripheriebausteine ansteuern.",
+    "inhalte": "Grundlagen eines Mikrocomputers (Systemaufbau, Speicherarchitekturen, Register, Besonderheiten z.B. der AVR-Serie/STM32-Serie, Stack/Heap); Assembler-Beispiele zur Erläuterung der Funktionsweise eines Prozessors: Adressierung, Rechen-, Bitoperationen, Carry-Register, 16/32-Bit Operationen, Darstellung von Gleitkomma-Zahlen, bedingte Sprünge; Interrupts, Zeitgeber; Kommunikation mit der Peripherie (Digitale Ein-/Ausgangsports, serielle Schnittstellen, A/D-, D/A-Wandler, PWM); Bootloader, Energiespar-Modi. Praktikum: Die Studierenden bearbeiten Aufgabenstellungen, bei denen sie einen aktuellen Mikroprozessor (z.Zt. Microchip AVR ATmega, ggf. auch STM32-F1) in der Programmiersprache C innerhalb einer Anwendungsschaltung programmieren.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Modelle und Methoden der Simulation im Betrieb",
+    "qualifikationsziele": "Bei positivem Lernerfolg sind die Studierenden befähigt, die Möglichkeiten der Simulation für Unternehmen im Allgemeinen und für die Fertigungstechnik im Speziellen zu benennen, die Grundlagen sowie die Voraussetzungen und Grenzen numerischer Simulationen zu kennen und beurteilen zu können, die grundlegenden Methoden numerischer Berechnungen auf Problemstellungen aus der Fertigungstechnik/Produktionstechnik anzuwenden, eine durchschnittliche fertigungstechnische Problemstellung in ein Rechenmodell zu überführen und zu lösen, sowie eine jeweils aktuelle Software zu bedienen und für die Lösung durchschnittlicher Problemstellungen einzusetzen.",
+    "inhalte": "Einführung und Motivation; Möglichkeiten der Simulation im Umfeld von Unternehmen zur Planung des Geschäftsbetriebes; Einsatz der Finiten-Elemente-Methoden für ausgewählte Fertigungsprozesse und deren beispielhafte Anwendung; Darstellung und Diskussion der problembeschreibenden technisch/physikalischen Grundgleichungen sowie die Voraussetzungen für deren Gültigkeit; Rand- und Nebenbedingungen der Simulation sowie die Voraussetzungen für deren Gültigkeit; Einführung in die Grundlagen der numerischen Simulationsverfahren; Genauigkeit und Grenzen der numerischen Simulation (FEM) von Fertigungsverfahren; Praktische Umsetzung: Vom realen Anwendungsfall zum Simulationsmodell.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+    "qualifikationsziele": "In diesem Modul werden den Studierenden grundlegende und vertiefende Kenntnisse und Kompetenzen über Inhalte, Zusammenhänge zur Beschichtung von Bauteilen aus Thermoplasten und Kenntnisse zur Prüftechnik vermittelt. Dabei erlangen die Studierenden insbesondere auch Kenntnisse bezüglich Qualität und Wirtschaftlichkeit und Auswahl der Beschichtungsverfahren.",
+    "inhalte": "1. Einleitung\n2. Grundlagen zur Oberflächenbeschichtung von Kunststoffen (Verfahrenserklärung, Materialien, Anwendungen, Randbedingungen)\n2.1. Oberflächengestaltung durch die Herstellung des Kunststoffbauteils (Narbung, IMD, FIM, Dekorstoffe)\n2.2. Oberflächengestaltung nach der Herstellung des Kunststoffbauteils (Bedruckungstechniken, Lackieren, Galvanik, PVD, Sonderverfahren, sonstige)\n2.3. Verfahrenskombinationen\n3. Haftung und Benetzung\n3.1. Oberflächenenergie (hydrophil, hydrophob, olephob)\n3.2. Vorbehandlungsverfahren (Reinigung, Aktivierung)\n4. Prüftechnik\n4.1. Oberflächen-Charakterisierung (Farbe, Glanz, Rauhigkeit)\n4.2. Schichtdickenmessung\n4.3. Qualitätsprüfungen für beschichtete Bauteile\n5. Fehlervermeidung / Schadensanalytik\n5.1. Grundlagen\n5.2. Beschichtungsgerechte Formteilkonstruktion\n5.3. Einfluss von Formteilfehlern am Kunststoffbauteil auf die Beschichtung\n5.4. Materialauswahl von Kunststoff und Beschichtungswerkstoff\n5.5. besondere Prüfverfahren\n5.6. Vorgehensweise und Methodik zur Schadensanalyse an beschichteten Formteilen\n6. Grundlagen zur Nanotechnik in der Beschichtungstechnologie (Kratz- und Abriebsoptimierung, easy-to-clean, Lotus-Effect®)\n7. Systematische Vorgehensweise zur Auswahl von Beschichtungsverfahren",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)",
+      "Im Verbundstudiengang Kunststofftechnik und in ähnlicher Form im Präsenzstudiengang Kunststofftechnik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Operations Research",
+    "qualifikationsziele": "Die Studierenden lernen die wesentlichen mathematischen Modelltypen und zugehörigen Lösungsverfahren aus dem Bereich der linearen Optimierung kennen. Nach dem erfolgreichen Besuch der Lehrveranstaltungen sind die Studierenden in der Lage, zu einer konkreten Problemstellung (z.B. Verschnittproblem, Transportoptimierung, Produktionsplanung, Investitionsplanung usw.) ein entsprechendes mathematisches Modell zu bilden und dieses mit einer geeigneten Methode (z.B. dem Simplexverfahren) von Hand oder mit Hilfe des Excel-Solvers zu lösen.",
+    "inhalte": "Es werden wichtige mathematische Modelltypen sowie Lösungsverfahren des Operations Research erläutert. Insbesondere werden mathematische Methoden zur Lösung von Produktionsplanungs-, Transport- und Zuordnungsproblemen behandelt. Der Schwerpunkt der Vorlesung liegt in der Besprechung von Verfahren zur Lösung linearer Optimierungsprobleme (z.B. Varianten des Simplex-Verfahrens). Anhand zahlreicher konkreter Problemstellungen, die zum Teil auch mit Hilfe des Excel-Solvers gelöst werden, wird der Stoff vertieft und die Studierenden dadurch befähigt, in der Praxis auftretende Optimierungsprobleme zu lösen. Einige der benötigten Grundlagen aus dem Bereich der Mathematik (insbesondere die Lösung linearer Gleichungssysteme) werden zu Beginn der Lehrveranstaltung wiederholt. Die Inhalte im Einzelnen sind: 1. Aufgaben des Operations Research 2. Mathematische Grundlagen 3. Lineare Optimierungsprobleme – graphische Lösung – die Varianten des Simplex-Verfahrens 4. Transportprobleme 5. Parametrische lineare Optimierung.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Personalmanagement",
+    "qualifikationsziele": "Das Modul vermittelt grundlegende Inhalte des Personalmanagements und der Personalführung. Insbesondere werden Kompetenzen vermittelt im Bereich Personalauswahl und Personalbetreuung. Darüber hinaus werden die grundlegenden aktuellen gesetzlichen Bestimmungen im Bereich des Personalmanagements vermittelt.",
+    "inhalte": "Personalmanagement als Gestaltungsaufgabe; Personalprobleme aus Sicht des Unternehmens; Personal als zentraler Faktor; Charakteristika mittelständischer Unternehmen und Großunternehmen. Personalgewinnung: Problembereiche der Personalbeschaffung, Methoden der zielgruppenorientierten Personalbeschaffung, Gestaltung von Stellenanzeigen. Arbeitszeugnisse: Inhalt und Gliederung eines Zeugnisses, Inhalt und Gliederung eines qualifizierten Zeugnisses, Zeugnisformulierungen, die Sprache der Zeugnisse. Personalauswahl: Vorbereitung der Personalauswahl, Durchführung der Personalauswahl, konventionelle Auswahlverfahren, neue Auswahlverfahren (Assessment-Center etc.), das Vorstellungsgespräch, Beurteilungsbogen im Rahmen der Personalauswahl. Personalerhaltung: Einführung neuer Mitarbeiter, Maslow´sche Bedürfnispyramide. Personalbetreuung: Persönlichkeit, Stärken und Schwächen, Gewichtung privater und beruflicher Bedürfnisse, Beobachtung der Leistung und des Verhaltens der Mitarbeiter; Funktionen von Führungskräften; Grundsätze der Personalführung, dargestellt an Beispielen verschiedener erfolgreicher Unternehmen; Mitarbeiterinformation; Betreuung verschiedener Mitarbeitergruppen: Jugendliche, Nachwuchskräfte, ältere Mitarbeiter, Mitarbeiter aus unterschiedlichen Kulturen, Problemgruppen. Gesetzliche Grundlagen: Grundgesetz (Die Würde des Menschen), Bürgerliches Gesetzbuch (Kündigung, Kündigungsfristen), Betriebsverfassungsgesetz (Mitbestimmungsrecht etc.). Die Ausbildung junger Menschen.",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)"
+    ]
+  },
+  {
+    "modulbezeichnung": "Physik",
+    "qualifikationsziele": "Die Studierenden sind mit dem SI-System vertraut und formen physikalische Größen und Einheiten sicher um. Sie verstehen das Wesen eines physikalischen Messprozesses. Sie erkennen grundlegende physikalische Zusammenhänge. Sie lösen einfache kinematische und dynamische Aufgabenstellungen unter Anwendung der Grundgleichungen. Sie verstehen die Bedeutung physikalischer Erhaltungssätze und sind in der Lage, diese anzuwenden. Sie kennen die grundlegenden Phänomene der Akustik und Optik. Sie führen physikalische Experimente durch und werten die Ergebnisse aus. Sie schreiben Laborberichte nach allgemeiner Methode.",
+    "inhalte": "Systematik physikalischer Größen, SI-Einheiten, Definition elementarer physikalischer Größen. Grundkonzepte der Physik: Länge, Zeit, Masse, Dichte, Kraft, Druck, mechanische Spannung, Temperatur, Wärmekapazität, Viskosität. Physikalischer Messprozess: Maßsysteme, graphische Darstellungen, Messabweichung und Fehlerfortpflanzung. Kinematik: Kinematische Grundgrößen bei Translation und Rotation (Ort, Drehwinkel, (Winkel-)Geschwindigkeit, (Winkel-)Beschleunigung, Weg-Zeit-Diagramme, gleichförmige (Dreh-)Bewegung, gleichmäßig beschleunigte (Dreh-)Bewegung). Dynamik: Newtonsche Axiome, träge Masse, Massenträgheitsmoment, Gravitation, mechanische Kräfte, Reibung, Scheinkräfte (Zentripetalkraft, Coriolis-Kraft). Physikalische Arbeit und Energie: Definition von Arbeit, Energie, Leistung, Effizienz und Wirkungsgrad; Energieformen, Energieerhaltungssatz mit Anwendungen. Impuls und Drehimpuls: Definition von Impuls und Drehimpuls, Zusammenhang mit Kräften und Momenten, Impuls- und Drehimpulserhaltungssatz mit Anwendungen. Elementare Schwingungslehre: Periodische Vorgänge, Kinematik und Dynamik harmonischer Schwingungen. Optik und Akustik, einschließlich geometrischer Optik (optische Abbildung, einfache optische Instrumente).",
+    "fachbereich": null,
+    "studiengaenge": [
+      "Verbundstudiengänge Kunststofftechnik (B. Eng.), Maschinenbau (B. Eng.), Mechatronik (B. Eng.)"
+    ]
+  }
+]

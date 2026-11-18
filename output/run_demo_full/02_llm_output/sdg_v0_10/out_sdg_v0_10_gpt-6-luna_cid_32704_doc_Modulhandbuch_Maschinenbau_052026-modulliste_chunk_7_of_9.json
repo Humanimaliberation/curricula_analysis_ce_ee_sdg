@@ -1,0 +1,254 @@
+[
+    {
+        "modulbezeichnung": "Qualitätsmanagement/Angewandte Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitssicherheit als gesetzlicher Rahmen",
+                "Umweltschutz als gesetzlicher Rahmen",
+                "Datenschutz und Datensicherheit als gesetzlicher Rahmen"
+            ],
+            "ziele": [
+                8,
+                16
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Arbeitssicherheit und Datenschutz werden als rechtliche Rahmenbedingungen genannt; die Bezüge stehen nur in den Inhalten, nicht in den Qualifikationszielen, und bilden nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gesetzliche Rahmenbedingungen: Produktverantwortung, Arbeitssicherheit, Umweltschutz, Datenschutz und Datensicherheit, CE-Zeichen, EU-Richtlinien, Maschinenrichtlinie 2006/42/EG"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei den gesetzlichen Rahmenbedingungen konkrete Anforderungen an Ressourcenschonung und Treibhausgasemissionen von Produkten und Prozessen; gewichte dafür die bestehenden Rahmenbedingungen um. Umweltrechtliche Anforderungen gehören zur fachlichen Praxis des Qualitätsmanagements.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Rechnergestützte Messdatenverarbeitung",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Messtechnik und Datenverarbeitung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Robotertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte und Qualifikationsziele behandeln Robotik, aber keinen Gegenstand eines SDGs; daraus folgt kein Nachhaltigkeitsbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Sensorik im Roboter und Greifersystem"
+                ],
+                "andock_qualifikationsziele": [
+                    "für eine vorgegebene Anwendung einen geeigneten Industrieroboter auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Auswahl eines geeigneten Industrieroboters um die Berücksichtigung von Anforderungen des Arbeitsschutzes und erweitere den Inhalt zur Sensorik um sicherheitsbezogene Sensorik. Sicherheitsanforderungen sind ein fachüblicher Bestandteil der Auswahl und des Betriebs von Robotern.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Schadensanalyse Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die genannten Werkstoffprüfungen und Abbaumechanismen behandeln keinen SDG-Gegenstand ausdrücklich.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkstoffprüfung (mechanische Prüfungen, Füllstoffgehalt, MFR, Viskositätszahl etc.)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Nutze die Schadensanalyse eines Kunststoffbauteils aus Rezyklat als Fallbeispiel für die vorhandenen Werkstoffprüfungen. Die Untersuchung von Rezyklaten ist fachlich im Bereich der Kunststoffwerkstoffe verankert.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik / Bussysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Sensoren und Bussysteme werden als technische Gegenstände behandelt, ohne einen SDG-Gegenstand ausdrücklich aufzugreifen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Simulation der Fertigungsverfahren",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Simulation von Fertigungsverfahren behandelt keinen SDG-Gegenstand; technische Simulation allein begründet keinen Nachhaltigkeitsbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Simulation mechatronischer Systeme",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Qualifikationsziele nennen Simulation, Auslegung und Optimierung, aber keinen SDG-Gegenstand; Inhalte sind nicht angegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Softwareentwicklung und Projektmanagement werden behandelt, aber kein Gegenstand eines SDGs ausdrücklich aufgegriffen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Sonderfertigungsverfahren",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Additive Fertigungsverfahren und ihre wirtschaftlichen Vor- und Nachteile sind Gegenstand des Moduls; ein SDG-Gegenstand wird nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Die Prozesskette"
+                ],
+                "andock_qualifikationsziele": [
+                    "das für die jeweilige Aufgabe geeignetste Verfahren auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Prozesskette um die Wiederverwendung von Pulvern und erweitere die Auswahl des geeigneten Verfahrens um Materialeffizienz als Kriterium. Materialeinsatz und Pulverkreisläufe sind fachlich relevante Aspekte additiver Fertigung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Druckabfall und Strömungsberechnungen werden als Fachgegenstände behandelt, ohne den Energiebedarf oder die Energieeffizienz ausdrücklich aufzugreifen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Druckabfall in Rohrleitungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze beim Druckabfall in Rohrleitungen den Zusammenhang mit Energieverlusten und der Energieeffizienz von Strömungssystemen; gewichte den Inhaltspunkt entsprechend um. Druckverluste und Energieeffizienz gehören fachlich zur Strömungslehre und Auslegung von Rohrleitungen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

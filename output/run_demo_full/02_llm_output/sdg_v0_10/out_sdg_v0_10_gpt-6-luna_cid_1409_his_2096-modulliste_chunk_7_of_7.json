@@ -1,0 +1,169 @@
+[
+    {
+        "modulbezeichnung": "Regenerative Energieerzeugung und -marketing",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Erzeugung elektrischer Energie aus Wind und Photovoltaik",
+                "Technik, Kosten und Vermarktung regenerativer Energie"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Wind- und Photovoltaikstrom sind eigener Lerngegenstand in Inhalten und Qualifikationsziel; sie prägen das Modul, ohne fachübergreifende Zielkonflikte.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Erneuerbare Energien und Wasserstoff",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Erneuerbare Energien: Wind, Wasser, Solarenergie, Biomasse, Geothermie",
+                "Erzeugung, Transport und Speicherung von Wasserstoff",
+                "Erneuerbare Energie- und Wasserstofftechnik berechnen, beurteilen und optimieren"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Erneuerbare Energien und ihre technische Nutzung sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; weitere Nachhaltigkeitsdimensionen werden nicht verknüpft.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wasserstofferzeugung, -transport und -speicherung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können Energieversorgungsanlagen unter technischen und wirtschaftlichen Gesichtspunkten bewerten und optimieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Wasserstoff-Prozesskette um eine Bilanz der Treibhausgasemissionen über den Lebenszyklus. Erweitere das Qualifikationsziel um die Bewertung und Optimierung nach diesem Emissionskriterium; Lebenszyklusemissionen sind ein fachlicher Bewertungsmaßstab für Energieversorgungssysteme.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Neue Werkstoffe und Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Leichtbauwerkstoffe und Fertigungsverfahren werden behandelt, aber ohne dokumentierten Bezug zu Nachhaltigkeitswirkungen oder einem SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kunststoffe"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um Recyclingfähigkeit und recyclinggerechte Werkstoffauswahl; dafür wird innerhalb des bestehenden Themenumfangs umgewichtet. Recyclingfähigkeit gehört zum fachlichen Werkstoff- und Produktdesign.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Energiepolitik und -wirtschaft",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Herausforderungen der Energiewende und Strommarktliberalisierung",
+                "Erneuerbare-Energien-Gesetz und regenerative Energien",
+                "CO₂-Problematik und Primär- und Endenergieverbrauch"
+            ],
+            "ziele": [
+                7,
+                13
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Erneuerbare Energien und ihre politische Regulierung stehen in Inhalten und Qualifikationsziel; sie sind Teil, aber nicht der alleinige Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Herausforderungen der Energiewende und der Strommarktliberalisierung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um die Wirkungen von Markt- und Regulierungsinstrumenten auf erneuerbare Einspeisung und CO₂-Emissionen. Die Analyse von Energiemärkten und regulatorischen Wirkungen gehört zum Fachkanon der Energiepolitik und Energiewirtschaft.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    4,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Recht im Unternehmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitsrecht, Individual- und Kollektivarbeitsrecht",
+                "Tarifvertragsrecht und Betriebsverfassungsrecht",
+                "Grundlagen des Arbeitsrechts und Einschätzung arbeitsgerichtlicher Risiken"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                5,
+                6
+            ],
+            "begruendung": "Arbeitsrecht und kollektive Arbeitnehmerrechte werden in Inhalten und Qualifikationszielen behandelt; sie sind ein Teilbereich des breiteren Unternehmensrechts.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kollektivarbeitsrecht: Tarifvertragsrecht, Betriebsverfassungsrecht"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um den Schutz von Arbeitnehmerrechten und menschenwürdigen Arbeitsbedingungen; der bestehende Themenumfang wird entsprechend umgewichtet. Das gehört zum fachlichen Gegenstand des Arbeitsrechts.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

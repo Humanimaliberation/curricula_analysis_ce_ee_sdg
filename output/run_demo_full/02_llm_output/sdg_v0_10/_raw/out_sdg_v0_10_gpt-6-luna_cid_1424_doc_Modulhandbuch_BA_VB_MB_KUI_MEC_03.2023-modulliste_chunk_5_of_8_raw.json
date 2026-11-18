@@ -1,0 +1,221 @@
+[
+  {
+    "modulbezeichnung": "Mathematik 3",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Methoden ohne Bezug zum Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mechatronik Projekt Automation 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Automatisierung, Steuerung und Prozessoptimierung sind fachliche Gegenstände; ein SDG-Gegenstand wird nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mechatronik Projekt Automation 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Sicherheitsvorschriften an automatisierten Montageanlagen",
+        "Melde- und Sicherheitskonzepte einsetzen"
+      ],
+      "ziele": [8],
+      "kompetenzfelder": [2],
+      "begruendung": "Maschinensicherheit wird in Inhalten und Qualifikationsziel genannt; sie ist ein Teilaspekt, nicht Kern des Moduls.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Sicherheitsvorschriften"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Sicherheitsvorschriften können um den Schutz der Beschäftigten an automatisierten Anlagen ergänzt und entsprechend gewichtet werden; die fachliche Grundlage ist die Maschinensicherheit.",
+        "ziele": [8],
+        "kompetenzfelder": [2, 5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mechatronikprojekt Embedded Systems",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Projektarbeiten werden individuell festgelegt; verbindliche SDG-bezogene Themen oder Bewertungskriterien für alle Teilnehmenden sind nicht angegeben.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mikrocomputertechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Energiespar-Modi"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Energiespar-Modi werden in den Inhalten ausdrücklich genannt, aber nicht in den Qualifikationszielen verankert und bilden keinen Modulschwerpunkt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Energiespar-Modi"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Energiespar-Modi können um den Vergleich ihres Energieverbrauchs und ihre geeignete Anwendung ergänzt werden; die fachliche Grundlage ist die energieeffiziente Auslegung eingebetteter Systeme.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Modelle und Methoden der Simulation im Betrieb",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Simulation von Fertigungsprozessen wird behandelt, aber keine Nachhaltigkeitswirkung oder ein SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Beschichtungsverfahren, Materialien und Qualität werden behandelt, ohne dokumentierten Bezug zu einem SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Materialauswahl von Kunststoff und Beschichtungswerkstoff"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Bei der Materialauswahl können Gefahrstoff- und Substitutionskriterien ergänzt und andere Auswahlaspekte umgewichtet werden; die fachliche Grundlage ist die Werkstoff- und Verfahrensauswahl in der Beschichtungstechnik.",
+        "ziele": [3, 12],
+        "kompetenzfelder": [2, 5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Operations Research",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Optimierungsverfahren und Produktions- oder Transportplanung werden behandelt, ohne Nachhaltigkeitskriterien oder SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Personalmanagement",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Betriebsverfassungsgesetz (Mitbestimmungsrecht etc.)",
+        "Gesetzliche Bestimmungen im Bereich des Personalmanagements",
+        "Betreuung verschiedener Mitarbeitergruppen"
+      ],
+      "ziele": [8],
+      "kompetenzfelder": [5, 6],
+      "begruendung": "Arbeitsrechtliche Mitbestimmung und Personalbetreuung sind in Inhalten und Qualifikationszielen verankert; sie sind Teilaspekte des Personalmanagements.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Betreuung verschiedener Mitarbeitergruppen: Jugendliche, Nachwuchskräfte, ältere Mitarbeiter"],
+        "andock_qualifikationsziele": ["Kompetenzen vermittelt im Bereich Personalauswahl und Personalbetreuung"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Betreuung kann um Kriterien für diskriminierungsfreie und inklusive Personalbetreuung erweitert werden. Das Qualifikationsziel wird um die Anwendung dieser Kriterien ergänzt; fachliche Grundlage sind Personalbetreuung und Arbeitsrecht.",
+        "ziele": [8, 10],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Physik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Physikalische Energie, Effizienz und Wirkungsgrad werden als Grundlagen behandelt, ohne Energieeffizienz als Nachhaltigkeitszweck.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

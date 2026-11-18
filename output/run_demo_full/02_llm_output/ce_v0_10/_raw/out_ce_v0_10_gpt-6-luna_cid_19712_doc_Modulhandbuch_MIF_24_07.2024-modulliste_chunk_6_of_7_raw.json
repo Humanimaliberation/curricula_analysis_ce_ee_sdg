@@ -1,0 +1,324 @@
+[
+  {
+    "modulbezeichnung": "Webtechnologie 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Webtechnologien und digitale Ökonomie sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Ergänzungswahlpflichtmodule",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Die Übersicht nennt mögliche Modulthemen, aber keine für alle Teilnehmenden verbindlichen Vorgaben.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Übersicht nennt mögliche Modulthemen, aber keine für alle Teilnehmenden verbindlichen Vorgaben.",
+      "bezug": null,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "LED-Technik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Lichtausbeute von LED-Leuchten"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Lichtausbeute wird als Leuchtenmerkmal genannt, aber nicht als Ziel oder Bewertungskriterium verankert; Lebensdauer allein belegt keine Kreislaufstrategie.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "LED-Module: Leiterplattentechnologien, Realisierung von Leiterplatten, Design Rules, Zhaga"
+        ],
+        "andock_qualifikationsziele": [
+          "LED-Leuchten bzgl. ihres Aufbaus bewerten"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Beurteilung des Aufbaus um die Austauschbarkeit von LED-Modul und Treiber. Das bestehende Bewertungsziel wird um Reparierbarkeit erweitert; dies gehört fachlich zur Gestaltung von LED-Leuchten und Elektronikbaugruppen.",
+        "r_strategien": [
+          4
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "LED-Halbleiterphysik und elektrische Eigenschaften",
+        "LED-Module und Leiterplattentechnologien",
+        "LED-Leuchten und ihre Teilsysteme",
+        "Leistungselektronikkonzepte und Lichtsteuerung"
+      ],
+      "fachgebiete": [
+        2,
+        3,
+        4
+      ],
+      "begruendung": "LED-Halbleiter, Module und Leistungselektronik sind in Inhalten und Zielen verankert; sie prägen das Modul fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Leistungselektronik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Leistungselektronik, aber keine Kreislaufstrategie oder Energieeffizienz als CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Bauelemente der Leistungselektronik",
+        "Leistungselektronische Schaltungen",
+        "Stromrichter und Leistungssteuerungsverfahren"
+      ],
+      "fachgebiete": [
+        4
+      ],
+      "begruendung": "Leistungselektronische Schaltungen und Stromrichter sind Inhalte und Lernziele; sie bilden den fachspezifischen Kern des Moduls.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Gebäudesystemtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Kommunikationssysteme und deren Anwendungen, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Kommunikationssysteme in Gebäuden",
+        "Drahtgebundene und drahtlose Kommunikationssysteme",
+        "Busteilnehmer und Funkknoten"
+      ],
+      "fachgebiete": [
+        7
+      ],
+      "begruendung": "Kommunikationssysteme und ihre Komponenten sind in Inhalten und Zielen verankert; sie bestimmen das Modul fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Kompetitive Programmierung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln allgemeine Programmierung ohne Bezug zu Kreislaufstrategien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Programmiermethoden und Algorithmen sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Medizinische Bildverarbeitung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln medizinische Bilddaten und deren Verarbeitung, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "MRT- und CT-Datensätze dienen der Bildverarbeitung; Kompetenzen zu Geräten, Komponenten oder E&E-Prozessen sind nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Funktionale Sicherheit",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Softwarequalität und sichere Entwicklung, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Firmwarestandards (Misra, CERT-C)"
+      ],
+      "fachgebiete": [],
+      "begruendung": "Firmwarestandards werden als Inhalt genannt, aber nicht in den Zielen verankert; ein konkreter Bezug zu E&E-Produkten bleibt offen.",
+      "bezug": 1,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Mikrocontroller",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Mikrocontroller und Softwareeffizienz, aber keine CE-Strategie; Softwareeffizienz belegt keine Energieeffizienz.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Funktionsweise und Aufbau von Mikrocontroller-Systemen",
+        "Hardwareaufbau von Mikrocontroller-Systemen",
+        "Hardwarenahe Programmierung in C",
+        "Peripherieanschluss"
+      ],
+      "fachgebiete": [
+        12
+      ],
+      "begruendung": "Mikrocontroller-Hardware und hardwarenahe Programmierung sind in Inhalten und Zielen verankert; sie bilden den fachspezifischen Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Eignungs- und Orientierungspraktikum",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele betreffen schulische Praxis und pädagogische Reflexion, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele beziehen sich auf schulische Praxis und pädagogische Kompetenzen, nicht auf die E&E-Industrie.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

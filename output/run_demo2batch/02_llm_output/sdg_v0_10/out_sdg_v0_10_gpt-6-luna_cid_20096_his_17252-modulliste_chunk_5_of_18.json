@@ -1,0 +1,264 @@
+[
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; aus dem Titel ergibt sich kein belegter SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Umweltfreundliche Stromerzeugung mit Windkraftanlagen",
+                "Verlustarme Umformung und Weiterleitung elektrischer Energie"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Erneuerbare Stromerzeugung und verlustarme Energieumformung werden in den Qualifikationszielen erwähnt, aber nicht als Lerngegenstand in den Inhalten ausgeführt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Im Weiteren wird der Betrieb als Generator und Motor untersucht."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Den Generatorbetrieb anhand von Windkraftanlagen als Beispiel behandeln. Elektrische Maschinen sind eine fachübliche Grundlage der erneuerbaren Stromerzeugung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieverbrauchsstrukturen analysieren und in ein Energiemanagementsystem integrieren",
+                "Innerbetriebliche Synergien durch Abwärmenutzung und Koppelprozesse",
+                "Energieeffiziente Komponenten",
+                "Prozesswärme und Wärmerückgewinnung"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Energieeffizienz und Energieverbrauch in Produktionsprozessen sind in Inhalten und Qualifikationszielen verankert und bilden laut Titel und Themenauswahl den Kern; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Unfälle durch Selbstüberschätzung und falsche Einschätzung der Fahrphysik",
+                "Fahrphysik von 2 Rädern",
+                "Moderne hybride Systeme mit Elektroantrieb"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Unfallvermeidung wird in den Qualifikationszielen als Anlass genannt, aber in den Inhalten nicht ausgeführt; die übrigen technischen Themen belegen keinen SDG-Bezug.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fahrphysik von 2 Rädern"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Fahrphysik um sicherheitsrelevante Aspekte der Fahrdynamik und Unfallvermeidung ergänzen; andere Aspekte dieses Inhaltspunkts werden entsprechend umgewichtet. Verkehrssicherheit gehört fachlich zur Fahrzeugtechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Finite Elemente",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln FEM und mechanische Berechnungen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Verfahren guter Energieausnutzung",
+                "Umweltverträglichkeit im betrieblichen Einsatz",
+                "Wirtschaftlichkeit der Fügetechnologien"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieausnutzung und Umweltverträglichkeit sind in den Inhalten ausdrücklich genannt, aber in den Qualifikationszielen nicht als Kriterien verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verfahren guter Energieausnutzung, Automatisierbarkeit/Wirtschaftlichkeit und Umweltverträglichkeit."
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Einsatzmöglichkeit von Fügeverfahren beurteilt werden können."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl von Fügeverfahren auch nach Energieausnutzung und Umweltverträglichkeit beurteilen lassen. Das Qualifikationsziel wird um diese Kriterien erweitert; Energie- und Umweltverträglichkeit gehören zur fachlichen Bewertung von Fügeverfahren.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Leichtbaus",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Leichtbau, Werkstoffauswahl und Strukturoptimierung sind dokumentiert, aber eine Nachhaltigkeitswirkung wird nicht als Lerngegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Festigkeitsnachweise, Maschinenelemente und wirtschaftliche Konstruktion sind dokumentiert, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Maschinenelemente, Dimensionierung und wirtschaftliche Konstruktion sind dokumentiert, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Bionik, Leichtbau und Produktbewertung werden genannt, jedoch ohne ausgewiesene Behandlung eines SDG-Gegenstands.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

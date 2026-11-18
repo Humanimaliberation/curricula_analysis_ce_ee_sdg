@@ -1,0 +1,287 @@
+[
+  {
+    "modulbezeichnung": "Fertigungstechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln keine Kreislaufstrategie; Energie- oder Ressourceneffizienz wird nicht genannt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Werkzeugmaschinen: Antriebe, Lageregelung, Messsysteme und Steuerungen",
+        "unterschiedliche Automatisierungsgrade bewerten"
+      ],
+      "fachgebiete": [6],
+      "begruendung": "Automatisierung und Steuerungen werden in Inhalten und Zielen behandelt; sie prägen das Modul mit, bilden aber nicht dessen Kern.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Kunststoffe 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Kunststoffverarbeitung, aber keine Kreislaufstrategie oder Ressourceneffizienz.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Extrudieren"],
+        "andock_qualifikationsziele": ["auch in der Praxis zu beurteilen und anwendungsbezogen einzusetzen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Das Beurteilen und praktische Anwenden wird um die Eignung der Verfahren für Rezyklate und geringeren Primärrohstoffeinsatz ergänzt; übrige Prozessdetails werden umgewichtet. Die Zielkompetenz bleibt erhalten, da Rezyklatverarbeitung zum Fachkanon der Kunststoffverarbeitung gehört.",
+        "r_strategien": [2],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Kunststoffverarbeitung wird ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Kunststoffe 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Kunststoffverarbeitung und Verfahrensauswahl, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Spritzgießen von Thermoplasten"],
+        "andock_qualifikationsziele": ["das geeignetste Verarbeitungsverfahren zur Herstellung von Kunststoffbauteilen auszuwählen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Verfahrensauswahl wird um die Eignung für Rezyklate und einen geringeren Primärrohstoffeinsatz erweitert; Prozessdetails werden dafür umgewichtet. Das Auswahlziel umfasst diese Kriterien, da Kunststoffverarbeitung fachlich auch Sekundärrohstoffe einbezieht.",
+        "r_strategien": [2],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele nennen keinen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren im Werkzeug- und Formenbau",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Fertigungsverfahrensauswahl nach Energie- und Rohstoffverbrauch"
+      ],
+      "r_strategien": [2, 10],
+      "handlungsfelder": [3],
+      "begruendung": "Energie- und Rohstoffverbrauch sind ein eigener Auswahlaspekt in den Inhalten, aber nicht in den Zielen verankert; sie bilden nicht den Kern.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Auswahl der Fertigungsverfahren nach Wirtschaftlichkeitsbetrachtungen, Energie- und Rohstoffverbrauch sowie Werkstückqualität"],
+        "andock_qualifikationsziele": ["das optimale Fertigungsverfahren für die Herstellung von Spritzgießwerkzeugen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Das Ziel zur Verfahrensfestlegung wird um Energie- und Rohstoffverbrauch als Auswahlkriterien erweitert; die bereits behandelten Kriterien werden entsprechend umgewichtet. Diese Kriterien gehören fachlich zur Fertigungsplanung und -auswahl.",
+        "r_strategien": [2, 10],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Fertigungsverfahren beziehen sich auf Spritzgießwerkzeuge, nicht ausdrücklich auf elektronische Produkte oder deren Fertigung.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fluidtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln hydraulische Komponenten und Systeme, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Elektromagnete für Wegeventile"],
+      "fachgebiete": [],
+      "begruendung": "Elektromagnete werden nur als Einzelaspekt in den Inhalten genannt; sie sind nicht in den Zielen verankert.",
+      "bezug": 1,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Funktionalisierung von Polymeren",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Additive, Füllstoffe und Funktionalisierung werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Ressourceneinsatz.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Polymerfunktionalisierung wird ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Getriebetechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": ["Getriebewirkungsgrad", "Wirkungsgradberechnung"],
+      "r_strategien": [10],
+      "handlungsfelder": [],
+      "begruendung": "Wirkungsgrad wird in den Inhalten genannt, aber nicht in den Zielen verankert oder als Effizienzmaßnahme ausgeführt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Getriebe für Fahrzeuge und Werkzeugmaschinen werden behandelt, ohne Bezug zu elektrischen oder elektronischen Komponenten.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Informatik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Informatikgrundlagen, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": ["Boolesche Algebra und Entwicklung von Schaltkreisen"],
+      "fachgebiete": [1],
+      "begruendung": "Logische Schaltkreise sind in Inhalten und Zielen verankert, aber nur ein Teil des Informatikmoduls.",
+      "bezug": 3,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Industriebetriebslehre / Kostenrechnung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Unternehmensführung und Kostenrechnung werden ohne Bezug zu Kreislaufstrategien oder zirkulären Geschäftsmodellen behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Industrieunternehmen und Kostenrechnung werden allgemein behandelt, ohne Bezug zur E&E-Industrie.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Innovative Verfahren der Kunststofftechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Sonderverfahren der Kunststoffverarbeitung werden ohne Bezug zu Kreislaufstrategien oder Ressourceneffizienz behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Kunststoff-Spritzgießverfahren werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

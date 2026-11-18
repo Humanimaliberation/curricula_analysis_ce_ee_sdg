@@ -1,0 +1,264 @@
+[
+    {
+        "modulbezeichnung": "Mechatronikprojekt-Automation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronikprojekt (Embedded Systems)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die dokumentierten Projekt- und Technikthemen behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocomputerprogrammierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energiespar-Modi von Mikrocomputern"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energiespar-Modi berühren Energieeffizienz als Inhaltsthema; in den Qualifikationszielen ist dieser Aspekt nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bootloader, Energiespar-Modi, erweiterte Funktionen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt zu Energiespar-Modi um den Vergleich des Energieverbrauchs verschiedener Konfigurationen ergänzen und innerhalb dieses Inhaltspunkts umgewichten; Energieeffizienz ist ein fachüblicher Aspekt eingebetteter Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mess-, Steuerungs- und Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Funktionale Sicherheit"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Funktionale Sicherheit berührt den Schutz von Gesundheit; sie ist in den Inhalten, nicht aber ausdrücklich in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "funktionale Sicherheit"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt zur funktionalen Sicherheit um die Risikominderung für Personen bei automatisierungstechnischen Anwendungen ergänzen und innerhalb dieses Inhaltspunkts umgewichten; funktionale Sicherheit gehört zur fachlichen Praxis der Automatisierungstechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Beschichtungsverfahren, Qualität und Wirtschaftlichkeit werden behandelt, aber kein Gegenstand eines SDGs ausdrücklich benannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Materialauswahl von Kunststoff und Beschichtungswerkstoff"
+                ],
+                "andock_qualifikationsziele": [
+                    "Kenntnisse bezüglich Qualität, Wirtschaftlichkeit und Auswahl der Beschichtungsverfahren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Materialauswahl um die Berücksichtigung gesundheitlicher Gefahren und Umweltwirkungen von Beschichtungswerkstoffen ergänzen. Das Qualifikationsziel zur Auswahl der Beschichtungsverfahren wird um diese Kriterien erweitert; Stoff- und Materialauswahl gehören zur fachlichen Beschichtungspraxis.",
+                "ziele": [
+                    3,
+                    12
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energie, Effizienz und Wirkungsgrad sind als physikalische Grundlagen genannt; ein SDG-Gegenstand wird nicht erkennbar behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Aktive und passive Sicherheitsaspekte bei Fahrzeugkonzepten"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Fahrzeugsicherheit ist ein eigener Inhaltspunkt; die Qualifikationsziele verankern die Beurteilung von Konzepten unter Einbeziehung aller Anforderungen, aber Sicherheit bildet nicht den Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "aktive und passive Sicherheitsaspekte"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Einbeziehung aller Baugruppen und Anforderungen beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung der Fahrzeugkonzepte um den Schutz besonders gefährdeter Verkehrsteilnehmender als Kriterium erweitern. Das Qualifikationsziel zur Konzeptbeurteilung wird entsprechend ergänzt; Sicherheitsauslegung gehört zur fachlichen Fahrzeugentwicklung.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die konkrete Praxisaufgabe hängt vom Einsatzbereich ab; verbindliche SDG-bezogene Themen oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsmaschinen und -systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Maschinenplanung, Fertigungsverfahren und Kosten werden behandelt, ohne einen Gegenstand eines SDGs ausdrücklich zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Planung von PM+PS"
+                ],
+                "andock_qualifikationsziele": [
+                    "planen, auswählen und betriebsgerecht einführen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Planung und Auswahl von Produktionsmaschinen um Energie- und Materialeffizienz als Kriterien ergänzen. Das Qualifikationsziel zur Planung und Auswahl wird entsprechend erweitert; Effizienz ist ein fachlicher Aspekt der Auslegung und Beschaffung von Produktionsmaschinen.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsplanung und -steuerung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Material-, Zeit- und Kapazitätsplanung sowie Produktionssteuerungsmethoden werden behandelt, aber kein Gegenstand eines SDGs ausdrücklich ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

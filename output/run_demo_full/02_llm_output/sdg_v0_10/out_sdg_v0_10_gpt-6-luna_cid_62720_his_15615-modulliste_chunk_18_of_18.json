@@ -1,0 +1,64 @@
+[
+    {
+        "modulbezeichnung": "Vertiefungsseminar zur Nachhaltigkeit",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [
+                "Vertiefung und Erweiterung von Kenntnissen im Bereich Nachhaltigkeit"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Nachhaltigkeit ist als allgemeiner Themenrahmen verbindlich, aber kein bestimmter SDG-Gegenstand festgelegt; die konkreten Themen wechseln. Ein spezifischer SDG-Bezug ist daher nicht belegt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Wissenschaftliches Arbeiten mit KI",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ökologischer Fußabdruck von KI-Modellen",
+                "Ressourcenverbrauch von KI",
+                "Globale Bildungsgerechtigkeit im Zusammenhang mit KI"
+            ],
+            "ziele": [
+                4,
+                12
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Der Ressourcenverbrauch von KI ist in Inhalten und Qualifikationszielen verankert; globale Bildungsgerechtigkeit steht nur in den Qualifikationszielen. Die Nachhaltigkeitsaspekte bilden nicht den Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "der \"ökologische Fußabdruck von KI-Modellen\""
+                ],
+                "andock_qualifikationsziele": [
+                    "auszuwählen, praktisch anzuwenden und ihre Ergebnisse zu interpretieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl von KI-Tools wird um den Energie- und Ressourcenbedarf der Modelle als Kriterium ergänzt; andere Auswahlkriterien werden innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel zur Toolauswahl wird um dieses Kriterium erweitert, da Energie- und Ressourcenbedarf zum fachgerechten Einsatz von KI-Systemen gehören.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "modulbezeichnung": "Digitaltechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Elektronik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs; die genannten Bauelemente und Schaltungen allein belegen keinen Nachhaltigkeitsbezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Gleichrichter & Schaltnetzteile"],
+        "andock_qualifikationsziele": ["Schaltungskomponenten für verschiedene Anwendungen auszuwählen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei Gleichrichtern und Schaltnetzteilen wird Energieeffizienz als Auswahlkriterium ergänzt und innerhalb des Inhaltspunkts gewichtet. Das Qualifikationsziel wird um die Auswahl nach diesem Kriterium erweitert; Energieeffizienz ist ein fachüblicher Gesichtspunkt des elektronischen Schaltungsentwurfs.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrotechnisches Seminar",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die wechselnden Seminarthemen sind nicht verbindlich festgelegt; Vorgaben zu SDG-Gegenständen oder Bewertungskriterien fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Energie- und Leistungsberechnung gehören zu den elektrotechnischen Inhalten, behandeln aber nicht ausdrücklich Energieeffizienz oder Energieversorgung als SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Komplexe Leistungsanpassung und Resonanzkreise"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Betrachtung komplexer Leistungsanpassung wird um Verluste und Energieeffizienz ergänzt; andere Aspekte dieses Inhaltspunkts werden entsprechend umgewichtet. Effizienzbetrachtungen sind ein fachlicher Bestandteil der Analyse elektrischer Schaltungen.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Hochfrequenztechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Kommunikationsnetze 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Kommunikationsnetze und Vernetzung sind Fachgegenstände, aber es werden keine SDG-Gegenstände wie nachhaltige Infrastruktur oder Energieeffizienz behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Industriekommunikation"],
+        "andock_qualifikationsziele": ["Lösungsarchitekturen für die Vernetzung technischer Systeme vergleichend beurteilen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der vergleichenden Beurteilung von Vernetzungsarchitekturen wird deren Energiebedarf als Kriterium ergänzt und im Inhaltspunkt gewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert; Energieeffizienz ist ein fachlicher Gesichtspunkt bei der Auslegung und Beurteilung von Kommunikationsnetzen.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Sensorik und Automatisierung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": ["Energieeffiziente und nachhaltige Systemgestaltung im Qualifikationsziel"],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Energieeffiziente Systemgestaltung ist im Qualifikationsziel genannt, in den konkret beschriebenen Inhalten jedoch nicht als Nachhaltigkeitsgegenstand verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["eigenständig mechatronische Gesamtsysteme konzipieren und evaluieren."],
+        "andock_qualifikationsziele": ["Systeme autonomer, energieeffizienter und nachhaltiger zu gestalten."],
+        "eingriffstiefe": 3,
+        "vorschlag": "In den Projektarbeiten wird der Energiebedarf der konzipierten Systeme als Gestaltungs- und Evaluationskriterium aufgenommen. Das Qualifikationsziel wird um die nachvollziehbare Berücksichtigung dieses Kriteriums erweitert; Energieeffizienz gehört zur fachlichen Auslegung automatisierter Systeme.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Aluminiumwerkstoffe",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": ["Werkstoffbewertung nach Energie-, Material- und CO₂-Aspekten", "Vergleich von Aluminiumlegierungen mit konkurrierenden Werkstoffen"],
+      "ziele": [12, 13],
+      "kompetenzfelder": [3],
+      "begruendung": "Die Bewertung nach Energie-, Material- und CO₂-Aspekten steht im Qualifikationsziel, nicht als Nachhaltigkeitsgegenstand in den Inhalten; sie ist daher nicht durchgängig verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Herstellung von Aluminium"],
+        "andock_qualifikationsziele": ["unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Aluminiumherstellung wird um den vergleichenden Energie- und CO₂-Aufwand ergänzt und der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel wird um die Bewertung dieser Herstellungsaufwände erweitert; Energie- und Umweltwirkungen sind fachliche Kriterien der Werkstoffauswahl.",
+        "ziele": [12, 13],
+        "kompetenzfelder": [3],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Angewandte Strömungsmechanik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": ["Grundlagen und Leistungsberechnung von Windkraftanlagen", "Betzsches Gesetz, Leistungsfaktor und Wirkungsgrad"],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Windkraftanlagen und ihre Leistungsgrundlagen werden in Inhalten und Qualifikationszielen behandelt; sie sind ein ergänzender, nicht zentraler Fachgegenstand.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Zusammenwirken von Pumpe und Verbraucher"],
+        "andock_qualifikationsziele": ["legen strömungstechnische Anlagen aus."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Auslegung von Pumpensystemen wird Energieeffizienz, insbesondere die Verringerung von Druckverlusten, als Kriterium ergänzt und im Inhaltspunkt gewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert; Energiebedarf und Druckverluste sind fachliche Auslegungsgrößen der Strömungstechnik.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Wirkungsgrade und der Vergleich von Antriebslösungen sind Fachinhalte, aber Energieeffizienz oder eine andere SDG-Dimension wird nicht ausdrücklich behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Wirkungsgrade"],
+        "andock_qualifikationsziele": ["ob eine hydraulische Lösung zum Ziel führt oder alternativ eine pneumatische, mechanische oder elektrische Lösung bzw. eine Kombination aus mehreren Ansätzen eingesetzt werden muss."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Auswahl zwischen hydraulischen, pneumatischen, mechanischen und elektrischen Antrieben wird Energieeffizienz als Entscheidungskriterium ergänzt und innerhalb der Wirkungsgradbetrachtung gewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert; Wirkungsgradvergleiche gehören fachlich zur Antriebsauslegung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

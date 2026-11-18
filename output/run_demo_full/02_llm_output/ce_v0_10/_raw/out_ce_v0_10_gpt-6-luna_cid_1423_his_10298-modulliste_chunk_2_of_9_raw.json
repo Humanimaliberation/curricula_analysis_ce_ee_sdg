@@ -1,0 +1,329 @@
+[
+  {
+    "modulbezeichnung": "Mathematik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne spezifischen Bezug zur E&E-Industrie.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik - Festigkeitslehre",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Bauteilauslegung und Werkstoffeigenschaften werden behandelt, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die Inhalte zu Beanspruchungen und Bauteilen stellen keinen spezifischen E&E-Bezug her.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Technisches Englisch",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Texte aus Elektrotechnik und Elektronik"
+      ],
+      "fachgebiete": [],
+      "begruendung": "Elektrotechnik und Elektronik sind Textgebiete in den Inhalten; die Ziele bleiben allgemein-technisch.",
+      "bezug": 1,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Werkstofftechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Werkstoffe, Eigenschaften und Anwendungen werden behandelt, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Aluminium: Gusslegierungen, Knetlegierungen"
+        ],
+        "andock_qualifikationsziele": [
+          "Sie verstehen, für welchen Anwendungsfall sie welchen Werkstoff einsetzen können"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Werkstoffauswahl wird um Rezyklatanteile und Recyclingfähigkeit erweitert; dafür werden bestehende Auswahlkriterien umgewichtet. Das erweitert die Auswahlkompetenz um Kreislaufkriterien, die zum Fachkanon der Werkstofftechnik gehören.",
+        "r_strategien": [
+          8
+        ],
+        "handlungsfelder": [
+          1
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Kupfer: Legierungen für elektr. Anwendungen"
+      ],
+      "fachgebiete": [
+        2
+      ],
+      "begruendung": "Elektrische Anwendungen von Kupferlegierungen stehen in den Inhalten; die Ziele behandeln Kupferlegierungen allgemein.",
+      "bezug": 2,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrotechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Leistung und elektrische Maschinen werden behandelt, aber keine Energieeffizienz als Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Aufbau von Antriebssystemen"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Betrachtung von Antriebssystemen wird um Verluste und Energieeffizienz ergänzt; bestehende Inhalte werden dafür umgewichtet. Energieeffizienz elektrischer Antriebe gehört zum elektrotechnischen Fachkanon.",
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Elektrische Maschinen und Antriebssysteme",
+        "Gleich-, Wechsel- und Drehstromkreise",
+        "Drehstromnetze und Transformatoren"
+      ],
+      "fachgebiete": [
+        1,
+        4,
+        5
+      ],
+      "begruendung": "Grundlagen, Maschinen und Antriebssysteme prägen Inhalte und Ziele; weitere interdisziplinäre Perspektiven sind nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Maschinenelemente Dimensionierung 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Lebensdauerberechnungen dienen der Dimensionierung; eine Kreislaufstrategie wird nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Getriebe und Lager werden ohne spezifischen Bezug zu elektrischen oder elektronischen Produkten behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Mathematik 3 / Numerik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Numerische Verfahren und ingenieurtechnische Anwendungen weisen keinen dokumentierten CE-Bezug auf.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Mathematische Verfahren werden allgemein für ingenieurtechnische Aufgabenstellungen beschrieben.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Strömungslehre",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Druckverluste und Pumpenleistung werden berechnet, aber nicht als Energieeffizienzstrategie behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Bilanzierung reibungsbehafteter Strömungen"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Bilanzierung wird um die Bewertung von Druckverlusten und Energieeffizienz in Rohr- und Pumpensystemen ergänzt; bestehende Inhalte werden dafür umgewichtet. Energieverluste in Strömungssystemen sind fachlicher Gegenstand der Strömungslehre.",
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Rotorblätter von Windkraftanlagen werden strömungstechnisch behandelt, nicht aber elektrische oder elektronische Produkte und Prozesse.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik - Dynamik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Arbeit, Energie und Leistung sind allgemeine Mechanikthemen; eine Kreislaufstrategie wird nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Bewegungen und Kräfte werden ohne spezifischen Bezug zur E&E-Industrie behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Thermodynamik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Isentropengleichung, isentroper Wirkungsgrad",
+        "Polytropengleichung, polytroper Wirkungsgrad"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Wirkungsgrade stehen als Inhaltspunkte; ein CE-Effizienzziel oder eine Umsetzungskompetenz ist nicht ausgewiesen.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Isentropengleichung, isentroper Wirkungsgrad"
+        ],
+        "andock_qualifikationsziele": [
+          "Weiterhin können die Studierenden Ihre erzielten Ergebnisse kritisch bewerten"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die kritische Ergebnisbewertung wird um das Kriterium der Energieeffizienz thermodynamischer Prozesse erweitert. Wirkungsgrade sind fachtypische Bewertungsgrößen der Thermodynamik.",
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Thermodynamische Zustandsgrößen und Prozesse werden ohne spezifischen Bezug zur E&E-Industrie behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "modulbezeichnung": "Digitaltechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln digitale Schaltungen, aber keinen CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Digitalschaltungen, Schaltnetze und sequenzielle Schaltungen",
+        "Schaltungen aus textuellen Aufgabenbeschreibungen erstellen"
+      ],
+      "fachgebiete": [
+        3
+      ],
+      "begruendung": "Digitalschaltungen sind in Inhalten und Qualifikationszielen verankert und bilden den fachspezifischen Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Digitale Transformation in der Produktion",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Digitale Geschäftsmodelle und Produktionsprozesse werden behandelt, aber kein CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Cyber-Physische Systeme für die Produktion",
+        "Aktoren und Sensoren; Messen physikalischer Größen"
+      ],
+      "fachgebiete": [
+        8
+      ],
+      "begruendung": "Sensoren und Aktoren sind Inhalt, eine spezifische Kompetenz dazu ist in den Zielen nicht verankert.",
+      "bezug": 2,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Einführung Machine Learning",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Machine Learning ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Machine Learning und Python-Bibliotheken werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrische Antriebe/ Aktorik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Antriebe und Aktoren werden nach Betriebseigenschaften und Einsatzmöglichkeiten behandelt, aber nicht mit CE-Zielen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Konventionelle Motoren und elektrische Antriebe",
+        "Leistungssteuerungen und Regelstrukturen für Antriebsaufgaben",
+        "Betriebseigenschaften, Entwurf und Dimensionierung"
+      ],
+      "fachgebiete": [
+        4,
+        6,
+        8
+      ],
+      "begruendung": "Antriebe und Aktorik sind in Inhalten und Qualifikationszielen verankert und bilden den fachspezifischen Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektronik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Rekuperation im Praktikum"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Rekuperation klingt als Praktikumsthema an; Inhalte und Qualifikationsziele verankern keine entsprechende Kompetenz.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Halbleiter-Bauelemente und integrierte Schaltungen",
+        "Transistor- und Operationsverstärker-Funktionen",
+        "Einfache Schaltungen dimensionieren"
+      ],
+      "fachgebiete": [
+        1,
+        2,
+        3
+      ],
+      "begruendung": "Elektronische Bauelemente und Schaltungen sind in Inhalten und Qualifikationszielen verankert und bilden den Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrotechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln elektrotechnische Grundlagen ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Elektrische und magnetische Felder",
+        "Gleich- und Wechselstromschaltkreise berechnen",
+        "Induktionsgesetz und Durchflutungsgesetz anwenden"
+      ],
+      "fachgebiete": [
+        1
+      ],
+      "begruendung": "Grundlagen der Elektrotechnik sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrotechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Verlustleistungen und Wirkungsgrad von Gleichstrommaschinen",
+        "Transformatorverluste und Wirkungsgrad"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Wirkungsgrad und Verluste sind Inhalte, aber in den Qualifikationszielen nicht als Kompetenz verankert.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Transformatoren und rotierende elektrische Maschinen",
+        "Betriebsverhalten und Betriebszustände berechnen",
+        "Synchron- und Asynchronmaschinen"
+      ],
+      "fachgebiete": [
+        1,
+        4
+      ],
+      "begruendung": "Transformatoren und elektrische Maschinen sind in Inhalten und Qualifikationszielen verankert und prägen den fachlichen Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Energie- und ressourceneffiziente Fertigung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Ressourceneffiziente Zerspanung durch Prozesse, Werkzeuge und Schnittparameter",
+        "Fertigungsprozesse hinsichtlich Ressourcen- und Energieeinsatz optimieren",
+        "Fertigungsfolgen ressourceneffizient gestalten"
+      ],
+      "r_strategien": [
+        2,
+        10
+      ],
+      "handlungsfelder": [
+        3
+      ],
+      "begruendung": "Ressourcen- und Energieeffizienz sind in Inhalten und Zielen verankert und bestimmen den fachspezifischen Modulschwerpunkt.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Prozessketten ressourceneffizient gestalten"
+        ],
+        "andock_qualifikationsziele": [
+          "Sie haben gelernt, Fertigungsfolgen ressourceneffizient zu gestalten."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Gestaltung von Fertigungsfolgen wird auch um die Verringerung des Materialeinsatzes und die Rückführung verwertbarer Produktionsreste erweitert; bestehende Aspekte werden umgewichtet. Das Qualifikationsziel umfasst dann auch diese Kriterien, die fachlich zur ressourceneffizienten Fertigungsplanung gehören.",
+        "r_strategien": [
+          2,
+          8
+        ],
+        "handlungsfelder": [
+          3
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Fertigungsverfahren werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsplanung und -steuerung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Materialplanung und PPS werden behandelt, aber ohne ausdrücklich genannten CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Materialwirtschaft (Mengenplanung, Materialdisposition, Materialplanung)"
+        ],
+        "andock_qualifikationsziele": [
+          "Teilaufgaben der Material- und Zeit- bzw. Kapazitätswirtschaft selbstständig durchzuführen."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Materialplanung kann die Verfügbarkeit und Disposition von Sekundärmaterialien berücksichtigen; bestehende Aspekte werden entsprechend umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Materialwirtschaft und Produktionsplanung gehören.",
+        "r_strategien": [
+          2
+        ],
+        "handlungsfelder": [
+          9
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Produktionsplanung und PPS-Systeme werden branchenübergreifend behandelt, ohne E&E-Bezug.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungstechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Fertigungsverfahren werden nach Werkstoff, Abmessungen, Kosten und weiteren Kriterien behandelt, aber ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Fertigungsverfahren des Maschinenbaus werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

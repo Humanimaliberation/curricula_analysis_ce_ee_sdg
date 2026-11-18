@@ -1,0 +1,229 @@
+[
+  {
+    "modulbezeichnung": "Automatisierung in der Fertigung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+      ],
+      "ziele": [3, 8],
+      "kompetenzfelder": [5],
+      "begruendung": "Ergonomische Arbeitsplatzgestaltung behandelt Gesundheit und Arbeitsbedingungen als eigener Inhaltspunkt, ist aber nicht in den Qualifikationszielen verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Grundlagen der ergonomischen Arbeitsplatzgestaltung"],
+        "andock_qualifikationsziele": ["weitgehend automatische Gestaltung technischer Abläufe also Handhabung, Transport, Fertigung u. Montage"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergonomische und gesundheitsgerechte Gestaltungskriterien werden bei der Automatisierung technischer Abläufe berücksichtigt. Das Qualifikationsziel wird um diese Kriterien erweitert; fachliche Grundlage ist die Arbeitsplatzergonomie in der Fertigung.",
+        "ziele": [3, 8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierung und IOT 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Automatisierung, Digitalisierung und IOT werden als technische Gegenstände behandelt, ohne einen SDG-Gegenstand selbst zu behandeln.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Digitale Produktion",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele fehlen; aus dem Modultitel allein ist kein SDG-Bezug belegbar.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrische Antriebe",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Umweltfreundliche Erzeugung elektrischer Energie",
+        "Verlustarme Umformung zur Weiterleitung und Verteilung",
+        "Ökologische Stromerzeugung mit Windkraftanlagen"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Umweltfreundliche Energieerzeugung, verlustarme Umformung und Windkraft stehen in den Qualifikationszielen, nicht aber als Lerngegenstand in den Inhalten.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Im Weiteren wird der Betrieb als Generator und Motor untersucht."],
+        "andock_qualifikationsziele": ["stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei Betrieb und Auslegung elektrischer Maschinen wird Energieeffizienz als Kriterium ergänzt. Das Qualifikationsziel wird entsprechend erweitert; fachliche Grundlage ist die effiziente Umwandlung elektrischer und mechanischer Energie in elektrischen Antrieben.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Energieeffizienz in der Produktion",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Energiemanagementsysteme",
+        "Messung und Analyse energietechnischer Größen",
+        "Prozesswärme und Wärmerückgewinnung",
+        "Kraft-Wärme-Kälte-Kopplung",
+        "Optimierte Druckluftsysteme und Alternativen"
+      ],
+      "ziele": [7, 12],
+      "kompetenzfelder": [2, 3],
+      "begruendung": "Energieeffizienz ist im Titel, in Inhalten und Qualifikationszielen verankert und prägt das Modul; der Bezug bleibt auf Energieeffizienz in der Produktion fokussiert.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Messung und Analyse energietechnischer Größen"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Messung und Analyse wird um die Ermittlung energiebedingter Treibhausgasemissionen ergänzt. Dafür erfolgt eine Umgewichtung innerhalb dieses Inhaltspunkts; fachliche Grundlage ist die Bilanzierung von Energieverbräuchen im Energiemanagement.",
+        "ziele": [13],
+        "kompetenzfelder": [3],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Unfälle durch Selbstüberschätzung und falsche Einschätzung der Technik"
+      ],
+      "ziele": [3],
+      "kompetenzfelder": [],
+      "begruendung": "Unfälle und ihre technischen Ursachen klingen in der Beschreibung an; sie sind nicht als eigener Lerngegenstand oder Kompetenzziel verankert.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Finite Elemente",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "FEM, Strukturmechanik und Ergebnisinterpretation werden behandelt, ohne einen Gegenstand der SDGs selbst zu behandeln.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Verfahren guter Energieausnutzung",
+        "Umweltverträglichkeit im betrieblichen Einsatz"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Energieausnutzung und Umweltverträglichkeit werden in den Inhalten genannt, aber nicht in den Qualifikationszielen als Kompetenz verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Verfahren guter Energieausnutzung, Automatisierbarkeit/Wirtschaftlichkeit und Umweltverträglichkeit"],
+        "andock_qualifikationsziele": ["Einsatzmöglichkeit von Fügeverfahren beurteilt werden können"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Beurteilung der Fügeverfahren berücksichtigt ausdrücklich deren Energieausnutzung. Das Qualifikationsziel wird um dieses Kriterium erweitert; fachliche Grundlage ist die Auswahl und Bewertung von Fügeverfahren hinsichtlich ihres Energieeinsatzes.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen des Leichtbaus",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Leichtbau, Werkstoffauswahl und Strukturoptimierung sind beschrieben, aber ein SDG-Gegenstand oder eine Nachhaltigkeitswirkung wird nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionselemente 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Konstruktion, Festigkeitsnachweise und wirtschaftliche Kriterien sind beschrieben, ohne einen SDG-Gegenstand selbst zu behandeln.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

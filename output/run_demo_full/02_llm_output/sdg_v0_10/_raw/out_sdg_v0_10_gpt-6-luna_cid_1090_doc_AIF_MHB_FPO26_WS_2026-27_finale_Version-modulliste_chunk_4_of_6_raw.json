@@ -1,0 +1,228 @@
+[
+  {
+    "modulbezeichnung": "Frontend-Frameworks für Webanwendungen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Webentwicklung, Usability und Sicherheit, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Gender und Diversity in der Informatik",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [
+        "Gender und Diversity in Informatik und Technikgestaltung",
+        "Gender- und Diversity-reflektierte Gestaltung von IT",
+        "Fachkultur in Studium und Arbeitsleben",
+        "Bias in Algorithmen und IT-Prozessen"
+      ],
+      "ziele": [5, 10],
+      "kompetenzfelder": [5],
+      "begruendung": "Gendergleichheit und Inklusion sind zentrale Lerngegenstände in Inhalten und Qualifikationszielen; sie prägen das Modul mit fachlichem Bezug zur Informatik.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Hardwarenahe Programmierung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und Hardwaresteuerung, ohne einen Gegenstand eines SDGs zu benennen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Ein- und Ausgabe mit Sensoren und Aktoren"],
+        "andock_qualifikationsziele": ["effiziente Programme in C entwickeln"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Programmierung hardwarenaher Anwendungen den Energiebedarf als Kriterium für effiziente C-Programme ergänzen und innerhalb der bestehenden Inhalte umgewichten. Das Qualifikationsziel wird um energieeffiziente Programmierung erweitert; Energieeffizienz gehört zur fachlichen Praxis eingebetteter Systeme.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "IT-Recht",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "EDV-Recht im Arbeitsverhältnis: Abmahnung, Kündigung, Beweislast",
+        "Grundzüge des Urheberrechts und Lizenzen",
+        "Datenschutz: Grundzüge, Online-Dienste und Übermittlung ins Ausland",
+        "E-Commerce: Online-Handel und Verbraucherschutz"
+      ],
+      "ziele": [8, 16],
+      "kompetenzfelder": [6],
+      "begruendung": "Arbeitsrechtliche Rechte und Datenschutz werden in den Inhalten behandelt; die Qualifikationsziele nennen Rechte und Pflichten allgemein, nicht diese Aspekte konkret.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Marketing",
+    "bewertbarkeit": "eingeschraenkt",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Absatz und Marketing, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Marketingstrategien"],
+        "andock_qualifikationsziele": ["seine Absatzsituation hinsichtlich eines vorgegebenen Unternehmensziels zu verbessern"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Marketingstrategien um die glaubwürdige Kommunikation belegbarer Nachhaltigkeitsmerkmale ergänzen und irreführende Umweltclaims vermeiden. Das bestehende Ziel zur Verbesserung der Absatzsituation wird um dieses Kriterium erweitert; dies gehört zur fachlichen Praxis des Produktmarketings.",
+        "ziele": [12],
+        "kompetenzfelder": [4],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mobile Applikationen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Entwicklung mobiler Anwendungen, ohne Energieeffizienz oder einen anderen SDG-Gegenstand zu benennen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["native Entwicklung mobiler Anwendungen mit Android"],
+        "andock_qualifikationsziele": ["Besonderheiten mobiler Anwendungen bei Konzeption und Implementierung berücksichtigen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der nativen Android-Entwicklung Energiebedarf und Akkunutzung als Gestaltungskriterium berücksichtigen und innerhalb des Entwicklungsschwerpunkts umgewichten. Das Qualifikationsziel wird um energieeffiziente Implementierung erweitert; Energieverbrauch ist ein fachlicher Aspekt mobiler Softwareentwicklung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Natural Language Processing",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln NLP-Verfahren und deren Grenzen, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Textklassifikation"],
+        "andock_qualifikationsziele": ["deren Resultate quantitativ zu analysieren, zu bewerten und zu interpretieren"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Bewertung von Textklassifikationsmodellen mögliche Verzerrungen und ungleiche Fehlerquoten zwischen Gruppen einbeziehen. Das bestehende Qualifikationsziel wird um dieses Bewertungskriterium erweitert; Bias-Prüfung gehört zur fachlichen Praxis verantwortlicher NLP-Entwicklung.",
+        "ziele": [10],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Operations Research",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Optimierung, ohne Nachhaltigkeitsaspekte als Lerngegenstand zu nennen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["mathematische Methoden für Produktionsplanungs-, Transport- und Zuordnungsprobleme"],
+        "andock_qualifikationsziele": ["konkrete Problemstellungen des Operations Research selbständig mathematisch modellieren"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei Produktionsplanungs- und Transportmodellen Ressourcenverbrauch oder Treibhausgasemissionen als Ziel- oder Nebenbedingungen berücksichtigen. Das Qualifikationsziel wird um diese Modellierungskriterien erweitert; Nachhaltigkeitsoptimierung ist eine fachliche Anwendung des Operations Research.",
+        "ziele": [12, 13],
+        "kompetenzfelder": [3],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Ökosysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Nachhaltigkeitsziel 15 erhält terrestrische Ökosysteme",
+        "Nachhaltige Entwicklung an Land",
+        "Verlust biologischer Vielfalt",
+        "gerechter Zugang zu genetischen Ressourcen",
+        "Wüstenbildung und Bodenzerstörung"
+      ],
+      "ziele": [12, 15],
+      "kompetenzfelder": [1, 3],
+      "begruendung": "Terrestrische Ökosysteme und SDG 15 sind in Inhalten und Qualifikationszielen verankert und prägen den fachlichen Schwerpunkt des Moduls.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Partizipatives Design",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Partizipation wird als Methode der IT-Entwicklung behandelt, aber nicht mit Inklusion oder einem SDG-Gegenstand verknüpft.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Beteiligte und ihre Kulturen, Grade und Formen der Partizipation"],
+        "andock_qualifikationsziele": ["geeignete Werkzeuge und Techniken für eigene Entwicklungsprojekte auswählen und selbstständig anwenden"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Auswahl partizipativer Methoden die Beteiligung unterrepräsentierter Gruppen berücksichtigen und innerhalb des bestehenden Inhalts gewichten. Das Qualifikationsziel wird um gleichberechtigte Teilhabe als Auswahlkriterium erweitert; sie ist ein fachlicher Aspekt partizipativen Designs.",
+        "ziele": [10],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

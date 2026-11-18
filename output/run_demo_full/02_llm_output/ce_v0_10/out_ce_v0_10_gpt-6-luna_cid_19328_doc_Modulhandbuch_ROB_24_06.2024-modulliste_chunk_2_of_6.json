@@ -1,0 +1,332 @@
+[
+    {
+        "modulbezeichnung": "Einführung in die Medizinrobotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele enthalten keinen Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medizinrobotik und Robotersysteme sind genannt, aber kein elektrotechnischer oder elektronischer Gegenstand wird ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in die Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Messverfahren und Messgrößen, aber keinen Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messung elektrischer Größen wie Spannung, Strom, Widerstände und Impedanzen",
+                "Digitale Messwerterfassungssysteme und Messverstärker",
+                "Digitale Speicheroszilloskope und ausgewählte Sensoren"
+            ],
+            "fachgebiete": [
+                1,
+                8
+            ],
+            "begruendung": "Elektrische Messtechnik und Sensoren sind eigene Lerngegenstände in Inhalten und Zielen. Sie prägen das fachliche Profil des Moduls, bleiben aber fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Maschinen und Messungen sind Gegenstände des Moduls, aber kein Bezug zu R-Strategien ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Transformatoren und elektrische Maschinen",
+                "Gleichstrom-, Asynchron- und Synchronmaschinen",
+                "Messungen an unterschiedlichen Maschinentypen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebe sind in Inhalten und Qualifikationszielen verankert und bestimmen das fachliche Profil des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektronische Bauelemente und Schaltungen sind Gegenstände des Moduls, aber kein Bezug zu R-Strategien ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektronische Grundbauelemente und Grundschaltungen",
+                "Halbleiterphysik, Dioden und Transistoren",
+                "Analyse, Simulation und Aufbau elektronischer Schaltungen"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                11
+            ],
+            "begruendung": "Halbleiter, Schaltungstechnik und Schaltungsaufbau sind in Inhalten und Zielen verankert und prägen das fachliche Profil des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad und Anpassung"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird in den Inhalten genannt, aber in den Qualifikationszielen nicht verankert; Effizienz bleibt ein Randaspekt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsgrad und Anpassung"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Ergebnisse interpretieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Den Inhaltspunkt um die Berechnung und Bewertung energieeffizienter Gleichstromnetzwerke ergänzen und den bestehenden Umfang umgewichten. Das Ziel zur Interpretation der Ergebnisse um den Wirkungsgrad als Bewertungskriterium erweitern; Wirkungsgradberechnungen gehören zum Fachkanon der Elektrotechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Strömungs- und elektrostatische Felder",
+                "Berechnung und Analyse elektrischer Gleichstromnetzwerke",
+                "Elektrische Energie, Leistung und Wirkungsgrad"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Felder und Netzwerke sind in Inhalten und Zielen verankert und bilden den Kern der elektrotechnischen Grundlagen dieses Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Magnetische Felder und Wechselstromnetzwerke sind Gegenstände des Moduls, aber kein Bezug zu R-Strategien ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Magnetische Felder und Induktionsgesetz",
+                "Berechnung einfacher Wechselstromnetzwerke",
+                "Aufbau und Messung einfacher Gleich- und Wechselstromschaltungen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Felder, Netzwerke und Schaltungen sind in Inhalten und Qualifikationszielen verankert und prägen das fachliche Profil des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Ereignisbasierte Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Ereignisverarbeitung und Anwendungen sind beschrieben, aber ohne Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Ereignisbasierte Software und Anwendungen wie GUI oder Remote Monitoring sind genannt, jedoch ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Softwarequalität und zuverlässige Systeme sind Gegenstände des Moduls, aber kein Bezug zu R-Strategien ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Firmwarestandards (Misra, CERT-C)"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Firmwarestandards sind in den Inhalten genannt, aber nicht in den Qualifikationszielen verankert; der E&E-Bezug bleibt ein vereinzelter Teilaspekt.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Robotik, Einsatzgebiete und einfache Anwendungen sind beschrieben, aber ohne Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Roboter und Robotik-Anwendungen werden allgemein behandelt; elektrotechnische oder elektronische Produkte, Komponenten und Prozesse sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Das Kolloquium bezieht sich auf individuell gewählte Bachelorarbeiten; verbindliche CE-Themen oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Kolloquium behandelt individuell gewählte Bachelorarbeiten; verbindliche E&E-Themen oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    }
+]

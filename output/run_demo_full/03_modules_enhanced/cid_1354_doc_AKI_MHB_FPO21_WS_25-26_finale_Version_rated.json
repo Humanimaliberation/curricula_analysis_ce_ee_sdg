@@ -1,0 +1,3148 @@
+{
+  "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+  "studiengang_meta": {
+    "course_id": "1354",
+    "name": "Angewandte Künstliche Intelligenz M.Sc. (berufsbegleitendes Verbundstudium)",
+    "fachbereich": "Informatik und Naturwissenschaften",
+    "fachbereich_quelle": "url:modulhandbuch",
+    "standort": [
+      "Iserlohn"
+    ],
+    "abschluss": "Master of Science (M.Sc.)",
+    "abschluss_kurz": "M.Sc.",
+    "abschlussart": "Master",
+    "po_modulhandbuch": "FPO 2021",
+    "po_modulhandbuch_jahr": 2021,
+    "po_modulhandbuch_quelle": "modulhandbuch.fpo_label",
+    "po_aktuell": "FPO 2021",
+    "po_aktuell_jahr": 2021,
+    "po_aktuell_bekanntmachung_nr": "1087",
+    "po_aktuell_datum": "2021-05-19",
+    "po_aktuell_letzte_aenderung_nr": "1344",
+    "po_aktuell_letzte_aenderung_datum": "2025-03-20",
+    "po_aktuell_url": "https://www.fh-swf.de/media/neu_np/hv_2/dateien_sg_2_2/amtliche_bekanntmachungen_1/2021_2/Nr._1087_vom_19.05.2021_-_FPO_Studiengang_Angewandte_Kuenstl._Intelligenz_berufsbegl._Verbundstudium_M.Sc._Standort_Iserlohn.pdf",
+    "po_abweichung": false,
+    "stand": "WS 2025/26",
+    "stand_iso": "2025-10-01",
+    "stand_genauigkeit": "semester",
+    "stand_roh": "WS_25-26",
+    "stand_quelle": "dateiname",
+    "modulhandbuch_quelle": "pdf",
+    "modulhandbuch_bezeichnung": "FPO 2021: Modulhandbuch",
+    "modulhandbuch_variante": null,
+    "modulhandbuch_url": "https://www.fh-swf.de/media/neu_np/hv_2/dateien_sg_2_4/verlaufsplaene_modulhandbuecher_1/iserlohn_5/fb_in_2/AKI_MHB_FPO21_WS_25-26_finale_Version.pdf",
+    "his_id": null,
+    "verbundstudium": true,
+    "international": false,
+    "geteiltes_modulhandbuch_mit": [],
+    "weitere_aktuelle_dokumente": [],
+    "meta_quelle": "studiengaenge.db",
+    "meta_erzeugt_am": "2026-11-16"
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Grundlagen der Künstlichen Intelligenz",
+      "seite": 5,
+      "modulverantwortung": {
+        "full_name": "Michael Rübsam",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Michael Rübsam",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "qualifikationsziele": "Die Studierendenden festigen in diesem Modul mathematischen Begriffe und Methoden, die sie als Grundlage für die erfolgreiche Absolvierung der Module des Master-Studiengangs Angewandte Künstliche Intelligenz benötigen. Die mathematischen Kenntnisse der Studierenden in den Gebieten der linearen Algebra, der Wahrscheinlichkeitsrechnung und der Statistik sollen vertieft und angewendet werden. Nach dem erfolgreichen Abschluss des Moduls können die Studierenden rechnerisch und algorithmisch mit den Objekten der linearen Algebra umgehen. Sie beherrschen die wichtigsten Operationen der Wahrscheinlichkeitsrechnung, kennen die Grundzüge der Bayes-Statistik und können diese rechnerisch anwenden. Sie kennen die wichtigsten diskreten und stetigen Wahrscheinlichkeitsverteilungen und erfassen ihre Rolle in der mathematischen Statistik und der Künstlichen Intelligenz.",
+      "inhalte": "Angewandte Mathematik und Grundlagen des maschinellen Lernens: Lernalgorithmen, Über- und Unteranpassung, Hyperparameter, Trainings-, Validierungs- und Test-Daten, Bias/Variance Dilemma. Lineare Algebra: Vektoren, Matrizen, Graphen. Wahrscheinlichkeits- und Informationstheorie: Kolmogorow-Axiome, Kombinatorik, bedingte Wahrscheinlichkeit, Satz von Bayes, A-priori/A-posteriori-Wahrscheinlichkeit, stochastische Unabhängigkeit, Zufallsexperimente, Zufallsvariable, diskrete und stetige Wahrscheinlichkeitsverteilungen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausurarbeit (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Koch: Einführung in die Mathematik, Springer Verlag"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen und maschinelles Lernen, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Systemsoftware",
+      "seite": 7,
+      "modulverantwortung": {
+        "full_name": "Hans-Georg Eßer",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hans-Georg Eßer",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief)",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als seminaristischer Unterricht und Praktikum",
+      "qualifikationsziele": "Die Studierenden haben die nötigen Kenntnisse erworben, um ein Linux-System einzurichten, aktuell zu halten, Software zu installieren und einfache Dateisystemaktivitäten sowie Systemverwaltungsaufgaben auszuführen. Sie können praktische Aufgabenstellungen am Rechner ausführen. Ergänzend dazu haben sie ein grundlegendes Verständnis für die Rolle von Linux (und anderen Betriebssystemen) als \"Vermittler\" zwischen Hard- und Software gewonnen und können die wichtigsten Probleme und Lösungsansätze in den Bereichen Scheduling, Speicherverwaltung, Dateisysteme und Synchronisation beschreiben und erläutern.",
+      "inhalte": "Linux installieren und aktuell halten; Linux auf der Shell: mit Dateien und Verzeichnissen arbeiten; Linux-Administration: Paketverwaltung, Benutzer und Gruppen, Prozesse und Jobs, Daemon-Programme; ausgewählte Standardanwendungen im Text- und Grafikmodus; Prozessmodell und Multitasking mit einem Scheduler; das Paging-Verfahren (Speicherverwaltung); Dateisystem-Konzepte; Synchronisation und Deadlocks",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Klausurarbeit (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Kofler, Michael: Linux - das umfassende Handbuch, Rheinwerk Computing"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 15 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Behandelt werden Betriebssysteme und Systemverwaltung, nicht E&E-Produkte, Komponenten oder Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Betriebssysteme und Systemverwaltung, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Programmierung für KI",
+      "seite": 9,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 250,
+      "credits": 10,
+      "studiensemester": "1. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "40 h",
+      "selbststudium": "210 h",
+      "lehrformen": "4 SWS Vorlesung & 2 SWS Übung (als Lehrbrief); Präsenzlehre als Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Studierenden erwerben die Grundlagen von Python und verschiedenen Paketen, die speziell für maschinelles Lernen und Data Science entwickelt wurden. Sie lernen die grundlegenden Funktionen der Programmiersprache Python, das Schreiben von prozeduralen, objektorientierten und funktionalen Programmen, wichtige Datenstrukturen und Algorithmen anhand von Python-Programmen, einige häufig verwendete Module der Python-Standardbibliothek, Grundlagen der Programmierung und von Entwurfsmustern, die Verwendung von Python-Bibliotheken für maschinelles Lernen sowie professionelle Programmiertechniken und guten Programmierstil. Nach erfolgreicher Teilnahme können sie Python-Programme mit imperativen Konstrukten entwickeln und bewerten, prozedurale, objektorientierte und funktionale Programmierkonstrukte einordnen und anwenden, geeignete Datenstrukturen, Algorithmen und Python-Bibliotheken auswählen und anwenden, modulare Python-Programme mit geeigneten Entwurfsmustern entwickeln sowie eigene Datenstrukturen für neue Problemstellungen entwerfen.",
+      "inhalte": "Einführung in die (Python-)Programmierung: Ausführen von Python-Code (interaktive Sitzungen, Befehlszeile, Jupyter Notebooks), grundlegende Sprachelemente (Datentypen und Operationen, Bezeichner, skalare und sequenzielle Datentypen, Kontrollfluss, String-Manipulation); Funktionen: Argumente, Rückgabewerte, Rekursion; Ein-/Ausgabe: Standardausgabe, Dateien; Modularisierung: Module und Pakete, Standardbibliothek; nicht-imperative Programmierparadigmen: Grundlagen der Objektorientierung (Klassen und Objekte, Attribute und Methoden, Vererbung und Polymorphismus), funktionale Programmierung (Lambda-Funktionen, Funktionen höherer Ordnung), aspektorientierte Programmierung (Dekoratoren); Programmierstil: Ausnahmebehandlung, Testen von Programmen, effiziente Programmierung, Laufzeiten messen/Benchmarking; ausgewählte Pakete der Standardbibliothek; numerische Berechnungen mit Numpy/Scipy; Web-Scraping mit Beautiful Soup; Bearbeitung tabellarischer Daten mit Pandas.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Portfolio (Die Prüfungsform kann sich ggf. ändern; die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "10/120 = 8,33%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Charles Severance; Heiner Giefers: Python für alle: Direct Publishing",
+        "Einführung in die Datenanalyse mit Python 3",
+        "Eric Matthes: Python Crashkurs, dpunkt Verlag",
+        "Wes McKinney: Datenanalyse mit Python, O'Reilly",
+        "Johannes Ernesti; Peter Kaiser: Python 3 - Das umfassende Handbuch, Rheinwerk"
+      ],
+      "sonstige_informationen": "Geplante Gruppengröße b): 20 Studierende.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Python-Programmierung und Bibliotheken sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und Datenverarbeitung, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Machine Learning",
+      "seite": 11,
+      "modulverantwortung": {
+        "full_name": "Stefan Goetze",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Stefan Goetze",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Machine Learning Verfahren gehören zu den mächtigsten Werkzeugen der Künstlichen Intelligenz. In diesem Modul werden die grundlegenden, modellbasierten Methoden des überwachten Lernens für Regressions- und Klassifikationsprobleme vorgestellt. Die Studierenden lernen die Vor- und Nachteile der jeweiligen Verfahren kennen und erproben die Anwendung anhand praktischer Beispiele. Sie kennen den grundlegenden Ablauf von Machine Learning Projekten, von der Aufbereitung der Daten, über die Auswahl und das Training geeigneter Modelle bis hin zur qualitativen Bewertung der Ergebnisse vertraut und sind in der Lage, diese Schritte auf einfache, neue Problemstellungen zu übertragen. Im Kontext der Fallbeispiele beschäftigen sich die Studierenden mit den ethischen Aspekten von datengetriebenen Verfahren, z.B. Explainable AI durch die Gegenüberstellung von erklärbaren Modellen und Black-Box-Modellen. Die Studierenden arbeiten sich selbständig oder in einer Kleingruppe in neue Anwendungsfälle ein, erarbeiten Lösungsstrategien und wenden diese an. Nach erfolgreicher Teilnahme kennen sie die wichtigsten modellbasierten Lernverfahren und können Stärken und Schwächen erklären, verschiedene Machine Learning Verfahren in Python mit gängigen Bibliotheken und Frameworks anwenden, neue Problemstellungen analysieren und geeignete Modelle auswählen und umsetzen, Ergebnisse qualitativ interpretieren und bewerten sowie Leistungsanforderungen an Hardware und geeignete Systemarchitekturen einschätzen.",
+      "inhalte": "Grundlagen: Klassifikation von Machine Learning Verfahren; Datenbeschaffung und Datenvorverarbeitung. Lineare Regression; Normalengleichung, Gradientenabstieg; polynomiale Regression; Modellauswahl; Regularisierung. Modellbasierte Klassifikation: binäre/multinomiale logistische Regression; Bewertung binärer Klassifikatoren (Konfusionsmatrix, Precision/Recall, Accuracy, ROC-Kurve); Entscheidungsbäume (ID3, CART). Ensemble-Methoden: Stacking; Bagging (Random Forrest); Boosting (AdaBoost, Gradient Boosting). Neuronale Netzwerke: Perzeptron; künstliches neuronales Netzwerk; Aktivierungsfunktionen; Trainingsalgorithmen; Lernkurve, Lernrate; mehrschichtige neuronale Netze (MLP); Backpropagation. Systemarchitekturen für Machine Learning.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Aurélien Géron: Praxiseinstieg Machine Learning mit Scikit-Learn und TensorFlow. O'Reilly",
+        "Sebastian Raschka, Vahid Mirjalili: Machine Learning mit Python und Scikit-Learn und TensorFlow, mitp",
+        "Jörg Frochte: Maschinelles Lernen: Grundlagen und Algorithmen in Python, Hansa",
+        "Ethem Alpaydin: Maschinelles Lernen, De Gruyter Studium",
+        "Stephen Marsland: Machine Learning: An Algorithmic Perspective, CRC Press",
+        "Ian Goodfellow, Yoshua Bengio, Aaron Courville: Deep Learning, MIT Press",
+        "Christopher Bishop: Pattern Recognition and Machine Learning, Springer"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 20 Studierende; Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Machine-Learning-Verfahren und Systemarchitekturen sind ohne konkreten E&E-Bezug beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Ethische Aspekte datengetriebener Verfahren und Explainable AI"
+        ],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Ethische Aspekte und Explainable AI werden erwähnt, ohne einen Gegenstand eines bestimmten SDGs näher zu behandeln.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Datenanalyse und Visualisierung",
+      "seite": 14,
+      "modulverantwortung": {
+        "full_name": "Jurij Kuzmic",
+        "title": "Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Jurij Kuzmic",
+          "title": "Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Studierenden kennen die wichtigsten Methoden um Daten zu aufzubereiten, zu beschreiben und darzustellen. Ihnen sind die Grundbegriffe der deskriptiven Statistik vertraut. Sie können statistische Kennwerte für Datensätze ermitteln und visualisieren. Sie erwerben die Fähigkeit, mit Hilfe von Verfahren der mathematischen Statistik Probleme zu analysieren, zu modellieren und zu lösen. Die Studierenden können Algorithmen für instanzbasiertes Lernen und zur Clusteranalyse erklären und mit geeigneten Werkzeugen umsetzen.",
+      "inhalte": "Deskriptive Statistik: Darstellung von Daten (Tabellen, Diagramme), Lageparameter (Modus, Median, Mittelwerte), Streuungsparameter (Spannweite, Standardabweichung, Varianz), Strukturparameter (Kovarianz, Korrelationskoeffizient), Kennwerte (Erwartungswert, Varianz, Standardabweichung, Kovarianz, …), Skalenniveau. Induktive Statistik: Likelihood/Maximum-Likelihood-Methode, Schätzer und Konfidenzintervalle, Hypothesentests, Markov Ketten, Hidden Markov Modelle, Bayes Klassifikator, Bayessches Netze. Instanzbasierte Klassifikation: K-NN, Kernelmethoden, SVM. Clusteranalyse: hierarchische Clusteranalyse, DBSCAN, k-Means. Merkmalsreduktion: PCA, SVD, t-SNE, Isomap.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausurarbeit",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Koch: Einführung in die Mathematik, Springer Verlag"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Statistische Datenanalyse und Lernverfahren sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln statistische Datenanalyse und Lernverfahren, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Datenbankprogrammierung",
+      "seite": 16,
+      "modulverantwortung": {
+        "full_name": "Olaf Perlick",
+        "title": "Dipl.-Inform."
+      },
+      "lehrende": [
+        {
+          "full_name": "Olaf Perlick",
+          "title": "Dipl.-Inform."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Vorlesung & Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Studierenden lernen im Modul Datenbankprogrammierung die Nutzung relationaler Datenbanken. Sie sind in der Lage, Anforderungen bedarfsorientiert zu analysieren und die Modelle des Entwurfsprozesses effizient zu entwickeln. Einen Schwerpunkt bildet das Erlernen der Anwendung relationaler Datenbanken mit der Programmiersprache SQL (DDL, DML, DQL).",
+      "inhalte": "Installation und Nutzung von Server und IDE (Client) einer RDB; Installation und Verwendung einer Applikation zur Modellierung von RDBs; objektorientiertes Design von RDBs; Implementieren von Tabellen und Beziehungen auf einem RDB-Server; Modifikation von Struktur und Inhalt einer RDB; Abfragen auf einzelne Tabellen (inkl. Spaltenfunktionen); Verbundabfragen auf mehrere Tabellen; geschachtelte Abfragen auf mehrere Tabellen; Benutzersichten und Rechtevergabe.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: Fähigkeit zur Ausführung von Windows-Software",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausurarbeit (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Relationale Datenbanken und SQL sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln relationale Datenbanken und SQL, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Softwaretechnik",
+      "seite": 18,
+      "modulverantwortung": {
+        "full_name": "Doga Arinir",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Doga Arinir",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "2. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief)",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Übung",
+      "qualifikationsziele": "Nach der Teilnahme an dem Modul sind die Studierenden in der Lage, Softwaresysteme systematisch und methodisch zu erstellen. Sie kennen wesentliche Vorgehensmodelle bei der Softwareentwicklung, von den klassischen Wasserfallmodellen bis hin zu agilen Vorgehensmodellen. Die Studierenden beherrschen wesentliche Phasen der industriellen Softwareentwicklung: Analyse/Definition, Entwurf, Implementierung, Testen und die Inbetriebnahme. Das Modul vermittelt Grundkenntnisse der Unified Modelling Language (UML) und den Übergang zwischen objektorientierten Modellen zu objektorientierten Programmiersprachen.",
+      "inhalte": "Grundlagen: wesentliche Methoden, Prinzipien und Werkzeuge der industriellen Softwareentwicklung; Vorgehensmodelle; statische und dynamische Modellierungsarten der UML; Requirementsengineering. Grundlagen der agilen Softwareentwicklung: Prinzipien und Werte; agiles Projektmanagement; Unsicherheiten und Risiken von großen Vorhaben; Werkzeuge für agile Softwareentwicklung; Release-Planung. Besonderheiten bei der Entwicklung von KI-Systemen: testgetriebene Softwareentwicklung mit Python.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausurarbeit",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "J. Preußig, Agiles Projektmanagement: Agilität und Scrum im klassischen Projektumfeld"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Softwareentwicklung und KI-Systeme sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Softwareentwicklung und agile Vorgehensmodelle, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Deep Learning",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "2 SWS Vorlesung, 1 SWS Übung (als Lehrbrief), 1 SWS Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Ziel dieser Veranstaltung ist es, den Studierenden Einblicke in einige der wichtigsten Themen, Herausforderungen und aktuellen Entwicklungen im Bereich Deep Learning zu vermitteln. Am Ende der Veranstaltung kennen die Studierenden komplexe Lernprobleme und die zu ihrer Lösung entwickelten Deep Learning Algorithmen und können sie selbstständig zur Lösung konkreter Problemstellungen anwenden.",
+      "inhalte": "Deep Learning und Künstliche neuronale Netze (KNN); Trainingsalgorithmen für KNN; Bewertungsverfahren für die Modellgüte; Spezielle Typen von KNN: Convolutional Neural Networks, Recurrent Neural Networks; Anwendung und Training von CNNs; Anwendung und Training von RNNs (LSTM, GRU); Werkzeuge für Deep Learning",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "im Verbund B.Sc.-Studiengang Angewandte Informatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": null,
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Patterson, Josh; Deep Learning: A Practitioner's Approach, O'Reilly",
+        "Chollet, Francois; Deep Learning with Python",
+        "Wartala, Ramon; Praxiseinstieg Deep Learning: mit Python, Caffe, TensorFlow und Spark eigene Deep-Learning-Anwendungen erstellen, O'Reilly"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Neuronale Netze und Werkzeuge für Deep Learning sind ohne konkreten E&E-Bezug beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Deep-Learning-Verfahren und deren Anwendung, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Fairness in KI",
+      "seite": 22,
+      "modulverantwortung": {
+        "full_name": "Rylee Hühne",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rylee Hühne",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Jaqueline Bellon",
+          "title": "M.A."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "qualifikationsziele": "Mit erfolgreichem Abschluss des Moduls sind die Studierenden in der Lage ethische Fragestellungen beim Einsatz von Methoden der KI zu verstehen, problematische Aspekte des Einsatzes von KI in konkreten Anwendungsfällen zu erkennen und diese inhaltlich zu bewerten und potentielle Schwachstellen zu benennen und Prozesse zum Umgang mit den Schwachstellen (Kommunikation & Dokumentation) zu erläutern.",
+      "inhalte": "Operationalisierung von gesellschaftlichen Konzepten; Theoretisch angeleitete Auswahl von Qualitäts- und Fairnessmaßen; Identifikation der möglichen Schwachstellen bei der Entwicklung von algorithmischen Entscheidungssystemen mit lernenden Komponenten; Ethische und rechtliche Aspekte von KI-Projekten",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Hausarbeit",
+      "voraussetzungen_credits": "Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "McCallum, Q., Bad Data Handbook. O'Reilly",
+        "Zweig, K. A., Ein Algorithmus hat kein Taktgefühl: Wo künstliche Intelligenz sich irrt, warum uns das betrifft und was wir dagegen tun können. Heyne",
+        "Sara Hajian, Francesco Bonchi und Carlos Castillo. Algorithmic Bias: From Discrimination Discovery to Fairness-aware Data Mining, ACM SIGKDD Int. Conf. on Knowledge Discovery and Data Mining (KDD'16)"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Ethische und rechtliche Aspekte von KI betreffen keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "KI-Ethik und Fairness werden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen behandelt.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Operationalisierung von gesellschaftlichen Konzepten",
+          "Auswahl von Qualitäts- und Fairnessmaßen",
+          "Schwachstellen algorithmischer Entscheidungssysteme",
+          "Ethische und rechtliche Aspekte von KI-Projekten"
+        ],
+        "ziele": [
+          10
+        ],
+        "kompetenzfelder": [
+          5,
+          6,
+          7
+        ],
+        "begruendung": "Gesellschaftliche Konzepte und Fairnessmaße berühren SDG 10; Fairness ist in den Inhalten ausgeführt, die Qualifikationsziele nennen ethische und problematische Aspekte nur allgemein.",
+        "bezug": 2,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Theoretisch angeleitete Auswahl von Qualitäts- und Fairnessmaßen"
+          ],
+          "andock_qualifikationsziele": [
+            "diese inhaltlich zu bewerten"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die Auswahl von Fairnessmaßen um die Prüfung unterschiedlicher Auswirkungen auf gesellschaftliche Gruppen erweitern und das bestehende Bewertungsziel um Nichtdiskriminierung ergänzen. Dies knüpft an Fairnessbewertung als fachlichen Bestandteil der Analyse algorithmischer Entscheidungssysteme an.",
+          "ziele": [
+            10
+          ],
+          "kompetenzfelder": [
+            5
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Datenbanksysteme",
+      "seite": 24,
+      "modulverantwortung": {
+        "full_name": "Walter Freyn",
+        "title": "Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Walter Freyn",
+          "title": "Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": null,
+      "selbststudium": "105 h",
+      "lehrformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Studierenden erhalten einen Überblick über verschiedene Konzepte zur Persistierung von Daten. Neben den relationalen Datenbanksystemen können die Studierenden die unterschiedlichen Konzepte von NoSQL-Datenbanken einschätzen und anwenden. Ferner kennen die Studierenden verschiedene Techniken zur Performancebeeinflussung von Datenbanksystemen.",
+      "inhalte": "Dokumentenorientierte DBs; Graph-DBs, Ontologie; In-Memory DBs; Skalierung",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Sonstige Informationen",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Datenbankkonzepte und Skalierung sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Datenbanksysteme und deren Performance, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Natural Language Processing",
+      "seite": 25,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief)",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Studierenden kennen die Grundlagen des Natural Language Processing (NLP) und die wichtigsten Anwendungsgebiete. Sie können mit großen Textkörpern umgehen, geeignete NLP-Tools auswählen und diese einsetzen. Sie können NLP Modelle erstellen und deren Resultate quantitativ analysieren, bewerten und interpretieren. Die Studierenden reflektieren die Mehrdeutigkeit und Ungenauigkeit von Text und haben ein Bewusstsein für die Grenzen der Möglichkeiten aktueller NLP-Verfahren.",
+      "inhalte": "Moderne Computersysteme verarbeiten zunehmend Daten in natürlicher Sprache, etwa bei der Suche nach Texten im Internet, in Dialogsystemen mit virtuellen Agenten, bei der automatischen Übersetzung oder bei der Informationsextraktion aus Nachrichtenmeldungen oder Beiträgen in sozialen Medien. In diesem Modul werden anhand von praktischen Beispielen ausgewählte aktuelle Themen des Natural Language Processing behandelt, insbesondere aus den Bereichen Textklassifikation, Erkennung von Entitäten, Chatbots.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Im Verbund M.Sc.-Studiengang Angewandte Informatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Kurdi, Mohamed; Natural language processing and computational linguistics, Wiley",
+        "Goldberg, Yoav; Neural Network Methods in Natural Language Processing, Morgan & Claypool",
+        "Bengfort, Benjamin; Applied Text Analysis with Python, O'Reilly"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele ohne Bezug zur E&E-Industrie.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln NLP, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Textklassifikation, Erkennung von Entitäten, Chatbots"
+          ],
+          "andock_qualifikationsziele": [
+            "deren Resultate quantitativ analysieren, bewerten und interpretieren."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Modellbewertung um die Prüfung auf Verzerrungen und diskriminierende Ergebnisse; erweitere das Qualifikationsziel entsprechend um dieses Kriterium. Fairness und Bias sind etablierte Fragestellungen bei der Bewertung von NLP-Modellen.",
+          "ziele": [
+            10
+          ],
+          "kompetenzfelder": [
+            5
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Big Data Processing",
+      "seite": 27,
+      "modulverantwortung": {
+        "full_name": "Walter Freyn",
+        "title": "Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Walter Freyn",
+          "title": "Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "2 SWS Vorlesung, 1 SWS Übung (als Lehrbrief), 1 SWS Praktikum",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Studierenden lernen Methoden, Werkzeuge und Technologien zur Verarbeitung und Analyse großer Datenmengen kennen. Sie erproben die konkrete Anwendung anhand von Fallbeispielen und sind in der Lage, ihre Kenntnisse auf neue Problemstellungen zu übertragen. Im Zuge einer Ausarbeitung erstellen sie für ein Big-Data-Analytics-Problem eigenständig ein Lösungskonzept, arbeiten sich auch in unbekannte Frameworks ein und stellen Projekt, Umsetzung und Ergebnisse vor. Nach erfolgreicher Teilnahme sind sie in der Lage, die wichtigsten Konzepte, Algorithmen und Datenstrukturen zur Speicherung, Analyse und verteilten Verarbeitung von Big Data zu erklären, Anforderungen für das Management großer strukturierter und unstrukturierter Daten zu kennen und geeignete Datenverwaltungssysteme auszuwählen, moderne Big-Data-Frameworks auf parallelen Rechnerinfrastrukturen einzurichten und zu verwenden sowie eigene Lösungsansätze für kleine Fallbeispiele umzusetzen.",
+      "inhalte": "Map-Reduce Programmiermodell; Datenmodelle für strukturierte und unstrukturierte Daten (relational, dokumentenorientiert, graphbasiert); Verteilte Datenbanken und Dateisysteme; Big-Data-Frameworks (Hadoop, Spark); Cluster-Management (z. B. YARN, Mesos, Kubernetes); Cloudbasierte Lösungen für Big Data; Algorithmen für Big-Data Processing; Stream Processing; Anwendungen (z. B. Social Networks, Recommender Systems, Fraud Detection)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Jonas Freiknecht und Stefan Papp: Big Data in der Praxis: Lösungen mit Hadoop, Spark, HBase und Hive. Daten speichern, aufbereiten, visualisieren, Hanser",
+        "Anand Rajaraman, Jeffrey Ullman: Mining of Massive Datasets, Cambridge University Press",
+        "Daniel Fasel und Andreas Meier (Hrsg.): Big Data: Grundlagen, Systeme und Nutzungspotenziale, Springer Vieweg",
+        "Tom White: Hadoop: The Definitive Guide, O'Reilly",
+        "Matei Zaharia, Holden Karau, Andy Konwinski und Patrick Wendell: Learning Spark: Lightning-Fast Big Data Analysis, O'Reilly"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: 20 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Datenverarbeitung, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Datenverarbeitung und Cloud-Technologien sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Verarbeitung großer Datenmengen und ihre Anwendungen behandeln für sich keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Big-Data-Frameworks (Hadoop, Spark)"
+          ],
+          "andock_qualifikationsziele": [
+            "für ein Big-Data-Analytics-Problem eigenständig ein Lösungskonzept"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Beziehe den Energie- und Ressourcenbedarf in die Auswahl und Konzeption der Framework-Lösung ein und erweitere das Qualifikationsziel um diese Kriterien. Energieeffiziente Datenverarbeitung ist ein fachlich relevanter Aspekt verteilter Verarbeitungssysteme.",
+          "ziele": [
+            7,
+            12
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Projektgruppe",
+      "seite": 29,
+      "modulverantwortung": {
+        "full_name": "Ein*e betreuende*r Professor*in der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Ein*e betreuende*r Professor*in der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 300,
+      "credits": 12,
+      "studiensemester": null,
+      "dauer": "2 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "30 h",
+      "selbststudium": "270 h",
+      "lehrformen": "Auftaktveranstaltung, Meetings, Zwischenpräsentation",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Projektgruppe bearbeitet eine Gruppe von in der Regel 5–10 Studierenden ein vorgegebenes Thema. Die Bearbeitung erstreckt sich über zwei Semester und durchläuft mehrere Phasen. In der Einarbeitungsphase arbeiten sich die Studierenden inhaltlich in das Thema ein. Zum Abschluss legen sie einen Projektplan vor. Das Projektmanagement wird von den Teilnehmern in Eigenverantwortung organisiert; Funktionen und Rollen werden verteilt und ein Zeitplan vorgelegt. Im Laufe der Bearbeitungsphase berichten die Teilnehmer regelmäßig über den Fortschritt des Projekts. Zum Ende der zweisemestrigen Laufzeit fertigen die Teilnehmer erstellte Artefakte an und eine Release-Version an.",
+      "inhalte": "Die Teilnehmer*innen einer Projektgruppe bearbeiten im Team eine komplexe Aufgabenstellung im Bereich der künstlichen Intelligenz. Die verschiedenen Themen/Problemstellungen werden von den Lehrenden erarbeitet und den Studierenden vor Beginn der Projektgruppe vorgestellt. Die Problemstellungen können interdisziplinär und forschungsnah sein.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Projektgruppe",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "12/120 = 10%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die konkrete KI-Aufgabenstellung variiert; verbindliche CE-Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die konkrete KI-Aufgabenstellung variiert; verbindliche Bezüge zur E&E-Industrie fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Für die wechselnden KI-Aufgabenstellungen sind keine verbindlichen SDG-bezogenen Themen oder Bewertungskriterien angegeben.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Projektgruppe (Teil 2)",
+      "seite": 31,
+      "modulverantwortung": {
+        "full_name": "Ein*e betreuende*r Professor*in der Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Ein*e betreuende*r Professor*in der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 300,
+      "credits": 12,
+      "studiensemester": "5. Sem.",
+      "dauer": "2 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "30 h",
+      "selbststudium": "270 h",
+      "lehrformen": "Auftaktveranstaltung, Meetings, Zwischenpräsentation",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Praktikum",
+      "qualifikationsziele": "Die Teilnehmer*innen einer Projektgruppe bearbeiten im Team eine komplexe Aufgabenstellung im Bereich der künstlichen Intelligenz. Die verschiedenen Themen/Problemstellungen werden von den Lehrenden erarbeitet und den Studierenden vor Beginn der Projektgruppe vorgestellt. Die Problemstellungen können interdisziplinär und forschungsnah sein.",
+      "inhalte": "Die Teilnehmer*innen einer Projektgruppe bearbeiten im Team eine komplexe Aufgabenstellung im Bereich der künstlichen Intelligenz. Die verschiedenen Themen/Problemstellungen werden von den Lehrenden erarbeitet und den Studierenden vor Beginn der Projektgruppe vorgestellt. Die Problemstellungen können interdisziplinär und forschungsnah sein.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "keine",
+      "pruefungsformen": "Projektgruppe",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "12/120 = 10%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die konkrete KI-Aufgabenstellung variiert; verbindliche CE-Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die konkrete KI-Aufgabenstellung variiert; verbindliche Bezüge zur E&E-Industrie fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Für die wechselnden KI-Aufgabenstellungen sind keine verbindlichen SDG-bezogenen Themen oder Bewertungskriterien angegeben.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Rechtsfragen der KI",
+      "seite": 31,
+      "modulverantwortung": {
+        "full_name": "Andreas Göbel",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Göbel",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Die Studierenden entwickeln einen Überblick über die rechtlichen Regelungen für die entsprechenden Bereiche. Sie können Probleme identifizieren und erkennen, welche Fragen sie selbst eigenverantwortlich lösen können und ab wann sie rechtliche Beratung benötigen. Sie wissen, welche Punkte bei der Abfassung von Verträgen zu berücksichtigen sind.",
+      "inhalte": "Vertragsschluss: Vertragsschluss von automatisiert bis autonom (Blockchain, EDI, Smart Contracts, pp.); Vertretungsrecht/Vollmachten; Verbraucherschutz. Haftung: vertragliche Haftung; deliktische Haftung; Produkthaftung und Produzentenhaftung; Kausalität und Verantwortung bei Schäden durch KI; Entwurf einer Haftungsrichtlinie KI der EU; Pflichten beim Umgang mit KI: die KI-Verordnung der EU. KI im Gesellschaftsrecht. KI als Geschäftsleiter. Organisationspflichten der Geschäftsleitung: Anforderungen durch Gesetze zur Cybersicherheit (BSI-G, IT-Sicherheitsgesetz 2.0, ...); Haftung von Unternehmen, Geschäftsführung und Arbeitnehmern, der Ermessensspielraum des Geschäftsleiters - Business Judgement Rule (BJR). Datenschutz allgemein: Rechtfertigungsgrundlage; rechtmäßiger Umgang mit personenbezogenen Daten; automatisierte Einzelentscheidung/Profiling; Privacy by Design; Verarbeitung durch Auftragsverarbeiter. Data-Mining und Data-Warehousing: Rechtmäßigkeit durch Anonymisierung, Pseudonymisierung, Einwilligung, Interessenabwägung. Datenschutz im Arbeitsrecht: Data-Mining durch KI; Chatbots beim Onboarding; Mitbestimmungsrechte des Betriebsrats; Betriebsvereinbarung zur Künstlichen Intelligenz; Haftung des Arbeitnehmers; Haftung des Arbeitgebers bei Schädigung durch KI. Diskriminierungsrecht: Diskriminierung durch Algorithmen – das Allgemeine Gleichbehandlungsgesetz (AGG). Urheberrecht: Schutzrechte (Urheberrecht, Leistungsschutz und Datenbankschutz); Rechte an Algorithmen und ihren Weiterentwicklungen – wem gehört die KI?; Urheberpersönlichkeitsrecht – wem gehört das Ergebnis von KI?; Lizenzverträge über KI und deren Ergebnisse; Verträge über Überlassung und Erwerb von KI; Rechte an Input und Output; Verantwortlichkeit für Einhaltung der KI-VO; Abgrenzung zur Benutzung von Drittsystemen (LLM). KI im Strafrecht: Strafbarkeit Nutzers von KI – Weichenstellerfälle; Strafbarkeit des Programmierers bei Taten durch KI; Strafbarkeit des Herstellers bei Taten durch KI – Zurechnungszusammenhang; KI und Roboter als Hilfsmittel zur Begehung von Straftaten, z. B. Social Bots.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Klausurarbeit (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Inhalte behandeln KI-, Datenschutz- und Haftungsrecht, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Rechtsfragen beziehen sich auf KI allgemein, nicht auf die E&E-Industrie.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Kausalität und Verantwortung bei Schäden durch KI",
+          "Pflichten beim Umgang mit KI: die KI-Verordnung der EU",
+          "Datenschutz im Arbeitsrecht",
+          "Mitbestimmungsrechte des Betriebsrats",
+          "Diskriminierung durch Algorithmen"
+        ],
+        "ziele": [
+          8,
+          10,
+          16
+        ],
+        "kompetenzfelder": [
+          5,
+          6
+        ],
+        "begruendung": "Rechtliche Regelungen, Verantwortung, Arbeitsrechte und algorithmische Diskriminierung werden in den Inhalten und im Überblick über Rechtsregeln verankert; sie sind Teil, nicht Kern, des umfassenden Moduls.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Konferenzseminar Machine Learning",
+      "seite": 34,
+      "modulverantwortung": {
+        "full_name": "Christian Gawron",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Gawron",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "5. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Wintersemester",
+      "kontaktzeit": "Auftaktveranstaltungen / Einzel-/Gruppenmeetings / Abschlusspräsentation: 16 h",
+      "selbststudium": "109 h",
+      "lehrformen": "Selbststudium; Präsenzlehre in Seminarform",
+      "lehr_und_lernform": "Selbststudium, Präsentation, schriftliche Ausarbeitung, Peer-Review, Seminarvortrag",
+      "qualifikationsziele": "Das 'Konferenzseminar Machine Learning' schließt an die Modulreihe 'Machine Learning', 'Deep Learning' und 'Natural Language Processing' an und gibt den Studierenden die Möglichkeit, in diesem Bereich ein Thema ihrer Wahl vertiefend zu bearbeiten. Die Studierenden arbeiten sich selbständig anhand wissenschaftlicher Literatur in das Thema ein, erstellen dazu eine schriftliche Ausarbeitung und präsentieren die Ergebnisse im Rahmen eines Seminarvortrags. Der Ablauf des Seminars orientiert sich am Peer-Review-Prozess wissenschaftlicher Konferenzen bzw. Publikationen. Die Studierenden reichen ihre Ausarbeitungen bis zu einer festgesetzten Frist zur gegenseitigen Begutachtung ein und verbessern oder überarbeiten die Ausarbeitung auf Grundlage des Feedbacks für die finale Abgabe. Durch die Bearbeitung eines speziellen Themas erlangen die Studierenden vertiefte fachliche Kenntnisse in dem jeweiligen Themengebiet. Sie erproben die Methoden des wissenschaftlichen Arbeitens in der Rolle des Forschers/Autors und der des Gutachters. Zum Anfertigen der Ausarbeitung sind Lese-/Schreibkompetenzen ebenso erforderlich wie eine selbständige Literaturrecherche und -auswahl. Auf formale Aspekte, wie korrektes Zitieren, sinnvolle Darstellungen und ansprechendes Formatieren, wird im Review-Prozess besonderer Wert gelegt.",
+      "inhalte": "Das Thema der Ausarbeitung kann von der Lehrperson vorgegeben oder in Absprache selbst gewählt werden. Die Ausrichtung des Themas kann das Nachvollziehen und Vorstellen einer aktuellen wissenschaftlichen Arbeit oder das Anwenden eines Machine-Learning-Verfahrens auf eine neue Problemstellung sein.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Portfolio (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium; Präsenzlehre in Seminarform",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Das Vertiefungsthema ist wählbar oder wird vorgegeben; verbindliche CE-Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Das Vertiefungsthema ist wählbar oder wird vorgegeben; verbindliche E&E-Bezüge fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Themenwahl ist variabel; verbindliche SDG-bezogene Themen oder Bewertungskriterien sind nicht angegeben.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Masterarbeit",
+      "seite": 36,
+      "modulverantwortung": {
+        "full_name": "Ein*e betreuende*r Professor*in Fachhochschule Südwestfalen",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "Ein*e betreuende*r Professor*in Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 500,
+      "credits": 20,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "40 h",
+      "selbststudium": "460 h",
+      "lehrformen": "-",
+      "lehr_und_lernform": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch betreuende Personen.",
+      "qualifikationsziele": "Mit der Masterarbeit zeigen die Studierenden, dass sie innerhalb einer festgelegten Bearbeitungszeit eine konkrete wissenschaftlich-technische Problemstellung aus dem Bereich der künstlichen Intelligenz selbstständig bearbeiten können. Dabei arbeiten sie sich in eine neue, komplexe Fragestellung ein und entwickeln eigenständig eine Lösungsstrategie. Mit der Anfertigung der Abschlussarbeit zeigen die Studierenden, dass sie die Grundsätze wissenschaftlichen Arbeitens beherrschen sowie komplexe Zusammenhänge und eigene Ergebnisse anschaulich und formal korrekt präsentieren können.",
+      "inhalte": "Vorzugsweise anwendungsorientierte Fragestellungen aus dem Gebiet der Künstlichen Intelligenz, nach Möglichkeit mit Innovationscharakter und in Zusammenarbeit mit Industrieunternehmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Mindestens 70 Leistungspunkte",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Masterarbeit (schriftliche Ausarbeitung)",
+      "voraussetzungen_credits": "Bestandene Masterarbeit",
+      "stellenwert_note": "20/120 = 16,67%",
+      "lehr_und_lernformen": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch betreuende Personen.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die konkrete wissenschaftlich-technische Fragestellung variiert; verbindliche CE-Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die konkrete Fragestellung variiert; Zusammenarbeit mit Industrie ist optional und begründet keinen E&E-Bezug.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die anwendungsorientierte Themenwahl ist nicht verbindlich auf SDG-Gegenstände oder entsprechende Bewertungskriterien festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "seite": 37,
+      "modulverantwortung": null,
+      "lehrende": [
+        {
+          "full_name": "Ein*e betreuende*r Professor*in der Fachhochschule Südwestfalen",
+          "title": null
+        }
+      ],
+      "workload_stunden": 75,
+      "credits": 3,
+      "studiensemester": "6. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "Sommersemester",
+      "kontaktzeit": "5 h",
+      "selbststudium": "70 h",
+      "lehrformen": "-",
+      "lehr_und_lernform": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch betreuende Personen.",
+      "qualifikationsziele": "Durch die Anfertigung der Masterarbeit und die Präsentation im Kolloquium zeigen die Studierenden, dass sie sich in eine komplexe Problemstellung der Künstlichen Intelligenz einarbeiten, Lösungsstrategien entwickeln und diese umsetzen können. Sie sind in der Lage, die gewählten Lösungsansätze argumentativ zu vertreten und eigene Ergebnisse anschaulich zu beschreiben und qualitativ zu bewerten.",
+      "inhalte": "Vorzugsweise anwendungsorientierte Fragestellungen aus dem Gebiet der Künstlichen Intelligenz, nach Möglichkeit mit Innovationscharakter und in Zusammenarbeit mit Industrieunternehmen.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: Absolvierte Masterarbeit; Inhaltlich: Absolvierte Masterarbeit",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Klausur, semesterabschließende schriftliche Ausarbeitung oder mündliche Prüfung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": null,
+      "lehr_und_lernformen": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch betreuende Personen.",
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die konkrete KI-Problemstellung variiert; verbindliche CE-Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die konkrete KI-Problemstellung variiert; verbindliche Bezüge zur E&E-Industrie fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Für die wechselnden KI-Problemstellungen sind keine verbindlichen SDG-bezogenen Themen oder Bewertungskriterien angegeben.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Business Intelligence (Container Datenanalyse)",
+      "seite": 38,
+      "modulverantwortung": {
+        "full_name": "Christian Leubner",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Christian Leubner",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Serdar Kutlu",
+          "title": "Dipl. mult."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "1 SWS Übung / 20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Übung",
+      "qualifikationsziele": "Die Studierenden sind mit den Grundlagen von Business Intelligence (BI) vertraut und können die Relevanz von BI für die Unternehmenspraxis einschätzen. Sie kennen die Prozesse und Methoden, mit denen operative, durch Geschäftsprozesse erzeugte Daten, aufbereitet und als Basis für Entscheidungsfindungsprozesse im Unternehmen genutzt werden können. Die Studierenden haben erfahren, sowohl in proprietären als auch in offenen BI-Systemen zu arbeiten, geeignete Datenmodelle zu konzipieren und Analysen durchzuführen. Sie sind in der Lage, die Ergebnisse der Datenanalysen zu visualisieren und in geeignete Reporting-Strategien einzubetten.",
+      "inhalte": "Datenbereitstellung und -modellierung; Data Warehouse und Data Mart; OLAP; Analysemethoden, -verfahren; Visualisierung; Big Data; Vertiefung der vermittelten Theorie anhand konkreter Business Intelligence-Plattformen",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Portfolio (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen, Präsenzlehre als Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Datenanalyse"
+      ],
+      "literatur": [
+        "Roland M. Müller und Hans-Joachim Lenz: Business Intelligence, Springer",
+        "Rick Sherman: Business Intelligence Guidebook: From Data Integration to Analytics, Morgan Kaufmann",
+        "Larissa Terpeluk Moss und Shaku Atre: Business Intelligence Roadmap: The Complete Project Lifecycle for Decision-Support Applications, Addison-Wesley",
+        "Hans-Georg Kemper, Henning Baars und Walid Mehanna: Business Intelligence & Analytics - Grundlagen und praktische Anwendungen, Springer"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Business Intelligence, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Business Intelligence und Unternehmensdaten sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Unternehmensdaten, Entscheidungsfindung und Reporting werden behandelt, aber kein Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Cloud Computing (Container Verteilte Systeme und Betriebssysteme)",
+      "seite": 40,
+      "modulverantwortung": {
+        "full_name": "Heiner Giefers",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Heiner Giefers",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS seminaristischer Unterricht",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als seminaristischer Unterricht",
+      "qualifikationsziele": "Basierend auf Grundkenntnissen der Virtualisierung und von IT-Infrastrukturen können die Studierenden Cloud-Computing-Lösungen erklären sowie deren technische Grundlagen verstehen. Sie kennen unterschiedliche Cloud-Dienste und können deren API-Schnittstellen benutzen. Sie haben erfahren, wie problemspezifische Cloud-Lösungen entworfen werden können und sind in der Lage, dieses Wissen auf neue Problemstellungen zu übertragen. Anhand konkreter Beispiele haben sie die Architektur von Cloud-Frameworks gelernt und sind in der Lage, diese Frameworks selbstständig in Betrieb zu nehmen.",
+      "inhalte": "Technologische Grundlagen von Cloud Computing (Virtuelle Maschinen, Netzwerk-Virtualisierung, Container etc.); Cloud Service Ebenen; Beispiele für Cloud-Dienste; Cloud APIs; Cloud Storage; Hardware-/Software-Architekturen für Cloud-Computing-Lösungen; Entwurf Cloud-basierter Anwendungen; Microservices; Serverless",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "Verbundstudiengang Master Angewandte Informatik",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Prüfungsvorleistung -",
+      "pruefungsformen": "semesterabschließende schriftliche Ausarbeitung",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "John J. Geewax: Google Cloud Platform in Action, Manning",
+        "Ian Foster und Dennis B. Gannon: Cloud Computing for Science and Engineering, MIT Press",
+        "Thomas Erl, Robert Cope und Amin Naserpour: Cloud Computing Design Patterns, Prentice Hall",
+        "Oliver Liebel: Skalierbare Container-Infrastrukturen: Das Handbuch für Administratoren und DevOps-Teams, Rheinwerk",
+        "Dan C. Marinescu: Cloud Computing: Theory and Practice, Morgan Kaufmann",
+        "Edouard Bugnion, Jason Nieh, und Dan Tsafrir: Hardware and Software Support for Virtualization, Morgan & Claypool Publishers",
+        "Michael Solberg und Ben Silverman: OpenStack for Architects, Packt Publishing",
+        "OpenStack Foundation: OpenStack Stein Administrator Guides, [Online] https://docs.openstack.org (Stand 15.05.2019)"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 25 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Cloud-Technologien, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Cloud-Infrastrukturen und -Dienste sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Cloud-Technologien und -Architekturen werden behandelt, aber kein Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Entwurf Cloud-basierter Anwendungen"
+          ],
+          "andock_qualifikationsziele": [
+            "problemspezifische Cloud-Lösungen entworfen werden können"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Berücksichtige bei der Gestaltung Cloud-basierter Anwendungen deren Energiebedarf und erweitere das Qualifikationsziel um Energieeffizienz als Entwurfskriterium. Energieeffizienz gehört zu den fachlichen Gestaltungsaspekten von Cloud-Infrastrukturen und -Anwendungen.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme für das IoT",
+      "seite": 43,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Übung mit praktischen Laborversuchen",
+      "lehr_und_lernform": "Selbststudium in Form von Lehrbriefen (Die Studierenden erarbeiten Lehrinhalte auf Grundlage des Lehrbriefes mit integrierten Übungen.) Präsenzlehre als Übungen (ggf. mit praktischen Laborversuchen für ausgewählte Lehrinhalte)",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen können die Studierenden IoT-Systeme und den Zyklus von der Datenerfassung bis zur Systemreaktion beschreiben. Sie sind in der Lage, grundlegende Methoden des Machine Learning (Edge/Cloud) zu verstehen und einzusetzen, um aus den Daten Wissen zu gewinnen und Entscheidungen zu treffen.",
+      "inhalte": "IoT-Systeme und die Paradigmen Edge-Intelligenz/Cloud-Intelligenz; Grundlagen von verteilten ereignisbasierten Systemen; Kommunikationstechnologien; Datenverarbeitung: learning/computing; -protokolle (z.B. MQTT, LoRaWAN, ZigBee, Bluetooth)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Klausur oder mündliche Prüfung je nach Teilnehmerzahl; unter Anwendung der Bonuspunkteregelung (Verbesserung der Note um einen Notenwert von 0,7). Vergabe von Bonuspunkten für einen erfolgreichen Kurzvortrag und die erfolgreiche Vorstellung von Lösungen zu Übungsaufgaben.",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Distributed Systems: Concepts and Design; Coulouris, Dollimore, Kindberg and Blair, 2011, Pearson",
+        "Event-driven Architecture; Bruns and Dunkel, 2010, Springer",
+        "Python Machine Learning, Raschka and Mirjalili, 2019, Packt",
+        "A Survey on the Edge Computing for the Internet of Things, 2018, IEEE Access",
+        "Learning IoT in Edge: Deep Learning for the Internet of Things with Edge Computing, 2018, IEEE Network"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße b) 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "IoT-Systeme und Zyklus von Datenerfassung bis Systemreaktion",
+          "Kommunikationstechnologien und IoT-Protokolle"
+        ],
+        "fachgebiete": [
+          8
+        ],
+        "begruendung": "Sensor-Aktuator-Systeme und IoT-Systeme sind fachliche Gegenstände in Inhalt und Ziel; sie prägen das Modul mit, bleiben aber im KI- und IoT-Kontext.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "IoT, Kommunikationstechnologien und Machine Learning behandeln keinen SDG-Gegenstand ausdrücklich. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme (Container Internet der Dinge)",
+      "seite": 43,
+      "modulverantwortung": {
+        "full_name": "Frank Oldewurtel",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Frank Oldewurtel",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Übung mit praktischen Laborversuchen",
+      "lehr_und_lernform": "Selbststudium in Form von Lehrbriefen (Die Studierenden erarbeiten Lehrinhalte auf Grundlage des Lehrbriefes mit integrierten Übungen.) Präsenzlehre als Übungen (ggf. mit praktischen Laborversuchen für ausgewählte Lehrinhalte)",
+      "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen können die Studierenden IoT-Systeme und den Zyklus von der Datenerfassung bis zur Systemreaktion beschreiben. Sie sind in der Lage, grundlegende Methoden des Machine Learning (Edge/Cloud) zu verstehen und einzusetzen, um aus den Daten Wissen zu gewinnen und Entscheidungen zu treffen.",
+      "inhalte": "IoT-Systeme und die Paradigmen Edge-Intelligenz/Cloud-Intelligenz; Grundlagen von verteilten ereignisbasierten Systemen; Kommunikationstechnologien; Datenverarbeitung; Protokolle (z.B. MQTT, LoRaWAN, ZigBee, Bluetooth); Machine Learning/Computing an Edge/Cloud",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Prüfungsvorleistung: -",
+      "pruefungsformen": "Klausur oder mündliche Prüfung je nach Teilnehmerzahl; unter Anwendung der Bonuspunkteregelung (Verbesserung der Note um einen Notenwert von 0,7), Vergabe von Bonuspunkten für einen erfolgreichen Kurzvortrag und die erfolgreiche Vorstellung von Lösungen zu Übungsaufgaben",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lehrbriefen (Die Studierenden erarbeiten Lehrinhalte auf Grundlage des Lehrbriefes mit integrierten Übungen.) Präsenzlehre als Übungen (ggf. mit praktischen Laborversuchen für ausgewählte Lehrinhalte)",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Distributed Systems: Concepts and Design; Coulouris, Dollimore, Kindberg and Blair, 2011, Pearson",
+        "Event-driven Architecture; Bruns and Dunkel, 2010, Springer",
+        "Python Machine Learning; Raschka and Mirjalili, 2019, Packt",
+        "A Survey on the Edge Computing for the Internet of Things, 2018, IEEE Access",
+        "Learning IoT in Edge: Deep Learning for the Internet of Things with Edge Computing, 2018, IEEE Network"
+      ],
+      "sonstige_informationen": "geplante Gruppengröße: b) 30 Studierende",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "IoT-Systeme und Zyklus von Datenerfassung bis Systemreaktion",
+          "Kommunikationstechnologien und IoT-Protokolle",
+          "Machine Learning/Computing an Edge/Cloud"
+        ],
+        "fachgebiete": [
+          8
+        ],
+        "begruendung": "Sensor-Aktuator-Systeme und IoT-Systeme sind fachliche Gegenstände in Inhalt und Ziel; sie prägen das Modul mit, bleiben aber im KI- und IoT-Kontext.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "IoT, Kommunikationstechnologien und Machine Learning behandeln keinen SDG-Gegenstand ausdrücklich. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Intelligente Systeme (Container Künstliche Intelligenz)",
+      "seite": 45,
+      "modulverantwortung": {
+        "full_name": "NN",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "NN",
+          "title": null
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "qualifikationsziele": "Die Integration leistungsfähiger Softwarekomponenten in mobile und bewegliche Geräte und Maschinen (z.B. Roboter), eingebettete Systeme und vernetzte Gegenstände (IoT) stellt oft eine besondere Herausforderung dar. In diesem Modul wird der Einsatz von KI Methoden in solchen cyber-physischen Systemen (CPS) behandelt und anhand praktischer Problemstellungen (Smart-Home, Industrie 4.0, Fahrerassistenzsysteme, Robotik, Smart Farming) erprobt.",
+      "inhalte": "Beispiele und Grundlagen von Sensor/Aktor-Systemen; Optimierungskriterien für cyber-physische Systeme (Energieeffizienz, Echtzeitfähigkeit, …); Programmiermethoden für eingebettete intelligente Systeme; KI-Methoden für cyber-physische Systeme",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Mündliche Prüfung, Hausarbeit, semesterabschließende schriftliche Ausarbeitung oder Portfolio (Die Prüfungsform kann sich ggf. ändern; die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Dilip Kumar Pratihar und Lakhmi C. Jain: Intelligent Autonomous Systems - Foundations and Applications, Springer",
+        "Michael Wooldridge: An Introduction to MultiAgent Systems, Wiley",
+        "Stuart Russell und Peter Norvig: Künstliche Intelligenz, Pearson"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Energieeffizienz als Optimierungskriterium cyber-physischer Systeme"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [],
+        "begruendung": "Energieeffizienz wird als Optimierungskriterium in den Inhalten genannt, aber nicht in den Qualifikationszielen verankert; sie ist kein Modulkern.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Sensor/Aktor-Systeme",
+          "Eingebettete intelligente Systeme",
+          "Cyber-physische Systeme und vernetzte Gegenstände"
+        ],
+        "fachgebiete": [
+          8,
+          12
+        ],
+        "begruendung": "Sensor/Aktor-Systeme und eingebettete Systeme stehen in Inhalten und Zielen; sie sind Anwendungsgegenstände, der Modulkern ist der KI-Einsatz.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Optimierungskriterien für cyber-physische Systeme: Energieeffizienz"
+        ],
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Energieeffizienz wird als Optimierungskriterium in den Inhalten ausdrücklich behandelt, aber in den Qualifikationszielen nicht verankert; sie ist nicht Modulzentrum.",
+        "bezug": 2,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Optimierungskriterien für cyber-physische Systeme (Energieeffizienz, Echtzeitfähigkeit, …)"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Vertiefe bei den Optimierungskriterien den Energiebedarf cyber-physischer Systeme und gewichte dafür andere Aspekte dieses Inhaltspunkts um. Energieeffizienz ist ein fachlich etabliertes Optimierungskriterium eingebetteter Systeme.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Patentrecht (Container IT-Recht und Datenschutz)",
+      "seite": 47,
+      "modulverantwortung": {
+        "full_name": "Meike Barfuß",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Meike Barfuß",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "b) 1 SWS Übung (Präsenz)",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen (Die Studierenden erarbeiten Lerninhalte auf Grundlage des Lehrbriefes mit integrierten Übungen und Musterlösungen.) Präsenzlehre als Übungen. In den Übungen werden in seminaristischem Unterricht Aufgaben besprochen und der Umgang mit Patenten geübt.",
+      "qualifikationsziele": "Die Lerninhalte des Moduls sind so ausgewählt, dass die Studierenden lernen, einerseits Erfindungen zu erkennen und patentrechtlich zu schützen und andererseits Patentschriften zu analysieren und deren Schutzumfang zu erfassen, um Patentverletzungen zu vermeiden und Umgehungslösungen zu erarbeiten. Sie kennen Anmeldestrategien, können eine Patentanmeldung formulieren sowie Patentrecherchen für eine Freedom-To-Operate (FTO) Analyse durchführen. Weiterhin beherrschen Sie die Verfahrensweise bei Arbeitnehmererfindungen und deren Vergütungsberechnung.",
+      "inhalte": "Einführung in das Patent- und Gebrauchsmusterrecht; Patent- und Gebrauchsmusterfähigkeit: gewerbliche Anwendbarkeit, Neuheit, Erfindungshöhe; Anforderung der Technizität; Definition des Standes der Technik; Bauteil- und Funktionsanalyse technischer Vorrichtungen; Aufbau einer Patentschrift; Formulierung von Patentansprüchen; Patenterteilungsverfahren; Das Einspruchs- und Nichtigkeitsverfahren; Anmeldestrategien; Patentrecherche und -auswertung; Bestimmung des Schutzumfangs eines Patents; Patentverletzung und -umgehung; Arbeitnehmererfindungen - Verfahren und Vergütung; Internationales Patentrecht",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Klausur, mündliche Prüfung, Referat oder Kombinationsprüfung (50% Hausarbeit, 50% Klausur). Die Prüfungsform kann sich ggf. ändern; die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen (Die Studierenden erarbeiten Lerninhalte auf Grundlage des Lehrbriefes mit integrierten Übungen und Musterlösungen.) Präsenzlehre als Übungen. In den Übungen werden in seminaristischem Unterricht Aufgaben besprochen und der Umgang mit Patenten geübt.",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "PatR Patent- und Designrecht, Beck Texte im dtv, 15. Aufl. 2020",
+        "Maximilian Haedicke: Patentrecht; Carl Heymanns Verlag, 5. Aufl. 2021"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage)",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Patentrecht, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Technische Vorrichtungen werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen ist nicht dokumentiert.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Arbeitnehmererfindungen - Verfahren und Vergütung",
+          "Verfahrensweise bei Arbeitnehmererfindungen und deren Vergütungsberechnung"
+        ],
+        "ziele": [
+          8
+        ],
+        "kompetenzfelder": [
+          6
+        ],
+        "begruendung": "Arbeitnehmererfindungen und Vergütung betreffen arbeitsbezogene Ansprüche und sind in Inhalten sowie Qualifikationszielen verankert; sie bilden nicht den Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Arbeitnehmererfindungen - Verfahren und Vergütung"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Ergänze bei Arbeitnehmererfindungen die nachvollziehbare und faire Bemessung der Vergütung und gewichte dafür den Inhaltspunkt um. Die Vergütung von Arbeitnehmererfindungen ist arbeits- und patentrechtlich geregelt.",
+          "ziele": [
+            8
+          ],
+          "kompetenzfelder": [
+            5,
+            6
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Smart City (Container Internet der Dinge)",
+      "seite": 49,
+      "modulverantwortung": {
+        "full_name": "Meike Barfuß",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Meike Barfuß",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "b) 1 SWS Übung (Präsenz)",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen bzw. Lehrvideos mit integrierten Übungen und Musterlösungen; Präsenzlehre als Übungen (seminaristischer Unterricht); Exkursionen",
+      "qualifikationsziele": "Die Studierenden können den Aufbau eines Smart City-Systems und seiner Komponenten verstehen, gegebene Systeme analysieren und fachlich darüber reflektieren. Im Zusammenhang mit der vorgesehenen Anwendung verstehen sie die Vor- und Nachteile verschiedener eingesetzter Konzepte. Ebenso können sie den Aufbau und die Bestandteile von Lichtmasterplänen sowie deren Komponenten verstehen. Sie kennen gängige Systeme zur Datenübertragung, -architektur und -haltung sowie deren wichtigste Eigenschaften.",
+      "inhalte": "Die Rolle der Lichttechnik in Smart-City-Anwendungen; Fähigkeiten- und Requirements-orientiertes Arbeiten (Engineering?) im Bereich Smart City; Entwurf skalierbarer Lösungen; Sensornetzwerke; Datenübertragung; Data Science; Datenarchitektur, Datenhaltung; Digitale Services; Ästhetischer Anspruch; Applikationsbeispiele",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Portfolio (bestehend aus drei semesterbegleitenden Teilprüfungen zum Ende der jeweiligen inhaltlichen Haupteile und einer Projektaufgabe zu einer Smart City Anwendung; Gewichtung 20:20:20:40). Die Prüfungsform kann sich ggf. ändern; die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Gassmann, O., Böhm, J., Palmié, M.: Smart City - Innovationen für die vernetzte Stadt; Carl Hanser Verlag 2018 (ISBN: 3446455728)",
+        "Hoffman, D.: Visual Intelligence: How We Create What We See; Norton & Company 2000 (ISBN: 0393319679)",
+        "Piuri, V. u.a.: AI and IOT for Smart City Applications; Springer 2022 (ISBN: 9811674973)",
+        "Wasserfurth, N.: The Light Code: Light Encodes Reality; VIA-Verlag 2018 (ISBN: 3981194098)"
+      ],
+      "sonstige_informationen": "Literaturauswahl in der jeweils aktuellen Auflage",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Smart-City-Systeme, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Sensornetzwerke",
+          "Datenübertragung und gängige Übertragungssysteme",
+          "Die Rolle der Lichttechnik in Smart-City-Anwendungen"
+        ],
+        "fachgebiete": [
+          7
+        ],
+        "begruendung": "Datenübertragung ist in Inhalten und Zielen verankert; sie ist ein Bestandteil der Smart-City-Anwendungen, nicht der Modulkern.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Smart-City-Systeme, Lichttechnik und digitale Services werden ohne ausdrücklichen Nachhaltigkeitsbezug behandelt. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Die Rolle der Lichttechnik in Smart-City-Anwendungen"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Ergänze bei der Rolle der Lichttechnik energieeffiziente Beleuchtung als Nachhaltigkeitsaspekt und gewichte den Inhaltspunkt entsprechend um. Energieeffizienz gehört zum fachlichen Gegenstand der Lichttechnik.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Wissensbasierte Systeme (Container Künstliche Intelligenz)",
+      "seite": 51,
+      "modulverantwortung": {
+        "full_name": "Johannes Zenkert",
+        "title": "Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Johannes Zenkert",
+          "title": "Dr."
+        }
+      ],
+      "workload_stunden": null,
+      "credits": 5,
+      "studiensemester": null,
+      "dauer": null,
+      "haeufigkeit_angebot": null,
+      "kontaktzeit": null,
+      "selbststudium": null,
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief), b) 1 SWS Übung",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Wissensbasierte Systeme sind Softwaresysteme, bei denen allgemeine Methoden zur Problemlösung auf domänenspezifisches Faktenwissen angewendet werden. Im Rahmen dieses Moduls lernen die Studierenden Methoden zum Problemlösen und Werkzeuge kennen, mit denen Fachwissen über ein Anwendungsgebiet (Domain Knowledge) sinnvoll gespeichert und maschinell verarbeitet werden können. Anhand einfacher Fallbeispiele (Brettspiele, Routenplanung, E-Commerce, Diagnose) werden informierte und heuristische Suchverfahren sowie Expertensysteme praxisnah behandelt. Nach erfolgreicher Teilnahme sind die Studierenden in der Lage, verschiedene Verfahren der Künstlichen Intelligenz zu benennen, bei denen Wissen und Regeln zur Problemlösung eingesetzt werden. Sie kennen Algorithmen zur uninformierten und heuristischen Suche und können diese einsetzen, um einfache Probleme (z. B. 2-Personen-Spiele mit vollkommener Information) zu lösen. Ihnen sind Datenstrukturen, Methoden und Werkzeuge vertraut, mit denen Faktenwissen repräsentiert bzw. ausgewertet werden kann. Sie können die erlernten Methoden auf neue Problemstellungen übertragen und anwenden.",
+      "inhalte": "Problemlösen durch Suche, Heuristiken; Suchbäume, Minimax, Alpha-Beta Pruning; Monte-Carlo-Methoden; Kombination von Such- und Lernmethoden (z. B. AlphaZero); Grundlagen der Aussagen- und Prädikatenlogik; deduktives Schließen; Wissensextraktion und Wissensrepräsentation; semantische Netze, Knowledge Graph.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "-",
+      "pruefungsformen": "Klausurarbeit (Die Prüfungsform kann sich ggf. ändern. Die finale Prüfungsform ist dem Prüfungsplan zu entnehmen.)",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Übung",
+      "ist_pflichtmodul": false,
+      "vertiefungen": [
+        "Container Künstliche Intelligenz"
+      ],
+      "literatur": [
+        "Stuart Russell und Peter Norvig: Künstliche Intelligenz, Pearson",
+        "Christoph Beierle und Gabriele Kern-Isberner: Methoden Wissensbasierter Systeme - Grundlagen - Algorithmen - Anwendungen, Springer Vieweg",
+        "Judea Pearl: Heuristics: Intelligent Search Strategies for Computer Problem Solving, Addison-Wesley",
+        "Andreas Dengel (Hrsg.): Semantische Technologien: Grundlagen. Konzepte. Anwendungen, Springer"
+      ],
+      "sonstige_informationen": "Literaturauswahl (in der jeweils aktuellen Auflage).",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln wissensbasierte Software und KI, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele behandeln allgemeine KI-Methoden und Software; ein E&E-Bezug ist nicht dokumentiert.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Suchverfahren, Wissensrepräsentation und die genannten Anwendungsbeispiele behandeln keinen SDG-Gegenstand ausdrücklich. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Algorithmen (Container)",
+      "seite": 53,
+      "modulverantwortung": {
+        "full_name": "Andreas Göbel",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Göbel",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Angaben verweisen lediglich auf eine spätere Konkretisierung; konkrete fachliche Themen oder SDG-Bezüge sind nicht beschrieben.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Anwendungsgebiete der Informatik (Container)",
+      "seite": 54,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Angaben verweisen lediglich auf eine spätere Konkretisierung; konkrete fachliche Themen oder SDG-Bezüge sind nicht beschrieben.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Betriebswirtschaft (Container)",
+      "seite": 55,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief); b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Angaben verweisen lediglich auf eine spätere Konkretisierung; konkrete betriebswirtschaftliche Themen oder SDG-Bezüge sind nicht beschrieben.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Datenbanksysteme (Container)",
+      "seite": 56,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Übung",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Angaben verweisen nur auf eine spätere Konkretisierung; verbindliche fachliche Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Angaben verweisen lediglich auf eine spätere Konkretisierung; konkrete fachliche Themen oder SDG-Bezüge sind nicht beschrieben.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Gesellschaftliche Themen (Container)",
+      "seite": 57,
+      "modulverantwortung": {
+        "full_name": "Andreas Göbel",
+        "title": "Prof."
+      },
+      "lehrende": [
+        {
+          "full_name": "Andreas Göbel",
+          "title": "Prof."
+        }
+      ],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Graphische Datenverarbeitung (Container)",
+      "seite": 58,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "IT-Sicherheit (Container)",
+      "seite": 59,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Programmiersysteme (Container)",
+      "seite": 60,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Softwareengineering (Container)",
+      "seite": 61,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "",
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Theoretische Informatik (Container)",
+      "seite": 62,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4. Sem.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief)",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": null,
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    },
+    {
+      "modulbezeichnung": "Vorgehensmodelle / IT-Projektmanagement (Container)",
+      "seite": 63,
+      "modulverantwortung": null,
+      "lehrende": [],
+      "workload_stunden": 125,
+      "credits": 5,
+      "studiensemester": "3./4.",
+      "dauer": "1 Semester",
+      "haeufigkeit_angebot": "nach Nachfrage",
+      "kontaktzeit": "20 h",
+      "selbststudium": "105 h",
+      "lehrformen": "a) 2 SWS Vorlesung & 1 SWS Übung (als Lehrbrief) b) 1 SWS Präsenzlehre",
+      "lehr_und_lernform": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "qualifikationsziele": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "inhalte": "Konkretisierung und Dokumentation bei der Ausgestaltung konkreter Module",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "keine",
+      "besondere_teilnahmevoraussetzungen": "Formal: keine; Inhaltlich: keine",
+      "pruefungsvoraussetzungen": "Studienleistung - die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "pruefungsformen": "Alle Prüfungsformen der RPO und FPO",
+      "voraussetzungen_credits": "Bestehen der Modulprüfung",
+      "stellenwert_note": "5/120 = 4,17%",
+      "lehr_und_lernformen": "Selbststudium in Form von Lernbriefen; Präsenzlehre als Seminar, seminaristischer Unterricht, Übung oder Praktikum",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master Verbund-Studiengang Angewandte Künstliche Intelligenz",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Keine verbindlichen fachlichen Vorgaben; Inhalte und Qualifikationsziele werden erst bei Ausgestaltung konkreter Module festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Als Container legt das Modul keine verbindlichen fachlichen Themen oder SDG-bezogenen Bewertungskriterien fest.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      }
+    }
+  ],
+  "modules_not_found": []
+}

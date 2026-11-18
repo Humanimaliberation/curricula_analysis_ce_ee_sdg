@@ -1,0 +1,323 @@
+[
+    {
+        "modulbezeichnung": "Qualitätsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug; Lean und Prozessverbesserung benennen keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Qualitätsmethoden und Ziele sind branchenübergreifend; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Neue Werkstoffe und Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffe, Leichtbau und Fertigungsverfahren werden behandelt, aber keine Kreislaufstrategie; Leichtbau allein begründet keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kunststoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "und können sie sinnvoll einsetzen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Anwendung von Kunststoffen kann auch unter Einsatz von Rezyklaten und hinsichtlich Recyclingfähigkeit behandelt werden; andere Aspekte des Inhaltspunkts werden entsprechend umgewichtet. Das Ziel zur sinnvollen Werkstoffanwendung wird um diese Kriterien erweitert, die fachlich zur Werkstoffauswahl gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die dokumentierten Werkstoffe und Anwendungen beziehen sich auf Leichtbau in Automobilbau, Karosserie und Flugzeugbau, nicht spezifisch auf die E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Wasserstoffenergietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wasserstofftechnik und Kraft-Wärme-Kopplung sind Gegenstände des Moduls; eine Senkung des Energiebedarfs oder andere Kreislaufstrategie wird nicht ausdrücklich genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kraft-Wärme-Kopplung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Energieversorgungsanlagen unter technischen und wirtschaftlichen Gesichtspunkten bewerten und optimieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung und Optimierung von Energieversorgungsanlagen kann um Energiebedarf und Wirkungsgrad als Kriterien ergänzt werden. Das Ziel wird entsprechend erweitert; Energieeffizienz ist ein fachüblicher Maßstab für die Bewertung und Optimierung solcher Anlagen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Brennstoffzellen",
+                "Energieversorgungsanlagen bewerten und optimieren"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Brennstoffzellen und Energieversorgungsanlagen sind in den Inhalten genannt; die Ziele verankern die Bewertung und Optimierung von Anlagen, nicht aber speziell von Brennstoffzellen.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Dynamische Systeme und Reglerentwurf sind Modulgegenstände, aber keine Kreislaufstrategie oder Energieeffizienz ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Reglerstrukturen identifizieren und selbständig passende Regler entwerfen",
+                "Analyse linearer Systeme und des geschlossenen Regelkreises"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelung und Reglerentwurf sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt; das Fachgebiet ist fachlich spezifisch, nicht interdisziplinär angelegt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerkstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerksgestaltung und Sicherheit werden behandelt; eine Kreislaufstrategie ist weder in Inhalten noch Zielen dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektronische Stabilitätssysteme"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektronische Stabilitätssysteme klingen als ein Inhaltspunkt an; sie sind nicht in den Qualifikationszielen als eigener Kompetenzgegenstand verankert.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugantriebsstrang",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energierückgewinnung des Elektroantriebes"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energierückgewinnung wird in den Inhalten genannt, aber nicht als Zielkompetenz verankert; eine Umsetzungskompetenz in einem Handlungsfeld ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen der Elektromobilität",
+                "Hybridarten mit deren Antriebskonzepten",
+                "Einflüsse des Elektroantriebes auf die Dynamik"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektromobilität und Hybridantriebe stehen in Inhalten und Zielen; sie prägen das Modul mit, sind aber nicht dessen alleiniger Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "English for Specific Purposes",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte und Ziele behandeln berufliche Kommunikation und Sprachkompetenz, ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Berufliche Kommunikation ist allgemein beschrieben; elektrotechnische oder elektronische Produkte und Prozesse werden nicht genannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Business English",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "quality and environmental management"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltmanagement wird in den Zielen genannt, aber keiner Kreislaufstrategie zugeordnet; es bleibt ein Teil eines Beispiels für Businesskonzepte.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Supply Chain und Qualitätsmanagement werden branchenübergreifend behandelt; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Interkulturelle Kommunikation",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein CE-Bezug ist anhand der dokumentierten Angaben nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein E&E-Bezug ist anhand der dokumentierten Angaben nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Rhetorik / Kommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Rhetorik, Kommunikationsmodelle und Moderation sind Modulgegenstände; ein CE-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kommunikationskompetenzen und rhetorische Methoden sind allgemein beschrieben; ein Bezug zur E&E-Industrie ist nicht genannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

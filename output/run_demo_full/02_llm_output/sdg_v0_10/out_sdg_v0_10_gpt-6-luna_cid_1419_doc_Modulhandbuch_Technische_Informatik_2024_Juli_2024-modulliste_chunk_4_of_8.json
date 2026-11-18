@@ -1,0 +1,251 @@
+[
+    {
+        "modulbezeichnung": "Softwareprojekt",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Individuelle Projektthemen sind nicht verbindlich auf SDGs ausgerichtet; konkrete Vorgaben zu Nachhaltigkeitsaspekten fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Stochastik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Wahrscheinlichkeitstheorie und Statistik behandeln keinen SDG-Gegenstand; Ausfallwahrscheinlichkeiten begründen keinen Nachhaltigkeitsbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Qualifikationsziele betreffen Sprachfertigkeiten und technische Texte, nicht SDG-Gegenstände; Inhalte sind nicht angegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT-Anwendungen und industrielle Vernetzung sind technische Gegenstände; ein SDG-Zweck oder Nachhaltigkeitsaspekt ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ausfallsichere Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fehlertoleranz und Systemzuverlässigkeit sind allgemeine technische Gegenstände; nachhaltige oder resiliente Infrastruktur wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierungssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Grundlagen der Maschinensicherheit"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Maschinensicherheit behandelt sichere Arbeitsbedingungen; sie ist in Inhalten und Qualifikationszielen verankert, aber kein Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen der Maschinensicherheit"
+                ],
+                "andock_qualifikationsziele": [
+                    "Automatisierungssysteme zu entwerfen, zu programmieren und zu testen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Maschinensicherheit um eine systematische Gefährdungsbeurteilung und berücksichtige deren Ergebnisse bei Entwurf und Test. Erweitere das Qualifikationsziel um das Entwerfen und Testen unter Berücksichtigung dieser Sicherheitskriterien; Maschinensicherheit gehört zum fachlichen Kanon der Automatisierung.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffiziente Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Entwurf energieeffizienter integrierter Schaltungen",
+                "Senkung statischer und dynamischer Verlustleistung",
+                "Optimierung der Verlustleistung verschiedener Schaltungstypen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz und Verlustleistung sind eigene Lerngegenstände in Inhalten und Qualifikationszielen und bilden den Modulkern; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ethisches Hacking",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Hackerparagraph und ethische sowie rechtliche Verantwortung"
+            ],
+            "ziele": [
+                16
+            ],
+            "kompetenzfelder": [
+                6,
+                7
+            ],
+            "begruendung": "Rechtliche und ethische Verantwortung beim Hacking ist in den Qualifikationszielen genannt, aber nicht als Inhaltspunkt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anonymität und Pseudonymität (Remailer, Anonymisierungsdienste wie TOR, DC-Netze)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um Datenschutz, Persönlichkeitsrechte und rechtliche Grenzen von Anonymisierungsverfahren. Dafür wird der bestehende Inhaltspunkt um diese Aspekte gewichtet; Datenschutz und rechtliche Grenzen gehören zum fachlichen Kanon der IT-Sicherheit.",
+                "ziele": [
+                    16
+                ],
+                "kompetenzfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fast Data: Verarbeitung von Ereignisströmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Patient Monitoring als Anwendungsbereich"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Patient Monitoring klingt als Anwendungsbeispiel an; eine Verankerung in den Qualifikationszielen oder als eigener Lerngegenstand fehlt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kompetitive Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmieraufgaben, Algorithmen und Optimierungsverfahren werden ohne Bezug zu einem SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

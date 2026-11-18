@@ -1,0 +1,316 @@
+[
+  {
+    "modulbezeichnung": "Digitale Medien: Audio und Video",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Medientechnik und AV-Verarbeitung ohne Bezug zum Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mensch-Computer-Interaktion",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Usability und nutzerzentrierte Gestaltung sind Gegenstände des Moduls; ein Bezug zu Inklusion oder einem anderen SDG wird nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "nutzer-zentrierte Entwicklung"
+        ],
+        "andock_qualifikationsziele": [
+          "methodische Erarbeitung von anwendungsfreundlichen Benutzeroberflächen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die nutzerzentrierte Entwicklung kann um barrierearme Gestaltung und die Berücksichtigung unterschiedlicher Nutzerbedürfnisse ergänzt werden; das Qualifikationsziel wird um dieses Kriterium erweitert. Barrierefreiheit und zugängliche Interaktion gehören zu anerkannten Anforderungen der Mensch-Computer-Interaktion.",
+        "ziele": [
+          10
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Bildgebende Verfahren in der Medizin",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Medizinische Bildgebung und Anwendungsfelder",
+        "Vergleich bildgebender Systeme nach Sensitivität und Spezifität"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Medizinische Bildgebung und diagnostische Leistungsmerkmale beziehen sich auf Gesundheit; die medizinische Anwendung ist in Inhalten und Qualifikationszielen verankert, aber nicht Modulkern.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Röntgenröhren und -detektoren für CT-Systeme"
+        ],
+        "andock_qualifikationsziele": [
+          "Einflüsse verschiedener Parameter in Röntgen-, CT-, MRT-, Sonographie- und nuklearmedizinischen Systemen auf die Qualität und Leistungsfähigkeit"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Betrachtung von Röntgensystemen kann die Strahlenexposition als zusätzliches Kriterium neben Bildqualität und Leistungsfähigkeit aufgenommen werden; das Qualifikationsziel wird um die Beurteilung dieses Kriteriums erweitert. Die Abwägung von Bildqualität und Patientenschutz ist fachlich Teil der medizinischen Bildgebung.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Biosensorik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Bedeutung von Biosensoren für klinische Analytik und medizinische Diagnose",
+        "Vergleich mit etablierten Methoden"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Medizinische Diagnostik ist als Anwendung von Biosensoren in den Qualifikationszielen ausdrücklich genannt; die Inhalte führen Biosensoren und Einsatzbereiche, aber Diagnostik nicht eigens aus.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Generelle Aspekte, Einsatzbereiche, Anforderungen"
+        ],
+        "andock_qualifikationsziele": [
+          "vergleichend mit etablierten Methoden bewerten"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die klinischen Einsatzbereiche können um die Beurteilung diagnostischer Aussagekraft ergänzt werden; das Qualifikationsziel wird um dieses Kriterium erweitert. Diagnostische Leistungsfähigkeit ist ein fachlicher Bewertungsmaßstab für Biosensoren in der klinischen Analytik.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Biosignale und ihre Verarbeitung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "EKG als Beispiel für Signalverarbeitungsmethoden",
+        "Algorithmuswahl basierend auf medizinischer Fragestellung",
+        "Analyse realer Biosignale"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Biosignalverarbeitung für medizinische Fragestellungen ist in Qualifikationszielen und Inhalten verankert; der Gesundheitsbezug ist ein Anwendungsfeld, nicht der Kern des Moduls.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Störsignale: Quantisierungsfehler, Bewegung, elektrisches Rauschen"
+        ],
+        "andock_qualifikationsziele": [
+          "basierend auf der medizinischen Fragestellung einen geeigneten Algorithmus zur Verarbeitung des Biosignals entwerfen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Signalverarbeitung kann um die Beurteilung ergänzt werden, wie Störungen die Zuverlässigkeit medizinisch relevanter Biosignale beeinflussen; das Qualifikationsziel wird um dieses Kriterium erweitert. Signalqualität und robuste Verarbeitung sind fachliche Anforderungen bei der Analyse medizinischer Biosignale.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Elektronische Prothesen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Therapeutischer Nutzen und Patientennutzen von Prothesen",
+        "Sicherheit der versorgten Patientin"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Therapeutischer Nutzen und Patientensicherheit werden in den Qualifikationszielen angesprochen; die Inhalte behandeln Prothesen und ihre Wirkung, führen diese Gesundheitsaspekte aber nicht eigens aus.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Wirkung der Prothesen am Beispiel konventioneller Exoprothesen"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Bei der Wirkung konventioneller Exoprothesen können Langzeitverträglichkeit und Patientensicherheit stärker berücksichtigt werden; dafür wird der Inhaltspunkt entsprechend umgewichtet. Diese Aspekte gehören zur fachlichen Beurteilung medizinischer Prothesen.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Medizinische Elektronik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Messungen von Biosignalen",
+        "Schaltungen für Blutdruckmessung, EKG und Pulsoximetrie",
+        "Herzschrittmacher und Defibrillator"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Diagnostische Messungen und therapeutische Geräte sind in Inhalten und Qualifikationszielen verankert; der Gesundheitsbezug prägt das Modul mit, bildet aber nicht seinen alleinigen Kern.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Schaltungen zur: Blutdruckmessung, EKG-Messung, Pulsoximetrie"
+        ],
+        "andock_qualifikationsziele": [
+          "Sie entwickeln im Team unter Anleitung eine elektrische Schaltung"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Entwicklung von Messschaltungen kann die Patientensicherheit als zusätzliches Entwurfskriterium aufgenommen werden; das Qualifikationsziel wird um dieses Kriterium erweitert. Sicherheitsanforderungen an medizinische elektrische Geräte sind Bestandteil der fachlichen Entwicklungspraxis.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Neuronale Netze",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Aufbau, Lernverfahren und Leistungsfähigkeit neuronaler Netze ohne Bezug zum Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Auslegung mechatronischer Systeme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Materialeigenschaften und CAD-Auslegung werden behandelt, ohne dass Ressourcenschonung, Umweltwirkungen oder andere SDG-Gegenstände ausgewiesen sind.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Materialeigenschaften"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Der Inhalt zu Materialeigenschaften kann um Ressourceneinsatz und Materialeffizienz bei mechatronischen Systemen ergänzt werden; dafür wird der bestehende Inhaltspunkt umgewichtet. Materialwahl und Ressourceneffizienz sind fachliche Aspekte der technischen Systemauslegung.",
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Eignungs- und Orientierungspraktikum",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Erkundung des Handlungsfeldes Berufskolleg",
+        "Hospitation und Umsetzung einer Unterrichtssequenz",
+        "Reflexion pädagogischer Situationen und Handlungsmöglichkeiten"
+      ],
+      "ziele": [
+        4
+      ],
+      "kompetenzfelder": [
+        8
+      ],
+      "begruendung": "Schulisches Handlungsfeld und pädagogische Situationen sind Gegenstand von Inhalten und Qualifikationszielen; Bildung prägt das Modul, ohne dass Nachhaltigkeitsdimensionen oder Zielkonflikte behandelt werden.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Umsetzung einer Unterrichtssequenz"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Unterrichtssequenz kann um inklusive Gestaltung und die Beteiligung unterschiedlicher Lernender erweitert werden; dafür wird der bestehende Inhaltspunkt umgewichtet. Inklusion und Teilhabe gehören zu fachlichen Anforderungen an schulische Unterrichtspraxis.",
+        "ziele": [
+          4,
+          10
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

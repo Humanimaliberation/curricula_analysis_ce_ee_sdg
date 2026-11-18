@@ -1,0 +1,227 @@
+[
+  {
+    "modulbezeichnung": "Robotik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Sicherheitssysteme von Robotern"
+      ],
+      "ziele": [3],
+      "kompetenzfelder": [5],
+      "begruendung": "Robotersicherheit ist als Inhaltspunkt ausgewiesen und behandelt Gesundheitsschutz; in den Qualifikationszielen ist sie nicht verankert.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Spritzgießwerkzeuge",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Kunststoffe, Spritzgießen und Werkzeugauslegung sind fachliche Gegenstände, belegen aber keinen SDG-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Dimensionierung und Auslegung von Spritzgießwerkzeugen"],
+        "andock_qualifikationsziele": ["Spritzgießwerkzeuge (Konstruktion, Auslegung)"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Werkzeugauslegung um das Kriterium, Materialverluste im Spritzgießprozess zu vermeiden, und gewichte dafür bestehende Aspekte des Inhaltspunkts um. Erweitere das Qualifikationsziel um materialeffiziente Auslegung; Materialeinsatz und Ausschussvermeidung gehören zur fachlichen Praxis der Kunststoffverarbeitung.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Strömungsmechanik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Strömungsmechanik und Pumpen sind technische Fachgegenstände; Energieeffizienz oder nachhaltige Energieversorgung werden nicht ausdrücklich behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Pumpen und deren Kennlinien: Bauarten, Volumenstrom-Förderhöhen-Charakteristik"],
+        "andock_qualifikationsziele": ["wählen passende Pumpen aus"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Pumpenauswahl um Energieeffizienz als Kriterium und gewichte dafür bestehende Aspekte des Inhaltspunkts um. Erweitere das Qualifikationsziel um die energieeffiziente Auswahl; Pumpenkennlinien und Betriebspunkte sind fachliche Grundlagen dafür.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die dokumentierten Inhalte und Qualifikationsziele behandeln mechanische Grundlagen ohne SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Festigkeitslehre, Bewegung und Energie sind mechanische Fachgegenstände; Ressourcenschonung oder Klimaschutz sind nicht in Inhalten und Qualifikationszielen verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik 3",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Festigkeitslehre, Kinetik und Schwingungslehre behandeln keine dokumentierten SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Thermodynamik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Wirkungsgrade thermodynamischer Prozesse",
+        "Wärmekraftmaschinen, Kältemaschinen und Wärmepumpen"
+      ],
+      "ziele": [7],
+      "kompetenzfelder": [],
+      "begruendung": "Prozesseffizienz wird in Inhalten und Qualifikationszielen erwähnt, aber nicht als Nachhaltigkeitskompetenz ausgewiesen; sie bildet nicht den Modulschwerpunkt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Carnot-Prozess, Wärmekraftmaschinen und Kältemaschinen / Wärmepumpen"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 1,
+        "vorschlag": "Nutze ein bestehendes Beispiel zu Wärmepumpen, um Energieeffizienz als Beitrag zu einer effizienten Energieversorgung zu verdeutlichen; die Beispiele veranschaulichen den vorhandenen fachlichen Gegenstand.",
+        "ziele": [7],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Umweltverfahrenstechnik/ Abwasserreinigung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Kommunale und industrielle Abwasserbehandlung",
+        "Nachhaltige Abwasserbehandlung",
+        "Auslegung einzelner Prozessstufen"
+      ],
+      "ziele": [6],
+      "kompetenzfelder": [2],
+      "begruendung": "Abwasserbehandlung ist in Inhalten und Qualifikationszielen verankert und bildet den Modulgegenstand; der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Berechnungs- und Auslegungsmethoden der einzelnen Prozessstufen"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Ergänze die Berechnung und Auslegung der Prozessstufen um deren Energiebedarf und gewichte dafür bestehende Aspekte des Inhaltspunkts um. Energieeffizienz ist ein fachlicher Aspekt der Auslegung von Abwasserbehandlungsverfahren.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Umweltverfahrenstechnik/ Schwammstadt",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Nachhaltige Regenwasserbewirtschaftung",
+        "Rückhalt, Entsiegelung, Versickerung und Verdunstung",
+        "Klimawandel und steigende Temperaturen in Städten",
+        "Verdunstungs- und Kühlleistung von BGS-Elementen",
+        "Nachhaltige Gestaltung urbaner Räume"
+      ],
+      "ziele": [6, 11, 13],
+      "kompetenzfelder": [1, 2, 3],
+      "begruendung": "Regenwasserbewirtschaftung und Klimaanpassung sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; der Bezug bleibt fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Wärmebehandlung von Stahl",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Wärmebehandlung und Stahleigenschaften sind technische Fachgegenstände; Energie- oder Ressourceneffizienz ist nicht in den Modulzielen verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Temperaturverteilung und –verlauf im Werkstück"],
+        "andock_qualifikationsziele": ["Wärmebehandlungsverfahren von Stählen selbst planen"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Planung von Wärmebehandlungsverfahren um Energieeffizienz als Kriterium und gewichte dafür bestehende Aspekte des Inhaltspunkts um. Erweitere das Qualifikationsziel entsprechend; die Temperaturführung ist eine fachliche Grundlage der Prozessplanung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "modulbezeichnung": "Analysis 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne SDG-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Analysis 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne SDG-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Bachelorarbeit",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Themenwahl ist individuell; verbindliche SDG-bezogene Themen oder Bewertungskriterien fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Bildgebende Verfahren in der Medizin",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Bildgebende Verfahren und Systeme in der Medizin",
+        "Vergleich von Sensitivität, Spezifität und Anwendungsfeldern"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Medizinische Bildgebung und ihre Anwendungen stehen in Inhalten und Qualifikationszielen; Gesundheit prägt das Modul mit, ist aber nicht fachübergreifend angelegt.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Röntgenröhren und -detektoren für CT-Systeme"
+        ],
+        "andock_qualifikationsziele": [
+          "die Qualität und Leistungsfähigkeit der unterschiedlichen Detektionsarten wiedergeben und beurteilen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Beurteilung der CT-Systeme um patientenbezogene Dosisminimierung bei gleichbleibender diagnostischer Bildqualität und gewichte den CT-Inhaltspunkt entsprechend um. Erweitere das Qualifikationsziel um die Bewertung der Strahlenexposition; Dosisoptimierung und Patientenschutz gehören zur medizinischen Bildgebung.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Biomechanik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Vorüberlegungen zur myoelektrischen Prothese"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [],
+      "begruendung": "Die myoelektrische Prothese klingt als einzelner Anwendungsaspekt an; sie ist nicht als eigener Lerngegenstand ausgewiesen.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Biosignale und ihre Verarbeitung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "EKG als semesterbegleitendes Beispiel",
+        "Algorithmusentwurf basierend auf einer medizinischen Fragestellung",
+        "Verarbeitung und Analyse realer Biosignale"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "EKG und medizinische Fragestellungen stehen in den Qualifikationszielen; die Inhalte behandeln allgemein Biosignalverarbeitung, ohne diese medizinische Anwendung auszuführen.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "eigenschaftsbasierte Klassifizierung von Biosignalen"
+        ],
+        "andock_qualifikationsziele": [
+          "einen geeigneten Algorithmus zur Verarbeitung des Biosignals entwerfen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Biosignalklassifikation um die diagnostische Verlässlichkeit, etwa mögliche Fehlklassifikationen im EKG, und gewichte den Inhaltspunkt entsprechend um. Erweitere das Qualifikationsziel um die Bewertung der Algorithmusgüte für die medizinische Fragestellung; diagnostische Validierung gehört zur biomedizinischen Signalverarbeitung.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Digitale Messsysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne SDG-Bezug; Messtechnik und Messdatenverarbeitung allein begründen keinen solchen Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Digitaltechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne SDG-Bezug; digitale Schaltungen und Bauelemente allein begründen keinen solchen Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Einführung in die Messtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele ohne SDG-Bezug; allgemeine Messverfahren und Messabweichungen behandeln keine SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrische Therapiesysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Patient im Mittelpunkt technischer Maßnahmen der Therapieunterstützung",
+        "Herzschrittmacher und intelligente Implantate",
+        "Entwicklung neuer Therapiesysteme"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Therapiesysteme und Patientenorientierung sind in Inhalten und Qualifikationszielen verankert und bilden den Kern; ein fachübergreifender SDG-Bezug ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "der Patient im Mittelpunkt, nicht die Technik"
+        ],
+        "andock_qualifikationsziele": [
+          "die Entwicklung von neuen Therapiesystemen mitzugestalten"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze den patientenzentrierten Inhalt um die Berücksichtigung patientenbezogener Risiken und Sicherheit bei Therapiesystemen. Erweitere das Qualifikationsziel zur Mitgestaltung neuer Systeme um dieses Kriterium; Patientensicherheit ist fachlich Teil der Entwicklung medizinischer Therapiesysteme.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

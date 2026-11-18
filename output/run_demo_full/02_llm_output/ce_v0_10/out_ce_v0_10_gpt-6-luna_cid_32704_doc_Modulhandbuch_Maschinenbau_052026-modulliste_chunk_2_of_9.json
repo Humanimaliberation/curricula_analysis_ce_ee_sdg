@@ -1,0 +1,343 @@
+[
+    {
+        "modulbezeichnung": "Elektrische Antriebe/Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele nennen Betriebseigenschaften, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Betriebseigenschaften, Ansteuerungen, Drehzahlstellmöglichkeiten"
+                ],
+                "andock_qualifikationsziele": [
+                    "zielgerichtet beurteilen, auswählen und in Betrieb nehmen zu können."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl und Beurteilung elektrischer Antriebe könnte um deren Energieeffizienz erweitert werden; die bestehende Kompetenz bleibt erhalten. Wirkungsgrad und Verluste sind etablierte Kriterien der Antriebsauslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Antriebe und neue Aktoren",
+                "Zugehörige Steuerungen",
+                "Betriebseigenschaften und Ansteuerungen"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Elektrische Antriebe und zugehörige Steuerungen sind in Inhalten und Zielen verankert und prägen das Modul; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rekuperation bei Halb-/Vollbrücken und im Praktikum"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Rekuperation klingt in den Inhalten an; die Qualifikationsziele verankern sie nicht als Kompetenz.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiter-Bauelemente und deren Anwendung",
+                "Leistungshalbleiter",
+                "Schaltungen, Halb-/Vollbrücke und Pulsweitenmodulation"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4
+            ],
+            "begruendung": "Halbleiter, elektronische Schaltungen und Leistungselektronik sind in Inhalten und Zielen verankert und bilden den Kern des Moduls; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein CE-Bezug ist nicht belegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein E&E-Bezug ist nicht belegt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Maschinen, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrische Maschinen – Gleichstrom-, Synchron- und Asynchronmaschine"
+                ],
+                "andock_qualifikationsziele": [
+                    "das Betriebsverhalten von Gleich- und Wechselstrommaschinen zu berechnen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Berechnung des Betriebsverhaltens von Maschinen könnte um Wirkungsgrad und Verluste erweitert werden. Diese Kriterien gehören zur fachlichen Beurteilung elektrischer Maschinen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gleichstrom-, Synchron- und Asynchronmaschinen",
+                "Wechselstromgrößen und Drehstromsysteme"
+            ],
+            "fachgebiete": [
+                1,
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und elektrotechnische Grundlagen sind in Inhalten und Zielen verankert und bilden den Kern des Moduls; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialfluss, Betriebsmittel und Planung werden behandelt, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Planung von Fabriken und Materialflüssen ist branchenübergreifend beschrieben; ein Bezug zur E&E-Industrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerk, Reifen und Bremsen werden behandelt, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die beschriebenen Fahrwerks-, Reifen- und Bremsenthemen weisen keinen spezifischen Bezug zu elektrotechnischen oder elektronischen Produkten auf.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Federung, Dämpfung und Lenkung werden behandelt, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Geregelte Fahrwerkssysteme werden genannt, aber ein Bezug zu elektronischen Komponenten oder deren Entwicklung ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz im Betriebsverhalten von Fahrzeugantrieben"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                11
+            ],
+            "begruendung": "Energieeffizienz ist als Inhalt genannt, aber nicht in den Qualifikationszielen verankert; sie ist nicht der Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Batterieelektrische Fahrzeugsysteme",
+                "Elektromotor als Sekundärantrieb"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Batterieelektrische Systeme und Elektromotoren sind Inhalte; die Ziele verankern die Beurteilung verschiedener Antriebsalternativen, nicht spezifisch deren E&E-Aspekte.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "FEM-Modellierung und Bauteiloptimierung werden behandelt, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die FEM-Anwendung ist allgemein auf Bauteile bezogen; ein Bezug zu E&E-Produkten, Komponenten oder Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kunststoff- und Metallfertigungsverfahren sind beschrieben, aber keine CE-Strategie als Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fertigungsverfahren Kunststoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Verfahren der Fertigungstechnik bei der Gestaltung von Produkten einzubeziehen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Gestaltungskompetenz könnte um die Eignung von Fertigungsverfahren für den Rezyklateinsatz erweitert werden; eine Umgewichtung innerhalb des Kunststoffverfahrens-Themas genügt. Rezyklatverarbeitung gehört zur Praxis der Kunststofffertigung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungsverfahren werden allgemein für Kunststoffe und Metalle behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

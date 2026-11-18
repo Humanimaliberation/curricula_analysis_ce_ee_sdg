@@ -1,0 +1,262 @@
+[
+    {
+        "modulbezeichnung": "Konstruktionselemente 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Maschinenelemente und Konstruktion, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Leichtbau, Bionik und Kostenbetrachtungen behandeln keinen SDG-Gegenstand ausdrücklich; ein Nachhaltigkeitsbezug ist nicht belegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Methoden zum Entwerfen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Gestaltoptimierung der Produkte durch Variation der Gestaltparameter"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Gestaltoptimierung kann um den sparsamen Materialeinsatz als Entwurfskriterium ergänzt werden. Das Qualifikationsziel wird um die Berücksichtigung von Materialeffizienz erweitert; dies gehört zur fachlichen Praxis der Produktkonstruktion.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ökologische Betrachtung der Verwendung von Kunststoffen",
+                "Bewertung nach stofflichen und energetischen Nachhaltigkeitsaspekten",
+                "Bewertung des CO2-Fußabdrucks von Kunststoffwerkstoffen"
+            ],
+            "ziele": [
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                3
+            ],
+            "begruendung": "Die ökologische Betrachtung und Nachhaltigkeitsbewertung stehen in Inhalten und Qualifikationszielen, sind aber nicht der Kern des werkstofftechnischen Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische Betrachtung der Verwendung von Kunststoffen"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für eine zu realisierende Komponente"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl kann zusätzlich die Recyclingfähigkeit und stoffliche Kreislaufführung berücksichtigen. Das Qualifikationsziel wird um diese Kriterien erweitert; sie gehören zur werkstofftechnischen Bewertung und Auswahl von Kunststoffen.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte und Qualifikationsziele behandeln Mechatronik, Automatisierung und Simulation ohne SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Messverfahren, Messgrößen und Auswertung sind fachliche Grundlagen; ein Gegenstand eines SDGs wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz",
+                "Ganzkörper- und Hand-Arm-Schwingungen"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie und Arbeitsschutz sind Inhalte, aber in den Qualifikationszielen nicht als SDG-Aspekt verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz (Ganzkörper- und Hand-Arm-Schwingungen)"
+                ],
+                "andock_qualifikationsziele": [
+                    "führen Auslegungs- und Nachweisberechnungen durch"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung kann ergonomische und arbeitsschutzbezogene Kriterien für den Fahrerarbeitsplatz berücksichtigen. Das Qualifikationsziel wird entsprechend erweitert; Ergonomie und Arbeitsschutz sind fachliche Anforderungen an mobile Arbeitsmaschinen.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energieformen und Energieverbrauch erscheinen als physikalische Lehrinhalte, behandeln aber keinen spezifischen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Schwingungen, Akustik und Optik werden als physikalische Grundlagen behandelt, ohne einen SDG-Gegenstand zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die konkrete Aufgabe der Projektteams ist nicht festgelegt; verbindliche SDG-bezogene Vorgaben oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Regelkreise und ihre Optimierung werden behandelt; Energieeffizienz ist in Inhalten und Qualifikationszielen nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Optimierung von Regelkreisen kann Energieeffizienz als Entwurfskriterium einbeziehen. Das Qualifikationsziel wird um die Berücksichtigung dieses Kriteriums erweitert; Energieeffizienz ist eine fachliche Anforderung an Regelungsauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

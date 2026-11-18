@@ -1,0 +1,344 @@
+[
+  {
+    "modulbezeichnung": "Elektrische Antriebe",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "verlustarme Umformung zur Weiterleitung und Verteilung",
+        "Leistungs- und Energiebeziehungen"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Verlustarme Energieumformung wird in den Zielen genannt; die Inhalte behandeln Energiebeziehungen, aber keine Effizienzkompetenz. Der CE-Aspekt ist nicht der Kern.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "rotierende elektrische Maschinen",
+        "Gleichstrommaschine, Synchronmaschine und Asynchronmaschine",
+        "Betrieb als Generator und Motor",
+        "elektromotorischen Antrieben und Geräten"
+      ],
+      "fachgebiete": [
+        4
+      ],
+      "begruendung": "Elektrische Maschinen und Antriebe sind Gegenstand von Inhalten und Zielen. Sie prägen das Modul, ohne dass fachübergreifende Perspektiven ausgewiesen sind.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Energieeffizienz in der Produktion",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Energieverbrauchsstrukturen analysieren und in Energiemanagement integrieren",
+        "Abwärmenutzung und Koppelprozesse",
+        "Prozesswärme und Wärmerückgewinnung",
+        "energieeffiziente Komponenten"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [
+        3
+      ],
+      "begruendung": "Energieverbrauch senken und Abwärme nutzen sind in Inhalten und Zielen verankert. Energieeffizienz in der Produktion prägt das Modul; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele behandeln Energieeffizienz in Produktionsumgebungen, aber keinen spezifischen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele weisen keinen Bezug zu einer R-Strategie aus.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "moderne hybride Systeme mit Elektroantrieb",
+        "Antriebstechnik, Motoren und Getriebe"
+      ],
+      "fachgebiete": [
+        4
+      ],
+      "begruendung": "Hybride Systeme mit Elektroantrieb sind als Inhalt ausgewiesen, aber nicht in den Zielen verankert. Sie sind ein Teilthema, nicht der Kern des Seminars.",
+      "bezug": 2,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Finite Elemente",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln FEM und mechanisches Bauteilverhalten, aber keinen CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Die FEM wird allgemein für Maschinenbau-Case-Studies behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Verfahren guter Energieausnutzung",
+        "Umweltverträglichkeit"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [
+        3
+      ],
+      "begruendung": "Energieausnutzung bei Fügeverfahren wird in den Inhalten behandelt, jedoch nicht ausdrücklich in den Zielen verankert. Der Aspekt ist kein Kern des Moduls.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Fachgerechte Beurteilung, Auswahl und Einsatz der Fügetechnologien"
+        ],
+        "andock_qualifikationsziele": [
+          "Einsatzmöglichkeit von Fügeverfahren beurteilt werden können."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Auswahl und Beurteilung von Fügeverfahren um Demontage- und Recyclingfähigkeit; gewichte dafür den bestehenden Inhaltspunkt um. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Auswahl von Fügeverfahren gehören.",
+        "r_strategien": [
+          8
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Fügeverfahren werden für allgemeine Anwendungen im Stahl-, Apparate-, Fahrzeug- und Kunststoffbau behandelt, ohne spezifischen E&E-Bezug.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen des Leichtbaus",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Leichtbau, Werkstoffauswahl und Strukturoptimierung werden behandelt, aber kein CE-Ziel oder eine R-Strategie. Gewichts- und Strukturoptimierung allein begründen keinen CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Werkstoffe und Fertigungsverfahren werden allgemein im Leichtbau behandelt; ein spezifischer Bezug zur E&E-Industrie ist nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionselemente 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Konstruktion und Festigkeitsnachweise, aber keinen CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Maschinenelemente und Konstruktion werden ohne spezifischen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionselemente 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Maschinenelemente und ihre Auslegung, aber keinen CE-Aspekt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Schweißverbindungen, Lager sowie Zahnrad- und Getriebetechnik werden allgemein behandelt; ein spezifischer E&E-Bezug fehlt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Konstruktionslehre",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Konstruktion und Produktbewertung sind Gegenstand, aber Inhalte und Ziele benennen keine R-Strategie oder CE-Kriterien.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Allgemein einsetzbare Lösungs- und Beurteilungsmethoden"
+        ],
+        "andock_qualifikationsziele": [
+          "Produktbewertungen nach DIN und VDI-Richtlinien ebenso durchzuführen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die Produktbewertung um Reparierbarkeit und Demontage- beziehungsweise Recyclingfähigkeit; gewichte die Beurteilungsmethoden entsprechend um. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur konstruktiven Produktbewertung gehören.",
+        "r_strategien": [
+          4,
+          8
+        ],
+        "handlungsfelder": [
+          8
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Methodisches Konstruieren und Produktbewertung werden produktneutral beschrieben; ein Bezug zur E&E-Industrie ist nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Kunststofftechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "ökologische Betrachtung der Verwendung von Kunststoffen",
+        "Bewertung unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck)"
+      ],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Ökologische und nachhaltigkeitsbezogene Bewertung ist in Inhalten und Zielen genannt, aber keiner R-Strategie zugeordnet. Der Bezug bleibt allgemein und bildet nicht den Kern.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "ökologische Betrachtung der Verwendung von Kunststoffen"
+        ],
+        "andock_qualifikationsziele": [
+          "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten."
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergänze die ökologische Betrachtung um Rezyklatanteil und Recyclingfähigkeit von Kunststoffen. Das Qualifikationsziel wird um diese Bewertungskriterien erweitert, die fachlich zur Kunststoffauswahl und -verwendung gehören.",
+        "r_strategien": [
+          2,
+          8
+        ],
+        "handlungsfelder": [
+          1
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Polymerwerkstoffe und ihre Verarbeitung werden allgemein behandelt; elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse sind nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

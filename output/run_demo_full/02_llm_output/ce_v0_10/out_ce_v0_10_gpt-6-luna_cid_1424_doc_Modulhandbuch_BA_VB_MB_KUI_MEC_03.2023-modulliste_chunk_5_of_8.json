@@ -1,0 +1,343 @@
+[
+    {
+        "modulbezeichnung": "Mathematik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronik Projekt Automation 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Simulation, Automatisierung und Optimierung werden ohne Kreislaufstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mechatronische Systeme und Automatisierung",
+                "IEC 61131-konforme SPS-Programmierung",
+                "Bussysteme und Hardwarekonfiguration",
+                "Roboterprogrammierung und Prozesssimulation"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Automatisierung und SPS-Programmierung stehen in Inhalten und Zielen; sie prägen das Modul als fachspezifischer Schwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronik Projekt Automation 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Automatisierte Montage, Simulation und Optimierung werden ohne Kreislaufstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mechatronische Systeme in automatisierten Montageanlagen",
+                "ASI-, ProfiBus- und Ethernet-Strukturen",
+                "Konfiguration und Betrieb verschiedener Bussysteme",
+                "HMI- und Steuerungssysteme"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Automatisierung und Bussysteme stehen in Inhalten und Zielen; sie bestimmen die fachspezifische Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronikprojekt Embedded Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Eingebettete Systeme und Fehlersuche werden ohne Bezug zu Kreislaufstrategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Inbetriebnahme eines eingebetteten Systems",
+                "Programmierung eingebetteter Systeme",
+                "Inter-Chip-Bus-Systeme",
+                "Fehlersuche und Debugging"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme sind in Inhalten und Zielen verankert und bilden den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocomputertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiespar-Modi"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energiespar-Modi werden als Inhalt genannt, sind aber nicht in den Zielen als Kompetenz verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiespar-Modi"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um Auswahl und Konfiguration von Energiespar-Modi zur Senkung des Energiebedarfs eingebetteter Anwendungen erweitern; übrige Aspekte werden umgewichtet. Energiearme Betriebsarten gehören fachlich zur Mikrocomputer- und Embedded-System-Auslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mikrocomputer und Mikroprozessoren",
+                "Peripheriebausteine und serielle Schnittstellen",
+                "Programmierung von Mikroprozessoren in C"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocomputer und hardwarenahe Programmierung stehen in Inhalten und Zielen und bilden den fachlichen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modelle und Methoden der Simulation im Betrieb",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungssimulation und Optimierung werden ohne ausgewiesene Ressourcen- oder Energieeffizienz behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Simulation bezieht sich allgemein auf Unternehmen und Fertigung, nicht auf E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialauswahl, Beschichtung und Fehlervermeidung werden ohne Bezug zu einer Kreislaufstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Materialauswahl von Kunststoff und Beschichtungswerkstoff"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Materialauswahl um Beschichtbarkeit und den Einsatz von Kunststoffrezyklaten erweitern; andere Materialauswahlaspekte werden umgewichtet. Rezyklatverarbeitung und Oberflächeneigenschaften gehören fachlich zur Kunststofftechnik.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Beschichtung von Kunststoffbauteilen ist nicht auf Produkte oder Prozesse der E&E-Industrie bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Operations Research",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verschnittproblem als Beispiel einer Optimierungsaufgabe"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Das Verschnittproblem erscheint nur als Beispiel im Qualifikationsziel, nicht als eigener Inhalt oder ausgewiesene CE-Kompetenz.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Produktionsplanungs-, Transport- und Zuordnungsproblemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "ein entsprechendes mathematisches Modell zu bilden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Verschnittproblemen die Modellbildung und Lösung um die Minimierung des Materialeinsatzes ergänzen; Produktionsplanungsbeispiele werden entsprechend umgewichtet. Das Ziel wird um Materialeffizienz als Modellierungskriterium erweitert, fachlich verankert in der Verschnittoptimierung des Operations Research.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsplanung und Optimierungsverfahren werden ohne Bezug zu E&E-Produkten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Personalmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Personalmanagement, Personalführung und gesetzliche Grundlagen weisen keinen CE-Bezug auf.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Personalmanagement und Personalführung sind ohne Bezug zur E&E-Industrie beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Effizienz und Wirkungsgrad als physikalische Grundlagen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz und Wirkungsgrad stehen nur als Grundbegriffe in den Inhalten; in den Zielen sind sie nicht als CE-Kompetenz verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die physikalischen Grundlagen und Experimente beziehen sich nicht auf elektrotechnische oder elektronische Produkte und Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

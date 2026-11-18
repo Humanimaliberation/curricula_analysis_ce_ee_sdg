@@ -1,0 +1,275 @@
+[
+    {
+        "modulbezeichnung": "Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte behandeln Energieversorgung, aber keine erneuerbare oder effiziente Energie beziehungsweise sichere und bezahlbare Versorgung als Zweck. Inhalte und Qualifikationsziele weisen keinen solchen SDG-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Erzeugung elektrischer Energie in Kraftwerken"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um einen Vergleich der Treibhausgasemissionen verschiedener Kraftwerkstypen ergänzen. Das ist fachlich in der Analyse von Stromerzeugung verankert.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte und Qualifikationsziele behandeln leistungselektronische Grundlagen und Berechnungen, aber keine Energieeffizienz oder saubere Energie als Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "leistungselektronische Schaltungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um Schaltungsverluste und Energieeffizienz bei der Leistungswandlung ergänzen. Die Berücksichtigung von Verlusten ist fachlich Teil der Auslegung leistungselektronischer Schaltungen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Regenerative Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nutzung regenerativer Energiequellen",
+                "Technische Umsetzung in Energieversorgungssystemen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Regenerative Energiequellen und ihre technische Nutzung sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; fachübergreifende Dimensionen werden nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Sensoraufbau, Signalverarbeitung und Projektarbeit, ohne einen SDG-Gegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Signale und Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Methoden zur Signalanalyse und Systembeschreibung, ohne SDG-Gegenstände auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Gefahren des elektrischen Stroms und Schutzmaßnahmen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Gefahren des elektrischen Stroms und Schutzmaßnahmen sind in Inhalten und Qualifikationszielen verankert, aber nicht Kern des Moduls; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieeffiziente, bedarfsgerechte Steuerung von Gebäudeanlagen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist in den Qualifikationszielen ausdrücklich verankert, in den Inhalten aber nicht konkret ausgeführt; sie bildet nicht den Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dokumentation von Gebäudeautomatisierungssystemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie erarbeiten Realisierungskonzepte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Realisierungskonzepte und den Entwurf von Gebäudeautomatisierungssystemen um Energieeffizienz als Auslegungskriterium ergänzen. Das entspricht der fachlichen Praxis energieeffizienter Gebäudeautomation.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energieautarke Systeme werden als Thema genannt, aber ohne ausgewiesenen Bezug zu erneuerbarer Energie oder Energieeffizienz; Qualifikationsziele verankern keinen SDG-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "energieautarke Systeme und deren Besonderheiten"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Eignung der Systeme für unterschiedliche Anwendungen bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Energiebedarf und Energieeffizienz als Kriterium bei energieautarken Systemen ergänzen und die Bewertung der Systeme entsprechend erweitern. Energieeffizienz ist ein fachlicher Aspekt der Auslegung energieautarker Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "App-Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln App-Entwicklung, ohne Inklusion oder einen anderen SDG-Gegenstand als Lerngegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "GUI-Programmierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Lösungen (Apps) für technische Problemstellungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Entwicklung von Apps um barrierefreie Bedienbarkeit als Gestaltungskriterium ergänzen. Das Qualifikationsziel zum Entwerfen und Implementieren von Apps wird entsprechend erweitert; Barrierefreiheit gehört zu anerkannten Anforderungen der Softwareentwicklung.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Webdesign und Usability",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Usability und Gebrauchstauglichkeit sind Lerngegenstände, aber eine Ausrichtung auf Inklusion oder einen anderen SDG-Gegenstand ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Usability-Evaluationsmethoden"
+                ],
+                "andock_qualifikationsziele": [
+                    "diese beim Entwickeln von Webseiten und Webapplikationen anwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Barrierefreiheit und inklusive Bedienbarkeit als Kriterien der Usability-Evaluation und Webentwicklung ergänzen. Das Qualifikationsziel zur Anwendung beim Entwickeln wird entsprechend erweitert; Barrierefreiheit ist fachlich in Webdesign und Gebrauchstauglichkeit verankert.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

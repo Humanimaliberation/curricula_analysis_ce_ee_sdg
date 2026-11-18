@@ -1,0 +1,268 @@
+[
+  {
+    "modulbezeichnung": "Sensorik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Medizintechnik für Pflegeunterstützung und Therapie"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [],
+      "begruendung": "Pflegeunterstützung und Therapie werden als Forschungsbezug genannt, nicht als eigener Lerngegenstand; sie stehen nicht in den Qualifikationszielen.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Spezifikation und Beispiele"
+        ],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 1,
+        "vorschlag": "Ein Beispiel zur Sensorspezifikation in einem medizintechnischen Gerät für Pflegeunterstützung oder Therapie kann ein bestehendes Beispiel ersetzen. Medizinische Sensorik gehört fachlich zur Entwicklung von Medizingeräten.",
+        "ziele": [
+          3
+        ],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Systemtheorie",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Modellierung und Analyse dynamischer Systeme ohne Bezug zum Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Theoretische Elektrotechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln elektrotechnische Felder und Grundlagen ohne Bezug zum Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Auslegung elektrischer Antriebssysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Verluste und Zusatzverluste bei Wechselrichterspeisung",
+        "Auslegung und Optimierung elektrischer Antriebssysteme"
+      ],
+      "ziele": [
+        7
+      ],
+      "kompetenzfelder": [
+        2
+      ],
+      "begruendung": "Verluste werden in den Inhalten als eigener Punkt behandelt; die Qualifikationsziele nennen Auslegung und Optimierung, aber nicht ausdrücklich Energieeffizienz.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Verluste und Zusatzverluste bei Wechselrichterspeisung"
+        ],
+        "andock_qualifikationsziele": [
+          "verifizieren und optimieren die so erlangte Grobauslegung mittels numerischer Analyseverfahren"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die numerische Optimierung kann Energieeffizienz als zusätzliches Kriterium berücksichtigen; dafür werden die Verluste bei Wechselrichterspeisung entsprechend gewichtet. Das Qualifikationsziel wird um die Optimierung nach Energieeffizienzkriterien erweitert, ein fachüblicher Aspekt der Antriebsauslegung.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Beleuchtungssysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "visuelle und nichtvisuelle Lichtwirkungen auf den Menschen",
+        "circadian, tageszeitabhängig gesteuerte Lichtspektren",
+        "nachhaltigkeits- und energiewirtschaftliche Aspekte"
+      ],
+      "ziele": [
+        3
+      ],
+      "kompetenzfelder": [
+        5
+      ],
+      "begruendung": "Lichtwirkungen auf den Menschen sind in den Qualifikationszielen konkret verankert, aber nicht als Inhaltspunkt ausgeführt; Nachhaltigkeit und Energiewirtschaft bleiben allgemein.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Beispiele und Spezifikationen sowie nachhaltigkeits- und energiewirtschaftliche Aspekte"
+        ],
+        "andock_qualifikationsziele": [
+          "Lichtplanung beispielsweise für Büros, Produktionshallen, Pflegeheime"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Lichtplanung kann um Energieeffizienz als Planungskriterium ergänzt und innerhalb der Beispiele und Spezifikationen entsprechend gewichtet werden. Das Qualifikationsziel wird um energieeffiziente Lichtplanung erweitert; Energieeffizienz gehört fachlich zur Beleuchtungsplanung.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Photonik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln optische Effekte und Technologien, ohne einen SDG-Gegenstand ausdrücklich zu behandeln.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Verteilte Automatisierungssysteme",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Automatisierung, Kommunikation und OT-Security werden fachlich behandelt; ein Bezug zu nachhaltiger Infrastruktur oder einem anderen SDG ist nicht ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Vertiefung regenerativer Energien",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "nicht konventionelle Energieerzeugung",
+        "Windkraftanlagen und Wasserkraftanlagen",
+        "Betrieb am öffentlichen Netz und Wirtschaftlichkeit",
+        "elektrische Anlagenkonzepte und Energiewandlung"
+      ],
+      "ziele": [
+        7
+      ],
+      "kompetenzfelder": [
+        2
+      ],
+      "begruendung": "Erneuerbare Energieerzeugung ist in Inhalten und Qualifikationszielen verankert und prägt das Modul; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+      "bezug": 4,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "mechanisch-elektrische Energiewandlung, Teillastverhalten und Kennlinien"
+        ],
+        "andock_qualifikationsziele": [
+          "wählen geeignete Ansätze für den jeweiligen Einsatzzweck aus"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Auswahl geeigneter Ansätze kann zusätzlich die Energieeffizienz der Energiewandlung berücksichtigen; der Inhaltspunkt wird dafür entsprechend gewichtet. Das Qualifikationsziel wird um Energieeffizienz als Auswahlkriterium erweitert, ein fachlicher Maßstab bei der Auslegung von Energieanlagen.",
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Digitale Bildverarbeitung",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Bildverarbeitungsverfahren und deren Entwicklung, ohne einen SDG-Gegenstand auszuweisen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Kryptographie",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Datenschutz und Informationssicherheit werden nicht als SDG-Gegenstand, sondern als technische Schutzziele und Verfahren behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

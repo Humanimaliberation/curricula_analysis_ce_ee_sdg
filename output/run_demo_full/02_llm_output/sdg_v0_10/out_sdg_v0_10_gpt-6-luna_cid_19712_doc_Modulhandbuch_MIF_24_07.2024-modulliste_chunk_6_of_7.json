@@ -1,0 +1,250 @@
+[
+    {
+        "modulbezeichnung": "Webtechnologie 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Netzwerke, KI und digitale Ökonomie werden fachlich behandelt, aber kein Gegenstand eines SDGs ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ergänzungswahlpflichtmodule",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die aufgeführten Themen sind Wahlmöglichkeiten; verbindliche Vorgaben für alle Teilnehmenden sind nicht ausgewiesen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "LED-Technik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Circadiane Lichtsteuerung",
+                "Bewertung der Lichtqualität"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Circadiane Lichtsteuerung klingt als Inhalt an; gesundheitliche Wirkungen sind nicht ausdrücklich Lerngegenstand. Ein Bezug zu Gesundheit ist nicht in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "circardiane Lichtsteuerung"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Lichtqualität bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung der Lichtqualität wird um gesundheitliche Wirkungen circadianer Beleuchtung ergänzt; dafür wird der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel zur Bewertung der Lichtqualität wird um gesundheitliche Kriterien erweitert, wie sie zur fachgerechten Lichtplanung gehören.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Leistungselektronische Bauelemente und Schaltungen werden behandelt, aber kein SDG-Gegenstand wird ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Gebäudetechnische Kommunikationssysteme und energieautarke Systeme werden behandelt, ohne Energieeffizienz oder eine nachhaltige Energieversorgung auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "anwendungsspezifische Bussysteme für die Heizungs- und Klimatechnik"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Eignung der Systeme für unterschiedliche Anwendungen bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Bewertung von Bussystemen für Heizung und Klima wird Energieeffizienz als Kriterium ergänzt und der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert, das zur fachgerechten Planung von Gebäudeautomation gehört.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kompetitive Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmierung, Algorithmen und Optimierungsverfahren werden fachlich behandelt, aber kein Gegenstand eines SDGs ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Medizinische Bildverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Digitalisierung medizinischer Bildgebungsverfahren",
+                "Medizinische Bildformate",
+                "Beispiel-Datensätze (MRT, CT)"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                8
+            ],
+            "begruendung": "Medizinische Bilddaten und ihre Verarbeitung sind Gegenstand in Inhalten und Qualifikationszielen. Der medizinische Anwendungsbereich prägt das Modul mit, während der Schwerpunkt auf Bildverarbeitungsmethoden liegt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Zuverlässigkeit und sichere Softwareentwicklung werden behandelt, ohne einen konkreten SDG-Gegenstand oder Anwendungskontext auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Mikrocontroller, hardwarenahe Programmierung und Effizienz als allgemeine Randbedingung weisen keinen konkreten SDG-Gegenstand aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Eignungs- und Orientierungspraktikum",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Erkundung des Handlungsfeldes Berufskolleg",
+                "Hospitation im Unterricht",
+                "Umsetzung einer Unterrichtssequenz",
+                "Pädagogische Situationen beobachten und reflektieren"
+            ],
+            "ziele": [
+                4
+            ],
+            "kompetenzfelder": [
+                8
+            ],
+            "begruendung": "Schulisches Handeln und Unterricht sind in Inhalten und Qualifikationszielen verankert und prägen das Modul; Bildung selbst ist der Gegenstand.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

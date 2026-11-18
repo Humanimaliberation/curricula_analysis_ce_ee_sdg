@@ -1,0 +1,360 @@
+[
+    {
+        "modulbezeichnung": "Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterphysik und Sensortechnologien",
+                "Schaltungsdesign und Systemaufbau von Sensorsystemen",
+                "Analoge Sensorelektronik und digitale Sensorsignalverarbeitung",
+                "Spezifikation von Bildsensoren"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                8
+            ],
+            "begruendung": "Sensortechnologien und deren Schaltungsdesign stehen in Inhalten und Zielen; sie prägen das Modul, das fachlich auf Sensorik ausgerichtet ist.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Systemtheorie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Systeme insbesondere in Elektrotechnik und Elektronik beschreiben",
+                "Analyse und Simulation analoger und digitaler Systeme",
+                "Systemanalyse kontinuierlicher und zeitdiskreter Systeme"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Der Bezug zu Elektrotechnik und Elektronik ist in den Zielen genannt, aber nicht in den Inhalten ausgeführt; Systemtheorie bleibt der allgemeine Modulgegenstand.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Theoretische Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrostatik und stationäre Strömungsfelder",
+                "Zeitvariante elektrische und magnetische Felder",
+                "Elektromagnetische Wellen und Wirbelströme"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Theoretische Elektrotechnik und die Analyse elektrotechnischer Fragestellungen stehen in Inhalten und Zielen; sie bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Auslegung elektrischer Antriebssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln die Auslegung von Antrieben, aber keine Kreislaufstrategie als Ziel, Gegenstand oder Kriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auslegungskriterien für elektrische Maschinen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auslegung und Dimensionierung elektrischer Antriebssysteme"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze Energieeffizienz als Auslegungskriterium für elektrische Maschinen und erweitere die bestehende Auslegungskompetenz entsprechend. Der Umfang des Inhaltspunkts wird umgewichtet; Effizienz ist ein fachübliches Auslegungskriterium elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Auslegung und Dimensionierung elektrischer Antriebssysteme",
+                "Auslegungskriterien für elektrische Maschinen",
+                "Verluste bei Wechselrichterspeisung"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebssysteme und Maschinen stehen in Inhalten und Zielen; ihre Auslegung bildet den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Beleuchtungssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeits- und energiewirtschaftliche Aspekte von Beleuchtungssystemen"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeits- und energiewirtschaftliche Aspekte werden in den Inhalten genannt, aber keiner R-Strategie zugeordnet; Ziele verankern keinen CE-Aspekt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aufbau von Beleuchtungssystemen im Smart-Home"
+                ],
+                "andock_qualifikationsziele": [
+                    "den Aufbau von Beleuchtungssystemen bewerten und gestalten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze Energieeffizienz als Kriterium bei der Gestaltung und Bewertung von Beleuchtungssystemen. Der bestehende Inhaltspunkt wird entsprechend umgewichtet; Energieeffizienz gehört fachlich zur Planung und Auslegung von Beleuchtung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "LED und spektrale Lichtsteuerung",
+                "Bussysteme der Gebäudesystemtechnik",
+                "Elektronikkonzepte und Schaltungsdesign",
+                "Fertigung, Aufbau und Verbindungstechnik",
+                "Gestaltung und Bewertung von Beleuchtungssystemen"
+            ],
+            "fachgebiete": [
+                3,
+                6
+            ],
+            "begruendung": "Elektronische Beleuchtungssysteme und ihre Gestaltung stehen in Inhalten und Zielen; technische Lichtplanung wird mit menschlichen Lichtwirkungen und Anwendungskontexten verbunden.",
+            "bezug": 5,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Photonik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Licht-Materie-Wechselwirkungen und optische Strahlausbreitung",
+                "Laser und Halbleiterlaser",
+                "Photodetektion und photonische Technologieansätze"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Photonische Technologien, Lichtquellen und Photodetektion stehen in Inhalten und Zielen; sie bestimmen den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Verteilte Automatisierungssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Verteilte Automatisierungssysteme und ihre Komponenten",
+                "Sensor-Aktor-Netzwerke und Feldgeräte",
+                "Drahtgebundene und drahtlose Feldbusse",
+                "Kommunikationsverfahren und Protokolle",
+                "OT-Security und IEC-62443"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Automatisierungssysteme, Kommunikation und Sensor-Aktor-Netzwerke stehen in Inhalten und Zielen; sie prägen den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Vertiefung regenerativer Energien",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Erneuerbare Energieerzeugung ist genannt, aber keine R-Strategie; Inhalte und Ziele verankern keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Anlagenkonzepte mit Generator und Leistungselektronik",
+                "Elektrische Maschinen und mechanisch-elektrische Energiewandlung",
+                "Betrieb am öffentlichen Stromversorgungsnetz",
+                "Wind- und Wasserkraftanlagen"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Maschinen, Leistungselektronik und Netzanbindung stehen in Inhalten und Zielen; regenerative Energieanlagen bilden den fachlichen Schwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Bildverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Bildverarbeitungsalgorithmen, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kryptographie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine IT-Sicherheit und Kryptographie ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

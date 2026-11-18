@@ -1,0 +1,334 @@
+[
+  {
+    "modulbezeichnung": "Programmieren 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele nennen keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Regelung und Systemmodellierung, aber keine CE-Strategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Praktische Versuche an konkreten Anlagen, unter anderem an einem Gleichstrommotor"
+      ],
+      "fachgebiete": [
+        6
+      ],
+      "begruendung": "Der Gleichstrommotor ist als Praxisanlage in den Inhalten genannt, nicht spezifisch in den Zielen. Regelungstechnik ist der Modulschwerpunkt; der E&E-Bezug bleibt ein einzelner Anwendungskontext.",
+      "bezug": 2,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Regelungsverfahren, aber keine CE-Strategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele nennen keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Technische Mechanik und Konstruktion",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Werkstoffe, Konstruktion und Ausfallvermeidung werden behandelt, aber keine CE-Strategie ausdrücklich verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Maschinen und Anlagen des Maschinenbaus und der Elektrotechnik"
+      ],
+      "fachgebiete": [],
+      "begruendung": "Elektrotechnische Maschinen und Anlagen werden als Anwendungskontext genannt. Der Bezug ist nicht als eigenes E&E-Fachgebiet in den Zielen verankert.",
+      "bezug": 1,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrische Antriebe 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Wirkungsgrad und Verlustleistung elektrischer Maschinen"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Wirkungsgrad und Verluste sind in den Inhalten genannt, aber nicht als Kompetenzziel verankert. Energieeffizienz ist kein Kern des Moduls.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Thermisches Verhalten elektrischer Maschinen",
+        "Leistungselektronische Stellglieder für Antriebsanwendungen",
+        "Umrichtertopologien für Antriebsanwendungen"
+      ],
+      "fachgebiete": [
+        4
+      ],
+      "begruendung": "Elektrische Maschinen und leistungselektronische Antriebe stehen in Inhalten und Zielen; sie prägen den fachlichen Schwerpunkt. Der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Elektrische Antriebe 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Antriebsregelung und Leistungselektronik werden behandelt, aber keine CE-Strategie oder Energieeinsparung ausdrücklich verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Regelung der Gleichstrommaschine",
+        "Regelung der permanenterregten Synchronmaschine",
+        "Regelung der Asynchronmaschine",
+        "Komponenten zur Realisierung der Regelverfahren"
+      ],
+      "fachgebiete": [
+        4,
+        6,
+        12
+      ],
+      "begruendung": "Elektrische Maschinen, Antriebsregelung und deren Realisierung sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Energiepolitik und -wirtschaft",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Wirkungsgrad"
+      ],
+      "r_strategien": [
+        10
+      ],
+      "handlungsfelder": [],
+      "begruendung": "Wirkungsgrad wird in den Inhalten genannt, aber nicht als Kompetenzziel verankert. Energieeffizienz bildet nicht den Kern des Moduls.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Energiepolitik und Strommärkte werden behandelt, aber kein Bezug zu E&E-Produkten, Komponenten oder Prozessen dokumentiert.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Energieversorgung 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Netzplanung, Netzbetrieb und Netzschutz werden behandelt, aber keine CE-Strategie ausdrücklich verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Technik der Stromnetze und Aufgaben der Netzbetreiber",
+        "Netzplanung und Netzbetriebsführung",
+        "Lastfluss- und Kurzschlussrechnung",
+        "Netzschutz"
+      ],
+      "fachgebiete": [
+        5
+      ],
+      "begruendung": "Stromnetze, Netzplanung und -betrieb sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Energieversorgung 3",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Netzregelung, Stabilität und Wechselrichter werden behandelt, aber keine CE-Strategie ausdrücklich verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Dynamisches Verhalten des Stromnetzes",
+        "Frequenz- und Spannungshaltung",
+        "Netzfolgende und netzbildende Regelung",
+        "Wechselrichter-dominierte Netze"
+      ],
+      "fachgebiete": [
+        5,
+        6
+      ],
+      "begruendung": "Netzregelung und wechselrichterdominierte Stromnetze sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Hochspannungstechnik 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Hochspannungsnetze, Prüfungen und Messungen werden behandelt, aber keine CE-Strategie ausdrücklich verankert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Hochspannungsnetze und Energieübertragung",
+        "Erzeugung und Messung hoher Spannungen",
+        "Teilentladungsmessung als zerstörungsfreie Prüfung",
+        "Hochspannungs-Schaltanlagen"
+      ],
+      "fachgebiete": [
+        5,
+        8
+      ],
+      "begruendung": "Hochspannungsnetze, Schaltanlagen und Messverfahren sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  }
+]

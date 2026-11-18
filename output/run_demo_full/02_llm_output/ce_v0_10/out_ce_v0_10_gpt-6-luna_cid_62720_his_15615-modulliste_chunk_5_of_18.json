@@ -1,0 +1,351 @@
+[
+    {
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lean-Management und Rationalisierung nennen keine R-Strategie als Lerngegenstand. Inhalte und Ziele behandeln keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau von Industrierobotern",
+                "Steuerungen für Automatisierungssysteme",
+                "Sensoren"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Automatisierungssysteme, Steuerungen und Sensoren sind eigene Inhalte; Ziele behandeln automatische Abläufe. Automatisierung prägt das Modul, aber kein E&E-Industriebezug ist ausdrücklich ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Digitalisierung und IOT werden behandelt, aber keiner R-Strategie zugeordnet. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Industriesteuerungen",
+                "Hardware-Aufbau",
+                "Programmierung von Steuerungen",
+                "Netzwerke und Kommunikationskonzepte",
+                "IOT-Infrastrukturen"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Steuerungstechnik und Vernetzung sind eigene Inhalte und Qualifikationsziele. Sie bilden den Kern des Moduls; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein CE-Bezug ist nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein E&E-Bezug ist nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "verlustarme Umformung",
+                "Leistungs- und Energiebeziehungen",
+                "Auslegung der drei grundlegenden Motorprinzipien"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verlustarme Energieumformung wird in den Zielen genannt; Inhalte behandeln Energiebeziehungen, aber nicht ausdrücklich Effizienzmaßnahmen. Der Aspekt ist kein Modulschwerpunkt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung der Motorprinzipien wird um Wirkungsgrad und Minimierung elektrischer Verluste als Kriterien erweitert. Energiebeziehungen werden entsprechend gewichtet; Wirkungsgrad und Verluste sind fachliche Auslegungskriterien elektrischer Maschinen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Rotierende elektrische Maschinen",
+                "Gleichstrommaschine, Synchronmaschine und Asynchronmaschine",
+                "Betrieb als Generator und Motor",
+                "Elektrifizierung im Automobilbereich"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebe sind in Inhalten und Zielen verankert. Sie bilden den fachlichen Kern; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieverbrauchsstrukturen analysieren",
+                "Abwärmenutzung und Koppelprozesse",
+                "Prozesswärme und Wärmerückgewinnung",
+                "Optimierte Druckluftsysteme"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energiebedarfssenkung und Wärmerückgewinnung sind in Inhalten und Zielen verankert. Energieeffizienz in der Produktion prägt das Modul, bleibt aber fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Energieeffizienzmaßnahmen der Produktion sind nicht ausdrücklich auf elektrotechnische oder elektronische Produkte oder Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrräder, Motorräder und Hybridantriebe werden behandelt, aber keiner R-Strategie zugeordnet. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Moderne hybride Systeme mit Elektroantrieb",
+                "Antriebstechnik, Motoren und Getriebe"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Hybride Systeme mit Elektroantrieb sind ein eigener Inhalt; die Ziele nennen allgemein den Einstieg in das Fahrzeugthema. Der E-Antrieb ist nicht als Kompetenzziel ausgeführt.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Finite Elemente",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "FEM und Bauteilverhalten werden behandelt; eine R-Strategie ist nicht ausgewiesen. Die Nachhaltigkeitsangabe steht nicht in den Inhalten oder Qualifikationszielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die FEM-Inhalte und Case-Studies sind allgemein maschinenbaulich; ein E&E-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verfahren guter Energieausnutzung",
+                "Umweltverträglichkeit",
+                "Einsatzmöglichkeit von Fügeverfahren beurteilt"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energieausnutzung wird als Verfahrensaspekt in den Inhalten genannt, nicht aber ausdrücklich in den Zielen verankert. Sie ist nicht der Kern des Moduls.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verfahren guter Energieausnutzung"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Einsatzmöglichkeit von Fügeverfahren beurteilt werden können."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung der Fügeverfahren wird um Energiebedarf und Energieausnutzung als Auswahlkriterien ergänzt. Der Inhaltspunkt wird entsprechend gewichtet; Energieeffizienz gehört zur fachlichen Bewertung von Fertigungsverfahren.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Löten",
+                "Fertigungseinrichtungen",
+                "Fehlerarten und -Ursachen, Prüfmethoden und die Gütesicherung"
+            ],
+            "fachgebiete": [
+                11
+            ],
+            "begruendung": "Löten ist als Fügeverfahren in den Inhalten genannt; die Ziele behandeln Fügeverfahren allgemein. Der Bezug zur Elektronikfertigung ist nicht als Modulschwerpunkt ausgewiesen.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Leichtbaus",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leichtbau und Werkstoffauswahl werden behandelt, aber Materialkreisläufe oder Ressourceneinsatz nicht. Die Nachhaltigkeitsangabe steht nicht in den Inhalten oder Qualifikationszielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Werkstoffe, Konstruktion und Fertigungsverfahren werden allgemein behandelt; ein E&E-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Konstruktion, Festigkeit und kostengerechtes Konstruieren werden behandelt, aber keine R-Strategie. Die Nachhaltigkeitsangabe steht nicht in den Inhalten oder Qualifikationszielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Maschinenelemente und Konstruktionsverfahren sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

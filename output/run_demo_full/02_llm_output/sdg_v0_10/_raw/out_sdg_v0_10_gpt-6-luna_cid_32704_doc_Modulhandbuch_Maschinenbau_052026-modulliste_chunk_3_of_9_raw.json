@@ -1,0 +1,212 @@
+[
+  {
+    "modulbezeichnung": "Fertigungsverfahren Kunststoffe 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": ["Entsorgung und Recycling von Kunststoffen"],
+      "ziele": [12],
+      "kompetenzfelder": [],
+      "begruendung": "Recycling klingt im Inhalt an, ist aber nicht in den Qualifikationszielen verankert. Es ist kein Kern- oder fachübergreifender Bezug.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Entsorgung in Recycling"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Den Inhaltspunkt um recyclinggerechte Gestaltung und die Recyclingfähigkeit von Kunststoffen ergänzen; dafür den bestehenden Überblicksteil umgewichten. Recyclinggerechte Kunststoffgestaltung gehört zum Fachkanon der Kunststofftechnik.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Kunststoffe 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keine SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["der Spritzgießprozess"],
+        "andock_qualifikationsziele": ["nach technischen und wirtschaftlichen Aspekten zu beurteilen, auszuwählen und einzusetzen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Den Spritzgießprozess um den Energie- und Materialbedarf als Beurteilungskriterien ergänzen und das Qualifikationsziel entsprechend um Energie- und Materialeffizienz erweitern. Diese Kriterien gehören zur fachlichen Prozessauswahl in der Kunststoffverarbeitung.",
+        "ziele": [7, 12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Ur- und Umformen 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": ["Ressourceneinsatz als Ziel innovativer Fertigungsideen"],
+      "ziele": [12],
+      "kompetenzfelder": [2],
+      "begruendung": "Ressourceneinsatz ist im Qualifikationsziel ausdrücklich genannt, in den Inhalten aber nicht konkretisiert. Der Aspekt bildet nicht den Kern des Moduls.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["9. Innovationen in der Fertigungstechnik"],
+        "andock_qualifikationsziele": ["des Ressourceneinsatzes aufzuzeigen und einzuschätzen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei Fertigungsinnovationen die Materialeffizienz als konkretes Kriterium für den Ressourceneinsatz ergänzen und das Qualifikationsziel um deren Beurteilung erweitern. Ressourceneffizienz ist ein fachlicher Maßstab für Ur- und Umformverfahren.",
+        "ziele": [12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Ur- und Umformen 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keine SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Zerspanen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keine SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Prozesskenngrößen (Kräfte, Temperaturen, Verschleiß)"],
+        "andock_qualifikationsziele": ["Werkzeugauswahl bzw. -auslegung und Schnittdatenfestlegung zu beurteilen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Energiebedarf und Werkzeugstandzeit als Kriterien der Prozessbeurteilung ergänzen und das Qualifikationsziel entsprechend erweitern. Energie- und Ressourceneffizienz sind fachliche Kriterien bei der Auslegung von Zerspanungsprozessen.",
+        "ziele": [7, 12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fluidtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Nennung von Energietechnik als Anwendungsgebiet konkretisiert keinen SDG-Gegenstand. Inhalte und Qualifikationsziele enthalten keinen weiteren SDG-Bezug.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Auslegung einer hydrostatischen Antriebseinheit"],
+        "andock_qualifikationsziele": ["für die Auslegung und die Auswahl von Komponenten und Geräten"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Energieeffizienz als Kriterium bei der Auslegung und Auswahl fluidtechnischer Komponenten ergänzen und das Qualifikationsziel entsprechend erweitern. Energieeffiziente Antriebsauslegung ist Teil der fachlichen Komponenten- und Systemauslegung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Fügetechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln Fügeverfahren, aber keine SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Fügen durch Schweißen"],
+        "andock_qualifikationsziele": ["zu beurteilen und auszuwählen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Gesundheitsgefahren und Schutzanforderungen beim Schweißen als Auswahl- und Beurteilungskriterien ergänzen und das Qualifikationsziel entsprechend erweitern. Arbeitsschutz bei Schweißverfahren ist fachlich in der Fügetechnik verankert.",
+        "ziele": [3, 8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Funktionalisieren von Polymeren",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die genannten Additive und Verfahren werden ohne Bezug zu SDG-Gegenständen behandelt; Inhalte und Qualifikationsziele nennen keine Nachhaltigkeitsaspekte.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Getriebetechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": ["Getriebewirkungsgrad"],
+      "ziele": [7],
+      "kompetenzfelder": [2],
+      "begruendung": "Getriebewirkungsgrad ist ein eigener Inhaltsaspekt, im Qualifikationsziel aber nur allgemein über technische Aspekte abgedeckt. Er bildet nicht den Kern des Moduls.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Getriebewirkungsgrad"],
+        "andock_qualifikationsziele": ["bezüglich technischer und wirtschaftlicher Aspekte analysieren und konzipieren."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Energieeffizienz als ausdrückliches Kriterium der Getriebeanalyse und -konzeption ergänzen und das Qualifikationsziel entsprechend erweitern. Wirkungsgradbetrachtungen gehören fachlich zur Getriebeauslegung.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Informatik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln keine SDG-Gegenstände.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

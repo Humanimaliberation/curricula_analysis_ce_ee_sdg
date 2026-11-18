@@ -1,0 +1,335 @@
+[
+    {
+        "modulbezeichnung": "Ingenieurinformatik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Programmierung eingebetteter Systeme",
+                "Eingebettete Systeme mit State-Machines steuern"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme sind in Inhalten und Zielen verankert, aber nur ein Teil des Programmiermoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messung elektrischer Größen",
+                "Strom- und Spannungsmessung",
+                "Analoge und digitale Messsignale",
+                "Sensoren im Maschinenbau",
+                "Verwendung von elektrischen Messgeräten"
+            ],
+            "fachgebiete": [
+                1,
+                8
+            ],
+            "begruendung": "Elektrische Messungen und Sensoren sind in Inhalten und Zielen verankert, aber neben mechanischen Messungen Teil des Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Steuerungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "SPS-Programmierung mit CodeSys V3",
+                "Implementierung von Sensoren und Aktoren in die SPS",
+                "Programme für Steuerungsaufgaben erstellen",
+                "Sensoren und Aktoren in SPS-Systeme integrieren"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "SPS-Steuerung sowie Sensor- und Aktorintegration sind in Inhalten und Zielen verankert und prägen das Modul fachlich.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Thermodynamik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wärmeübertragung und Kreisprozesse sind Fachgegenstände; eine CE-Strategie oder Effizienzmaßnahme wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele weisen keinen spezifischen Bezug zur Elektro- und Elektronikindustrie auf.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Pneumatik und Hydraulik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Fluidmanagement und Verbrauchsreduzierung sind ein eigener Inhaltspunkt, aber nicht in den Qualifikationszielen verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "die entsprechenden Medien im Hinblick auf Einsatzmöglichkeiten zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Medienauswahl um Fluidmanagement und Verbrauchsreduzierung und ergänze das Qualifikationsziel um dieses Auswahlkriterium. Fluidmanagement und Medienauswahl gehören fachlich zur Pneumatik und Hydraulik.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele weisen keinen spezifischen Bezug zur Elektro- und Elektronikindustrie auf.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektmodul",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Aufgabenstellung ist individuell; verbindliche CE-bezogene Themen oder Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Aufgabenstellung ist individuell; verbindliche E&E-bezogene Themen oder Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technisches Projektmanagement aus der Maschinenbaupraxis",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Projektmanagement, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technisches Projektmanagement ist beschrieben, ein Bezug zu E&E-Produkten oder -Prozessen jedoch nicht.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "FinishING",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produkt und Projekt sind nicht festgelegt; verbindliche CE-Themen oder Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das zu entwickelnde Produkt ist nicht festgelegt; verbindliche E&E-bezogene Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Ingenieurinformatik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Eingebettete Systeme",
+                "Systementwicklung für eingebettete Systeme",
+                "Programmierung eingebetteter Systeme mit C/C++"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Entwicklung und Programmierung eingebetteter Systeme sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [
+                "Optimierung hinsichtlich Ressourceneffizienz",
+                "Konzepte und deren Bedeutung für Wirtschaftlichkeit und Nachhaltigkeit"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                9
+            ],
+            "begruendung": "Ressourceneffizienz ist in den Zielen für betriebliche Planungsprozesse verankert; die Inhalte nennen nur allgemein Nachhaltigkeitskonzepte.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Erarbeitung und Lösung von Aufgabenstellungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Für einzelne Praxisaufgaben können CE-Themen zur Verringerung des Ressourceneinsatzes vorgesehen werden, ohne sie für alle Praxisphasen verbindlich zu machen. Ressourceneffizienz ist bereits als betriebliche Planungsanforderung genannt.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Praxisinhalte sind individuell; verbindliche E&E-bezogene Themen oder Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false
+        }
+    }
+]

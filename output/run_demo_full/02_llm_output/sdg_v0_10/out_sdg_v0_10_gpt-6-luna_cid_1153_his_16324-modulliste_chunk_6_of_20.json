@@ -1,0 +1,310 @@
+[
+    {
+        "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Gefährdungsbeurteilung und sichere Bewältigung beruflicher Gefährdungen",
+                "Arbeits- und Umweltschutzrecht, Gefahrstoffe und Immissionsschutz",
+                "Luftreinhaltung, Abluftreinigung und Klimaerwärmung"
+            ],
+            "ziele": [
+                3,
+                8,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                5,
+                6
+            ],
+            "begruendung": "Arbeits- und Umweltschutz sowie Gefahrenabwehr sind eigene Lerngegenstände in Inhalten und Qualifikationszielen; sie prägen das Modul, bleiben aber fachbezogen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Grundlagen der ergonomischen Arbeitsplatzgestaltung",
+                "Soziale Gründe für Automatisierung"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomische Arbeitsplatzgestaltung ist ein eigener Inhaltspunkt; Qualifikationsziele verankern diesen Gesundheits- und Arbeitsaspekt nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+                ],
+                "andock_qualifikationsziele": [
+                    "den Ablauf einer Produktion mit der erlangten Kompetenz wirtschaftlich zu gestalten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Gestaltung automatisierter Produktionsabläufe wird zusätzlich an ergonomischen und gesundheitlichen Kriterien ausgerichtet; der Inhaltspunkt wird entsprechend umgewichtet. Das Qualifikationsziel wird um die ergonomische Gestaltung ergänzt, die fachlich zur Arbeitsgestaltung in der Produktionsplanung gehört.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Automatisierung, Vernetzung und Digitalisierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein SDG-Gegenstand und verbindliche Andockpunkte sind nicht belegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Verlustarme Umformung elektrischer Energie",
+                "Windkraftanlagen als Beispiel ökologischer Stromerzeugung"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Erneuerbare Stromerzeugung und verlustarme Energieumformung werden in den Qualifikationszielen genannt; die Inhalte behandeln elektrische Maschinen und Energiebeziehungen allgemein.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "der stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Analyse der Betriebspunkte wird um die Bewertung von Wirkungsgrad und Verlusten ergänzt; das Auslegungsziel umfasst auch energieeffizienten Betrieb. Energieeffizienz gehört fachlich zur Auslegung und zum Betrieb elektrischer Maschinen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieverbrauchsstrukturen analysieren und in Energiemanagement integrieren",
+                "Prozesswärme und Wärmerückgewinnung",
+                "Kraft-Wärme-Kälte-Kopplung und energieeffiziente Komponenten"
+            ],
+            "ziele": [
+                7,
+                9,
+                12
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Energieeffizienz ist in Inhalten und Qualifikationszielen ausdrücklich verankert und bildet den Kern des Moduls; der Bezug bleibt technisch ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiemanagementsysteme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Energieverbrauchsstrukturen zu analysieren und in ein Energiemanagementsystem zu integrieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Analyse der Energieverbrauchsstrukturen werden auch die daraus resultierenden Treibhausgasemissionen bewertet. Das Qualifikationsziel wird um dieses Bewertungskriterium erweitert; Emissionen aus dem Energieeinsatz sind fachlich Teil des betrieblichen Energiemanagements.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Unfallrisiken durch Fehleinschätzung der Fahrphysik"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Unfallrisiken werden in den Qualifikationszielen als Motivation erwähnt; die Inhalte nennen Fahrphysik, weisen Sicherheit aber nicht als eigenen Lerngegenstand aus.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fahrphysik von 2 Rädern"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um fahrphysikalische Faktoren ergänzt, die zur Unfallvermeidung beitragen; dafür wird der bestehende Inhaltspunkt umgewichtet. Fahrzeugdynamik und Fahrsicherheit gehören fachlich zur Beurteilung von Zweirädern.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Finite Elemente",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln die FEM und ihre Anwendung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Verfahren guter Energieausnutzung",
+                "Umweltverträglichkeit von Fügetechnologien"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieausnutzung und Umweltverträglichkeit stehen in den Inhalten; das Qualifikationsziel, Fügeverfahren zu beurteilen, verankert diese Kriterien, die aber nicht den Modulschwerpunkt bilden.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verfahren guter Energieausnutzung, Automatisierbarkeit/Wirtschaftlichkeit und Umweltverträglichkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Einsatzmöglichkeit von Fügeverfahren beurteilt werden können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung der Einsatzmöglichkeiten berücksichtigt ausdrücklich Energieausnutzung und Umweltverträglichkeit als Kriterien. Das Qualifikationsziel wird entsprechend erweitert; Energie- und Umweltwirkungen gehören fachlich zur Auswahl von Fügeverfahren.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Leichtbaus",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Leichtbau, Werkstoffauswahl und Optimierung sind beschrieben; ein Bezug zu einem SDG-Gegenstand ist daraus nicht ausdrücklich belegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Allgemeine Anforderungen an Leichtbauwerkstoffe und Kriterien für deren Auswahl"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für Leichtbau-Komponenten vornehmen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl wird zusätzlich anhand von Ressourceneinsatz und Recyclingfähigkeit betrachtet; das Qualifikationsziel wird um diese Kriterien ergänzt. Nachhaltige Werkstoffauswahl gehört fachlich zur Werkstoff- und Konstruktionsauslegung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

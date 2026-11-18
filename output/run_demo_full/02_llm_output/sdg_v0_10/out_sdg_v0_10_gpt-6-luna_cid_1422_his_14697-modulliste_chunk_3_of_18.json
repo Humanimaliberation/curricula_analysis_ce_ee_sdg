@@ -1,0 +1,257 @@
+[
+    {
+        "modulbezeichnung": "Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Programmiergrundlagen ohne Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Thermodynamik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Zusammenhang des 2. Hauptsatzes mit der Effizienz von Prozessen",
+                "Isentroper Wirkungsgrad",
+                "Wärmekraftmaschinen und Kältemaschinen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Prozesseffizienz ist in Inhalten und Qualifikationszielen verankert und bildet einen Teil des Moduls, nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Umweltfreundliche Stromerzeugung mit Windkraftanlagen",
+                "Verlustarme Umformung elektrischer Energie"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Erneuerbare Stromerzeugung und verlustarme Umformung klingen in den Qualifikationszielen an; eine entsprechende Kompetenz ist nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Betrachtung der Leistungs- und Energiebeziehungen um die Energieeffizienz der Antriebe. Das Qualifikationsziel zur Auslegung wird um die Berücksichtigung der Energieeffizienz erweitert; Effizienz ist ein fachübliches Auslegungskriterium elektrischer Antriebe.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Themen werden individuell festgelegt; verbindliche Vorgaben zu SDG-Gegenständen oder Nachhaltigkeitskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Regelung und Regelgüte, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Regelkreisoptimierung um Energieeffizienz als Kriterium. Das Qualifikationsziel zur Reglerauswahl und -dimensionierung wird um dieses Kriterium erweitert; energieeffiziente Regelung ist ein fachlicher Anwendungs- und Gestaltungsaspekt der Regelungstechnik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Pumpen, Strömung und Energiegleichungen sind Fachgegenstände; Nachhaltigkeit oder Energieeffizienz werden nicht als Zweck behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pumpen und deren Kennlinien"
+                ],
+                "andock_qualifikationsziele": [
+                    "bestimmen Betriebspunkte im Zusammenspiel von Rohrleitungen und Pumpen bei gegebenen Kennlinien und wählen passende Pumpen aus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Pumpenauswahl um den Energiebedarf im Betrieb. Das Qualifikationsziel zur Auswahl passender Pumpen wird um Energieeffizienz als Kriterium erweitert; Energiebedarf und Wirkungsgrad gehören zur fachlichen Pumpenauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektronische Schaltungen ohne ausgewiesenen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele benennen mathematische Methoden und elektrotechnische Anwendungen, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Antennendesign, Simulation und Kommunikationstechnik sind Fachgegenstände; Gesundheit oder andere SDG-Gegenstände werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "entwerfen die Studierenden eigene planare Antennen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Antennenstrukturen in der Simulationsumgebung eigenständig zu entwerfen und zu optimieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze den Antennenentwurf um die Einhaltung einschlägiger Grenzwerte für die Exposition gegenüber elektromagnetischen Feldern. Das Qualifikationsziel zur Entwicklung und Optimierung wird um dieses Kriterium erweitert; Expositionsgrenzwerte sind eine fachliche Sicherheitsanforderung im Antennendesign.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln digitale Signalverarbeitung und KI-Schnittstellen ohne SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

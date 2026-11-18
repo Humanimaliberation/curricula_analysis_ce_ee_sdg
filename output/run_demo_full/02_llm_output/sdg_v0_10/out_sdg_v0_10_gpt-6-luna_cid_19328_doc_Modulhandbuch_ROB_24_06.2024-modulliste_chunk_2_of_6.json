@@ -1,0 +1,261 @@
+[
+    {
+        "modulbezeichnung": "Einführung in die Medizinrobotik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Medizinische Assistenz- und Operationsroboter",
+                "Chancen und Risiken ihres Einsatzes im Chirurgiebereich",
+                "Besondere Anforderungen in der Medizinrobotik"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinrobotik und Risiken im Chirurgiebereich behandeln Gesundheit als Gegenstand; Inhalte und Qualifikationsziele verankern dies, aber SDG 3 bildet nicht den Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Spezielle Anforderungen in der Medizinrobotik"
+                ],
+                "andock_qualifikationsziele": [
+                    "für verschiedene Aufgabestellungen einzuschätzen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Anforderungen um Patientensicherheit und mögliche gesundheitliche Folgen und gewichte dafür andere Aspekte dieses Inhaltspunkts um. Erweitere das Einschätzen der Chancen und Risiken um diese Kriterien; Patientensicherheit gehört zum fachlichen Kern der Medizinrobotik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in die Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Messtechnik, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektrische Maschinen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Asynchronmaschinen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um Verluste und Energieeffizienz von Asynchronmaschinen; andere Aspekte des Punktes werden dafür umgewichtet. Energieeffizienz ist ein fachüblicher Bewertungsaspekt elektrischer Antriebe.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektronische Bauelemente und Schaltungen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlegendes zu Design und Aufbau elektronischer Schaltungen."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um Leistungsaufnahme und energieeffiziente Schaltungsauslegung; andere Aspekte werden dafür umgewichtet. Leistungsbedarf ist ein fachüblicher Entwurfsaspekt elektronischer Schaltungen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Elektrische Energie und Wirkungsgrad werden als elektrotechnische Grundlagen behandelt, ohne ausgewiesenen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrische Energie und elektrische Leistung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um Energieverluste und Energieeffizienz einfacher Stromkreise; andere Aspekte werden dafür umgewichtet. Energieeffizienz gehört fachlich zur Analyse elektrischer Leistung und Energie.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Magnetismus und Wechselstromnetzwerke, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungen im Wechselstromkreis"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um Leistungs- und Energieverluste sowie Energieeffizienz im Wechselstromkreis; andere Aspekte werden dafür umgewichtet. Wirkungsgrad und Verluste sind fachübliche Aspekte der Leistungsanalyse.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ereignisbasierte Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln ereignisbasierte Systeme und Anwendungen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Sichere Software und zuverlässige Systeme werden behandelt, aber gesundheitliche Folgen oder ein anderer SDG-Gegenstand sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anforderungen an die Entwicklung zuverlässiger Systeme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie wenden dieses Wissen beim Entwurf von Programmen an."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Anforderungen um den Schutz vor softwarebedingten Gesundheitsgefahren und gewichte dafür andere Aspekte des Inhaltspunkts um. Erweitere das Entwurfsziel um dieses Sicherheitskriterium; Risikominimierung zum Schutz von Menschen gehört zur funktionalen Sicherheit.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Robotik und ihre Anwendungen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Themenoffenes Kolloquium; verbindliche SDG-bezogene Themen oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

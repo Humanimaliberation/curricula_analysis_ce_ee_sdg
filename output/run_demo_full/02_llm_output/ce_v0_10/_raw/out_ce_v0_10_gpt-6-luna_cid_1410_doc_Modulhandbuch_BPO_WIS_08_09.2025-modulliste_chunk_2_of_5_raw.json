@@ -1,0 +1,334 @@
+[
+  {
+    "modulbezeichnung": "Seminar BWL",
+    "bewertbarkeit": "themenoffen",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Themen werden individuell aus der allgemeinen BWL gewählt; verbindliche CE-Vorgaben fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Themen werden individuell aus der allgemeinen BWL gewählt; verbindliche E&E-Vorgaben fehlen.",
+      "bezug": null,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen des Konstruierens",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Konstruktion, Festigkeit und Maschinenelemente werden behandelt, aber ohne CE-Aspekt in Inhalten oder Zielen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Gestalten von Bauelementen und Baugruppen"
+        ],
+        "andock_qualifikationsziele": [
+          "Maschinenelemente in Konstruktionen auswählen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Gestaltung kann um Demontage- und Reparaturgerechtheit ergänzt werden; dafür wird der Inhaltspunkt umgewichtet. Die Auswahlkompetenz wird um diese Kriterien erweitert, die in der Konstruktionspraxis und etablierten Gestaltungsansätzen verankert sind.",
+        "r_strategien": [
+          4,
+          8
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Behandelt werden allgemeine Konstruktion und Maschinenelemente; ein E&E-Produkt- oder Prozessbezug ist nicht dokumentiert.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Informatik und Programmierung 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Programmierung und Datenmodellierung werden ohne CE-Aspekt in Inhalten oder Zielen behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Java-Programmierung und UML sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen dokumentiert.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Business Communication",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Windenergie erscheint als Beispiel für Fachvokabular, ohne erkennbaren Bezug zu einer R-Strategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Allgemeines technisches Vokabular am Beispiel Windenergie belegt keinen Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Controlling",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Nachhaltigkeitsorientierte Unternehmensführung",
+        "Sustainable Business Models",
+        "Nachhaltigkeitscontrolling"
+      ],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Nachhaltigkeit und nachhaltige Geschäftsmodelle werden genannt, aber keiner R-Strategie zugeordnet oder konkretisiert.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Controlling wird branchenübergreifend behandelt; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Werkstoffkunde und -prüfung",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [
+        "Rohstoffverfügbarkeit, Kosten, Recycling/Deponie",
+        "Werkstoffauswahl vor dem Hintergrund der Nachhaltigkeit"
+      ],
+      "r_strategien": [
+        8
+      ],
+      "handlungsfelder": [
+        1
+      ],
+      "begruendung": "Recycling und Rohstoffverfügbarkeit sind als Nachhaltigkeitsaspekte in den Qualifikationszielen genannt, aber nicht in den Inhalten ausgeführt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Überblick zur Werkstoffkunde"
+        ],
+        "andock_qualifikationsziele": [
+          "Werkstoffe adäquat gemäß dem technischen Anforderungsprofil zielorientiert auszuwählen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Werkstoffauswahl kann um Recyclingfähigkeit und den Einsatz von Rezyklaten ergänzt werden; der Inhaltspunkt wird dafür umgewichtet. Das Auswahlziel wird um diese Kriterien erweitert, die fachlich zur Werkstoffkunde und Werkstoffauswahl gehören.",
+        "r_strategien": [
+          8
+        ],
+        "handlungsfelder": [
+          1
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Werkstoffgruppen und Werkstoffprüfung beziehen sich allgemein auf den Maschinenbau; E&E-spezifische Materialien sind nicht genannt.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik und Elektronik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Energie- und Leistungsgrößen werden berechnet, aber Energieeffizienz oder eine andere R-Strategie nicht behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Gleichstromtechnik und Wechselstromtechnik",
+        "Halbleiter-Bauelemente",
+        "elektrotechnische Versuche"
+      ],
+      "fachgebiete": [
+        1,
+        2
+      ],
+      "begruendung": "Elektrotechnik, Elektronik und Halbleiter sind in Inhalten und Zielen verankert und prägen das Grundlagenmodul fachlich.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Datenbanken",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Datenbankmodellierung und Datenbankwerkzeuge werden ohne CE-Aspekt behandelt.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Datenbanktechnologien und SQL sind ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen dokumentiert.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Marketing 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Marketinginstrumente und Produktpolitik werden allgemein behandelt, ohne einen CE-Aspekt zu benennen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [
+          "Produkt- und Sortimentspolitik"
+        ],
+        "andock_qualifikationsziele": [
+          "einen Marketingplan erstellen"
+        ],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Produkt- und Sortimentspolitik kann Angebote zur Wiederverwendung und Aufbereitung einbeziehen; der Inhalt wird dafür umgewichtet. Das Marketingplanziel wird um deren Vermarktung ergänzt, ein etablierter Gegenstand von Produkt- und Angebotsmarketing.",
+        "r_strategien": [
+          3,
+          5
+        ],
+        "handlungsfelder": [
+          4
+        ],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Marketing wird allgemein und ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Automatisierungstechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Automatisierung in der Produktion wird behandelt, aber keine R-Strategie als Ziel oder Gegenstand ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [
+        "Regelungstechnik und Steuerungstechnik",
+        "industrielle Komponenten",
+        "Sensoren/Aktoren",
+        "speicherprogramierbare Steuerungen (SPS)"
+      ],
+      "fachgebiete": [
+        6,
+        8
+      ],
+      "begruendung": "Automatisierungssysteme, Regelung und Sensorik sind in Inhalten und Zielen verankert und bilden den fachlichen Kern.",
+      "bezug": 4,
+      "unsicher": false
+    }
+  }
+]

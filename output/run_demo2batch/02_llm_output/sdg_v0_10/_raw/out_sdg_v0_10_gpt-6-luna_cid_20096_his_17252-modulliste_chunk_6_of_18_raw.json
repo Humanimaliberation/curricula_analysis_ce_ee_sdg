@@ -1,0 +1,220 @@
+[
+  {
+    "modulbezeichnung": "Kunststofftechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Ökologische Betrachtung der Verwendung von Kunststoffen",
+        "Bewertung nach energetischen, stofflichen und CO₂-Aspekten"
+      ],
+      "ziele": [12, 13],
+      "kompetenzfelder": [3],
+      "begruendung": "Die ökologische Kunststoffverwendung ist eigener Inhalt und wird in den Qualifikationszielen bewertet; sie ist Teil, aber nicht Kern des Werkstoffmoduls und nicht fachübergreifend angelegt.",
+      "bezug": 3,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["ökologische Betrachtung der Verwendung von Kunststoffen"],
+        "andock_qualifikationsziele": ["unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Betrachtung wird um Kreislauffähigkeit und Recyclingwege von Polymerwerkstoffen erweitert und innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um die Bewertung der Kreislauffähigkeit ergänzt, da Recycling und Werkstoffkreisläufe zum Fachkanon der Kunststofftechnik gehören.",
+        "ziele": [12, 13],
+        "kompetenzfelder": [3],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln mechatronische Systeme und Simulation, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Messtechnik und Sensorik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Messverfahren, aber keinen Gegenstand eines SDGs.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Mobile Arbeitsmaschinen",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz",
+        "Ganzkörper- und Hand-Arm-Schwingungen"
+      ],
+      "ziele": [3, 8],
+      "kompetenzfelder": [5],
+      "begruendung": "Ergonomie und Arbeitsschutz sind eigene Inhalte, aber in den Qualifikationszielen nicht spezifisch verankert; sie sind nicht Kern und nicht fachübergreifend angelegt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz"],
+        "andock_qualifikationsziele": ["Sie erstellen Funktionsstrukturen und Anforderungslisten, führen Auslegungs- und Nachweisberechnungen durch"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Ergonomische Anforderungen und Schwingungsbelastungen werden als Kriterien für die Auslegung mobiler Arbeitsmaschinen ergänzt. Das Qualifikationsziel wird entsprechend erweitert; Arbeitsschutz und ergonomische Gestaltung gehören zum Fachkanon der Arbeitsmaschinenentwicklung.",
+        "ziele": [3, 8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Physik 1",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Energieformen und Energiestatistiken werden behandelt, jedoch ohne Bezug zu sauberer Energieversorgung, Energieeffizienz oder einem anderen SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Physik 2",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Akustik, Lautstärkemessungen und Schalldämmung sind aufgeführt, behandeln aber nicht ausdrücklich Gesundheitsfolgen oder einen anderen SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Schalldämmung und -dämpfung"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Bei Schalldämmung und -dämpfung kann der Schutz vor gesundheitsschädlicher Lärmbelastung als fachlicher Aspekt ergänzt und innerhalb dieses Inhaltspunkts umgewichtet werden. Lärmschutz ist ein etablierter Gegenstand der technischen Akustik.",
+        "ziele": [3],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+    "bewertbarkeit": "themenoffen",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Die Projektaufgabe ist nicht thematisch festgelegt; verbindliche Vorgaben zu Gegenständen oder Bewertungskriterien mit SDG-Bezug fehlen.",
+      "bezug": null,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "ziele": [],
+        "kompetenzfelder": [],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Regelungstechnik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Reglerentwurf und -optimierung sind Gegenstände der Regelungstechnik, aber ohne dokumentierten Bezug zu Energieeffizienz oder einem anderen SDG-Gegenstand.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Optimierung von Regelkreisen"],
+        "andock_qualifikationsziele": ["Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Optimierung von Regelkreisen wird um den Energieverbrauch als Entwurfskriterium ergänzt. Das Qualifikationsziel wird um die Berücksichtigung der Energieeffizienz erweitert, da sie ein fachlicher Optimierungsmaßstab der Regelungstechnik ist.",
+        "ziele": [7],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Robotik",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [
+        "Sicherheitssysteme von Robotern"
+      ],
+      "ziele": [3, 8],
+      "kompetenzfelder": [5],
+      "begruendung": "Sicherheitssysteme sind eigener Inhalt, aber in den Qualifikationszielen nicht spezifisch verankert; sie bilden nicht den Kern und sind nicht fachübergreifend angelegt.",
+      "bezug": 2,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Sicherheitssysteme von Robotern"],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": 2,
+        "vorschlag": "Die Behandlung der Sicherheitssysteme wird um den Schutz vor arbeitsbedingten Gefährdungen beim Robotereinsatz ergänzt und innerhalb dieses Inhaltspunkts umgewichtet. Maschinensicherheit und Arbeitsschutz gehören zum Fachkanon der Industrierobotik.",
+        "ziele": [3, 8],
+        "kompetenzfelder": [5],
+        "fachuebergreifend": false
+      }
+    }
+  },
+  {
+    "modulbezeichnung": "Spritzgießwerkzeuge",
+    "bewertbarkeit": "vollstaendig",
+    "sdg": {
+      "relevante_inhalte": [],
+      "ziele": [],
+      "kompetenzfelder": [],
+      "begruendung": "Werkzeugauslegung und Kunststoffverarbeitung werden behandelt, aber kein Gegenstand eines SDGs ausdrücklich thematisiert.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Dimensionierung und Auslegung von Spritzgießwerkzeugen"],
+        "andock_qualifikationsziele": ["Spritzgießwerkzeuge (Konstruktion, Auslegung)"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Bei der Werkzeugauslegung werden Materialverluste und Energiebedarf als zusätzliche Kriterien berücksichtigt und innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um diese Effizienzkriterien erweitert, die zur ressourcenschonenden Auslegung von Spritzgießprozessen gehören.",
+        "ziele": [7, 12],
+        "kompetenzfelder": [2],
+        "fachuebergreifend": false
+      }
+    }
+  }
+]

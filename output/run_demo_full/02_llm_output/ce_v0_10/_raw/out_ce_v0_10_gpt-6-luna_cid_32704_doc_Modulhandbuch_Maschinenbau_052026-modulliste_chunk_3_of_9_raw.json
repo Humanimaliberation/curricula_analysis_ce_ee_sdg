@@ -1,0 +1,282 @@
+[
+  {
+    "modulbezeichnung": "Fertigungsverfahren Kunststoffe 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": ["Entsorgung in Recycling"],
+      "r_strategien": [8],
+      "handlungsfelder": [],
+      "begruendung": "Recycling wird knapp in den Inhalten genannt, aber nicht in den Zielen verankert; es bildet keinen Modulschwerpunkt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Herstellung, Aufbau und Eigenschaften von Kunststoffen"],
+        "andock_qualifikationsziele": ["das Verarbeitungs- und Gebrauchsverhalten der verschiedenen Kunststoffe anwendungsbezogen zu beurteilen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Eigenschaften und Verarbeitung von Rezyklaten werden ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um die Beurteilung der Rezyklate ergänzt, da Materialeigenschaften und Rezyklatverarbeitung zum Fachkanon der Kunststofftechnik gehören.",
+        "r_strategien": [8],
+        "handlungsfelder": [1, 3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Kunststoffe 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Kunststoffverarbeitung, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Spritzgießen von Thermoplasten"],
+        "andock_qualifikationsziele": ["nach technischen und wirtschaftlichen Aspekten zu beurteilen, auszuwählen und einzusetzen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Verarbeitung von Rezyklaten und ihre Auswirkungen auf die Formteileigenschaften werden ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um die Auswahl geeigneter Verfahren für Rezyklate erweitert, da Rezyklatverarbeitung zum Fachkanon der Kunststofftechnik gehört.",
+        "r_strategien": [8],
+        "handlungsfelder": [1, 3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Ur- und Umformen 1",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": ["Ressourceneinsatz als Innovationsziel"],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Ressourceneinsatz wird nur in den Zielen erwähnt; eine Senkung oder andere R-Strategie ist nicht benannt.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Gußteilfertigung aus der Schmelze"],
+        "andock_qualifikationsziele": ["Potenziale innovativer Ideen mit dem Ziel der Qualitätsverbesserung, Kostenreduktion und des Ressourceneinsatzes"],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Bewertung von Gießverfahren wird um Materialeffizienz und die Kreislaufführung von Gießmaterial ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die zur fachlichen Bewertung von Gießprozessen gehören.",
+        "r_strategien": [2, 8],
+        "handlungsfelder": [3],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Ur- und Umformen 2",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Fertigungsverfahren, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fertigungsverfahren Zerspanen",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln Zerspanverfahren und Prozesskenngrößen, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fluidtechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Stoff- und Wärmekreisläufe mit flüssigen Medien sind genannt, betreffen aber keine CE-R-Strategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Fügetechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Fügeverfahren werden behandelt, aber Reparatur, Demontage oder Recycling nicht als Lerngegenstand ausgewiesen.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Mechanisches Fügen"],
+        "andock_qualifikationsziele": ["den fertigungsgerechten Einsatz von Fügeverfahren mit Bezug zu den herstellbaren Produkten zu beurteilen und auszuwählen."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Auswahl mechanischer Fügeverfahren wird um Lösbarkeit und Reparaturfähigkeit ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die zur konstruktiven und fertigungsgerechten Fügeverfahrensauswahl gehören.",
+        "r_strategien": [4, 8],
+        "handlungsfelder": [2],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Funktionalisieren von Polymeren",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Additive, Füllstoffe und Funktionalisierung werden behandelt, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Additive, Füllstoffe und Fasern"],
+        "andock_qualifikationsziele": ["Kunststoffe durch Zugabe von Additiven und Füllstoffen zu stabilisieren und hinsichtlich ihrer Funktionalität zu spezialisieren."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Funktionalisierung wird um die Verträglichkeit von Additiven und Füllstoffen mit dem Recycling ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um die Berücksichtigung der Recyclingfähigkeit erweitert, da Rezeptur und Additivwahl zum Fachkanon der Kunststofftechnik gehören.",
+        "r_strategien": [8],
+        "handlungsfelder": [1],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele ohne ausgewiesenen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Getriebetechnik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": ["Getriebewirkungsgrad", "Wirkungsgradberechnung"],
+      "r_strategien": [10],
+      "handlungsfelder": [],
+      "begruendung": "Getriebewirkungsgrad steht in den Inhalten; die Ziele nennen nur allgemein technische Analyse und Konzeption, ohne Effizienzbezug.",
+      "bezug": 1,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": ["Getriebewirkungsgrad"],
+        "andock_qualifikationsziele": ["bezüglich technischer und wirtschaftlicher Aspekte analysieren und konzipieren."],
+        "eingriffstiefe": 3,
+        "vorschlag": "Die Getriebekonzeption wird um Wirkungsgradsteigerung und Verlustminimierung ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Qualifikationsziel wird um Energieeffizienz als Kriterium erweitert, das zur fachlichen Getriebeauslegung gehört.",
+        "r_strategien": [10],
+        "handlungsfelder": [2],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele behandeln mechanische Getriebe und Antriebsstränge, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  },
+  {
+    "modulbezeichnung": "Grundlagen der Informatik",
+    "bewertbarkeit": "vollstaendig",
+    "ce": {
+      "relevante_inhalte": [],
+      "r_strategien": [],
+      "handlungsfelder": [],
+      "begruendung": "Inhalte und Ziele behandeln allgemeine Informatik und Programmierung, aber keine Kreislaufstrategie.",
+      "bezug": 0,
+      "unsicher": false,
+      "anknuepfung": {
+        "andock_inhalte": [],
+        "andock_qualifikationsziele": [],
+        "eingriffstiefe": null,
+        "vorschlag": null,
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "fachuebergreifend": false
+      }
+    },
+    "ee_industrie": {
+      "relevante_inhalte": [],
+      "fachgebiete": [],
+      "begruendung": "Inhalte und Ziele behandeln allgemeine Datenverarbeitung und Programmierung, ohne E&E-Bezug.",
+      "bezug": 0,
+      "unsicher": false
+    }
+  }
+]

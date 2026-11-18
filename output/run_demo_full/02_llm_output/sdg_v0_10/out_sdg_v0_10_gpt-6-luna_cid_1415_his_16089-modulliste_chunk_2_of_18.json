@@ -1,0 +1,245 @@
+[
+    {
+        "modulbezeichnung": "Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziel behandeln statistische Methoden, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Unternehmensrechnung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Abbildung der Nachhaltigkeit im Rechnungswesen",
+                "Relevanz der Nachhaltigkeitsberichterstattung",
+                "Nachhaltigkeitsfragen beurteilen"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Nachhaltigkeit und Nachhaltigkeitsberichterstattung werden genannt, aber ohne Bezug zu einem bestimmten SDG; der Aspekt ist nicht näher ausgeführt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Abbildung der Nachhaltigkeit im Rechnungswesen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Fragen der Wirtschaftlichkeit von Investitionsprojekten beantworten und Nachhaltigkeitsfragen beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Nachhaltigkeitsberichterstattung um die Beurteilung von Material- und Ressourcenverbrauch ergänzen und dafür andere Aspekte innerhalb des Inhaltspunkts umgewichten. Das Qualifikationsziel wird um dieses Kriterium erweitert; Ressourcen- und Materialinformationen gehören zur fachlichen Praxis des Rechnungswesens und der Berichterstattung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Algorithmen und Datenstrukturen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Algorithmen und Datenstrukturen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Data Science",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Bias in Data Science",
+                "Algorithmen können voreingenommen sein und schlechte Entscheidungen treffen",
+                "Bias sichtbar machen und Methoden, diesem entgegenzuwirken"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Algorithmischer Bias und seine Erkennung werden in Inhalten und Qualifikationszielen behandelt; der Aspekt ist ein Teilbereich, nicht der Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen Operations Research",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Optimierungsmethoden, benennen aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Erarbeitung weiterführender Optimierungsmethoden und/oder klassischer Optimierungsprobleme"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein bestehendes Optimierungsbeispiel kann die Minimierung des Materialeinsatzes unter vorgegebenen Bedingungen behandeln und dabei die Optimierungsmethode veranschaulichen. Ressourcenoptimierung ist ein fachlicher Anwendungsfall des Operations Research.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Arbeitsorganisation wird genannt, aber Arbeitsbedingungen oder Gesundheit sind nicht als SDG-Gegenstand ausgeführt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Arbeitssystemgestaltung und Arbeitsorganisation"
+                ],
+                "andock_qualifikationsziele": [
+                    "produktionswirtschaftliche Zusammenhänge zu überblicken, zu bewerten und weiterzuentwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Arbeitssystemgestaltung um die Beurteilung von Arbeitsbedingungen und gesundheitlichen Belastungen ergänzen und innerhalb des Inhaltspunkts umgewichten. Das Qualifikationsziel wird um diese Kriterien erweitert; sie gehören fachlich zur Gestaltung von Arbeitssystemen.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Projektmanagement, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Business Intelligence",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Datenanalyse und Business Intelligence, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "IT-gestützte Geschäftsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Geschäftsprozesse und Informationssysteme, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]
