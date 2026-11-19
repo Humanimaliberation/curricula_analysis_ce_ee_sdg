@@ -13,6 +13,14 @@ Als -i taugen auch die Ergebnisse eines früheren Laufs (z.B. erst CE, später S
 aber nicht in denselben Ordner: -o darf keinen der -i-Ordner treffen, weil die
 Ergebnisse dieselben Namen wie die Eingaben tragen.
 
+Welche Prompts (Datei, SHA-256, Text, Modell) die Bewertungen erzeugt haben, sammelt das
+Script aus den _prompts.json der -d-Ordner (und eines früheren Laufs als -i) in
+<Output>/_prompts.json; 04_dashboard.py zeigt sie im Dashboard an.
+
+--ohne-personen entfernt die Namen von Modulverantwortlichen und Lehrenden (Felder
+modulverantwortung, lehrende) schon aus den Ergebnissen (JSON + CSV). Namen in Freitexten
+(z.B. sonstige_informationen) bleiben davon unberührt.
+
 Gebrauch:
   python scripts/03_postprocess.py -i <Modullisten-Ordner> -d <LLM-Daten-Ordner> -o <Output-Ordner>
   python scripts/03_postprocess.py -i <Modullisten-Ordner> -d <LLM-Daten-Ordner1> <LLM-Daten-Ordner2> -o <Output-Ordner>
@@ -27,7 +35,8 @@ import csv
 import re
 import argparse
 
-from _common import REPO_ROOT, collect_input_paths, long_path
+from _common import (PERSONEN_FELDER, PROMPT_LOG_NAME, REPO_ROOT, collect_input_paths, load_prompt_log,
+                     long_path)
 
 # 29.09.26: (Matthias) v0.2 - Neuentwurf: Chunks werden über modules/*.json
 # wiedergefunden, mit den beim Preprocessing entfernten Metadaten
@@ -39,6 +48,7 @@ from _common import REPO_ROOT, collect_input_paths, long_path
 # 18.11.26: (Claude) v0.6 - Kurzes Namensschema: Modulhandbuchname = Dateiname ohne .json (kein "-modulliste"),
 #           Chunks "<Modell>_<Name>_c<n>of<N>.json", Ergebnisse ohne "_rated"-Suffix,
 #           --keep-merged-chunks je Stufe in _merged_chunks/<Stufe>/ ohne "_unchunked"; -o darf kein -i-Ordner sein
+# 19.11.26: (Claude) v0.8 - --ohne-personen; Prompts der Stufen (Datei, SHA-256, Text, Modell) nach <Output>/_prompts.json
 # 19.11.26: (Claude) v0.7 - Bewertete Chunks ohne Modell-Präfix ("<Name>_c<n>of<N>.json", je Prompt und Modell
 #           ein -d-Ordner): Zuordnung zum Modulhandbuch über exakte Gleichheit des Basisnamens
 
@@ -88,6 +98,12 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Zusätzlich die wieder zusammengefügten (aber noch nicht angereicherten) Chunks "
              f"je Stufe unter <output>/{DIR_MERGED_CHUNKS}/<Stufe>/ speichern.",
+    )
+    parser.add_argument(
+        "--ohne-personen",
+        action="store_true",
+        help="Namen von Modulverantwortlichen und Lehrenden (Felder " + ", ".join(PERSONEN_FELDER) +
+             ") aus den Ergebnissen (JSON + CSV) entfernen.",
     )
     return parser.parse_args()
 
@@ -704,10 +720,35 @@ def main():
         stufen_namen = [f"{nr}_{name}" for nr, name in enumerate(stufen_namen, start=1)]
     dir_merged_chunks = os.path.join(args.output, DIR_MERGED_CHUNKS) if args.keep_merged_chunks else None
 
+    # Prompts, die die Bewertungen erzeugt haben: aus einem früheren Lauf (-i) und je Stufe (-d),
+    # nach <Output>/_prompts.json (für 04_dashboard.py). Immer neu geschrieben, auch leer.
+    prompts, prompt_warnungen = [], []
+    for d in dict.fromkeys(os.path.dirname(os.path.realpath(fp)) for fp in module_files):
+        eintraege, warnungen = load_prompt_log(d)
+        prompts += eintraege
+        prompt_warnungen += warnungen
+    for d, stufe in zip(args.data, stufen_namen):
+        eintraege, warnungen = load_prompt_log(d)
+        prompt_warnungen += warnungen
+        if not eintraege:
+            prompt_warnungen.append(f"{d}: kein {PROMPT_LOG_NAME}, der Prompt dieser Stufe ist unbekannt")
+        for e in eintraege:
+            prompts.append(dict(e, stufe=stufe))
+    eindeutig = {}
+    for e in prompts:
+        eindeutig.setdefault((e.get("stufe"), e.get("tag"), e.get("model"), e.get("prompt_sha256")), e)
+    with open(long_path(os.path.join(args.output, PROMPT_LOG_NAME)), "w", encoding="utf-8") as f:
+        json.dump({"prompts": list(eindeutig.values())}, f, ensure_ascii=False, indent=2)
+
     print()
     print(f"Module-Dateien: {len(module_files)}")
     print(f"LLM-Daten-Stufen ({len(args.data)}): {', '.join(str(d) for d in args.data)}")
     print(f"Output-Ordner:  {args.output}")
+    print(f"Prompts:        {len(eindeutig)} (nach {PROMPT_LOG_NAME})")
+    for warnung in prompt_warnungen:
+        print(f"WARNUNG: {warnung}")
+    if args.ohne_personen:
+        print(f"Personen:       entfernt ({', '.join(PERSONEN_FELDER)})")
 
     handbuecher = finde_modulhandbuecher(module_files)
     chunks_je_stufe = [indiziere_llm_chunks(d) for d in args.data]
@@ -786,6 +827,10 @@ def main():
 
         # Struktur der Modulliste (-i) übernehmen (inkl. studiengang und
         # modules_not_found), nur "modules" durch die angereicherte Liste ersetzen.
+        if args.ohne_personen:
+            aktuelle_module = [{k: v for k, v in m.items() if k not in PERSONEN_FELDER} if isinstance(m, dict) else m
+                               for m in aktuelle_module]
+
         ergebnis = dict(modulliste_daten)
         ergebnis["modules"] = aktuelle_module
 

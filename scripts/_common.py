@@ -22,6 +22,11 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 MODULES_DIR = REPO_ROOT / "modules"
 PROMPTS_DIR = REPO_ROOT / "prompts"
 
+# Module fields holding person names (module coordinators, lecturers). Never sent to the
+# LLM (01_preprocess.py BLACKLIST); 03_postprocess.py --ohne-personen removes them from its
+# results, 04_dashboard.py omits them unless --mit-personen is given.
+PERSONEN_FELDER = ("modulverantwortung", "lehrende")
+
 
 def collect_input_paths(inputs, pattern="*.json"):
     """
@@ -30,7 +35,9 @@ def collect_input_paths(inputs, pattern="*.json"):
 
     Each entry in `inputs` may be a file or a directory:
     - A file is always included as-is, regardless of `pattern`.
-    - A directory contributes its own matches for `pattern`, sorted by name.
+    - A directory contributes its own matches for `pattern`, sorted by name,
+      except names starting with "_": those are pipeline metadata next to the
+      data (e.g. _prompts.json), like the subfolders _raw/, _batches/, _merged_chunks/.
 
     Raises FileNotFoundError if a given path does not exist, so a typo in
     a filename fails loudly instead of silently processing fewer files.
@@ -55,7 +62,8 @@ def collect_input_paths(inputs, pattern="*.json"):
             # "cid_..." vs "Modulhandbuch ...") depending on the OS. Sorting by
             # name as a str gives the same, platform-independent order everywhere.
             for match in sorted(p.glob(pattern), key=lambda fp: fp.name):
-                _add(match)
+                if not match.name.startswith("_"):
+                    _add(match)
         else:
             raise FileNotFoundError(f"Input path not found: {p}")
 
@@ -164,17 +172,32 @@ def llm_output_exists(filename, output_dir, save_raw, overwrite) -> bool:
     return long_path(fp_out).exists() or (fp_raw_out is not None and long_path(fp_raw_out).exists())
 
 
+def read_prompt_file(prompt_file) -> str:
+    """
+    Reads a prompt file exactly as sent to the LLM (02_process.py and 02_batch.py alike):
+    UTF-8, line endings unchanged, so prompt_sha256() of the text equals the SHA-256 of
+    the file (e.g. `sha256sum` / PowerShell `Get-FileHash`).
+    """
+    return long_path(prompt_file).read_bytes().decode("utf-8")
+
+
+def prompt_sha256(prompt_text) -> str:
+    return hashlib.sha256(prompt_text.encode("utf-8")).hexdigest()
+
+
 def register_prompt(output_dir, tag, prompt_file, prompt_text, model, write=True) -> list:
     """
-    Records in <output>/_prompts.json which prompt (tag, file, SHA-256 of its text)
-    and which model write into output_dir, and returns warnings if other prompts,
+    Records in <output>/_prompts.json which prompt (tag, file, SHA-256, full text as
+    sent) and which model write into output_dir, and returns warnings if other prompts,
     other models or an earlier version of this prompt already did. Result files
     carry neither the prompt tag nor the model, so such results can't be told apart:
     existing results are skipped as done and 03_postprocess.py would merge them as
     one stage. With write=False the directory is only checked, nothing is written.
+    The stored text lets 03/04 show the prompt that was actually used, even if the
+    prompt file is edited later.
     """
     fp_log = Path(output_dir) / PROMPT_LOG_NAME
-    sha = hashlib.sha256(prompt_text.encode("utf-8")).hexdigest()
+    sha = prompt_sha256(prompt_text)
     try:
         log = json.loads(long_path(fp_log).read_text(encoding="utf-8"))
         entries = log.get("prompts", []) if isinstance(log, dict) else []
@@ -212,9 +235,43 @@ def register_prompt(output_dir, tag, prompt_file, prompt_text, model, write=True
                      "prompt_sha256": sha, "first_used": now}
             entries.append(entry)
         entry["last_used"] = now
+        entry["prompt_text"] = prompt_text
         long_path(fp_log.parent).mkdir(parents=True, exist_ok=True)
         long_path(fp_log).write_text(json.dumps({"prompts": entries}, ensure_ascii=False, indent=2), encoding="utf-8")
     return warnings
+
+
+def load_prompt_log(directory) -> tuple:
+    """
+    Reads <directory>/_prompts.json (written by 02 via register_prompt(), collected by
+    03_postprocess.py) and returns (entries, warnings). Entries without stored text
+    (written before the text was recorded) get it from their prompt_file, but only if
+    the file still has the recorded SHA-256; otherwise prompt_text stays None.
+    """
+    fp_log = Path(directory) / PROMPT_LOG_NAME
+    if not long_path(fp_log).is_file():
+        return [], []
+    try:
+        log = json.loads(long_path(fp_log).read_text(encoding="utf-8"))
+        entries = [e for e in (log.get("prompts", []) if isinstance(log, dict) else []) if isinstance(e, dict)]
+    except (OSError, ValueError) as exc:
+        return [], [f"{fp_log} unreadable ({exc})"]
+
+    warnings = []
+    for e in entries:
+        if e.get("prompt_text"):
+            continue
+        try:
+            text = read_prompt_file(e.get("prompt_file") or "")
+        except (OSError, ValueError):
+            text = None
+        if text is not None and prompt_sha256(text) == e.get("prompt_sha256"):
+            e["prompt_text"] = text
+        else:
+            e["prompt_text"] = None
+            warnings.append(f"{fp_log}: text of prompt '{e.get('tag')}' not recorded, and "
+                            f"{e.get('prompt_file')} is missing or has changed since (SHA-256 differs)")
+    return entries, warnings
 
 
 def build_llm_request(fp_in, systemprompt):

@@ -27,6 +27,19 @@ dazu passenden Ansichten.
 
 Metadaten des Studiengangs:
 
+Prompts und Personen:
+
+Das Dashboard enthält im Fuß standardmäßig die Prompts, mit denen die Bewertungen
+erzeugt wurden: Dateiname, SHA-256, Modell und der Text als formatiertes Markdown. Quelle
+ist `_prompts.json` in den Eingabeordnern (von 03_postprocess.py aus den 02-Ordnern
+gesammelt, mit dem Text, der tatsächlich gesendet wurde); `--prompt-dateien` ergänzt
+Prompt-Dateien direkt (z.B. für ältere Läufe ohne `_prompts.json`), `--ohne-prompts`
+lässt sie weg. Namen von Modulverantwortlichen und Lehrenden sind standardmäßig nicht
+enthalten; `--mit-personen` nimmt sie auf (03_postprocess.py --ohne-personen entfernt sie
+schon aus den Ergebnissen).
+
+Metadaten des Studiengangs:
+
 Fachbereich, Standort(e), CID und EXA-ID stammen aus dem Feld
 `studiengang_meta` auf Dateiebene (Anreicherung aus studiengaenge.db, siehe
 `_studiengang_metadaten`). Das Dashboard zeigt sie im Modulblatt und bietet
@@ -77,8 +90,9 @@ Aufruf:
 
 - `python scripts/04_dashboard.py -i output/run_<tag>/03_modules_rated -o output/run_<tag>/04_dashboard`:
   Dashboard aus einem Lauf bauen (siehe run.py für den kompletten Durchlauf).
-- `python scripts/04_dashboard.py -i <Ordner1> <Ordner2> -o <Output> --ohne-texte --ohne-personen`:
-  Mehrere Ergebnis-Ordner zusammen einlesen, schlanke Fassung ohne Modultexte und ohne Namen.
+- `python scripts/04_dashboard.py -i <Ordner1> <Ordner2> -o <Output> --ohne-texte`:
+  Mehrere Ergebnis-Ordner zusammen einlesen, schlanke Fassung ohne Modultexte (Namen fehlen ohnehin,
+  sofern nicht `--mit-personen`).
 - `python scripts/04_dashboard.py --help`: Alle Optionen anzeigen.
 
 Benötigt nur die Python-Standardbibliothek.
@@ -134,6 +148,11 @@ Benötigt nur die Python-Standardbibliothek.
 # 18.11.26: (Claude) v0.10 - Kurzes Namensschema: 03_postprocess.py schreibt ohne
 # "_rated"-Suffix nach 03_modules_rated/, daher werden alle "*.json" aus -i/--input
 # gelesen (ältere "*_rated.json" ebenfalls). Die Kennung "cid_<n>" kommt weiterhin aus dem Dateinamen.
+#
+# 19.11.26: (Claude) v0.11 - Namen von Modulverantwortlichen und Lehrenden standardmäßig weggelassen
+# (--mit-personen nimmt sie auf, --ohne-personen bleibt als Standard gültig). Prompts im Fuß des
+# Dashboards (Datei, SHA-256, Modell, Markdown-Text) aus _prompts.json der Eingabeordner bzw.
+# --prompt-dateien; --ohne-prompts lässt sie weg.
 
 
 import os
@@ -143,11 +162,13 @@ import json
 import glob
 import html
 import math
+import ntpath
 import argparse
 import statistics
 
 import anknuepfung_v0_9            # Ziel-Bezug und Konsistenzprüfungen der Anknüpfung ab Schema v0.9
-from _common import REPO_ROOT, collect_input_paths
+from _common import (REPO_ROOT, collect_input_paths, derive_prompt_id, load_prompt_log, prompt_sha256,
+                     read_prompt_file)
 
 from datetime import date
 from collections import Counter
@@ -813,6 +834,53 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
     return studiengaenge, alle_module, meldungen, uebersprungen, bereiche
 
 
+def lade_prompts(input_paths, prompt_dateien=()):
+    """
+    Prompts für den Fuß des Dashboards: aus "_prompts.json" der Eingabeordner (bei
+    Dateien: deren Ordner; geschrieben von 03_postprocess.py) und aus --prompt-dateien.
+    Einträge mit gleichem Text (gleicher SHA-256) werden zusammengefasst. Ins Dashboard
+    gelangen nur Tag, Dateiname (kein lokaler Pfad), SHA-256, Modelle, Stufen und Text.
+
+    Rückgabe: (prompts, meldungen)
+    """
+
+    ordner = []
+    for p in input_paths:
+        d = os.path.realpath(p if os.path.isdir(p) else os.path.dirname(os.path.abspath(p)))
+        if d not in ordner:
+            ordner.append(d)
+
+    eintraege, meldungen = [], []
+    for d in ordner:
+        e, w = load_prompt_log(d)
+        eintraege += e
+        meldungen += w
+    for fp in prompt_dateien:
+        try:
+            text = read_prompt_file(fp)
+        except (OSError, ValueError) as e:
+            meldungen.append(f"Prompt-Datei {fp} nicht lesbar ({e})")
+            continue
+        eintraege.append({"tag": derive_prompt_id(fp, fallback=os.path.splitext(os.path.basename(fp))[0]),
+                          "prompt_file": fp, "prompt_sha256": prompt_sha256(text), "prompt_text": text})
+
+    zusammen = {}
+    for e in eintraege:
+        sha = e.get("prompt_sha256") or ""
+        # ntpath.basename trennt an "/" und "\", auch für unter Windows erfasste Pfade
+        z = zusammen.setdefault(sha, {"tag": e.get("tag"), "datei": ntpath.basename(e.get("prompt_file") or "") or None,
+                                      "sha256": sha, "modelle": [], "stufen": [], "erstmals": None, "text": None})
+        for feld, wert in (("modelle", e.get("model")), ("stufen", e.get("stufe"))):
+            if wert and wert not in z[feld]:
+                z[feld].append(wert)
+        if not z["text"] and e.get("prompt_text"):
+            z["text"] = e["prompt_text"]
+        if e.get("first_used") and (not z["erstmals"] or e["first_used"] < z["erstmals"]):
+            z["erstmals"] = e["first_used"]
+
+    return list(zusammen.values()), meldungen
+
+
 # ============================================================
 # KONTROLLTABELLE (KONSOLE)
 # ============================================================
@@ -919,7 +987,7 @@ def _einbetten(vorlage, daten, titel):
 
 
 def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=DATEI_VORLAGE,
-                    titel=TITEL, prompt_version=PROMPT_VERSION):
+                    titel=TITEL, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False):
     """
     Exportiert das Dashboard als eine einzelne, eigenständige HTML-Datei
     nach dir_output, die direkt im Browser lauffähig ist.
@@ -935,7 +1003,7 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=D
 
     daten = {
         "meta": {"titel": titel, "erstellt": date.today().isoformat(), "prompt_version": prompt_version,
-                 "bereiche": bereiche, "schema": "v0.7"},
+                 "bereiche": bereiche, "schema": "v0.7", "prompts": prompts or [], "mit_personen": mit_personen},
         "studiengaenge": studiengaenge,
         "module": module,
     }
@@ -986,10 +1054,18 @@ def _parse_args():
                              f"Standard: {PROMPT_VERSION!r}")
     parser.add_argument("--ohne-texte", action="store_true",
                         help="Qualifikationsziele und Inhalte weglassen (kleinere Datei)")
-    parser.add_argument("--ohne-personen", action="store_true",
-                        help="Modulverantwortliche und Lehrende weglassen")
+    parser.add_argument("--mit-personen", dest="ohne_personen", action="store_false",
+                        help="Modulverantwortliche und Lehrende aufnehmen (Standard: weglassen)")
+    parser.add_argument("--ohne-personen", dest="ohne_personen", action="store_true",
+                        help="Modulverantwortliche und Lehrende weglassen (Standard)")
+    parser.add_argument("--ohne-prompts", action="store_true",
+                        help="Prompts nicht in den Fuß des Dashboards aufnehmen (Standard: aufnehmen)")
+    parser.add_argument("--prompt-dateien", nargs="+", default=[], metavar="DATEI",
+                        help="Prompt-Dateien zusätzlich aufnehmen, z.B. für Läufe ohne _prompts.json "
+                             "(Tag aus prompt_<tag>.md, sonst der Dateiname)")
     parser.add_argument("--leere-module-behalten", action="store_true",
                         help="Module ohne Beschreibung mit ihren Einstufungen (meist 0) in den Kennzahlen belassen")
+    parser.set_defaults(ohne_personen=True)
 
     return parser.parse_args()
 
@@ -1024,6 +1100,17 @@ if __name__ == "__main__":
         for fp in uebersprungen:
             print(f"  {fp}")
 
+    prompts = []
+    if not args.ohne_prompts:
+        prompts, prompt_meldungen = lade_prompts(args.input_paths, args.prompt_dateien)
+        print(f"\nPrompts im Dashboard ({len(prompts)}):" if prompts else
+              "\nWARNUNG: Keine Prompts gefunden (kein _prompts.json in den Eingabeordnern); siehe --prompt-dateien.")
+        for p in prompts:
+            print(f"  {p['datei']}  SHA-256 {p['sha256'][:12]}…  Modell {', '.join(p['modelle']) or '?'}"
+                  f"  Stufe {', '.join(p['stufen']) or '?'}" + ("" if p["text"] else "  (ohne Text)"))
+        for text in prompt_meldungen:
+            print(f"WARNUNG: {text}")
+
     print()
 
     fp = exportiere_html(
@@ -1034,6 +1121,8 @@ if __name__ == "__main__":
         datei_vorlage=args.vorlage,
         titel=args.titel,
         prompt_version=" / ".join(args.prompt_version),
+        prompts=prompts,
+        mit_personen=not args.ohne_personen,
     )
 
     if fp is None:

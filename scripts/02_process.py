@@ -25,7 +25,7 @@ from pathlib import Path
 
 from _common import (
     build_llm_request, collect_input_paths, derive_prompt_id, llm_output_exists, llm_output_paths,
-    long_path, pending_batch_files, register_prompt, save_llm_result,
+    long_path, pending_batch_files, read_prompt_file, register_prompt, save_llm_result,
 )
 
 DEFAULT_MODEL = "gpt-6-luna"  # e.g. "gpt-5.5" / "gpt-5-mini" / "gpt-4o"
@@ -248,7 +248,8 @@ def main():
 
     api_key = args.openai_api_key or os.getenv("OPENAI_API_KEY")
     base_url = args.base_url or os.getenv("OPENAI_API_BASE_URL", DEFAULT_BASE_URL)
-    systemprompt = Path(args.prompt).read_text(encoding="utf-8")
+    # Read exactly like 02_batch.py (line endings unchanged): same text sent, hash = file hash
+    systemprompt = read_prompt_file(args.prompt)
     tag = args.tag or derive_prompt_id(args.prompt, fallback=Path(args.prompt).stem)
 
     try:

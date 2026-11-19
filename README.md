@@ -75,8 +75,15 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 
 Prompt-Tag und Modell stehen nicht im Dateinamen: je Prompt ein eigener Ordner unter `02_llm/`, für ein anderes Modell
 ein neuer `--run-tag`. Welche Prompts und Modelle in einen Ordner geschrieben haben, protokolliert
-`02_llm/<prompt-tag>/_prompts.json`; ein zweiter Prompt, ein zweites Modell oder ein geänderter Prompttext im selben
-Ordner führt zu einer Warnung.
+`02_llm/<prompt-tag>/_prompts.json` (mit Dateiname, SHA-256 und dem gesendeten Text); ein zweiter Prompt, ein zweites
+Modell oder ein geänderter Prompttext im selben Ordner führt zu einer Warnung. Schritt 3 sammelt diese Einträge in
+`03_modules_rated/_prompts.json`, Schritt 4 zeigt die Prompts im Fuß des Dashboards (formatiertes Markdown).
+Dateien mit `_` am Anfang (`_prompts.json`, `_raw/`, `_batches/`, `_merged_chunks/`) sind Metadaten und werden beim
+Einlesen von Ordnern übergangen.
+
+**Namen von Personen** (Modulverantwortliche, Lehrende): gehen nie ans LLM (Blacklist in Schritt 1), fehlen im
+Dashboard standardmäßig (`04_dashboard.py --mit-personen` bzw. `run.py --dashboard-with-names` nimmt sie auf) und
+lassen sich schon in Schritt 3 entfernen (`03_postprocess.py --ohne-personen` bzw. `run.py --remove-names`).
 
 **Kompletter Durchlauf (**`run.py`**)**:
 
@@ -341,6 +348,14 @@ Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk ge
 # Changelog
 
 ###########
+
+[19.11.26] Dashboard ohne Personennamen als Standard (`04_dashboard.py --mit-personen`, `run.py --dashboard-with-names`),
+Option zum Entfernen schon in Schritt 3 (`03_postprocess.py --ohne-personen`, `run.py --remove-names`). Prompts im Fuß
+des Dashboards (Datei, SHA-256, Modell, Stufe, Markdown-Text, als Datei speicherbar), Standard; abschaltbar mit
+`04_dashboard.py --ohne-prompts` bzw. `run.py --dashboard-without-prompts`, ergänzbar mit `--prompt-dateien`. Dafür
+speichert Schritt 2 den gesendeten Prompttext in `_prompts.json`, Schritt 3 sammelt ihn in `03_modules_rated/_prompts.json`.
+`02_process.py` liest den Prompt wie `02_batch.py` unverändert (Zeilenenden), SHA-256 = Hash der Datei. `collect_input_paths()`
+übergeht `_*`-Dateien in Ordnern. `--overwrite` war bereits einheitlich (nur 02 und `run.py`; `--ueberschreiben` gibt es nicht mehr).
 
 [19.11.26] Ergebnisdateien von Schritt 2 ohne Modell-Präfix: `02_llm/<prompt-tag>/<chunk>.json` (gleicher Name wie der
 Chunk, auch in `_raw/`). Das Modell steht in `_prompts.json` (Warnung bei einem zweiten Modell im selben Ordner) und in

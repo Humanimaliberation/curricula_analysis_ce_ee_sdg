@@ -172,8 +172,23 @@ def parse_args() -> argparse.Namespace:
              "per prompt stage, under 03_modules_rated/_merged_chunks/<prompt-tag>/.",
     )
     parser.add_argument(
+        "--remove-names", action="store_true",
+        help="Step 3: remove the names of module coordinators and lecturers from 03_modules_rated/ "
+             "(JSON and CSV; forwarded as --ohne-personen). The dashboard omits them anyway.",
+    )
+    parser.add_argument(
         "--dashboard-title", metavar="TITLE",
         help="Step 4 only: page title for the dashboard (forwarded as --titel).",
+    )
+    parser.add_argument(
+        "--dashboard-with-names", action="store_true",
+        help="Step 4 only: show module coordinators and lecturers in the dashboard "
+             "(forwarded as --mit-personen; default: omitted).",
+    )
+    parser.add_argument(
+        "--dashboard-without-prompts", action="store_true",
+        help="Step 4 only: don't embed the prompts (file name, SHA-256, text) in the dashboard "
+             "footer (forwarded as --ohne-prompts; default: embedded).",
     )
     # step 0 only:
     parser.add_argument(
@@ -453,6 +468,8 @@ def main():
             cmd += ["-i", *args.modules]
         if args.keep_merged_chunks:
             cmd += ["--keep-merged-chunks"]
+        if args.remove_names:
+            cmd += ["--ohne-personen"]
         _run(cmd, args.dry_run)
         print()
 
@@ -466,6 +483,10 @@ def main():
             cmd += ["--prompt-version", *args.prompt_labels]
         if args.dashboard_title:
             cmd += ["--titel", args.dashboard_title]
+        if args.dashboard_with_names:
+            cmd += ["--mit-personen"]
+        if args.dashboard_without_prompts:
+            cmd += ["--ohne-prompts"]
         _run(cmd, args.dry_run)
         print()
 
