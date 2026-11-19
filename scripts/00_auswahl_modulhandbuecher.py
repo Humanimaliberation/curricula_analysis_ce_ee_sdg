@@ -20,6 +20,29 @@ po_*          PO of the handbook (modulhandbuch.fpo_label) AND PO currently in f
 stand         PDF: label ("Stand: Oktober 2026") or date in the filename;
               HISinOne: retrieval date (studiengang.last_seen_at or --his-stand)
 
+Output file names
+-----------------
+The written files get short, uniform, ASCII-only names (the long PDF2JSON names
+push the paths of later pipeline steps past the Windows MAX_PATH limit):
+
+    HISinOne   cid_835_his_8016-modulliste.json      -> cid_835_his_8016.json
+    PDF        cid_256_doc_<Dokumentname>-modulliste.json
+                 with his_id in the DB               -> cid_256_doc_<his_id>.json
+                 without his_id                      -> cid_256_doc_d<n>.json
+
+d<n> is a running number per *document* (modulhandbuch.url), assigned in course_id
+order over all current handbooks: a PDF shared by several programmes gets the same
+d<n> under each course_id, analogous to a his_id. <n> is zero-padded to the width of
+the highest number (d1..d8, d01..d15, d001..d121), as with the chunk suffixes of
+01_preprocess.py. The numbers are reproducible for a given DB, but can shift when the
+DB gains or loses current PDF handbooks (the width changes at 10, 100, ... documents).
+The original name is kept in studiengang_meta.json_datei_original and in the
+manifest CSV (json_datei_original / json_datei_neu).
+
+Only the files in --output are written; the input files in --json-dir stay untouched
+unless --in-place is given. With --in-place the original names are kept, because the
+script finds its inputs via the original names (derived from modulhandbuch.local_path).
+
 Usage
 -----
     python3 scripts/00_auswahl_modulhandbuecher.py \
@@ -246,11 +269,24 @@ def degree_level(degree: str | None, short: str | None) -> str | None:
 
 
 def json_name(row) -> str | None:
+    """Original name of the handbook JSON in --json-dir."""
     if row["source"] == "his" and row["his_id"]:
         return f"cid_{row['course_id']}_his_{row['his_id']}-modulliste.json"
     if row["local_path"]:
         return Path(row["local_path"]).stem + "-modulliste.json"
     return None
+
+
+def needs_dummy_id(row) -> bool:
+    return not (row["his_id"] or "").strip()
+
+
+def short_json_name(row, dummy_id: str | None) -> str:
+    """Short output name: cid_<cid>_his_<his_id>.json or cid_<cid>_doc_<his_id|d<n>>.json."""
+    cid, his_id = row["course_id"], (row["his_id"] or "").strip()
+    if row["source"] == "his" and his_id:
+        return f"cid_{cid}_his_{his_id}.json"
+    return f"cid_{cid}_doc_{his_id or dummy_id}.json"
 
 
 def year_of(label: str | None) -> int | None:
@@ -265,7 +301,10 @@ def build(args) -> int:
     db = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
     json_dir = Path(args.json_dir)
-    out_dir = json_dir if args.in_place else Path(args.out_dir)
+    out_dir = json_dir if args.in_place else Path(args.output)
+    if not args.in_place and out_dir.resolve() == json_dir.resolve():
+        sys.exit("ERROR: --output points to --json-dir. Input files are only modified "
+                 "with an explicit --in-place.")
     out_dir.mkdir(parents=True, exist_ok=True)
 
     sg = {r["course_id"]: r for r in db.execute("SELECT * FROM studiengang")}
@@ -285,6 +324,21 @@ def build(args) -> int:
     by_doc = defaultdict(list)
     for m in current:
         by_doc[m["url"]].append(m["course_id"])
+
+    # Output file names. Dummy IDs per document (URL), over ALL current handbooks
+    # (also those whose JSON is missing locally), so the numbering doesn't depend on
+    # which JSON files happen to be present.
+    # Zero-padded to the width of the highest number (d1..d8, d01..d15, d001..d121),
+    # like the chunk suffixes in 01_preprocess.py, so all names have the same length.
+    dummy_urls = list(dict.fromkeys(m["url"] for m in current if needs_dummy_id(m)))
+    width = len(str(len(dummy_urls)))
+    dummy_ids = {url: f"d{i:0{width}d}" for i, url in enumerate(dummy_urls, start=1)}
+    out_names = {}
+    for m in current:
+        out_names[m["id"]] = json_name(m) if args.in_place else short_json_name(m, dummy_ids.get(m["url"]))
+    dupes = [n for n, c in Counter(out_names.values()).items() if n and c > 1]
+    if dupes:
+        sys.exit(f"ERROR: ambiguous output file names: {dupes}")
 
     # Latest PO per programme
     def po_info(cid):
@@ -342,6 +396,7 @@ def build(args) -> int:
         cid = m["course_id"]
         s = sg[cid]
         fn = json_name(m)
+        fn_out = out_names[m["id"]]
         src = json_dir / fn if fn else None
         if not src or not src.exists():
             warnings.append(f"[{cid}] JSON missing: {fn}")
@@ -441,6 +496,8 @@ def build(args) -> int:
             "modulhandbuch_variante": m["variant"],
             "modulhandbuch_url": m["url"],
             "his_id": m["his_id"],
+            "json_datei": fn_out,
+            "json_datei_original": fn,
             "verbundstudium": bool(s["is_verbundstudium"]),
             "international": bool(s["is_international"]),
             "geteiltes_modulhandbuch_mit": [c for c in by_doc[m["url"]] if c != cid],
@@ -451,10 +508,11 @@ def build(args) -> int:
 
         new = {"studiengang": data.get("studiengang"), "studiengang_meta": meta}
         new.update({k: v for k, v in data.items() if k not in new})
-        (out_dir / fn).write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (out_dir / fn_out).write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
         manifest.append({
-            "json_datei": fn, "course_id": cid, "name": s["name"],
+            "json_datei_original": fn, "json_datei_neu": fn_out,
+            "course_id": cid, "name": s["name"],
             "fachbereich": fb, "standort": "; ".join(standort),
             "abschluss_kurz": short, "abschlussart": meta["abschlussart"],
             "po_modulhandbuch": po_mhb, "po_aktuell": p.get("label"),
@@ -473,12 +531,26 @@ def build(args) -> int:
         w.writeheader()
         w.writerows(manifest)
     (manifest_path.with_suffix(".txt")).write_text(
-        "\n".join(r["json_datei"] for r in manifest) + "\n", encoding="utf-8")
+        "\n".join(r["json_datei_neu"] for r in manifest) + "\n", encoding="utf-8")
 
     n_his = sum(r["quelle"] == "his" for r in manifest)
     print(f"{len(manifest)} current module handbooks enriched "
           f"({n_his} HISinOne, {len(manifest) - n_his} PDF) -> {out_dir}")
     print(f"Manifest: {manifest_path}")
+
+    # JSON files left over from earlier runs (old long names, programmes that are no
+    # longer current) would otherwise be picked up by 01_preprocess.py (-i <dir>).
+    if not args.in_place:
+        written = {r["json_datei_neu"] for r in manifest}
+        stale = sorted(p for p in out_dir.glob("*.json") if p.name not in written)
+        if stale and args.clean:
+            for p in stale:
+                p.unlink()
+            print(f"--clean: removed {len(stale)} JSON file(s) from earlier runs in {out_dir}")
+        elif stale:
+            warnings.append(f"{len(stale)} JSON file(s) in {out_dir} not part of this selection "
+                            f"(e.g. {stale[0].name}); 01_preprocess.py would process them too. "
+                            "Rerun with --clean to remove them.")
     no_mhb = [cid for cid, r in sg.items() if not r["is_expired"] and not any(x["is_default"] for x in mhb_all[cid])]
     if no_mhb:
         print("Active programmes without a module handbook: " + ", ".join(f"{c} {sg[c]['name']}" for c in no_mhb))
@@ -493,7 +565,10 @@ if __name__ == "__main__":
     ap.add_argument("--db", default="modules/studiengaenge.db", help="path to the SQLite database containing study programs and metadata")
     ap.add_argument("--json-dir", default="modules/json", help="directory containing JSON module files")
     ap.add_argument("-o", "--output", default="modules/selection", help="directory to write the selected module handbooks into")
-    ap.add_argument("--in-place", action="store_true", help="write into --json-dir instead of --output")
+    ap.add_argument("--in-place", action="store_true",
+                    help="write into --json-dir instead of --output (modifies the input files, keeps their original names)")
+    ap.add_argument("--clean", action="store_true",
+                    help="delete *.json files in --output that are not part of this selection (e.g. old long names); ignored with --in-place")
     ap.add_argument("--his-stand", default=None, help="date of the HISinOne snapshot (format: YYYY-MM-DD)")
     ap.add_argument("--manifest", default=None, help="CSV overview (default: <output>/aktuelle_modulhandbuecher.csv)")
     a = ap.parse_args()

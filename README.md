@@ -56,7 +56,7 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 
 | Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
 |------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen und Metadaten aus der Datenbank ergänzen                                                                                    |
+| `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen, Metadaten aus der Datenbank ergänzen und unter kurzem Namen speichern (`cid_<cid>_his_<his-id>.json` bzw. `cid_<cid>_doc_<his-id \| d<n>>.json`) |
 | `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
 | `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
 | `scripts/02_batch.py`                    | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                        |
@@ -326,6 +326,19 @@ Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk ge
 # Changelog
 
 ###########
+
+[18.11.26] `00_auswahl_modulhandbuecher.py`: kurze, einheitliche Dateinamen in `modules/selection/`
+(gegen zu lange Pfade unter Windows in den Folgeschritten):
+`cid_835_his_8016-modulliste.json` → `cid_835_his_8016.json`,
+`cid_256_doc_<Dokumentname>-modulliste.json` → `cid_256_doc_<his-id>.json` bzw. `cid_256_doc_d<n>.json`
+(laufende Nummer je Dokument, mit führenden Nullen auf die Stellenzahl der höchsten Nummer aufgefüllt,
+z.B. `d01`–`d38`; ein von mehreren Studiengängen geteiltes PDF erhält überall dasselbe `d<n>`).
+Originalname in `studiengang_meta.json_datei_original`; Manifest-CSV mit `json_datei_original` + `json_datei_neu`
+statt `json_datei`. Eingaben in `modules/json/` bleiben unverändert (außer mit `--in-place`, dann
+ohne Umbenennung). Neu: `--clean` entfernt alte JSONs aus dem Ausgabeordner. Fix: `-o/--output`
+wurde nicht ausgewertet (`AttributeError: ... 'out_dir'`).
+Achtung: Läufe in `output/` von vor der Umstellung tragen noch die langen Namen und passen damit nicht
+mehr ohne Weiteres zur neuen `modules/selection/` → für neue Auswertungen ab Schritt 1 neu laufen lassen.
 
 [17.11.26] Batch API: neues `scripts/02_batch.py` (submit/status/collect/cancel) und `run.py --batch`.
 Anfrageaufbau und Antwortprüfung von `02_process.py` nach `_common.py` verschoben, damit beide Wege

@@ -4,15 +4,27 @@ Zerlegt die Modullisten von Modulhandbüchern in Chunks und filtert die Einträg
 Die Modulliste-JSON-Datei hat die Struktur: 
 {
     "studiengang": ..., 
-    "modules": [...],
+    ...,
+    "modules": [
+        {"modulbezeichnung": "...", ...},
+        {"modulbezeichnung": "...", ...},
+        {...},
+        ...,
+        ],
     "modules_not_found": [...]
 }.
 
 Die Einträge der Liste "modules" werden nach einer Blacklist gefiltert, die Felder 
 "studiengang" und "verwendung_andere_studiengaenge" werden zu einem Array
-zusammengeführt. 
+zusammengeführt.
 
-Die Einträge in "modules_not_found" werden verworfen.
+Ausgabe: pro Chunk eine Datei <dir_out>/<basename>_c<n>of<N>.json. Dabei wird <n>
+mit führenden Nullen auf die Stellenzahl von <N> aufgefüllt (z.B. c3of9, c03of12,
+c003of312), damit alle Chunk-Dateien eines Modulhandbuchs gleich lange Namen haben
+und sich in jedem Dateimanager korrekt alphanumerisch sortieren.
+
+Die Einträge in "modules_not_found" werden nicht weiterverarbeitet, sondern nur
+nach <dir_out>/nf/<basename>_nf.json protokolliert.
 """
 
 import argparse
@@ -116,12 +128,26 @@ def merge_studiengaenge(module: dict) -> dict:
     return module
 
 
+def chunk_suffix(n: int, total: int) -> str:
+    """
+    Liefert das Dateinamen-Suffix für Chunk `n` von `total` im Format c<n>of<N>.
+
+    `n` wird mit führenden Nullen auf die Stellenzahl von `total` aufgefüllt:
+        chunk_suffix(3, 9)    -> "c3of9"
+        chunk_suffix(3, 12)   -> "c03of12"
+        chunk_suffix(3, 312)  -> "c003of312"
+    """
+    width = len(str(total))
+    return f"c{n:0{width}d}of{total}"
+
+
 def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST,
                              chunksize: int = CHUNKSIZE) -> None:
     """
-    Liest eine einzelne Modulliste-JSON-Datei ein und schreibt für Chunks von Modulen
-    in "modules" eine gefilterte JSON-Datei nach:
-        <dir_out>/<basename_ohne_endung>/chunk_<n>_of_<N>.json
+    Liest eine einzelne Modulliste-JSON-Datei ein und schreibt für jeden Chunk von
+    Modulen aus "modules" eine gefilterte JSON-Datei nach:
+        <dir_out>/<basename_ohne_endung>_c<n>of<N>.json
+    (<n> mit führenden Nullen auf die Stellenzahl von <N>, siehe chunk_suffix()).
     """
 
     with open(long_path(fp_in), "r", encoding="utf-8") as f:
@@ -132,15 +158,15 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
     modules_not_found = data.get("modules_not_found", [])
 
     basename = os.path.splitext(os.path.basename(fp_in))[0]
-    dir_not_found = os.path.join(dir_out, "_ohne_zuordnung")
+    dir_not_found = os.path.join(dir_out, "nf")
     os.makedirs(long_path(dir_out), exist_ok=True)
 
     print(f"[{basename}] Studiengang: {studiengang}")
 
-    chunks = (len(modules) + chunksize - 1) // chunksize  # Berechnung der Gesamtzahl der Chunks
+    chunks = (len(modules) + chunksize - 1) // chunksize  # Gesamtzahl der Chunks (= <N>)
     for chunk, i in enumerate(range(0, len(modules), chunksize), start=1):
         chunk_modules = modules[i:i + chunksize]
-        file_out = f"{basename}_chunk_{chunk}_of_{chunks}.json"
+        file_out = f"{basename}_{chunk_suffix(chunk, chunks)}.json"
         fp_out = os.path.abspath(os.path.join(dir_out, file_out))
 
         filtered_modules = [merge_studiengaenge(filter_module(m, blacklist)) for m in chunk_modules]
@@ -148,12 +174,12 @@ def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST
         with open(long_path(fp_out), "w", encoding="utf-8") as f_out:
             json.dump(filtered_modules, f_out, ensure_ascii=False, indent=2)
         
-        print(f"  -> Chunk {chunk} von {chunks} geschrieben nach: {dir_out}")
+        print(f"  -> Chunk {chunk} von {chunks} geschrieben nach: {os.path.join(dir_out, file_out)}")
 
     if modules_not_found:
         # optional: separat protokollieren, welche Module nicht gefunden wurden
         os.makedirs(long_path(dir_not_found), exist_ok=True)
-        fp_not_found = os.path.abspath(os.path.join(dir_not_found, f"{basename}_ohne_zuordnung.json"))
+        fp_not_found = os.path.abspath(os.path.join(dir_not_found, f"{basename}_nf.json"))
         with open(long_path(fp_not_found), "w", encoding="utf-8") as f_out:
             json.dump(modules_not_found, f_out, ensure_ascii=False, indent=2)
         print(f"  -> {len(modules_not_found)} nicht gefundene Module protokolliert in "
@@ -199,7 +225,8 @@ def parse_args() -> argparse.Namespace:
         dest="input_paths",
         nargs="+",
         default=[DIR_IN_DEFAULT],
-        help="Modulliste-JSON-Datei(en) und/oder Ordner damit",
+        help="Modulliste-JSON-Datei(en) und/oder Ordner damit."
+        f"Default: {os.path.relpath(DIR_IN_DEFAULT)}",
     )
     parser.add_argument(
         "-o", "--output",
