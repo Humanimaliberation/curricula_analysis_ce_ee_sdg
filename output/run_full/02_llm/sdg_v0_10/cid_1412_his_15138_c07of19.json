@@ -1,0 +1,257 @@
+[
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz",
+                "Ganzkörper- und Hand-Arm-Schwingungen"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie und Arbeitsschutz sind eigene Inhalte; die Qualifikationsziele verankern diesen Aspekt nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz (Ganzkörper- und Hand-Arm-Schwingungen)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie erstellen Funktionsstrukturen und Anforderungslisten, führen Auslegungs- und Nachweisberechnungen durch"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Auslegung um Kriterien zur ergonomischen Gestaltung und zur Begrenzung der Schwingungsbelastung; gewichte dafür den bestehenden Inhaltspunkt entsprechend. Erweitere das Qualifikationsziel um die Berücksichtigung dieser Kriterien, die fachlich zur Gestaltung und zum Arbeitsschutz mobiler Arbeitsmaschinen gehören.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Akustik und Optik sind physikalische Fachgegenstände; ein SDG-Gegenstand wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die verbindliche Vorgabe beschränkt Projekte auf Fertigungstechnik; ein SDG-Gegenstand ist nicht festgelegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Eine Aufgabe der Fertigungstechnik wird bearbeitet"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Bei der Vergabe können Projektaufgaben zur Verringerung des Energie- oder Materialeinsatzes in Fertigungsprozessen angeboten werden; der bestehende Aufgabenrahmen bleibt erhalten. Ressourceneffizienz ist ein fachlicher Gegenstand der Fertigungstechnik.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Reglerentwurf und -optimierung sind technische Gegenstände; Energieeffizienz ist in Inhalten und Qualifikationszielen nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Reglerentwurf und -realisierung, Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Beziehe den Energiebedarf als zusätzliches Kriterium in den Reglerentwurf und die Optimierung ein. Erweitere das Qualifikationsziel um die Auswahl und Dimensionierung unter Berücksichtigung der Energieeffizienz; diese ist ein fachlich relevantes Kriterium der Regelung technischer Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sicherheitssysteme von Robotern"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Sicherheitssysteme sind als eigener Inhalt genannt; die Qualifikationsziele verankern Robotersicherheit nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Spritzgießwerkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kunststoffe und Spritzgießtechnik werden behandelt; Kreislaufwirtschaft oder andere SDG-Gegenstände sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Strömungen, Pumpen und Auslegungsberechnungen sind Fachgegenstände; ein SDG-Zweck wie Energieeffizienz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pumpen und deren Kennlinien"
+                ],
+                "andock_qualifikationsziele": [
+                    "wählen passende Pumpen aus."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Pumpenauswahl um den Energiebedarf und die Effizienz im Betriebspunkt; gewichte dafür den bestehenden Inhaltspunkt um. Erweitere das Qualifikationsziel um diese Kriterien, die zur fachgerechten Auslegung von Pumpensystemen gehören.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Statik, Kräfte und Schnittgrößen werden behandelt; ein SDG-Gegenstand ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

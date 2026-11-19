@@ -1,0 +1,246 @@
+[
+    {
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme für das IoT",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT, Datenverarbeitung und Machine Learning sind als technische Fachgegenstände beschrieben, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT, Kommunikationstechnologien und Machine Learning sind technische Fachgegenstände, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Intelligente Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Optimierungskriterien für cyber-physische Systeme: Energieeffizienz"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist eigener Inhaltspunkt, aber in den Qualifikationszielen nicht spezifisch verankert; sie bildet nicht den Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierungskriterien für cyber-physische Systeme (Energieeffizienz, Echtzeitfähigkeit, …)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Vergleich des Energieverbrauchs verschiedener KI-Ausführungen und gewichte dafür andere Kriterien dieses Inhaltspunkts um. Energieeffizienz ist eine etablierte technische Größe bei cyber-physischen Systemen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Patentrecht (Container IT-Recht und Datenschutz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitnehmererfindungen, Verfahren und Vergütungsberechnung"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Arbeitnehmererfindungen und Vergütung betreffen Arbeitnehmerrechte; der Aspekt steht in Inhalten und Qualifikationszielen, ist aber nicht Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Arbeitnehmererfindungen - Verfahren und Vergütung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die Behandlung der Vergütung um den Schutz der Arbeitnehmerrechte und die Angemessenheit der Vergütung; dafür wird der Inhaltspunkt umgewichtet. Die rechtliche Vergütung von Arbeitnehmererfindungen gehört zum Fachkanon des Patentrechts.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Smart City (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Smart-City-Systeme und Lichttechnik sind beschrieben, aber ohne ausdrücklichen Bezug zu nachhaltiger Stadtentwicklung oder einem anderen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Die Rolle der Lichttechnik in Smart-City-Anwendungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die Betrachtung der Lichttechnik um Energiebedarf und Effizienz von Smart-City-Beleuchtung; andere Aspekte des Inhaltspunkts werden umgewichtet. Energieeffizienz ist eine etablierte technische Planungsgröße der Lichttechnik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Wissensbasierte Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Diagnose als Fallbeispiel wissensbasierter Systeme"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Diagnose wird nur als Fallbeispiel in den Qualifikationszielen genannt; ein eigener Lerngegenstand zu Gesundheit ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Algorithmen (Container)",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Angaben sind Platzhalter für die spätere Modulausgestaltung; verbindliche fachliche Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Anwendungsgebiete der Informatik (Container)",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Angaben sind Platzhalter für die spätere Modulausgestaltung; verbindliche fachliche Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Betriebswirtschaft (Container)",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Angaben sind Platzhalter für die spätere Modulausgestaltung; verbindliche fachliche Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Datenbanksysteme (Container)",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Angaben sind Platzhalter für die spätere Modulausgestaltung; verbindliche fachliche Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

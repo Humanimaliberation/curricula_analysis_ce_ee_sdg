@@ -1,0 +1,341 @@
+[
+    {
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automatisierung sowie Lean-Management, Just-in-Time und Kanban, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Automatisierungstechnik und Fertigung sind allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automatisierung, Digitalisierung und IoT, ohne eine CE-Strategie zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Industriesteuerungen und IoT-Infrastrukturen sind allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein CE-Bezug lässt sich nicht feststellen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein Bezug zur E&E-Industrie lässt sich nicht feststellen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "verlustarme Umformung zur Weiterleitung und Verteilung",
+                "Leistungs- und Energiebeziehungen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verlustarme Energieumformung wird in den Zielen genannt; die Inhalte behandeln Leistungs- und Energiebeziehungen, aber keine Effizienzkompetenz ausdrücklich.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Energiebeziehungen werden um Wirkungsgrad und Verluste elektrischer Maschinen ergänzt. Das Qualifikationsziel zur Auslegung wird um Energieeffizienz als Kriterium erweitert; sie gehört fachlich zur Auslegung elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "rotierende elektrische Maschinen",
+                "Gleichstrommaschine, Synchronmaschine und Asynchronmaschine",
+                "Betrieb als Generator und Motor",
+                "Elektrifizierung im Automobilbereich"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebe prägen Inhalte und Ziele; sie bilden den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieverbrauchsstrukturen analysieren",
+                "Abwärmenutzung und Koppelprozesse",
+                "Prozesswärme und Wärmerückgewinnung",
+                "Optimierte Druckluftsysteme und Alternativen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3,
+                9
+            ],
+            "begruendung": "Energieeffizienz, Abwärmenutzung und Energiemanagement sind in Inhalten und Zielen verankert; sie bestimmen den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Energieeffizienz in Produktionsbetrieben ist allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrräder, Motorräder und hybride Antriebe werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "moderne hybride Systeme mit Elektroantrieb",
+                "Antriebstechnik, Motoren und Getriebe"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektroantriebe sind als Teilaspekt in den Inhalten genannt; die Ziele verankern sie nicht ausdrücklich als eigenen Lerngegenstand.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Finite Elemente",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln FEM und Strukturmechanik, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "FEM und Strukturmechanik sind maschinenbaulich beschrieben; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verfahren guter Energieausnutzung",
+                "Fachgerechte Beurteilung, Auswahl und Einsatz der Fügetechnologien"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energieausnutzung wird in den Inhalten als eigener Aspekt genannt; die Ziele verankern die Beurteilung von Fügeverfahren, nicht ausdrücklich deren Energieeffizienz.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verfahren guter Energieausnutzung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einsatzmöglichkeit von Fügeverfahren beurteilt werden können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung von Fügeverfahren wird um ihren Energiebedarf und ihre Energieeffizienz ergänzt. Das Qualifikationsziel wird um dieses Bewertungskriterium erweitert; Energieeinsatz ist ein fachliches Kriterium bei der Auswahl von Fertigungsverfahren.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fügeverfahren und Schweißtechnik sind allgemein für verschiedene Branchen behandelt; E&E-Produkte oder -Prozesse werden nicht genannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Leichtbaus",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leichtbau und Werkstoffauswahl sind behandelt, aber Materialeinsatz als Kreislaufstrategie oder eine andere CE-Strategie nicht.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Allgemeine Anforderungen an Leichtbauwerkstoffe und Kriterien für deren Auswahl"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für Leichtbau-Komponenten vornehmen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl wird um Rezyklatanteil und Recyclingfähigkeit ergänzt; andere Auswahlkriterien werden entsprechend umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Werkstoffauswahl gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Leichtbauwerkstoffe und -konstruktionen werden allgemein behandelt; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Konstruktionsmethoden, Festigkeit und Maschinenelemente sind behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Konstruktion und Maschinenelemente sind allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,290 @@
+[
+    {
+        "modulbezeichnung": "Betriebssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Betriebssysteme und technische Anwendungen werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Echtzeitsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Echtzeitsteuerungen und Echtzeitanwendungen",
+                "Echtzeitbetriebssystem freeRTOS",
+                "Interrupts und Treiber"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Echtzeitsteuerungen, Treiber und freeRTOS sind fachliche Gegenstände; Ziele verankern Echtzeitprogrammierung und Anwendungen. Sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf von Schaltnetzen mit VHDL"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie leiten geeignete Anforderungen ab"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Entwurfsanforderungen werden um die Energieeffizienz digitaler Logik ergänzt; andere Aspekte werden innerhalb des Inhaltspunkts umgewichtet. Das Ziel, Anforderungen abzuleiten, wird um den Energiebedarf als Kriterium erweitert – Energieeffizienz gehört zur fachlichen Bewertung digitaler Schaltungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklung von Zieldesigns mit VHDL",
+                "programmierbare Logikblöcke",
+                "PLDs, CPLDs, FPGAs, ASICs"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "VHDL-Entwurf, FPGA/ASIC und rekonfigurierbare Logik stehen in Inhalten und Zielen; sie bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ausgewählte Protokolle und Standards: RPC, MQTT, CoAP, LoRaWAN, IEEE 802.15.4, ZigBee, Bluetooth LE, Z-Wave, 6LoWPAN."
+                ],
+                "andock_qualifikationsziele": [
+                    "Technologien und Protokolle anhand Ihrer Eigenschaften zu beurteilen, auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Protokollauswahl wird um den Energiebedarf ergänzt; andere Eigenschaften werden innerhalb des Inhaltspunkts umgewichtet. Das Ziel, Technologien und Protokolle auszuwählen, wird um Energieeffizienz als Kriterium erweitert – Energiebedarf ist ein fachliches Auswahlkriterium für IoT-Kommunikation.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Internet of Things und eingebettete Sensornetze",
+                "IoT-Plattformen (Hardware/Software)",
+                "Kommunikationsprotokolle und Standards"
+            ],
+            "fachgebiete": [
+                7,
+                8,
+                12
+            ],
+            "begruendung": "IoT, Sensornetze, Plattformen und Protokolle stehen in Inhalten und Zielen; sie bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Eignungs- und Orientierungspraktikum",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die verbindlichen Vorgaben betreffen schulische Praxis und Reflexion, nicht Kreislaufwirtschaft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die verbindlichen Vorgaben betreffen schulische Praxis und Reflexion; ein E&E-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Marketing 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Marketing und Produktpolitik werden allgemein behandelt; eine Kreislaufstrategie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Marketing, Produktpolitik und Vertrieb werden allgemein behandelt; E&E-Produkte oder -Märkte sind nicht genannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Lehrer/in am Berufskolleg",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln den Lehrerberuf, ohne Kreislaufstrategien zu nennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Angaben betreffen den Arbeitsplatz Schule und den Lehrerberuf; ein Bezug zur E&E-Industrie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Präsentationstechniken",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Präsentationen fachbezogener Inhalte werden behandelt, aber kein Bezug zu E&E-Produkten oder -Prozessen ist ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Softskills",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Teamarbeit und fachbezogene Kommunikation werden behandelt; konkrete Bezüge zur E&E-Industrie fehlen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

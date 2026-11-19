@@ -1,0 +1,321 @@
+[
+    {
+        "modulbezeichnung": "Regenerative Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln erneuerbare Energiequellen und deren Nutzung, aber keine CE-Strategie; Energieerzeugung allein ist kein R10-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Technische Umsetzung regenerativer Energien in Energieversorgungssystemen",
+                "Theoretische Grundlagen und praktische Anwendungen erneuerbarer Energiequellen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Erneuerbare Energiequellen und ihre technische Nutzung in Energieversorgungssystemen stehen in Inhalten und Zielen; sie prägen das Modul, fachübergreifende Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Gebäudeanlagen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Planung und Berechnung von Niederspannungselektroanlagen im Gebäude",
+                "Stromversorgungssysteme und elektrische Anlagen in Gebäuden",
+                "Elektrische Komponenten, Schutzmaßnahmen und Prüfungen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Planung, Aufbau und Prüfung elektrischer Gebäudeanlagen sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt; eine fachübergreifende Ausrichtung ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Bedarfsgerecht und energieeffizient steuern und regeln"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Steuerung ist als Zielkompetenz genannt, aber nicht in den Inhalten ausgeführt; sie ist kein Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dokumentation von Gebäudeautomatisierungssystemen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Gewichte den Inhaltspunkt um energieeffiziente, bedarfsgerechte Regelstrategien für technische Gebäudeanlagen um. Energieeffiziente Gebäudeautomation gehört fachlich zur Auslegung und Anwendung solcher Systeme.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gebäudeautomatisierungssysteme und Automationspyramide",
+                "Sensoren, Aktoren und zugehörige Regler",
+                "BACnet, KNX, DALI, DMX und IP-Technologien"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Automationssysteme, Kommunikationsverfahren sowie Sensoren und Aktoren sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt; keine fachübergreifende Ausrichtung ist ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Kommunikationssysteme in Gebäuden, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationssysteme und technische Anforderungen im Gebäude",
+                "Drahtgebundene und drahtlose Kommunikationssysteme",
+                "Protokolle, Bussysteme und Funktechnologien"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationssysteme, Protokolle und Funktechnologien sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt; eine fachübergreifende Ausrichtung ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "App-Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln App-Entwicklung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "App-Entwicklung für mobile Endgeräte ist allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Datenbanken",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Datenbankentwurf und -auswertung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Datenbankentwurf, SQL und Datenauswertung sind allgemein und ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Softwaresicherheit und Kryptografie, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Sicherheit wird für Softwaresysteme behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Künstliche Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Machine Learning und IoT-Cloud-Plattformen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IoT und Cloud-Plattformen werden allgemein genannt; ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Lern- und Arbeitsprozesse eigenständig und nachhaltig gestalten"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltige Arbeitsprozesse werden nur allgemein in den Zielen genannt; eine R-Strategie oder ein fachlicher CE-Bezug ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareentwicklung und -qualitätssicherung sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Webtechnologie 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Webtechnologien und Datenbankanwendungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Webtechnologien und webbasierte Datenbankanwendungen sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

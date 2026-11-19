@@ -1,0 +1,327 @@
+[
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine CE-Strategie; Energieeffizienz wird dort nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Der Reglerentwurf und -realisierung, Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Optimierung von Regelkreisen kann um den Energiebedarf als Kriterium ergänzt werden. Das Qualifikationsziel zur Auswahl und Dimensionierung von Reglern wird um Energieeffizienz erweitert; Regelkreisoptimierung und Effizienz gehören fachlich zur Regelungstechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Modellbildung technischer Regelstrecken",
+                "Reglerentwurf, Simulation und Umsetzung mit SPS-System"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelung und Umsetzung an realen Regelstrecken sind in Inhalten und Zielen verankert. Sie prägen das fachspezifische Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Steuerungs- und regelungstechnische Umsetzung von Bewegungen",
+                "Lageregelung von Industrierobotern"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Steuerungs- und Regelungstechnik steht in Inhalten und Zielen; sie ist ein Teil des breiter angelegten Robotikmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spritzgießwerkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kunststoffe und Werkzeugbau werden behandelt, aber keine CE-Strategie oder Kreislaufwirkung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffverarbeitung und Werkzeugbau sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Pumpen, Energiegleichungen und Strömungsmessung werden behandelt; eine CE-Strategie wie Energieeffizienz ist nicht ausdrücklich verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pumpen und deren Kennlinien"
+                ],
+                "andock_qualifikationsziele": [
+                    "wählen passende Pumpen aus."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Pumpenauswahl kann um den Energiebedarf im Betrieb ergänzt werden. Das Qualifikationsziel zur Pumpenauswahl wird um Energieeffizienz als Kriterium erweitert; Wirkungsgrad und energieeffiziente Pumpenauslegung gehören fachlich zur Strömungsmechanik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte behandeln allgemeine Strömungsmechanik und Pumpen, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Statik, Kräfte und Schnittgrößen werden behandelt; eine CE-Strategie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele betreffen allgemeine Statik und Bauteilbeanspruchung, ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Festigkeitslehre, Dimensionierung und Energie werden behandelt; Rohstoff- oder Energieeinsatz als CE-Ziel ist nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele beziehen sich auf allgemeine mechanische Bauteile und Bewegungen, nicht auf E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Festigkeitslehre, Getriebekinematik und Schwingungen werden behandelt; eine CE-Strategie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele behandeln allgemeine Mechanik und Schwingungslehre, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Thermodynamik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Isentroper Wirkungsgrad",
+                "Zusammenhang des 2. Hauptsatzes mit der Effizienz von Prozessen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Prozesseffizienz ist in Inhalten und Zielen verankert; sie ist Teil, aber nicht Kern der allgemeinen Thermodynamik.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thermodynamische Systeme und Prozesse sind allgemein beschrieben; ein Bezug zur E&E-Industrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Abwasserreinigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verständnis zur nachhaltigen Abwasserbehandlung",
+                "Verfahren zur kommunalen und industriellen Abwasserbehandlung"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltige Abwasserbehandlung ist als Ziel genannt, aber ohne Bezug zu einer R-Strategie oder deren Bewertung.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "gängigen Verfahren zur kommunalen und industriellen Abwasserbehandlung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Abwasserbehandlung kann um die Wiederverwendung aufbereiteten Wassers als Ressource ergänzt werden; dafür wird der Inhaltspunkt umgewichtet. Wasserwiederverwendung in der Verfahrenstechnik ist eine fachübliche Ressourceneffizienzmaßnahme.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kommunale und industrielle Abwasserbehandlung ist beschrieben, jedoch ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Schwammstadt",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltige Regenwasserbewirtschaftung",
+                "Nachhaltiges Gestalten urbaner Räume"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit und Klimaanpassung sind genannt; Regenwasserbewirtschaftung und natürliche Wasserkreisläufe begründen hier keinen CE-Bezug.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Regenwasserbewirtschaftung und Stadtgestaltung ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

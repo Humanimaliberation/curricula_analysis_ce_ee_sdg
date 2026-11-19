@@ -1,0 +1,353 @@
+[
+    {
+        "modulbezeichnung": "Marketing: Strategien und Instrumente",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeit als wichtiges Leitprinzip im Marketing",
+                "Nachhaltigkeit in allen Marketingbereichen verankert"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird allgemein genannt, ohne eine R-Strategie zu behandeln; sie ist Inhalt und Ziel, aber kein Kern des Moduls.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "anhand von praktischen Unternehmenssituationen untersucht und diskutiert"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein bestehendes Unternehmensbeispiel durch Marketing für ein reparierbares Produkt oder ein Wiederverwendungsangebot ersetzen. Das veranschaulicht zirkuläre Angebote als Gegenstand der Marketingpraxis.",
+                "r_strategien": [
+                    3,
+                    4
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Marketing allgemein, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Software-Lebenszyklus und Wartung betreffen Softwareentwicklung; eine R-Strategie wird in Inhalten oder Zielen nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareentwicklung wird allgemein behandelt; ein Bezug zu E&E-Produkten, Komponenten oder Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Personalmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Angaben betreffen Personalmanagement und soziale Nachhaltigkeit, nicht eine R-Strategie der Kreislaufwirtschaft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Personalmanagement ohne Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themen und Fragestellungen werden individuell gewählt; verbindliche CE-Vorgaben oder Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fragestellungen sind individuell; verbindliche Vorgaben mit E&E-Bezug oder entsprechende Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsanalyse und Bauteilauswahl sind fachliche Gegenstände, behandeln aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Hochfrequente Eigenschaften von Transistoren"
+                ],
+                "andock_qualifikationsziele": [
+                    "geeignete Bauelemente und Komponenten auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl hochfrequenter Bauelemente um Energiebedarf und Verlustleistung als Kriterien ergänzen. Das Qualifikationsziel zur Komponentenauswahl wird entsprechend erweitert; Effizienz ist ein fachübliches Auslegungskriterium elektronischer Schaltungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hochfrequente Eigenschaften von Transistoren",
+                "Operationsverstärker-Schaltungen und Filter",
+                "Schaltungen berechnen, analysieren und simulieren",
+                "Komponenten für hochfrequente Schaltungen auswählen"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Schaltungstechnik und Hochfrequenzschaltungen stehen in Inhalten und Zielen; sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen keine R-Strategie; die Angaben zu Energiebeispielen stehen außerhalb dieser Bewertungsgrundlage.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Laplace-Transformation mit Anwendungen in der Systemtheorie",
+                "Fourier-Methoden und Abtasttheorem",
+                "Themen der Informations- und Kommunikationstechnik"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Systemtheorie sowie Signal- und Kommunikationsmethoden sind in Inhalten und Zielen verankert, bilden aber nicht den Kern des Mathematikmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Antennendesign und Simulation sind fachliche Gegenstände; eine R-Strategie wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Antennenentwicklung und 3D-EM-Feldsimulation",
+                "Antennenstrukturen entwerfen und optimieren",
+                "Anwendungen in Mobilfunk und Radartechnik",
+                "Antennentypen, Ausbreitungseffekte und Messverfahren"
+            ],
+            "fachgebiete": [
+                7,
+                10
+            ],
+            "begruendung": "Antennenentwicklung, EM-Simulation und Kommunikationsanwendungen prägen Inhalte und Ziele sowie die Gesamtausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Signalverarbeitung, Filterentwurf und Implementierungsaufwand werden behandelt, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zeitdiskrete Signale und digitale Systeme",
+                "Digitale Filter entwerfen, simulieren und realisieren",
+                "A/D- und D/A-Wandlung",
+                "Abtastung und Quantisierung einschätzen"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung und Filtertechnik sind in Inhalten und Zielen verankert und bestimmen die fachliche Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsoptimierung und Hardwareentwurf sind fachliche Gegenstände; Materialeinsatz oder Energieeffizienz werden nicht als R-Strategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitale Logikschaltungen entwerfen und analysieren",
+                "VHDL und EDA-Tools für digitale Systeme",
+                "FPGA/CPLD implementieren und Hardware testen",
+                "Schaltungsentwurf simulieren und verifizieren"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Digitale Schaltungstechnik und Hardwareentwurf sind in Inhalten und Zielen verankert und prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Bauelemente und Schaltungen, aber keine R-Strategie; ergänzende Nachhaltigkeitsangaben sind hier nicht maßgeblich.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Arbeitspunkteinstellung und Stabilitätsbetrachtungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Schaltungskomponenten für verschiedene Anwendungen auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Auswahl von Schaltungskomponenten und der Arbeitspunkteinstellung den Energiebedarf als Kriterium aufnehmen. Das bestehende Qualifikationsziel wird um Energieeffizienz erweitert; Verlust- und Verbrauchsbetrachtungen gehören zur fachlichen Schaltungsauslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Dioden, Transistoren und Operationsverstärker",
+                "Grundschaltungen und Schaltungskomponenten auswählen",
+                "Leistungselektronik, Gleichrichter und Schaltnetzteile",
+                "Methoden der Platinenfertigung kennenlernen"
+            ],
+            "fachgebiete": [
+                1,
+                3,
+                4,
+                11
+            ],
+            "begruendung": "Elektronische Bauelemente, Schaltungen und Leistungselektronik prägen Inhalte und Ziele; Platinenfertigung ergänzt den fachlichen Bezug.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

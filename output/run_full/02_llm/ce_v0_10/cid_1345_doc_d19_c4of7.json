@@ -1,0 +1,340 @@
+[
+    {
+        "modulbezeichnung": "Produktionsmittel",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Effiziente und moderne Antriebe in Produktionsmaschinen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Effiziente Antriebe sind eigener Inhaltspunkt, aber nicht ausdrücklich in den Zielen verankert; der CE-Aspekt bildet nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Effiziente und moderne Antriebe in Produktionsmaschinen"
+                ],
+                "andock_qualifikationsziele": [
+                    "neue Produktionsanlagen und Fertigungsketten zu planen und auszulegen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Auslegung von Produktionsanlagen um die Energieeffizienz ihrer Antriebe und gewichte dafür den bestehenden Inhaltspunkt um. Das Lernziel zur Planung und Auslegung wird um Energieeffizienz als Kriterium erweitert; energieeffiziente Antriebe gehören zur fachlichen Auslegung von Produktionsmitteln.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Produktionsmittel und Fertigungsverfahren ohne spezifischen Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wieder- und Weiterverwendung"
+            ],
+            "r_strategien": [
+                3
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wieder- und Weiterverwendung ist als Inhaltspunkt genannt, aber nicht in den Zielen verankert; ein Kompetenzfeld ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsprozesse werden allgemein behandelt; ein Bezug zu Produkten, Komponenten oder Prozessen der Elektro- und Elektronikindustrie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Rationeller Energieeinsatz im Betrieb",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energie- und Stoffstromanalysen",
+                "Energieeinsatz im Unternehmen optimieren",
+                "Industrielle Prozesswärme und Pinch-Point-Methode",
+                "Energie- und Umweltmanagementsysteme"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3,
+                9
+            ],
+            "begruendung": "Energieoptimierung und Energiemanagement sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt; sie bleiben auf betriebliche Energieeffizienz ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Energieversorgung und Antriebe werden allgemein industriell behandelt, ohne spezifischen Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Vernetzte Automatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln vernetzte Automatisierung und wirtschaftliche Aspekte, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Vernetzung von Automatisierungssystemen",
+                "Echtzeitkommunikation",
+                "Feldbuskonzepte",
+                "Cyberphysikalische Systeme"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Vernetzung, Echtzeitkommunikation und Systementwürfe prägen Inhalte und Ziele; der Kern ist technische Kommunikation und Automatisierung.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Entrepreneurship - Gründung und Unternehmensnachfolge",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Geschäftsmodelle und produzierende Unternehmen werden behandelt, jedoch ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Existenzgründung in produzierenden Unternehmen"
+                ],
+                "andock_qualifikationsziele": [
+                    "identifizieren und differenzieren unterschiedliche Geschäftsmodellkomponenten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze Gründungsbeispiele um zirkuläre Geschäftsmodelle, etwa Produkt-als-Dienstleistung und gemeinschaftliche Nutzung, und gewichte dafür den bestehenden Anwendungskontext um. Das Lernziel zu Geschäftsmodellkomponenten wird um deren zirkuläre Ausgestaltung erweitert; Geschäftsmodelle gehören zum fachlichen Kern von Entrepreneurship.",
+                "r_strategien": [
+                    1
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Gründungen in produzierenden Unternehmen werden allgemein behandelt; ein spezifischer Bezug zur Elektro- und Elektronikindustrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Entwicklung von Berechnungswerkzeugen in der Umformtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Simulationsprogramme und Umformprozesse, ohne eine Kreislaufstrategie zu adressieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Umformtechnik und Berechnungswerkzeuge werden ohne spezifischen Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Form- und Lagetoleranzen / Geometrische Produktspezifikationen (GPS)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Tolerierung, Normen und Austausch von Werkstückdaten werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Geometrische Produktspezifikationen werden allgemein für technische Werkstücke behandelt, ohne E&E-spezifischen Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gießereitechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Gusswerkstoffe und Gießverfahren sind eigene Lerngegenstände, aber Rohstoffeinsatz, Wiederverwendung und Verwertung werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gusswerkstoffe (Eisen- und Nichteisen-Gusswerkstoffe)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um den Einsatz von Sekundärmetallen und Rezyklaten; gewichte dafür den bestehenden Werkstoffinhalt um. Der Einsatz von Sekundärmetallen ist ein fachlich einschlägiger Aspekt der Werkstoff- und Gießereitechnik.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Gießverfahren und Gussteile werden branchenübergreifend behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Industriekommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kommunikationstechnik, Sicherheit und industrielle Anwendungen werden behandelt, ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationstechnik in der industriellen Produktion",
+                "Sensor-Aktor Kommunikation",
+                "Feldbus-Systeme",
+                "Industrial Ethernet"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Industrielle Kommunikationsverfahren, Feldbusse und Systementwürfe sind in Inhalten und Zielen verankert und bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Innovationsprozesse, Produktmanagement und Marktbezug werden allgemein behandelt, ohne erkennbare Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Innovationsprozesse und Produktmanagement werden branchenübergreifend behandelt, ohne spezifischen Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

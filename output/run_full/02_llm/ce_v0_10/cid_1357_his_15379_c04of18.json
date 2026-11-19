@@ -1,0 +1,359 @@
+[
+    {
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Keine verbindliche Themenvorgabe mit CE-Bezug; individuelle Seminarthemen bleiben unberücksichtigt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "vorgegebenes, aktuelles Gebiet der Elektrotechnik",
+                "Thema in einem Fachvortrag präsentieren"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Der elektrotechnische Themenrahmen ist verbindlich, konkrete E&E-Fachgebiete sind aber offen; eine spezifische technische Kompetenz ist nicht festgelegt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrotechnische Grundlagen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse linearer Gleich- und Wechselstromschaltungen",
+                "elektrische Systeme analytisch durchdringen",
+                "elektrische und magnetische Felder berechnen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrotechnische Grundlagen und Schaltungsanalyse sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Analyseverfahren; eine Kreislaufstrategie ist nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Wechselstrom- und Drehstromschaltungen analysieren",
+                "Wellenausbreitung auf Leitungen",
+                "Leitungstheorie und Zweitortheorie"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Wechselstrom- und Leitungstheorie sind in Inhalten und Zielen verankert und bilden den fachlichen Kern; der Bezug ist elektrotechnisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Hochfrequenztechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Hochfrequenzschaltungen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "hochfrequente Eigenschaften von Transistoren",
+                "Operationsverstärker-Schaltungen",
+                "Filter, Oszillatoren, Phasenregelkreise und Mischer",
+                "hochfrequente Schaltungen auswählen und analysieren"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Hochfrequenzschaltungen und ihre Analyse sind in Inhalten und Zielen verankert und bestimmen die Ausrichtung des Moduls; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kommunikationsnetze 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Kommunikationsnetze, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Übertragungseigenschaften typischer Netzwerktechnologien beurteilen",
+                "Industriekommunikation und Feldbus-Systeme",
+                "Kommunikationsnetze und schichtbasierte Kommunikation"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Kommunikationstechnik und Industriekommunikation sind in Inhalten und Zielen verankert; sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik und Automatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Systeme autonomer, energieeffizienter und nachhaltiger gestalten",
+                "Konzeption und Realisierung moderner Sensorsysteme"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Systemgestaltung steht in den Zielen, aber nicht ausdrücklich in den Inhalten; Nachhaltigkeit ist kein Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Auswahl geeigneter Sensoren und Aktoren",
+                "Sensoren in komplexe Netzwerkstrukturen integrieren",
+                "Konzeption und Realisierung moderner Sensorsysteme",
+                "industrielle Automatisierung und Smart Systems"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Sensorik und Automatisierung sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug ist technisch und fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Aluminiumwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Werkstoffauswahl und Bewertung unter Nachhaltigkeitsaspekten"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeitsaspekte werden in den Zielen genannt, aber keiner R-Strategie zugeordnet; konkrete Kreislaufstrategien fehlen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bedeutung der Aluminiumwerkstoffe, Herstellung von Aluminium"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffbewertung kann um den Einsatz von Sekundäraluminium und die Recyclingfähigkeit erweitert werden. Die bestehende Bewertungskompetenz wird um diese Kriterien ergänzt; Rezyklateinsatz und Recycling gehören fachlich zur Aluminiumwerkstoffkunde.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Aluminiumwerkstoffe allgemein, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Windkraftanlagen: Leistung, Leistungsfaktor, Wirkungsgrad",
+                "Pumpenkennlinie und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade werden in den Inhalten behandelt, aber nicht in den Zielen verankert; eine Kompetenz zur Effizienzgestaltung ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Windkraftanlagen und Strömungsmaschinen sind behandelt, jedoch ohne dokumentierten Bezug zu elektrischen oder elektronischen Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrade",
+                "Hydraulische Leistungsermittlung an Prüfständen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade stehen in den Inhalten, aber nicht ausdrücklich in den Zielen; eine Effizienzkompetenz ist nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektrische Antriebe als Lösungsalternative",
+                "Elektrische Pressen",
+                "Servoantriebe in Pressen",
+                "elektrische Lösungen vergleichen und auswählen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe werden in Inhalten und Zielen als Lösungsoption behandelt, sind aber nicht der Kern des überwiegend antriebsvergleichenden Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "thermische Abfallverwertung"
+            ],
+            "r_strategien": [
+                9
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Thermische Abfallverwertung klingt als aktuelles Sonderthema an; sie ist weder in den Zielen verankert noch ein Modulschwerpunkt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Arbeitsschutz, Umweltschutz und Sicherheit allgemein, ohne spezifischen E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

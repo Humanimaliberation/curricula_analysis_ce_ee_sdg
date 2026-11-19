@@ -1,0 +1,283 @@
+[
+    {
+        "modulbezeichnung": "Konstruktionselemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Konstruktion, Festigkeit und Kosten, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Achsen und Wellen (Gestaltung und Dimensionierung)"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Konstruktionen nach wirtschaftlichen und technisch machbaren Kriterien entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Gestaltung und Dimensionierung kann um Kriterien zur Lebensdauer und Reparierbarkeit ergänzt werden; das Qualifikationsziel wird um diese Kriterien erweitert. Langlebigkeit und Instandhaltbarkeit gehören zur fachlichen Auslegung von Maschinenelementen.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte und Qualifikationsziele behandeln Maschinenelemente und deren Auslegung, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Dimensionierung von Wälz- und Gleitlager"
+                ],
+                "andock_qualifikationsziele": [
+                    "nach wirtschaftlichen und technisch machbaren Kriterien entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Lagerdimensionierung können Lebensdauer und Instandhaltbarkeit als zusätzliche Auslegungskriterien berücksichtigt werden; das Qualifikationsziel wird um diese Kriterien erweitert. Lebensdauer- und Wartungsanforderungen sind fachliche Kriterien der Maschinenelementauslegung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Leichtbau, alternative Werkstoffe, Bionik und Produktbewertung sind genannt, aber kein bestimmter SDG-Gegenstand wird behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Methoden zum Entwerfen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Produktbewertungen nach DIN und VDI-Richtlinien ebenso durchzuführen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Produktbewertungen können um Kriterien zur Materialeffizienz und Recyclingfähigkeit ergänzt werden; das Qualifikationsziel wird um diese Kriterien erweitert. Solche Kriterien gehören zur fachlichen Bewertung und Gestaltung technischer Produkte.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ökologische Betrachtung der Verwendung von Kunststoffen",
+                "Nachhaltigkeitsbewertung nach energetischen, stofflichen und CO₂-Aspekten"
+            ],
+            "ziele": [
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                3
+            ],
+            "begruendung": "Die ökologische Verwendung von Kunststoffen und ihre Bewertung nach Energie-, Material- und CO₂-Aspekten sind in Inhalten und Qualifikationszielen verankert; sie prägen das Modul mit, bilden aber nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische Betrachtung der Verwendung von Kunststoffen"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die ökologische Betrachtung kann um Recyclingfähigkeit und stoffliche Verwertung ergänzt und die Bewertung im Qualifikationsziel um diese Kriterien erweitert werden. Recycling und Verwertung gehören zur fachlichen Beurteilung von Polymerwerkstoffen.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte und Qualifikationsziele behandeln mechatronische Systeme, Simulation und Automatisierung, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Servo-Antriebstechnik"
+                ],
+                "andock_qualifikationsziele": [
+                    "Simulationstechniken an, um den typischen mechatronischen Systementwurf nach dem V-Modell zu beherrschen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Simulation von Servo-Antrieben kann der Energiebedarf als Auslegungskriterium ergänzt und das Qualifikationsziel entsprechend erweitert werden. Energieeffiziente Antriebsauslegung gehört zur fachlichen Praxis der Mechatronik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine elektrische Messverfahren und deren Auswertung, ohne SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz",
+                "Ganzkörper- und Hand-Arm-Schwingungen"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Arbeitsschutz und gesundheitliche Belastungen durch Schwingungen sind als Inhalte genannt, aber nicht in den Qualifikationszielen verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ergonomie und Arbeitsschutz am Fahrerarbeitsplatz (Ganzkörper- und Hand-Arm-Schwingungen)"
+                ],
+                "andock_qualifikationsziele": [
+                    "führen Auslegungs- und Nachweisberechnungen durch"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung kann um die Bewertung von Schwingungsbelastung und Arbeitsschutz am Fahrerarbeitsplatz ergänzt werden; das Qualifikationsziel wird um diese Kriterien erweitert. Ergonomie und Schwingungsschutz gehören zur fachlichen Auslegung mobiler Arbeitsmaschinen.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energieformen, Energiespeicher sowie Energieverbrauch und -erzeugung werden als physikalische Grundlagen behandelt, ohne einen SDG-Gegenstand zu fokussieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Akustik und Schalldämmung sind physikalische Fachgegenstände; gesundheitliche Folgen von Lärm werden nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schalldämmung und -dämpfung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Behandlung von Schalldämmung und -dämpfung kann um den Bezug zu Lärmbelastung und gesundheitlichen Auswirkungen ergänzt werden; andere Aspekte dieses Inhaltspunkts werden dafür umgewichtet. Lärmschutz gehört zur fachlichen Anwendung technischer Akustik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die konkrete Fertigungsaufgabe ist nicht festgelegt; verbindliche Nachhaltigkeitsvorgaben oder Bewertungskriterien für alle Projekte sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

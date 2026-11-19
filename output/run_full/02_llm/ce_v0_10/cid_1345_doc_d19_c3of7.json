@@ -1,0 +1,336 @@
+[
+    {
+        "modulbezeichnung": "Getriebelehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Getriebe bezüglich Wirkungsgrad analysieren und konzipieren",
+                "Wirkungsgradbestimmung"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Wirkungsgrad ist in Inhalten und Zielen verankert; er betrifft die Getriebeauslegung, ist aber nicht der Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsgradbestimmung (Selbsthemmung)"
+                ],
+                "andock_qualifikationsziele": [
+                    "bezüglich Übersetzung und Wirkungsgrad analysieren und konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Wirkungsgradbetrachtung um die Verringerung von Betriebsverlusten bei der Getriebeauslegung ergänzen und gegenüber anderen Analyseaspekten umgewichten. Das Ziel wird um die Berücksichtigung der Energieeffizienz erweitert; Wirkungsgradoptimierung gehört fachlich zur Getriebeauslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Pkw-Stufenautomaten sind ein Anwendungsbeispiel; elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionsmethodik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "instandhaltungsgerechtes Konstruieren"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Instandhaltungsgerechtes Konstruieren ist als Entwicklungsleitregel in den Inhalten genannt; die Ziele verankern diesen Aspekt nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "instandhaltungsgerechtes Konstruieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden können diese Methoden zielgerichtet auswählen und anwenden."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Leitregel um reparaturgerechte Gestaltung, etwa zugängliche und austauschbare Komponenten, ergänzen und andere Aspekte dieses Inhaltspunkts umgewichten. Das Ziel wird um Reparierbarkeit als Auswahl- und Anwendungskriterium erweitert; Instandhaltungs- und Reparaturgerechtigkeit gehören fachlich zur Konstruktionsmethodik.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktentwicklungsprozesse und Konstruktionsmethoden sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Leichtbaukonstruktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "instandhaltungsgerechtes Gestalten",
+                "recyclinggerechtes Gestalten"
+            ],
+            "r_strategien": [
+                4,
+                8
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Instandhaltungs- und recyclinggerechtes Gestalten stehen in den Inhalten; die Ziele verankern die Anwendung der Gestaltungsregeln, aber CE bildet nicht den Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "recyclinggerechtes Gestalten"
+                ],
+                "andock_qualifikationsziele": [
+                    "an verschiedenen konkreten Fallbeispielen anwenden gelernt."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Recyclinggerechtes Gestalten anhand von Demontierbarkeit und sortenreiner Trennung konkretisieren und andere Aspekte dieses Inhaltspunkts umgewichten. Das Ziel wird um die Anwendung dieser Recyclingkriterien auf Fallbeispiele erweitert; sie gehören fachlich zur recyclinggerechten Konstruktion.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Gestaltungsregeln beziehen sich auf Produkte des Maschinenbaus; ein E&E-spezifischer Produkt- oder Prozessbezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Maschinendynamik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schwingungsanalyse, Isolation und Optimierung behandeln keinen ausgewiesenen CE-Aspekt; Energie- oder Ressourceneffizienz wird nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Maschinen und Anlagen sind allgemein Gegenstand; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Maschinendynamik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schwingungsverhalten, Auswuchten und Simulation behandeln keinen ausgewiesenen CE-Aspekt; Energie- oder Ressourceneffizienz wird nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Rotoren und Wellen werden als Maschinenteile behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Virtuelle Produktentwicklung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Virtuelle Hilfsmittel und Methoden zur Problemlösung werden allgemein behandelt; eine Kreislaufstrategie wird nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Rechnerunterstützte Entwicklungsprozesse und Methodenwerkzeuge sind allgemein beschrieben; ein E&E-spezifischer Bezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Beanspruchungs- und produktionsgerechte Werkstoffauswahl",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffauswahl, Produktionsprozesse und Kosten werden behandelt, aber kein Rohstoffeinsatz, Rezyklat oder anderer CE-Aspekt ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Methodik der Werkstoffauswahl im Entwicklungsprozess für Bauteile und Werkzeuge"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können im Werkstoffauswahlprozess produktionstechnische Belange vertreten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl um die Eignung von Rezyklaten und deren Verarbeitbarkeit ergänzen und andere Auswahlaspekte umgewichten. Das Ziel wird um Rezyklateignung als produktionstechnisches Kriterium erweitert; die Auswahl und Verarbeitung von Werkstoffen gehören fachlich zum Modul.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    1,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Werkstoff- und Produktionsauswahl beziehen sich allgemein auf Komponenten; ein spezifischer Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die verbindlichen Ziele betreffen digitale Produktion und Geschäftsmodelle; eine Kreislaufstrategie ist nicht als Vorgabe genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Projekte betreffen digitale Produktion und Automatisierung allgemein; ein E&E-spezifischer Produkt- oder Prozessbezug ist nicht festgelegt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Methoden der virtuellen Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umformprozesse werden simuliert und bewertet; eine Kreislaufstrategie oder Ressourceneffizienz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die behandelten Umform- und Schmiedeprozesse sind nicht auf E&E-Produkte oder deren Fertigung bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionscontrolling",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lean Production und Effizienz der Fertigung werden allgemein genannt; ein Bezug zu einer Kreislaufstrategie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionscontrolling und Kennzahlen beziehen sich auf produzierende Unternehmen allgemein; ein E&E-Branchenbezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

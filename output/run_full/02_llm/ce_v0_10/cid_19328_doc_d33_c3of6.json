@@ -1,0 +1,310 @@
+[
+    {
+        "modulbezeichnung": "Lernstrategien und Einführung in die Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Robotik wird allgemein eingeführt; konkrete E&E-Produkte, -Komponenten oder -Prozesse sind nicht benannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mathematik für Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Robotik dient als mathematischer Anwendungskontext; E&E-Produkte, -Komponenten oder -Prozesse sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mathematische Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne Bezug zu R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Behandelt werden allgemeine mathematische Grundlagen; ein Bezug zur E&E-Industrie ist nicht benannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz bezieht sich auf Softwaregestaltung; eine R-Strategie wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Funktionsweise, Aufbau und Programmierung von Mikrocontroller-Systemen",
+                "Aufbau und Funktionsweise von Prozessoren",
+                "Hardwareaufbau von Mikrocontroller-Systemen",
+                "Hardwarenahe Programmierung in C",
+                "Peripherieanschluss"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller und hardwarenahe Programmierung sind Inhalte und Ziele; sie bilden den Kern des Moduls, ohne fachübergreifende Anlage.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modellbildung und Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kostendruck und regulative Randbedingungen begründen keinen Bezug zu einer R-Strategie; CE-Aspekte fehlen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Beispiele aus der Schaltungsentwicklung und aus der Bauteilsimulation",
+                "In der Elektrotechnik: Transportprozesse",
+                "Schritte zur Schaltungsentwicklung: Design, Simulation, Layout"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Schaltungsentwicklung und Bauteilsimulation erscheinen in Inhalten und Zielen als Anwendungsbeispiele; sie sind nicht der Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modellierung und Regelung von Robotern 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Modellierung, Regelung und Navigation behandeln keine R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kinematik mobiler Roboter",
+                "Trajektorienfolgeregelung",
+                "Übersicht über Sensoren und Aktoren",
+                "Navigation mittels ROS 2"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Modellierung und Regelung mobiler Roboter sind in Inhalten und Zielen verankert; sie prägen das Modul mit, das auf Robotik fokussiert bleibt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modellierung und Regelung von Robotern 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Modellierung, Regelung und Testen von Roboterarmen behandeln keine R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kinematik von Roboterarmen",
+                "Dynamik von Roboterarmen",
+                "Bewegungsregelung für Roboterarme",
+                "Kraft- und Impedanzregelung"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Modellierung und Regelung von Roboterarmen sind in Inhalten und Zielen verankert; sie prägen das Modul mit, das auf Robotik fokussiert bleibt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Objektorientierte Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Allgemeine Programmierung und Softwareentwicklung behandeln keine R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "C++ und objektorientierte Programmierung sind allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1 - Mechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Arbeit, Energie und Leistung sind physikalische Grundlagen; Energieeffizienz als R-Strategie wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mechanik und Wärmelehre werden als allgemeine physikalische Grundlagen behandelt; ein E&E-Bezug ist nicht benannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2 - Schwingungen und Wellen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mechanische Schwingungen und Wellen behandeln keine R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Schwingungen und Wellen werden anhand mechanischer Systeme behandelt; E&E-Produkte, -Komponenten oder -Prozesse sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

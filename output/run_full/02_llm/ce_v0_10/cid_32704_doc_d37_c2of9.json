@@ -1,0 +1,329 @@
+[
+    {
+        "modulbezeichnung": "Elektrische Antriebe/Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Antriebe und Aktoren",
+                "Zugehörige Steuerungen und Ansteuerungen",
+                "Entwurf und Dimensionierung elektrischer Antriebe"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Elektrische Antriebe und zugehörige Steuerungen sind Inhalte und Ziele; sie prägen das Modul, das fachspezifisch bleibt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rekuperation in Leistungselektronik und Praktikum"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Rekuperation wird in den Inhalten genannt, aber nicht in den Zielen verankert; ein Handlungsfeld ist nicht belegt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Diskrete Halbleiter-Bauelemente und deren Anwendung",
+                "Einfache Schaltungen analysieren und dimensionieren",
+                "Leistungshalbleiter, Halb- und Vollbrücken",
+                "Pulsweitenmodulation und Rekuperation"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4
+            ],
+            "begruendung": "Halbleiter, Schaltungen und Leistungselektronik stehen in Inhalten und Zielen; sie prägen das fachspezifische Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein CE-Bezug ist nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein E&E-Bezug ist nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gleichstrom-, Synchron- und Asynchronmaschinen",
+                "Drehstromsysteme und Drehstromschaltungen",
+                "Betriebsverhalten von Gleich- und Wechselstrommaschinen"
+            ],
+            "fachgebiete": [
+                1,
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und grundlegende Elektrotechnik stehen in Inhalten und Zielen; sie prägen das fachspezifische Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialfluss und Fabrikplanung werden behandelt, aber keine R-Strategie oder Kreislaufdimension.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fabrikplanung ist branchenübergreifend beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerk, Reifen und Bremsen werden behandelt, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte betreffen mechanische Fahrwerkskomponenten; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Federung, Dämpfung und Lenkung werden behandelt, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte betreffen Fahrwerkskomponenten und deren Regelung; ein E&E-Bezug ist nicht ausdrücklich dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz von Fahrzeugantrieben"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energieeffizienz steht als Inhaltspunkt im Modul, aber nicht ausdrücklich in den Zielen; ein Handlungsfeld ist nicht belegt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Batterieelektrische Fahrzeugsysteme",
+                "Elektromotoren als Sekundärantriebe",
+                "Bewertung und Einordnung unterschiedlicher Antriebsstrategien"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Antriebe und batterieelektrische Systeme stehen in den Inhalten; die Ziele behandeln Antriebsalternativen allgemein.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bauteilauslegung und Optimierung werden behandelt, aber keine R-Strategie oder Kreislaufbewertung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die FEM-Anwendung ist allgemein auf Bauteile bezogen; ein E&E-Produkt- oder Prozessbezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungsverfahren für Metalle und Kunststoffe werden behandelt, aber keine R-Strategie oder Ressourceneffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fertigungsverfahren Kunststoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Verfahren der Fertigungstechnik bei der Gestaltung von Produkten einzubeziehen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Kunststoffverfahren werden um die Verarbeitung von Rezyklaten als Auswahlkriterium ergänzt; andere Aspekte des Inhaltspunkts werden umgewichtet. Das Ziel, Fertigungsverfahren in die Produktgestaltung einzubeziehen, wird um Rezyklatverarbeitung erweitert – eine fachübliche Anforderung der Kunststoffverarbeitung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    1,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fertigungsverfahren sind allgemein beschrieben; ein Bezug zu Elektronikfertigung oder E&E-Produkten fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

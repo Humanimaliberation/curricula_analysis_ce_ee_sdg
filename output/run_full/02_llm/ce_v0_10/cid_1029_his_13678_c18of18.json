@@ -1,0 +1,104 @@
+[
+    {
+        "modulbezeichnung": "Technik - Umwelt - Ökonomie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiemanagementsysteme und Energieeinsparung",
+                "Effizienz thermischer Kraftwerke",
+                "Umweltschonende Technologien und ihre wirtschaftlichen Aspekte"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energieeinsparung und Kraftwerkseffizienz sind Inhaltsthemen; die Ziele nennen nur umweltschonende Technologien allgemein. Kein CE-Kern; das Modul ist fachübergreifend angelegt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Umwandlung in elektrische Energie",
+                "Verteilung elektrischer Energie",
+                "Kommunikationstechnik für die Energiewirtschaft",
+                "Effizienz thermischer Kraftwerke",
+                "Regenerative Energietechniken"
+            ],
+            "fachgebiete": [
+                5,
+                7
+            ],
+            "begruendung": "Elektrische Energieumwandlung, -verteilung und Kommunikationstechnik für die Energiewirtschaft sind Inhalte; die Ziele bleiben allgemein-technisch. Kein E&E-Kern; das Modul ist fachübergreifend angelegt.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Vertiefungsseminar zur Nachhaltigkeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themen wechseln semesterweise; verbindliche CE-Inhalte oder Bewertungskriterien sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themen wechseln semesterweise; verbindliche Bezüge zur E&E-Industrie sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Wissenschaftliches Arbeiten mit KI",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ökologischer Fußabdruck von KI-Modellen",
+                "Ökologische Verantwortung und Ressourcenverbrauch von KI"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Ökologischer Fußabdruck und Ressourcenverbrauch von KI werden behandelt; eine R-Strategie ist nicht konkret benannt. Der Bezug ist kein Modulkernthema; fachübergreifende Aspekte werden angesprochen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "KI wird im wissenschaftlichen Arbeitsprozess behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

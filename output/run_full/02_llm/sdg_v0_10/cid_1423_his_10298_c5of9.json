@@ -1,0 +1,259 @@
+[
+    {
+        "modulbezeichnung": "Finite Elemente Methode",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln FEM und Berechnungen, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Maschinenelemente Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fertigungskonzepte und Lebensdauer von Maschinenelementen werden behandelt, aber kein SDG-Gegenstand ausdrücklich ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Entwurf nachhaltiger Produkte",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nachhaltiger Produktentwurf (Modultitel)"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Nachhaltigkeit wird im Titel allgemein genannt, ohne Bezug zu einem bestimmten SDG; Inhalte und Qualifikationsziele führen sie nicht aus.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "konstruktive Ausarbeitung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die konstruktive Ausarbeitung kann um Reparierbarkeit und Recyclingfähigkeit ergänzt und innerhalb des bestehenden Inhaltspunkts umgewichtet werden. Diese Kriterien gehören zur fachlichen Gestaltung nachhaltiger Produkte.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Betriebsfestigkeit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Lebensdauernachweise und Ermüdungsfestigkeit sind technische Gegenstände; ein SDG-Gegenstand wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ergonomie von manuellen Fertigungssystemen"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie behandelt Gesundheit und Arbeitsbedingungen als eigener Inhaltspunkt, ist aber nicht in den Qualifikationszielen verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ergonomie von manuellen Fertigungssystemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Maschinen für definierte Fertigungsaufgaben auswählen und spezifizieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergonomische Kriterien können bei der Auswahl und Spezifikation von Maschinen berücksichtigt werden. Das Qualifikationsziel wird um die Auswahl anhand ergonomischer Anforderungen erweitert; Ergonomie gehört zur fachlichen Gestaltung von Fertigungssystemen.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Lean, Verschwendungsarten und Produktionssteuerung sind dokumentiert, aber kein SDG-Gegenstand wird ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wichtige Elemente des technischen Systems (7 Arten der Verschwendung, 5s,"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die bestehenden Verschwendungsarten können um den Verbrauch von Material und Energie als Ressourceneffizienzaspekte ergänzt werden; innerhalb des Inhaltspunkts erfolgt eine Umgewichtung. Ressourceneffizienz ist ein fachlicher Bezugspunkt der Produktionsgestaltung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Digitalisierung, Datenauswertung und Predictive Maintenance sind behandelt, aber ohne dokumentierten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aufnahme und Auswertung von Fertigungsdaten"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein bestehender Fertigungsdatensatz kann durch Daten zum Energieverbrauch ersetzt werden, sodass die Auswertung Energieeffizienz in der Produktion veranschaulicht.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Automatisierung, Robotik und Fertigungssysteme werden behandelt, ohne einen SDG-Gegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsverfahren 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energie als Bewertungsaspekt für Fertigungsverfahren"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energie wird als Bewertungsaspekt genannt, bleibt aber hinsichtlich Energieeffizienz unspezifisch und ist nicht als eigener Lerngegenstand ausgewiesen.",
+            "bezug": 1,
+            "unsicher": true,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kosten, Qualität, Energie oder Zeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "mit Hilfe weiterer Aspekte (wie z.B. Kosten, Qualität, Energie oder Zeit) Einsatzmöglichkeiten bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung der Einsatzmöglichkeiten kann Energieeffizienz ausdrücklich als Kriterium aufnehmen. Das Qualifikationsziel wird entsprechend erweitert; Energieeffizienz ist ein fachlich relevantes Kriterium bei der Auswahl von Fertigungsverfahren.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Logistik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Logistikprozesse, Güterverkehr und Supply Chain Management sind beschrieben, aber ohne ausgewiesenen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,230 @@
+[
+    {
+        "modulbezeichnung": "Schlüsselkompetenzen für Führungskräfte",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Führung und Zusammenarbeit, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technikorientierte Unternehmen werden allgemein genannt; E&E-Produkte, -Komponenten oder -Prozesse sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitalisierung in Technik und Automatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Fallstudien, z. B. in der Instandhaltung"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Instandhaltung klingt nur als Fallstudienbeispiel an; in den Zielen ist sie nicht verankert und kein Modulschwerpunkt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Digitalisierung, IoT und Automatisierung sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kostenbewusstes Konstruieren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kosten- und Produktgestaltung sind zentral; eine R-Strategie wird weder in Inhalten noch Zielen behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bauweisen technischer Produkte"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Entwicklung neuer oder die Optimierung bestehender Produkte angehen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bauweisen technischer Produkte um demontage- und reparaturgerechte Gestaltung ergänzen und dafür innerhalb des Inhaltspunkts umgewichten. Das Ziel zur Produktentwicklung und -optimierung um Reparierbarkeit und Demontage erweitern; diese Kriterien gehören zur fachlichen Praxis der Produktkonstruktion.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Produktkonstruktion wird behandelt, aber ohne ausgewiesenen Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Nachhaltigkeit im Unternehmen mit Hilfe der Klimabilanz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourceneffizienz und CO2e-Reduktion in der Produktion",
+                "Kreislaufwirtschaft und Lebenszyklusanalyse bei Produktbewertungen",
+                "Entwicklung eines Kreislaufunternehmens",
+                "Optimierung der Klimabilanz eines Beispiel-Produktionsunternehmens"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                3,
+                8
+            ],
+            "begruendung": "Kreislaufwirtschaft steht in Inhalten und Zielen; Ressourceneffizienz wird ebenfalls als Ziel genannt. CE ist Teil des Moduls, aber nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwicklung eines Kreislaufunternehmens"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Entwicklung eines Kreislaufunternehmens um konkrete Materialkreisläufe und den Einsatz von Rezyklaten ergänzen; dafür den Inhaltspunkt umgewichten. Stoffkreisläufe und Rezyklate sind etablierte Gegenstände betrieblicher Kreislaufwirtschaft.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsunternehmen werden allgemein behandelt; E&E-Produkte, -Komponenten oder -Prozesse sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Unternehmensplanspiel General Management",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Forschung und Entwicklung: Technologie, Ökologie, Wertanalyse",
+                "Fertigung: ökologische Produktion"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Ökologie und ökologische Produktion werden genannt, aber ohne erkennbaren Bezug zu einer R-Strategie.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Planspiel behandelt allgemeine Unternehmensfunktionen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Unternehmensrecht",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeines Unternehmensrecht, aber keine CE-Regulierung oder R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Modul behandelt allgemeines Vertrags-, Arbeits-, Gesellschafts- und Compliance-Recht ohne E&E-Branchenbezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktlebenszyklen und Produktentwicklung werden behandelt, jedoch ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Innovations- und Produktmanagement sind branchenübergreifend beschrieben; ein Bezug zur E&E-Industrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

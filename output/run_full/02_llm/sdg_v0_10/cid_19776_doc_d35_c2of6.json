@@ -1,0 +1,267 @@
+[
+    {
+        "modulbezeichnung": "Immunologie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Immunologische Verfahren und Umweltwissenschaften werden genannt, aber kein Gegenstand eines SDGs behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "quantitative und spezielle Immunoassays"
+                ],
+                "andock_qualifikationsziele": [
+                    "Assayformate einschließlich Immunosensoren konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Immunoassays und Immunosensoren könnten auch für den Nachweis umweltrelevanter Schadstoffe konzipiert werden. Das bestehende Qualifikationsziel würde um diesen Anwendungskontext erweitert; immunologische Nachweisverfahren gehören zur fachlichen Grundlage.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Zellbiologie",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Zellkultivierung und künstliche Matrices sind fachliche Gegenstände, behandeln aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Molekularbiologie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Anwendungsgebiete in Diagnostik und Therapie"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Diagnostik und Therapie klingen als Anwendungsgebiete an; sie stehen nicht als eigener Lerngegenstand im Zentrum.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anwendungsgebiete in Diagnostik, Forschung und Therapie."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Als Anwendungsbeispiele können molekulare Diagnoseverfahren für Erkrankungen dienen. Sie vermitteln einen Gesundheitsbezug, ohne Inhalte oder Qualifikationsziele zu verändern; molekulare Diagnostik gehört zum Fachgebiet.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltanalytik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Analytik von Umweltproben und Beurteilung von Schadstoffbelastungen"
+            ],
+            "ziele": [
+                12
+            ],
+            "kompetenzfelder": [
+                1
+            ],
+            "begruendung": "Schadstoffbelastungen werden in den Qualifikationszielen beurteilt; Umweltproben und Summenparameter stehen in den Inhalten. Der SDG-Bezug prägt das Modul mit, ist aber nicht sein Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Summenparameter: BSB, CSB, TOC, DOC, AOX, EOX, POX, NMVOC und CKW."
+                ],
+                "andock_qualifikationsziele": [
+                    "Belastungen durch Schwermetalle, Anionen und organische Schadstoffe beurteilen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung von Schadstoffbelastungen kann um den Vergleich mit einschlägigen Umweltqualitätskriterien ergänzt werden. Das bestehende Qualifikationsziel würde um dieses Bewertungskriterium erweitert; solche Kriterien gehören zur fachlichen Umweltanalytik.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Messdatenerfassung / Messwertanalyse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Messung von Temperatur, Druck, Feuchte und pH-Wert behandelt keine SDG-Gegenstände; ein Nachhaltigkeitsbezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Prüfung von Medizinprodukten",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Biokompatibilitätsprüfung von Medizinprodukten",
+                "Folgen des Produkteinsatzes und biologische Wechselwirkungen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Biokompatibilität und Folgen des Produkteinsatzes betreffen Gesundheit und sind in Inhalten und Qualifikationszielen verankert; sie prägen das Modul mit, bilden aber nicht allein seinen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in die Medizintechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Biokompatibilität und Wechselwirkungen mit biologischen Systemen",
+                "Medizinprodukte, Krankheitsbilder und operative Techniken"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Biokompatibilität und medizinische Anwendungen sind in Inhalten und Qualifikationszielen verankert; Gesundheit prägt das Fachgebiet mit, aber nicht die gesamte Modulausrichtung.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Ökosysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nachhaltigkeitsziel 15 und terrestrische Ökosysteme",
+                "Biodiversitätsverlust, Bodenzerstörung und gebietsfremde Arten",
+                "Nachhaltige Nutzung und Bewirtschaftung terrestrischer Ökosysteme",
+                "Anwendung des Global Indicator Framework"
+            ],
+            "ziele": [
+                12,
+                15
+            ],
+            "kompetenzfelder": [
+                1,
+                3
+            ],
+            "begruendung": "Terrestrische Ökosysteme und SDG 15 sind in Inhalten und Qualifikationszielen verankert und bilden einen zentralen, fachspezifischen Schwerpunkt des Moduls.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Analytische Verfahren",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die analytischen Verfahren werden auf biologische Problemstellungen bezogen, ohne einen Gegenstand eines SDGs zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Wahlpflichtmodul 1",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele sind nicht dokumentiert; ein SDG-Bezug lässt sich daher nicht belegen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

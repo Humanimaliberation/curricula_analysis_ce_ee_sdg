@@ -1,0 +1,324 @@
+[
+    {
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energie- oder Ressourceneffizienz wird nicht ausdrücklich behandelt; die allgemeine Effizienzangabe ist nicht näher bestimmt. Inhalte und Ziele verankern daher keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "hardwarenahe Programmierung in C"
+                ],
+                "andock_qualifikationsziele": [
+                    "Software und können diese auf kleinere Aufgabenstellungen unter Beachtung von Robustheit, Wiederverwendbarkeit und Effizienz anwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die hardwarenahe Programmierung könnte um die Verringerung des Energiebedarfs im Betrieb ergänzt werden; dafür wäre der Inhaltspunkt entsprechend umzugewichten. Das bestehende Anwendungsziel würde Effizienz auch als Energieeffizienz berücksichtigen, wie es für Mikrocontrollersysteme fachlich relevant ist.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Funktionsweise und Aufbau von Mikrocontroller-Systemen",
+                "Hardwareaufbau von Mikrocontroller-Systemen",
+                "Hardwarenahe Programmierung in C",
+                "Peripherieanschluss und softwaretechnische Behandlung",
+                "Steuerungsaufgaben eigenständig mittels Mikrocontroller realisieren"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller, Hardwareaufbau und hardwarenahe Programmierung sind in Inhalten und Zielen verankert. Sie bilden den Kern; der Bezug ist fachlich auf eingebettete Systeme ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modellbildung und Simulation",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele nennen weder Kreislaufstrategien noch Energie- oder Ressourceneffizienz. Kostendruck und regulative Randbedingungen begründen für sich keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Modellbildung kann Erkenntnisse zur Entwicklung in der Elektrotechnik gewinnen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Der Elektrotechnikbezug wird nur als Anwendungsfeld in den Zielen erwähnt; Inhalte führen ihn nicht aus. Ein E&E-Fachgebiet wird dadurch nicht als Kompetenz aufgebaut.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Objektorientierte Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln objektorientierte Programmierung, aber keine Kreislaufstrategie. Ein CE-Bezug lässt sich aus der allgemeinen Softwareentwicklung nicht ableiten.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "C++ und objektorientierte Softwareentwicklung werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Optik und Einführung in die Lichttechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lichttechnik und Beleuchtungssysteme werden behandelt, aber Energieeffizienz oder eine andere Kreislaufstrategie nicht ausdrücklich genannt. Eine mögliche Wirkung wird nicht unterstellt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Innenbeleuchtung"
+                ],
+                "andock_qualifikationsziele": [
+                    "bei der Auswahl und Gestaltung von Beleuchtungssystemen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Innenbeleuchtung könnte um den Energiebedarf und die Energieeffizienz von Beleuchtungssystemen ergänzt und entsprechend umgewichtet werden. Das bestehende Ziel zur Auswahl und Gestaltung würde Energieeffizienz als Kriterium aufnehmen; sie gehört fachlich zur Lichttechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Optische Systeme dimensionieren, analysieren und justieren",
+                "Optische Systeme an ihre Anwendung anpassen",
+                "Technische Grundlagen der Lichttechnik anwenden",
+                "Licht- und Farbmesstechnik",
+                "Beleuchtungssysteme auswählen und gestalten"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Optische Systeme und Lichttechnik sind in Inhalten und Zielen verankert und prägen den Modulgegenstand. Die Auswahl und Gestaltung von Beleuchtungssystemen verbindet ausdrücklich physikalische, technische, biologische und physiologische Grundlagen.",
+            "bezug": 5,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1 - Mechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Arbeit, Energie, Leistung und Wärmelehre sind physikalische Lerngegenstände, aber nicht als Energieeffizienz oder Kreislaufstrategie ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele behandeln allgemeine Mechanik und Wärmelehre ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2 - Schwingungen und Wellen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schwingungen, Wellen und ihre Ausbreitung werden als physikalische Themen behandelt; eine Kreislaufstrategie oder Energieeffizienz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mechanische Schwingungen und Wellen werden ohne ausgewiesenen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die fachlichen Inhalte hängen vom individuell gewählten Thema ab; verbindliche CE-Vorgaben oder CE-bezogene Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die fachlichen Inhalte hängen vom individuell gewählten Thema ab; verbindliche E&E-Themen oder Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Projektphasen, Kostenkalkulation und Projektplanung werden allgemein für technische Projekte behandelt; eine Kreislaufstrategie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Projektmanagement für technische Projekte wird ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Prozedurale Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Programmierung und Fehlerbehebung, aber keine Kreislaufstrategie oder ausdrücklich ausgewiesene Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die prozedurale Programmierung in C wird ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Rechnerkommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kommunikationsprotokolle, Bussysteme und Rechnernetze werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz ausdrücklich ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Physikalische Grundlagen der Rechnerkommunikation",
+                "Serielle und parallele Bussysteme",
+                "Bussysteme und ihre Eigenschaften bewerten und verwenden",
+                "Teilnehmernetze realisieren und integrieren",
+                "Schichtenmodelle zur Kommunikation zwischen Rechnern"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Bussysteme und physikalische Grundlagen der Kommunikation sind in Inhalten und Zielen verankert und prägen das Modul. Der fachliche Schwerpunkt liegt auf Kommunikationstechnik.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

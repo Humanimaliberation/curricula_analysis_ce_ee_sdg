@@ -1,0 +1,252 @@
+[
+    {
+        "modulbezeichnung": "Digitale Ethik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Verzerrungen und Diskriminierung durch KI-Datengrundlagen",
+                "Gerechte Ergebnisse und Fairness in KI-Systemen",
+                "Verantwortungsvolle Entwicklung und Nutzung von KI"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Fairness und Diskriminierung sind eigene Themen in Inhalten und Qualifikationszielen; sie prägen das Modul mit, aber nicht dessen gesamten Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Diskriminierung bestimmter Personengruppen und marginalisierter Gemeinschaft verstärkt wird."
+                ],
+                "andock_qualifikationsziele": [
+                    "Systeme entwickeln können, die bei der Verwendung von Daten gerechte Ergebnisse erzielen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Behandlung um die systematische Prüfung von Diskriminierungsrisiken für betroffene Gruppen. Erweitere das Qualifikationsziel um die Fähigkeit, gerechte Ergebnisse auch anhand solcher gruppenbezogenen Risiken zu gestalten; Fairness und Diskriminierungsrisiken gehören zum Fachgebiet der KI-Ethik.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in MLOps",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln MLOps, Deployment, Monitoring und Skalierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Explainable Al",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ethische Implikationen erklärbarer KI",
+                "Fairness und Bias-Reduktion in KI-Modellen",
+                "Gesellschaftliche Auswirkungen transparenter KI-Systeme"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Fairness und Bias-Reduktion stehen in Inhalten und Qualifikationszielen; sie sind Bestandteil, aber nicht der alleinige Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bewertung von XAI-Modellen anhand erweiterter Evaluierungsmetriken"
+                ],
+                "andock_qualifikationsziele": [
+                    "Methoden zur Evaluierung der Erklärbarkeit von KI-Modellen verstehen und anwenden können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Modellbewertung um Kriterien zur Erkennung gruppenbezogener Verzerrungen. Erweitere das Qualifikationsziel um die Anwendung solcher Fairnesskriterien bei der Evaluierung; Fairnessbewertung gehört zur fachlichen Beurteilung von KI-Modellen.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    3,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Generative Artificial Intelligence",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln generative Modelle und ihre Anwendungen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Management",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Regulative Vorgaben, Sicherheit und Verfügbarkeit werden allgemein behandelt; ein SDG-Gegenstand ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Machine Learning Operations",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln den ML-Lifecycle, Infrastruktur und Skalierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Prädiktive Analytik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Prädiktive Wartung, Ausfallzeiten und Kosten werden behandelt; ein SDG-Gegenstand wie Ressourcen- oder Klimaschutz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Programmierung für statistische Datenanalyse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Das Modul behandelt Programmierung und statistische Datenanalyse, ohne einen Gegenstand eines SDGs auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Spezialgebiete der Business Intelligence",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Verbindliche Themenfelder betreffen BI und Datenanalyse, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Systematische Auswertung großer Datenbestände"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Als mögliches BI-Thema kann die Auswertung von Daten zum Ressourcenverbrauch in Organisationen vergeben werden. Die konkrete Themenwahl bleibt offen; Nachhaltigkeitsindikatoren und ihre Auswertung sind ein fachlich passender BI-Anwendungsfall.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Statistik für Data Science und Ingenieurwissenschaften",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln statistische Methoden und Software, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

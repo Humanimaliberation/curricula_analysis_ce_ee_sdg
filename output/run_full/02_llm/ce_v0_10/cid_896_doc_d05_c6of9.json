@@ -1,0 +1,347 @@
+[
+    {
+        "modulbezeichnung": "Mechatronikprojekt-Automation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automatisierung und Prozessoptimierung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklung mechatronischer Automatisierungssysteme",
+                "Elektrotechnik und Elektronik",
+                "Elektrische Antriebe und Aktorik",
+                "SPS-Steuerung und Feldbustechnologie",
+                "Sensoren und Robotertechnik"
+            ],
+            "fachgebiete": [
+                1,
+                4,
+                6,
+                8
+            ],
+            "begruendung": "Automatisierungssysteme, Antriebe und Sensoren sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt; weitere Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronikprojekt (Embedded Systems)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln eingebettete Systeme und Projektarbeit, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklung und Programmierung eingebetteter Mikrocontrollersysteme",
+                "Anbindung von Sensoren und Aktoren",
+                "Steuer- und Regelalgorithmen",
+                "Entwurfsstrategien für Hard- und Software"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme sind in den Inhalten ausgeführt, aber nicht ausdrücklich in den Qualifikationszielen verankert; sie bilden den fachlichen Schwerpunkt.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocomputerprogrammierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiespar-Modi bei Mikrocomputern"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energiespar-Modi sind als Inhalt genannt, aber nicht als Qualifikationsziel verankert; sie bilden nicht den Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bootloader, Energiespar-Modi, erweiterte Funktionen"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Steuer- und Regelungsaufgaben mithilfe der Sprache C"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Behandlung der Energiespar-Modi wird um stromsparende Programmierentscheidungen ergänzt; dafür kann der Einblick in weitere Prozessorfamilien umgewichtet werden. Das Ziel zur Implementierung von Steuer- und Regelungsaufgaben wird um energieeffiziente Umsetzung erweitert, fachlich gestützt durch Embedded-Softwareentwicklung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Baugruppen und Funktionsabläufe eines Mikrocomputers",
+                "Hardwarenahe Programmierung",
+                "Microchip AVR-Serie und Atmel AVR Prozessoren",
+                "Implementierung von Steuer- und Regelungsaufgaben"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocomputerhardware und hardwarenahe Programmierung sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mess-, Steuerungs- und Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Mess-, Steuerungs- und Regelungstechnik, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensoren in der industriellen Messtechnik",
+                "Industrielle Steuerungstechnik",
+                "Speicherprogrammierbare Steuerungen",
+                "Regelungstechnik und Regelstrecken"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Sensorik sowie Steuerungs- und Regelungstechnik sind in Inhalten und Zielen verankert und bestimmen den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoff- und Beschichtungsverfahren werden behandelt, jedoch keine Kreislaufstrategie oder Ressourceneffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffbeschichtungen sind behandelt, ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Effizienz, Wirkungsgrad und Energieerhaltung"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz und Wirkungsgrad werden als physikalische Grundlagen genannt, aber nicht als Effizienzmaßnahmen oder Kompetenzziel behandelt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die physikalischen Grundlagen und Anwendungen sind allgemein beschrieben, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrzeugkonzeption und Entwicklungsprozesse sind behandelt, aber keine Kreislaufstrategie oder entsprechende Bewertungskriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fahrzeugkonzepte und Entwicklungsprozesse sind beschrieben, jedoch ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Aufgaben und Tätigkeitsbereiche sind individuell; verbindliche CE-Themen oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Praxisaufgaben sind individuell; verbindliche Bezüge oder Bewertungskriterien zur E&E-Industrie fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsmaschinen und -systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wartung von Produktionsmaschinen und -systemen"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Wartung ist als Inhalt genannt, aber nicht ausdrücklich im Qualifikationsziel verankert; sie bildet nicht den Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Inbetriebnahme, Wartung, Lagerung und Verwaltung"
+                ],
+                "andock_qualifikationsziele": [
+                    "planen, auswählen und betriebsgerecht einführen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl und Planung von Produktionsmaschinen wird um Kriterien für Wartungs- und Reparaturfreundlichkeit ergänzt; dafür wird der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel zur Planung und Auswahl wird um diese Kriterien erweitert, fachlich gestützt durch die Instandhaltung von Produktionsmaschinen.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsmaschinen für spanende Verfahren und Automotive-Beispiele sind genannt, aber kein spezifischer Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionsplanung und -steuerung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialplanung, KANBAN und Just-in-Time werden behandelt, jedoch ohne ausdrücklich ausgewiesene Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsplanung und PPS-/ERP-Systeme sind branchenübergreifend beschrieben, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

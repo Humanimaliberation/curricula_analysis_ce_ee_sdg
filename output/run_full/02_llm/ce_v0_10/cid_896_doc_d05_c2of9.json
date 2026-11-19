@@ -1,0 +1,342 @@
+[
+    {
+        "modulbezeichnung": "Eignungs- und Orientierungspraktikum",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rekuperation in Brückenschaltungen und Praktikum"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Rekuperation klingt in den Inhalten an, ist aber nicht in den Zielen verankert und bildet keinen Kern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiter-Bauelemente und deren Anwendungen",
+                "Leistungshalbleiter und Brückenschaltungen",
+                "Schaltungssimulationen und Messaufbauten"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "begruendung": "Elektronische Bauelemente und Schaltungen sind in Inhalten und Zielen verankert und bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Erstinbetriebnahme und Fehlersuche bei elektronischen Baugruppen"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Fehlersuche an Baugruppen steht in Inhalten und Zielen, ist aber ein Teilaspekt des fachspezifischen Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Erstinbetriebnahme und Fehlersuche bei elektronischen Baugruppen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhalt zur Fehlersuche wird um systematische Fehlerdiagnose und Reparatur elektronischer Baugruppen erweitert; innerhalb des bestehenden Praktikumsinhalts wird entsprechend umgewichtet. Diagnose und Reparatur elektronischer Baugruppen gehören zur fachlichen Praxis der Elektronik.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Schaltungen zur analogen Signalverarbeitung",
+                "CAD-basierter Schaltungsentwurf",
+                "Herstellung von Elektronik-Baugruppen und Halbleitern",
+                "Hallsensoren, PTC, NTC und Dehnungsmessstreifen"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                8,
+                11
+            ],
+            "begruendung": "Schaltungsentwurf, Bauelemente und Baugruppenherstellung sind in Inhalten und Zielen verankert und prägen den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Elektrische Arbeit, Leistung und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird in den Inhalten genannt, aber nicht als Effizienzkompetenz in den Zielen verankert und bildet keinen Kern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundgesetze elektrischer Gleich- und Wechselstromkreise",
+                "Drehstromsystem und elektrische Maschinen",
+                "Berechnung des Betriebsverhaltens von Gleich- und Wechselstrommaschinen"
+            ],
+            "fachgebiete": [
+                1,
+                4
+            ],
+            "begruendung": "Grundlagen elektrischer Stromkreise und Maschinen sind in Inhalten und Zielen verankert und bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialfluss- und Fabrikplanung werden behandelt, aber ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fabrikplanung und Fertigungsplanung sind branchenübergreifend beschrieben; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerkskomponenten und Bremssysteme werden behandelt, aber ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Geregelte Bremssysteme werden genannt, aber ohne ausgewiesenen Bezug zu elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Federungs-, Dämpfungs- und Lenksysteme werden behandelt, aber ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Geregelte Fahrwerks- und Lenksysteme werden genannt, aber nicht als elektrotechnische oder elektronische Gegenstände ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgradverluste und Energiebilanz realer Motorprozesse"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Wirkungsgradverluste und Energiebilanz stehen in den Inhalten; Ziele nennen Motorbetrieb, aber keine Effizienzkompetenz. Der Aspekt ist nicht zentral.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Verbrennungskraftmaschinen und Pkw-Antriebe sind beschrieben, aber ohne Bezug zu elektrotechnischen oder elektronischen Gegenständen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bauteilauslegung und Optimierung des Systemverhaltens werden behandelt, aber ohne ausgewiesene Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "FEM-Bauteilauslegung ist ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungsverfahren für Kunststoffe und Metalle werden behandelt, ohne Ressourceneinsatz oder Kreislaufführung zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fertigungsverfahren für Kunststoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden können Verfahren der Fertigungstechnik bei der Gestaltung von Produkten einbeziehen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl der Fertigungsverfahren wird um Materialeffizienz und Eignung für Rezyklate ergänzt; Inhalt und Ziel werden innerhalb ihres Umfangs umgewichtet. Das Ziel wird um diese Kriterien erweitert, die fachlich zur Werkstoff- und Prozesswahl in der Fertigungstechnik gehören.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fertigungsverfahren sind allgemein für Metalle und Kunststoffe beschrieben; ein Bezug zur Elektronikfertigung ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

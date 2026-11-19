@@ -1,0 +1,170 @@
+[
+    {
+        "modulbezeichnung": "Wasserstoff-Mobilität",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wasserstofferzeugung, -speicherung und energetische Nutzung sind genannt, aber keine CE-Strategie; ein CE-Aspekt ist nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Berechnung eines elektrischen Antriebs"
+                ],
+                "andock_qualifikationsziele": [
+                    "ein einfaches Hybridsystem mit Wasserstoff-Brennstoffzellen-Technik auszulegen und aufzubauen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung des Hybridsystems wird um Energieeffizienz als Bewertungskriterium ergänzt; dazu werden bestehende Aspekte des Antriebspunkts umgewichtet. Das Qualifikationsziel umfasst die Auslegung auch hinsichtlich des Energiebedarfs; Energieeffizienz gehört fachlich zur Antriebsauslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Brennstoffzellen- und Elektrolysetechnik",
+                "Elektrischen Antrieb berechnen",
+                "Elektrische Energie in Kondensatoren zwischenspeichern",
+                "Hybridsystem mit Brennstoffzellen-Technik auslegen und aufbauen"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Brennstoffzellen-, Antriebs- und Speichertechnik stehen in Inhalten und Zielen; sie prägen das Modul mit, bilden aber nicht allein dessen Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "3D-Druck: Rapid Prototyping und Additive Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Additive Fertigung und Werkstoffe werden behandelt, aber keine Kreislaufstrategie; ein CE-Aspekt ist nicht in den Zielen verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pulverbett-basierte additive Fertigungsverfahren"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Pulverrückgewinnung und qualitätsgesicherte Wiederverwendung werden für diese Verfahren ergänzt; dafür werden bestehende Aspekte umgewichtet. Die Wiederverwendung von Prozesspulver gehört fachlich zur Prozess- und Werkstoffführung additiver Fertigung.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Additive Fertigungsverfahren und Werkstoffe sind allgemein beschrieben; ein Bezug zu E&E-Produkten, -Komponenten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Füge- und Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schweißverfahren, Konstruktion und Werkstoffeinflüsse sind behandelt, aber keine Kreislaufstrategie; ein CE-Aspekt ist nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Praktische Anwendung wichtiger Schmelz- und Punktschweißverfahren"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Praxisanteil wird um Instandsetzungsschweißen ergänzt; dafür werden bestehende Verfahrensbeispiele umgewichtet. Reparaturschweißen gehört fachlich zur Anwendung von Schweißverfahren.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Schweißverfahren und Fügestellen sind allgemein behandelt; ein Bezug zu E&E-Produkten, -Komponenten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Schadenskunde",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; aus dem Modultitel lässt sich kein CE-Aspekt belastbar ableiten.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; der Titel belegt keinen Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Neue Werkstoffe",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; aus dem Titel lässt sich kein Bezug zu einer Kreislaufstrategie ableiten.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; ein Bezug neuer Werkstoffe zu E&E-Produkten oder -Komponenten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,343 @@
+[
+    {
+        "modulbezeichnung": "Technische Entwicklung im Fahrwerksbereich",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die knappe Modulbezeichnung und die fehlenden Inhalte und Qualifikationsziele belegen keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Modulbezeichnung nennt Fahrwerksentwicklung, aber keinen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen; Inhalte und Ziele fehlen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technischer Vertrieb 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Vertriebsprozesse und After-Sales sind Gegenstände, aber ohne ausgewiesenen Kreislaufaspekt; Inhalte und Ziele bleiben allgemein.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "After-Sales"
+                ],
+                "andock_qualifikationsziele": [
+                    "für praktische Anwendungen Gestaltungsempfehlungen zu geben."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Im After-Sales können Reparatur- und Ersatzteilangebote als zirkuläre Serviceoptionen ergänzt werden. Das Ziel wird um Gestaltungsempfehlungen für solche Angebote erweitert; Wartungs- und Reparaturservices gehören fachlich zum technischen After-Sales.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "B2B-Vertrieb wird behandelt, aber ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Business Management",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; die allgemeine Modulbezeichnung belegt keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; die allgemeine Modulbezeichnung belegt keinen E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Nachhaltigkeit im Maschinenbau",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourceneffizienz und nachhaltige Werkstoffauswahl",
+                "Ökobilanzierung und nachhaltige Produktentwicklung; Vermeidung von Obsoleszenz",
+                "Werkstoffherstellung und -recycling",
+                "Kreislaufwirtschaft, Elektronikschrott und nachhaltiges Design",
+                "Demontage, Wiederverwendung, Reparatur und Ersatzteilmanagement"
+            ],
+            "r_strategien": [
+                2,
+                3,
+                4,
+                8
+            ],
+            "handlungsfelder": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Kreislaufwirtschaft, Recycling, Wiederverwendung, Reparatur und Ressourceneffizienz sind in Inhalten und Zielen verankert. Sie prägen das breite Nachhaltigkeitsmodul mit, bilden aber nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Life Cycle Assessment / Ökobilanz; Arten der Produkt LCA"
+                ],
+                "andock_qualifikationsziele": [
+                    "Lebenszyklusanalyse bei der Bewertung von Produkten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Produkt-LCA kann um Kriterien zur Reparierbarkeit und Recyclingfähigkeit ergänzt werden. Das Qualifikationsziel wird entsprechend um die Bewertung dieser Kriterien erweitert; beide Aspekte sind etablierte Gegenstände der Produktbewertung im Lebenszyklus.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Reduzierung von Elektronikschrott im Öko-Design"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektronikschrott wird als Aspekt des Öko-Designs genannt, aber nicht in den Zielen verankert; Kompetenzen in einem technischen E&E-Fachgebiet sind nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Innovationsprozesse und deren Verwertung werden behandelt, aber ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technologische Trends und Innovationsmanagement werden allgemein behandelt, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Internationales Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die dokumentierten Projektmanagementthemen enthalten keinen Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Internationale Projektarbeit, Normen und Rechtskreise werden allgemein behandelt, ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technischer Vertrieb 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Vermarktungsprozesse in verschiedenen Geschäftstypen werden behandelt, aber ohne ausgewiesenen Kreislaufaspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vermarktungsprozesse im Produktgeschäft"
+                ],
+                "andock_qualifikationsziele": [
+                    "für praktische Anwendungen Gestaltungsempfehlungen zu geben."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Im Produktgeschäft kann die Vermarktung aufbereiteter Produkte als Beispiel ergänzt werden. Das Ziel wird um Gestaltungsempfehlungen für deren Vermarktung erweitert; der Vertrieb aufbereiteter Produkte gehört zu zirkulären Produktvertriebsansätzen.",
+                "r_strategien": [
+                    5
+                ],
+                "handlungsfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Vermarktungsprozesse werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrwerkstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerksgestaltung und Sicherheit sind Gegenstände des Moduls, aber ohne ausgewiesenen Kreislaufaspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektronische Stabilitätssysteme"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektronische Stabilitätssysteme werden in den Inhalten genannt, aber nicht in den Qualifikationszielen verankert; eine E&E-Fachkompetenz ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugantriebsstrang",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energierückgewinnung im Elektroantrieb"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energierückgewinnung wird in den Inhalten genannt, aber nicht als Ziel verankert; eine CE-Kompetenz ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einflüsse des Elektroantriebes auf die Dynamik des Fahrzeugs und dessen Energierückgewinnung."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt kann die Energierückgewinnung ausdrücklich als Beitrag zur Energieeffizienz des Elektroantriebs behandeln. Das vertieft einen bestehenden Antriebsaspekt; Energieeffizienz und Rekuperation sind fachlich etablierte Auslegungsaspekte elektrischer Fahrzeugantriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektromobilität, Hybridantriebe und Energierückgewinnung"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektromobilität und Hybridantriebskonzepte stehen in Inhalten und Zielen; sie sind Bestandteil, aber nicht Kern des breiteren Antriebsstrangmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Neue Werkstoffe",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; die allgemeine Modulbezeichnung belegt keinen Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; die Modulbezeichnung weist keine bestimmten E&E-Werkstoffe oder -Technologien aus.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,117 @@
+[
+    {
+        "modulbezeichnung": "Technik - Umwelt - Ökonomie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Umweltmanagement und Energiemanagementsysteme",
+                "CO₂-Fußabdruck sowie ökologische und ökonomische Handlungsbewertung",
+                "Effizienz thermischer Kraftwerke und regenerative Energietechniken",
+                "Externe Effekte, Klimaschäden und Vermeidungskosten",
+                "Internationale Verteilung von Klimaschutzkosten und Betroffenheit ärmerer Länder"
+            ],
+            "ziele": [
+                7,
+                10,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "begruendung": "Klimaschutz und Umweltökonomie sind eigene Themen; umweltschonende Technikwahl ist auch Qualifikationsziel. Der Bezug prägt mit, bildet nicht den Kern; fachübergreifend verknüpft.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entscheidungsprobleme von Unternehmen und Haushalten"
+                ],
+                "andock_qualifikationsziele": [
+                    "Welche Technikwahl ist für das Unternehmen / den Haushalt wirtschaftlich?"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Technikwahl wird zusätzlich anhand ihrer Treibhausgaswirkungen verglichen; der Inhaltspunkt wird entsprechend umgewichtet. Das Qualifikationsziel wird um diese Wirkungskriterien erweitert, gestützt auf Umweltmanagement und umweltökonomische Externalitäten.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Vertiefungsseminar zur Nachhaltigkeit",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [
+                "Vertiefung und Erweiterung von Kenntnissen im Bereich der Nachhaltigkeit",
+                "Fachwissen in einem oder mehreren Teilbereichen der Nachhaltigkeit"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Der allgemeine Nachhaltigkeitsbereich ist verbindlich, konkrete SDG-Gegenstände wechseln jedoch mit den Seminarthemen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "im Bereich der Nachhaltigkeit"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Bei der Themenvergabe können einzelne Vertiefungsthemen explizit SDG 12 zugeordnet werden, etwa ressourcenschonende Produktion; die Themenwahl bleibt unverbindlich.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Wissenschaftliches Arbeiten mit KI",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ökologischer Fußabdruck von KI-Modellen",
+                "KI-Ressourcenverbrauch und ökologische Verantwortung",
+                "Globale Bildungsgerechtigkeit"
+            ],
+            "ziele": [
+                4,
+                12
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "KI-Ressourcenverbrauch ist in Inhalten und Qualifikationszielen verankert; Bildungsgerechtigkeit nur in den Qualifikationszielen. Nachhaltigkeit bildet nicht den Kern; fachübergreifende Behandlung ist nicht ausdrücklich.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische Fußabdruck von KI-Modellen"
+                ],
+                "andock_qualifikationsziele": [
+                    "auszuwählen, praktisch anzuwenden und ihre Ergebnisse zu interpretieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Auswahl KI-gestützter Tools wird der Ressourcenverbrauch als zusätzliches Kriterium berücksichtigt. Das Qualifikationsziel wird um diese Auswahlperspektive erweitert; fachliche Grundlage ist die im Modul behandelte ökologische Wirkung des KI-Einsatzes.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,339 @@
+[
+    {
+        "modulbezeichnung": "Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Programmierung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Programmierung ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Thermodynamik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Isentroper Wirkungsgrad",
+                "Zusammenhang des 2. Hauptsatzes mit der Effizienz von Prozessen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Prozesseffizienz ist Inhalt und Ziel, aber keine Umsetzungskompetenz oder Kreislaufbewertung; sie bildet nicht den Kern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thermodynamische Systeme und Wärmeübertragung werden ohne Bezug zu E&E-Produkten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "verlustarme Umformung elektrischer Energie",
+                "Leistungs- und Energiebeziehungen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verlustarme Energieumformung wird in den Zielen genannt, aber nicht als gleicher Effizienzaspekt in den Inhalten ausgeführt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung der Motorprinzipien wird um die Bewertung ihrer Energieeffizienz ergänzt; bestehende Aspekte werden entsprechend umgewichtet. Das Qualifikationsziel wird um Energieeffizienz als Auslegungskriterium erweitert, fachlich gestützt durch die übliche Effizienzbetrachtung elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "rotierende elektrische Maschinen",
+                "Gleichstrommaschine, Synchronmaschine und Asynchronmaschine",
+                "Betrieb als Generator und Motor"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Maschinen und Generatorbetrieb werden in Inhalten und Zielen behandelt; Antriebe bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themen werden individuell gewählt; verbindliche CE-Vorgaben oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themen werden individuell gewählt; verbindliche Vorgaben mit E&E-Bezug fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Regelungstechnik ohne dokumentierten CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "technische Regelkreise",
+                "Reglerentwurf und -realisierung",
+                "Umsetzung an realen Regelstrecken mit einem SPS-System"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelkreise und SPS-Umsetzung sind in Inhalten und Zielen verankert; Regelungstechnik bildet den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Strömungsmechanik; die SDG-Nennung belegt keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Strömungsmechanik ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Schaltungen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Operationsverstärker-Schaltungen",
+                "Filter, Oszillatoren, Phasenregelkreise und Mischer",
+                "Hochfrequente Eigenschaften von Transistoren"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Analoge und hochfrequente Schaltungen werden in Inhalten und Zielen behandelt und prägen den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Fouriertransformation und Abtasttheorem",
+                "Laplace-Transformation in der Systemtheorie",
+                "Anwendungen für Informations- und Kommunikationstechnik"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signal- und Systemmethoden sind in Inhalten und Zielen für die Informations- und Kommunikationstechnik verankert, aber nicht Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Antennendesign und elektromagnetische Simulation behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Antennenentwicklung",
+                "3D-EM-Simulation verschiedener Antennenstrukturen",
+                "Mobilfunk, Fahrerassistenzsysteme oder Radartechnik"
+            ],
+            "fachgebiete": [
+                7,
+                10
+            ],
+            "begruendung": "Antennen für Kommunikation und Radar werden in Inhalten und Zielen behandelt und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Signalverarbeitung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "zeitdiskrete Signale und LTI-Systeme",
+                "Digitale Filtertechnik",
+                "Abtastung und A/D- und D/A-Wandlung"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung und Filterdesign sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,348 @@
+[
+    {
+        "modulbezeichnung": "Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "ökologische Betrachtung der Verwendung von Kunststoffen",
+                "Werkstoffauswahl unter Nachhaltigkeitsaspekten bewerten"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeitsbewertung ist in Inhalten und Zielen verankert, aber keiner R-Strategie zugeordnet; sie ist nicht Kern des Moduls.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundzüge der konstruktiven Gestaltung von Komponenten aus Polymeren"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für eine zu realisierende Komponente auf Basis"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl und Gestaltung werden um Rezyklateinsatz und Recyclingfähigkeit ergänzt; bestehende Aspekte werden innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Kunststofftechnik gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1,
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffe und Formgebungsverfahren werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele weisen keinen CE-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Servo-Antriebstechnik",
+                "PLCopen-Realisierung",
+                "Steuerungs- und Automatisierungstechnik"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Servo-Antriebstechnik und Automatisierung sind eigene Inhalte; die Ziele nennen Automatisierung, aber nicht diese E&E-Aspekte ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Antriebe und Wirtschaftlichkeitsbetrachtungen begründen ohne ausgewiesene Kreislaufstrategie keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrische und teil-elektrische Antriebe (Hydridantriebe)"
+                ],
+                "andock_qualifikationsziele": [
+                    "führen Auslegungs- und Nachweisberechnungen durch"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung elektrischer und teil-elektrischer Antriebe wird um Energieeffizienz als Kriterium ergänzt; die bestehenden Inhalte werden entsprechend umgewichtet. Das Qualifikationsziel zu Auslegungsberechnungen wird um dieses Kriterium erweitert, das zur Antriebsauslegung gehört.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Antriebsmaschinencharakteristik mit elektrischen Antrieben",
+                "Elektrische und teil-elektrische Antriebe"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe sind Inhalte; die Ziele behandeln Auslegung und Funktionsweise des Antriebsstrangs, ohne elektrische Antriebe ausdrücklich zu nennen.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele weisen keinen CE-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Optische Schalter",
+                "LCD",
+                "LASER: Funktionsweise, Typen, Anwendungen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Optische Schalter, LCD und Laser erscheinen als Anwendungen in den Inhalten; die Ziele behandeln allgemeine Optik, nicht E&E-Kompetenzen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die individuelle Fertigungstechnik-Aufgabe enthält keine verbindlichen CE-Vorgaben oder Kreislaufkriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Eine Aufgabe der Fertigungstechnik wird bearbeitet und in Form eines Konzepts gelöst"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Für einzelne Projektaufgaben können CE-bezogene Fertigungsthemen wie Ausschussvermeidung oder Rezyklatverarbeitung vergeben werden; der fachliche Rahmen Fertigungstechnik bleibt erhalten.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die verbindlichen Vorgaben beschränken die Projekte auf Fertigungstechnik, ohne E&E-Produkte, Komponenten oder Prozesse festzulegen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele weisen keinen CE-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "steuerungstechnische Aspekte einer Robotersteuerung",
+                "Aktoren und Sensoren von Robotern",
+                "Sicherheitssysteme von Robotern"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Robotersteuerung und Bewegungserzeugung stehen in Inhalten und Zielen; Aktoren und Sensoren sind zusätzliche Inhalte. Robotik ist Kern, aber nicht ausschließlich E&E.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spritzgießwerkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kunststoffe und Spritzgießverfahren werden behandelt, jedoch ohne Kreislaufstrategie oder CE-Kriterium in Inhalten und Zielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kunststoffe, Spritzgießprozess, werkstoffliche Grundlagen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die werkstofflichen Grundlagen werden um die Verarbeitung von Rezyklaten im Spritzgießprozess ergänzt; bestehende Aspekte des Inhaltspunkts werden dafür umgewichtet. Rezyklatverarbeitung ist fachlich Teil der Kunststoffverarbeitung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    1,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Werkzeuge und Kunststoffverarbeitung sind allgemein beschrieben; ein E&E-Produktions- oder Produktbezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Technische Mechanik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Mechanik und Schwingungen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mechanik, Getriebe und Schwingungen werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Abwasserreinigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verständnis zur nachhaltigen Abwasserbehandlung"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltige Abwasserbehandlung ist in den Zielen genannt, aber keiner R-Strategie zugeordnet; sie ist nicht Kern des Moduls.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "gängigen Verfahren zur kommunalen und industriellen Abwasserbehandlung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die industriellen Abwasserverfahren werden um die Wiederverwendung aufbereiteten Wassers ergänzt; bestehende Aspekte des Inhaltspunkts werden dafür umgewichtet. Wasserwiederverwendung gehört zur fachlichen Praxis der Abwasserbehandlung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kommunale und industrielle Abwasserbehandlung ist beschrieben, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Umweltverfahrenstechnik/ Schwammstadt",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "nachhaltige Regenwasserbewirtschaftung",
+                "nachhaltiges Gestalten von Urbanen Räumen"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltige Stadtgestaltung wird genannt, aber keiner R-Strategie zugeordnet; Regenwasserbewirtschaftung und Klimaanpassung begründen keinen CE-Bezug.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Regenwasserbewirtschaftung, Stadtgestaltung und Klimaanpassung weisen keinen E&E-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

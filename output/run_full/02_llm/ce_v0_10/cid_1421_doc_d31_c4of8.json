@@ -1,0 +1,374 @@
+[
+    {
+        "modulbezeichnung": "Rechnerkommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Physikalische Grundlagen der Kommunikation",
+                "Serielle und parallele Bussysteme",
+                "Netzwerkschicht und Routingverfahren",
+                "Aufbau von Transportprotokollen",
+                "Bussysteme bewerten und verwenden"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikation und Bussysteme werden in Inhalten und Zielen behandelt; sie bilden den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Modellbildung dynamischer Systeme",
+                "Synthese von Regelkreisen",
+                "Auslegung von Reglern",
+                "Praktische Beispielsysteme"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelkreise und Reglerauslegung stehen in Inhalten und Zielen; Regelungstechnik bildet den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Nyquist-Kriterium",
+                "Frequenzkennlinienverfahren",
+                "Wurzelortskurvenverfahren",
+                "Grundlagen der digitalen Regelung",
+                "PID-Regler digital realisieren"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelungsverfahren und digitale Regelung stehen in Inhalten und Zielen; Regelungstechnik bildet den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themen wechseln; Inhalte und Ziele enthalten keine verbindlichen CE-Vorgaben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themen wechseln; Inhalte und Ziele enthalten keine verbindlichen E&E-Vorgaben.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sicherheitsanforderungen in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Medizinische Produktsicherheit und Regulierung werden behandelt, aber ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sicherheit medizintechnischer Produkte",
+                "Regulatorische Aspekte und Normen",
+                "Risiken von Laserstrahlung",
+                "Sicherheit in der MRT",
+                "Technologische Grundlagen medizinischer Strahlungssysteme"
+            ],
+            "fachgebiete": [
+                9,
+                13
+            ],
+            "begruendung": "Sicherheit medizinischer Produkte und die Grundlagen von Laser- und MRT-Systemen stehen in Inhalten und Zielen; sie sind Teil eines breiteren Sicherheitsmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Standardisierte Systeme in der Medizintechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Medizinische Systeme und Verfahren werden behandelt, jedoch ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitale Detektoren und Röntgenbildgebung",
+                "Systemtechnik der Dialyse",
+                "Maschinelle Beatmungssysteme",
+                "Endoskopie- und Kamerasysteme",
+                "Systeme mit Energieabgabe"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Medizintechnische Systeme werden in Inhalten und Zielen als eigener Lerngegenstand behandelt; sie prägen das fachspezifische Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Advanced Control Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mehrgrößensysteme und Entkopplungsregler",
+                "Zustandsraummodelle analysieren",
+                "Lineare Zustandsregelungen entwerfen",
+                "Zustandsbeobachter entwerfen",
+                "Modellprädiktive Regelung"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Analyse und Entwurf von Regelungssystemen stehen in Inhalten und Zielen; fortgeschrittene Regelungstechnik bildet den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Maschinen werden behandelt, jedoch ohne ausdrücklichen Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Asynchronmaschinen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt zu Asynchronmaschinen um die Bewertung von Verlusten und Energieeffizienz ergänzen; andere Aspekte des Inhaltspunkts werden umgewichtet. Energieeffizienz ist ein etablierter Gegenstand der elektrischen Maschinenlehre.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Transformatoren",
+                "Gleichstrommaschinen",
+                "Asynchronmaschinen",
+                "Synchronmaschinen",
+                "Messungen an unterschiedlichen Maschinentypen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und ihre Analyse stehen in Inhalten und Zielen; elektrische Antriebe bilden den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "RoHS wird genannt, aber keine Kreislaufstrategie als Lerngegenstand oder Ziel ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Layout"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Das Layout zusätzlich auf austauschbare Komponenten, Reparierbarkeit und recyclinggerechte Demontage ausrichten; andere Aspekte des Inhaltspunkts werden umgewichtet. Reparatur- und recyclinggerechte Gestaltung gehört zum fachlichen Kanon des Elektronik- und Leiterplattendesigns.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurfs- und Entstehungsprozess elektronischer Systeme",
+                "Realisierung elektronischer Systeme",
+                "Schaltungstechnische Umsetzung",
+                "Produktion elektronischer Systeme",
+                "Leiterplattentechnologien und Design Rules"
+            ],
+            "fachgebiete": [
+                3,
+                11
+            ],
+            "begruendung": "Entwurf, Schaltung, Leiterplatten und Produktion stehen in Inhalten und Zielen; elektronische Systeme bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leistungselektronische Schaltungen werden behandelt, jedoch ohne ausdrücklichen Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungssteuerungsverfahren"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Leistungssteuerungsverfahren um die Betrachtung von Verlusten und Wirkungsgrad ergänzen; andere Aspekte des Inhaltspunkts werden umgewichtet. Energieeffizienz ist ein etablierter Auslegungsaspekt der Leistungselektronik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bauelemente der Leistungselektronik",
+                "Leistungselektronische Schaltungen",
+                "Netzrückwirkungen",
+                "Stromrichter",
+                "Berechnungen zu Schaltungskennwerten"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Leistungselektronische Schaltungen und ihre Kennwerte stehen in Inhalten und Zielen; Leistungselektronik bildet den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

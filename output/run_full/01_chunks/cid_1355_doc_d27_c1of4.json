@@ -1,0 +1,164 @@
+[
+  {
+    "modulbezeichnung": "Kryptographie",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden kennen die Bedeutung der Schutzziele Datenintegrität, Vertraulichkeit, Authentizität und Verbindlichkeit sowie Methoden und kryptographische Primitiven, die zur Erreichung dieser Schutzziele eingesetzt werden. Sie verstehen die grundlegenden Sicherheitsbegriffe der Kryptographie und können in einfachen Szenarien beurteilen, mit welchen kryptographischen Verfahren und Protokollen nach aktuellem Stand der Technik die Schutzziele erreicht werden können. Sie können diese Verfahren und Protokolle unter Zuhilfenahme von Open-Source-Kryptobibliotheken selbst implementieren. Sie kennen praktisch relevante Angriffe auf die behandelten Schutzmaßnahmen, insbesondere solche, die erst durch eine ungeeignete Implementierung möglich werden, und können angemessene Gegenmaßnahmen anwenden.",
+    "inhalte": "Grundlagen: Schutzziele der IT-Sicherheit, Angriffsszenarien und Sicherheitsbegriffe; kryptographische Primitiven; historische Verschlüsselungsverfahren und deren Kryptoanalyse; aktuelle symmetrische und asymmetrische Verfahren; Hash-Funktionen; kryptographische Zufallsbitgeneratoren und deren Beurteilung mittels statistischer Verfahren. Kryptographische Verfahren und Protokolle und deren Anwendungen: Message Authentication Codes, Protokolle zur Schlüsselvereinbarung, hybride Verschlüsselungsverfahren, digitale Unterschriften, Zertifikate, insbesondere deren Verwendung bei TLS. Praktische Angriffe auf kryptographische Verfahren und Protokolle sowie Gegenmaßnahmen: Seitenkanalangriffe, Wörterbuchangriffe und Angriffe auf Grundlage geringer Entropie.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": "Pflichtmodule aller Studienrichtungen",
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "IT-Vertragsrecht",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Die Studierenden erlernen den praktischen Umgang mit IT-rechtlich relevanten Sachverhalten und machen sich mit den Gesetzesgrundlagen und der vertragsrechtlichen Situation im IT- und Online-Recht vertraut. Sie betrachten rechtliche Probleme, Fallstricke und Strukturen aus der Perspektive von Anbietern und nachfragender Wirtschaft. Sie können rechtliche Möglichkeiten zur Beschaffung und zum Betrieb von Hardware und Software unterscheiden, fundierte Entscheidungen über die Vorgehensweise treffen sowie wesentliche Problemfelder entsprechender Verträge erkennen und eigenständig verhandeln.",
+    "inhalte": "Orientierung am Rechts- und Vertragsbedarf der Wirtschaft; Erörterung und Analyse wiederkehrender Fälle, Probleme und Fallstricke. I. IT-Verträge: Beschaffung von Software und Systemen (Kauf, Leasing, SaaS, IaaS, Cloudlösungen); Projektverträge (Werkverträge) einschließlich Projektordnung und Escrow-Verträgen; Pflegeverträge einschließlich Service Level Agreements; Urhebervertragsrecht und Lizenzverträge, insbesondere Lizenzmodelle, GPL und Nutzungsverträge; Schnittstellen zu Urheberrecht, Arbeitsrecht, Markenrecht und Patentrecht. II. Online-Verträge: Handelsplattformen, Recht der Provider, Domainrecht und Schnittstellen zum Markenrecht, Website-Betreuung, Suchmaschinenmarketing (SEM/SEO), Fernabsatz und B2B/B2C einschließlich komplexer Plattformlösungen sowie Social Media mit Schnittstellen zu Arbeitsrecht, Markenrecht und allgemeinem Zivilrecht.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": "Pflichtmodule aller Studienrichtungen",
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Funktionale und logische Programmierung",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": "2",
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden kennen die deklarative Programmierung als Alternative zur imperativen Programmierung. Sie verfügen über vertiefte Kenntnisse in Haskell und grundlegende Kenntnisse in Prolog und können Programme lesen, verstehen, modifizieren und neu entwickeln. Sie können die Schwierigkeiten bei der Realisierung von I/O in deklarativen Programmiersprachen erläutern und beschreiben, wie Haskell und Prolog diese lösen. Sie können die Eignung funktionaler und logischer Programmierparadigmen für eigene Projekte einschätzen und begründet zwischen klassischen und deklarativen Sprachen wählen.",
+    "inhalte": "Einführung in die funktionale Programmierung mit Haskell: Grundlagen der Sprache, benutzerdefinierte Typen und I/O, Typklassen und Module, Funktionen höherer Ordnung, Funktor-Erweiterungen und Lambda-Kalkül. Einführung in die logische Programmierung mit Prolog. Andere funktionale Sprachen (F#, Scheme); funktional-logische Programmierung (Curry).",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "NoSQL-Datenbanken",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Die Studierenden kennen unterschiedliche Konzepte nicht-relationaler und verteilter Datenbanken sowie deren theoretische Grundlagen. Sie haben ausgewählte Algorithmen analysiert und können diese praktisch anwenden. Sie können nicht-relationale Datenbanken und eingesetzte Techniken aus übergeordneter Perspektive betrachten und deren Einsatzmöglichkeiten bewerten. Insbesondere können sie entscheiden und begründen, ob für ein konkretes Projekt klassische relationale oder NoSQL-Datenbanken einzusetzen sind.",
+    "inhalte": "Grenzen und Erweiterung relationaler Datenbanken; theoretische Grundlagen verteilter Datenbanken (Big Data, Datenfragmentierung, Replikation, Synchronisation und Konsistenz, CAP-Theorem, In-Memory-Datenbanken, Lambda- und Kappa-Architekturen); ausgewählte Algorithmen, z. B. Map-Reduce; nicht-relationale Datenmodelle und Beispiele von NoSQL-Datenbanksystemen; Polyglot-Persistenz und multimodale Datenbanken.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Master-Konferenzseminar",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": "3",
+    "alternatives_semester": null,
+    "semesterwochenstunden": null,
+    "qualifikationsziele": "Die Studierenden arbeiten sich selbständig anhand wissenschaftlicher Literatur in ein vorgeschlagenes oder nach Absprache frei gewähltes Thema aus einem wechselnden Teilgebiet der Informatik ein, erstellen eine schriftliche Ausarbeitung, bereiten einen Seminarvortrag vor und halten ihn. Sie erwerben Kompetenzen in selbständiger Literaturrecherche, korrektem Zitieren, der Auswahl geeigneter Aspekte für Ausarbeitung und Vortrag, zielgruppengerechtem Schreiben und dem Umgang mit LaTeX. Im Konferenzseminar üben sie die Einreichung wissenschaftlicher Arbeiten, beurteilen Arbeiten anderer im Review-Prozess und formulieren Kritik und Verbesserungsempfehlungen. Für die eigene Arbeit lernen sie, Rückmeldungen anzunehmen, zu bewerten und umzusetzen.",
+    "inhalte": "Wissenschaftliches Arbeiten, Zitieren, Plagiat, LaTeX-Grundlagen und Abläufe einer wissenschaftlichen Konferenz; aktuelle Themen der Informatik mit wechselndem Themenschwerpunkt.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik",
+      "Keine angegeben."
+    ]
+  },
+  {
+    "modulbezeichnung": "Compilerbau",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": "4",
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden haben sich in die Theorie formaler Sprachen eingearbeitet und kennen die Chomsky-Hierarchie. Sie können Typ-3- und Typ-2-Grammatiken angeben und kennen Verfahren, um formale Eigenschaften der Grammatiken zu überprüfen. Für einfache Sprachen können sie selbstständig Grammatiken definieren und diese verwenden, um Lexer und Parser zu entwerfen. Sie können die einzelnen Phasen eines Compilers benennen und die zentralen Datenstrukturen und Aufgaben der jeweiligen Phasen erläutern.",
+    "inhalte": "Chomsky-Hierarchie; reguläre Sprachen; endliche Automaten; kontextfreie Sprachen und Grammatiken; Entwurf von Scannern und Parsern; Parser-Generatoren; Grundlagen der Berechenbarkeits- und Komplexitätstheorie.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik",
+      "Keine angegeben"
+    ]
+  },
+  {
+    "modulbezeichnung": "Netzökonomie",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": "5",
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden kennen die Netzökonomie als Teildisziplin der Wirtschaftsinformatik und Wirtschaftswissenschaften, die den wirtschaftlichen Einsatz computerbasierter Vernetzung zur Kommunikation und Durchführung betriebswirtschaftlicher Transaktionen behandelt. Sie verstehen wissenschaftliche und informatische Grundlagen und Methoden digital vernetzter Ökonomien, insbesondere Netzwerktheorie und die Analyse von Daten, Zeitreihen und sozialen Netzwerken. Sie können wesentliche Begriffe abgrenzen, neue Entwicklungen einordnen und die erlernten Methoden, durch praktische Übungen vertieft, in der betrieblichen Praxis anwenden.",
+    "inhalte": "Netzwerktheorie: mathematische Grundlagen (quadratische Matrizen und Eigenwerte), Graphentheorie, Netzwerkstrukturen (Zufallsnetze und skalenfreie Netze, Small-World-Phänomen). Datenanalyse und maschinelles Lernen: statistische Analyseverfahren, parametrische statistische Modelle, nichtlineare Regression. Zeitreihenanalyse: autoregressive Modelle mit gleitendem Durchschnitt, nichtstationäre und periodische Prozesse. Soziale Netzwerkanalyse und Netzwerkeffekte: Externalitäten digitaler Märkte, Braess-Paradox, Kaskaden und Viralität, Zentralitäten (Eigenvektorzentralität, Katzzentralität, PageRank, umkehrfreie Zentralität und Hashimoto-Matrix), Clusteranalysen (Louvain-Methode).",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Projekt",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": "5",
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden erweitern und vertiefen Inhalte einzelner Veranstaltungen, erarbeiten eigene Beiträge zu laufenden Forschungs- und Entwicklungsarbeiten und lösen komplexe Aufgabenstellungen im Team oder in Einzelarbeit. Sie erlernen und üben selbständiges, forschungsbezogenes Arbeiten und erwerben Projektmanagementkompetenzen auf fortgeschrittenem Niveau. Bei Teamarbeit wird zudem die Teamfähigkeit trainiert und verbessert.",
+    "inhalte": "Durchführung von Einzel- oder Gruppenprojekten zu Aufgabenstellungen aus den Lehrgegenständen des Master-Studiengangs und den laufenden Forschungs- und Entwicklungsarbeiten des Fachbereiches.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Modellgetriebene Software-Entwicklung",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden haben einen umfassenden Überblick über die Techniken der Modellgetriebenen Softwareentwicklung (MDSD) und können diese in eigenen Projekten einsetzen, insbesondere eine webbasierte Unternehmenslösung in Java mit dem Spring Boot Framework entwickeln. Sie kennen verschiedene UML-Diagrammarten und können Statik und Dynamik von Softwaresystemen mit UML modellieren, Datenstrukturen durch UML-Klassendiagramme spezifizieren und Klassendiagramme aus skizzierten oder realen Benutzeroberflächen ableiten. Sie erklären die Prinzipien der Metamodellierung, konzipieren und entwerfen MDSD-taugliche Zielplattformen und beherrschen wesentliche Techniken der Codegenerierung. Sie erläutern Vorteile domänenspezifischer Sprachen und kennen und nutzen Werkzeuge zu deren Entwicklung.",
+    "inhalte": "Modellbegriff; Modellierung mit UML und BPMN; domänenspezifische Sprachen (DSLs); MDSD-taugliche Zielarchitekturen; Codegeneratoren und Interpreter; MDA und Metadatenarchitekturen (MOF); Metamodellierung; Testen; aktuelle MDSD-Tools; Produktlinien.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": "Pflichtmodule Anwendungsentwicklung",
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  },
+  {
+    "modulbezeichnung": "Vertiefung Software-Engineering",
+    "his_unit_id": null,
+    "modul_url": null,
+    "empfohlenes_semester": null,
+    "alternatives_semester": null,
+    "semesterwochenstunden": "4 SWS",
+    "qualifikationsziele": "Die Studierenden sind mit den in großen Softwareentwicklungsprojekten auftretenden Problemen vertraut. Sie kennen den Prozess des Software-Engineerings sowie die Ergebnistypen der einzelnen Prozessschritte und verstehen ihren Einfluss auf den Erfolg eines Softwareentwicklungsprojektes. Sie können bei gegebenen Anforderungen die Teststrategie für ein Softwareprojekt entwickeln und die verschiedenen Teststufen planen. Durch verschiedene Best-Practice-Beispiele haben sie die theoretischen Ansätze des Software Engineerings in konkreten Implementierungen gesehen und können diese auf neue Situationen übertragen.",
+    "inhalte": "Vertiefte Behandlung zentraler Themen des Software Engineerings: Konfigurationsmanagement; Softwaremetriken; Softwaretest und Integration; Softwareentwurfsmodelle (funktions-, daten- und objektorientiert); Architektur- und Entwurfsmuster.",
+    "nachhaltigkeit": null,
+    "fachbereich": null,
+    "modulgruppe": null,
+    "studiengaenge": [
+      "Master-Verbund-Studiengang Angewandte Informatik"
+    ]
+  }
+]

@@ -1,0 +1,323 @@
+[
+    {
+        "modulbezeichnung": "Frontend-Frameworks für Webanwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Webanwendungen und deren Entwicklung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Webanwendungen, ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gender und Diversity in der Informatik",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Gender und Diversity in IT, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele beziehen sich auf IT und Technikgestaltung allgemein, nicht auf E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Hardwarenahe Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Effiziente Programme werden genannt, aber keine Senkung des Energiebedarfs oder andere CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "praktische Anwendungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "effiziente Programme in C entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Praktische Anwendungen könnten um energieeffiziente Programmierung für eingebettete Systeme ergänzt und dafür umgewichtet werden. Das Ziel, effiziente C-Programme zu entwickeln, würde um den Energiebedarf als Kriterium erweitert; Energieeffizienz ist ein fachlicher Aspekt hardwarenaher Programmierung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "IDEs und Betriebssysteme für eingebettete Systeme",
+                "Programme steuern Hardwarekomponenten direkt an",
+                "Interaktion mit Sensoren und Aktoren",
+                "Sensoren und Aktoren ansteuern und regeln"
+            ],
+            "fachgebiete": [
+                6,
+                8,
+                12
+            ],
+            "begruendung": "Eingebettete Systeme und die Ansteuerung von Hardware, Sensoren und Aktoren stehen in Inhalten und Zielen. Sie prägen den hardwarenahen Modulkontext, aber nicht fachübergreifend.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Recht",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Rechte beim Hardware- und Softwareerwerb, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Rechte und Pflichten beim Erwerb von Hardware",
+                "Typische Probleme beim Kauf von Hardware"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Der Erwerb von Hardware ist in Inhalten und Zielen verankert, aber nur ein Teil des IT-Rechts und kein fachübergreifender Schwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Marketing",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Marketing und Industriegütermarketing werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Industriegütermarketing und Produkt-/Zuliefergeschäft sind branchenübergreifend beschrieben, ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Applikationen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mobile Anwendungen und ihre Entwicklung werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "native Entwicklung mobiler Anwendungen mit Android"
+                ],
+                "andock_qualifikationsziele": [
+                    "Besonderheiten mobiler Anwendungen bei Konzeption und Implementierung berücksichtigen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Android-App-Entwicklung könnte um die Berücksichtigung des Energieverbrauchs ergänzt und dafür innerhalb des Inhaltspunkts umgewichtet werden. Das Ziel zur Konzeption und Implementierung mobiler Anwendungen würde um Energieeffizienz als Gestaltungskriterium erweitert; der Energiebedarf mobiler Anwendungen gehört zur fachlichen Entwicklungspraxis.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklung mobiler Anwendungen für mobile Endgeräte",
+                "Architektur der Android-Plattform",
+                "Sensoren sowie Bar- und QR-Codes"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensoren mobiler Endgeräte sind als Inhalt genannt, aber nicht in den Zielen verankert; der Schwerpunkt liegt auf App-Entwicklung.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Natural Language Processing",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Sprachverarbeitung und NLP-Verfahren, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "NLP, Textanalyse und Chatbots sind allgemein beschrieben und nicht auf E&E-Produkte oder -Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Operations Research",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktionsplanung, Transport und Optimierung werden behandelt, aber ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsplanung und Transportprobleme sind allgemein beschrieben, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Ökosysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeitsziel 15 erhält terrestrische Ökosysteme",
+                "Analyse von Umweltbelastungen auf Ökosysteme",
+                "Nachhaltige Nutzung und Bewirtschaftung",
+                "Entwicklung nachhaltiger Handlungsoptionen"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit und Umweltbelastungen stehen in Inhalten und Zielen, aber ohne Bezug zu einer R-Strategie.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln terrestrische Ökosysteme und Nachhaltigkeitsziel 15, ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Partizipatives Design",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Partizipative Gestaltung und IT-Entwicklungsprozesse werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IT-Entwicklungsprojekte und partizipatorisches Design sind allgemein beschrieben, ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

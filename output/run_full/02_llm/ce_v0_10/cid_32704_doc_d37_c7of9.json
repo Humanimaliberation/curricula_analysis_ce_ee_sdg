@@ -1,0 +1,324 @@
+[
+    {
+        "modulbezeichnung": "Qualitätsmanagement/Angewandte Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Umweltschutz als gesetzlicher Rahmen"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nur allgemeiner Umweltschutz ist als gesetzlicher Rahmen genannt; keine R-Strategie, keine Verankerung in den Zielen und nicht Kern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gesetzliche Rahmenbedingungen: Produktverantwortung, Arbeitssicherheit, Umweltschutz"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die gesetzlichen Rahmenbedingungen werden um Kreislaufwirtschaftsvorgaben, etwa WEEE-Sammel- und Recyclingpflichten, ergänzt; der bestehende Rechtsrahmen wird entsprechend umgewichtet. Produktverantwortung und Umweltrecht bilden die fachliche Grundlage im Qualitätsmanagement.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    10
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Rechnergestützte Messdatenverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analog-Digital-Umsetzer und Sample-&-Hold-Schaltung",
+                "Messwerterfassungskarten",
+                "Bussysteme und Schnittstellen"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Elektronische Messwerterfassung und Bussysteme sind eigene Inhalte; die Ziele nennen nur allgemeine messtechnische Verfahren, nicht diese E&E-Aspekte.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Robotertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensorik im Roboter- und Greifersystem",
+                "Elektrische Antriebssysteme",
+                "Positionsmessung und Kalibrierung"
+            ],
+            "fachgebiete": [
+                4,
+                8
+            ],
+            "begruendung": "Elektrische Antriebe und Robotersensorik sind eigene Inhalte; die Ziele beziehen sich auf Robotertechnik allgemein, nicht auf diese E&E-Aspekte.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Schadensanalyse Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schadensursachen und Alterung werden behandelt, aber keine Kreislaufstrategie; Ziele und Inhalte enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik / Bussysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensoraufbau und Sensor-Kenngrößen",
+                "Intelligente Sensorik",
+                "Datenübertragungssysteme",
+                "Feldbussysteme"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Sensorik und Feldbusse prägen Titel, Inhalte und Ziele; eine fachübergreifende Ausrichtung ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Simulation der Fertigungsverfahren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungsverfahren und deren Simulation werden behandelt, aber keine Kreislaufstrategie oder CE-Bewertung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungsverfahren werden branchenbezogen für Umformung, Zerspanung und Kunststofftechnik genannt, nicht für E&E.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Simulation mechatronischer Systeme",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Ziele nennen Auslegung und Optimierung, aber keine Kreislaufstrategie; Inhalte sind nicht angegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Simulation mechatronischer Baugruppen und Systeme",
+                "Dynamische elektromechanische Strukturen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektromechanische Strukturen werden in den Zielen genannt; konkrete E&E-Fachgebiete oder Inhalte sind nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele zur Softwareentwicklung ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine Softwareentwicklung ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sonderfertigungsverfahren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Additive Fertigung und Pulverherstellung werden behandelt, aber Materialkreisläufe oder andere R-Strategien nicht.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Die Prozesskette"
+                ],
+                "andock_qualifikationsziele": [
+                    "können das für die jeweilige Aufgabe geeignetste Verfahren auswählen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl additiver Verfahren berücksichtigt zusätzlich Pulverrückführung und Recyclingfähigkeit; der Inhaltspunkt wird entsprechend umgewichtet. Das Ziel der Verfahrensauswahl wird um diese Kriterien erweitert, fachlich gestützt durch Materialkreisläufe in der additiven Fertigung.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    1,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Additive Fertigungsverfahren werden ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Strömungslehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Strömungsmechanik, Druckmessung und Durchflussmessung werden behandelt, aber keine CE-Strategie oder Effizienzmaßnahme.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Strömungsmechanik ohne Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

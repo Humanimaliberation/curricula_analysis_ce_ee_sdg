@@ -1,0 +1,343 @@
+[
+    {
+        "modulbezeichnung": "Konstruktionselemente 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Maschinenelemente und Auslegung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Maschinenelemente ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionslehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leichtbau und Kostenminimierung sind genannt, aber keine Kreislaufstrategie; Nachhaltigkeit wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Methoden zum Entwerfen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Grundprinzipien des Konstruierens sowie die Gestaltoptimierung der Produkte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Entwürfe könnten zusätzlich auf Reparatur- und Demontagefähigkeit ausgerichtet werden; dafür würden bestehende Entwurfsinhalte umgewichtet. Das Qualifikationsziel würde um diese Gestaltungskriterien erweitert, die fachlich zur Produktkonstruktion gehören.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln produktneutrale Konstruktionsmethoden ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Bewertung von Polymerwerkstoffen unter Nachhaltigkeitsaspekten"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeitsbewertung ist in Inhalten und Zielen verankert, aber ohne konkrete R-Strategie; sie bleibt damit allgemein.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische Betrachtung der Verwendung von Kunststoffen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Werkstoffauswahl für eine zu realisierende Komponente"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl könnte zusätzlich Recyclingfähigkeit und Rezyklatanteil berücksichtigen; dafür würden bestehende Auswahlkriterien umgewichtet. Das Qualifikationsziel würde um diese Kriterien erweitert, die zum fachlichen Umgang mit Polymerwerkstoffen gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Polymerwerkstoffe und ihre Verarbeitung werden behandelt, aber ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mechatronischen Entwurf und Simulation, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Servo-Antriebstechnik",
+                "PLCopen-Realisierung",
+                "Automatisierungstechnik",
+                "CNC-Bewegungserzeugung"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Servo-Antriebstechnik und Automatisierung sind in Inhalten und Zielen verankert; sie prägen das mechatronische Modul mit, bilden aber nicht allein dessen Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Messverfahren, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektrische Messprinzipien und deren Anwendung",
+                "Messung nachrichtentechnischer Größen",
+                "Operationsverstärker und A/D-Umsetzer",
+                "Selektive Filter und RLC-Schaltungen"
+            ],
+            "fachgebiete": [
+                1,
+                7,
+                8
+            ],
+            "begruendung": "Elektrische und nachrichtentechnische Messverfahren sind in Inhalten und Zielen verankert und bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische und teil-elektrische Antriebe werden genannt, aber ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektrische und teil-elektrische Antriebe",
+                "Antriebsmaschinencharakteristik",
+                "Auslegung mobiler Arbeitsmaschinen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe sind Inhalt; das Ziel behandelt den Fahrantriebsstrang allgemein, ohne elektrische Antriebe eigens zu verankern.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energie, Energiespeicher sowie Energieerzeugung und -verbrauch werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine physikalische Grundlagen und atomare Eigenschaften werden behandelt, aber kein Bezug zur E&E-Industrie ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energieübertragung und optische Anwendungen werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "optische Schalter und LCD",
+                "LASER: Funktionsweise, Typen, Anwendungen",
+                "Ausbreitung von Mikrowellen"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Photonische und optische Anwendungen sind in den Inhalten konkret behandelt; die Ziele verankern Optik allgemein, nicht diese E&E-Bezüge ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Projektaufgabe ist thematisch nicht festgelegt; verbindliche Vorgaben enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Eine Aufgabe der Fertigungstechnik wird bearbeitet"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Bei der Vergabe könnten einzelne Projektaufgaben Ressourceneffizienz oder Materialeinsparung in der Fertigung behandeln; die Aufgabe bliebe eine fertigungstechnische Konzeptarbeit.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Projektaufgabe ist thematisch offen; die verbindliche Vorgabe beschränkt sie auf Fertigungstechnik ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Reglerentwurf und Regelkreisoptimierung werden behandelt, aber Inhalte und Ziele nennen keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern für eine vorgegebene Regelgüte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Optimierung könnte zusätzlich den Energiebedarf der Regelung berücksichtigen, ohne die geforderte Regelgüte aufzugeben. Das Qualifikationsziel würde um den Energiebedarf als Auswahl- und Dimensionierungskriterium erweitert; Energieoptimierung gehört zur fachlichen Auslegung von Regelkreisen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Regelkreise und Automatisierung werden behandelt, aber ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

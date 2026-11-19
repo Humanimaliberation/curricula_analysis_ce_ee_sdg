@@ -1,0 +1,320 @@
+[
+    {
+        "modulbezeichnung": "Machine Learning-Grundlagen für Agrarwirtschaft mit R",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Machine Learning und Anwendungen in Agrarwirtschaft, Ernährung und Umwelt, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "KI-Anwendungen Smart Farming / Smart Livestock Farming",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "KI-Projekte in Pflanzen- oder Tierproduktion sind vorgegeben; die individuelle Themenwahl behandelt keinen bestimmten SDG-Gegenstand verbindlich.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "KI-Anwendungen mit Fokus auf Pflanzenbau, Tierhaltung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Bei der Themenvergabe können Projekte zu KI-Anwendungen für präziseren Pflanzenschutz oder Tiergesundheit gewählt werden; dies nutzt fachübliche Anwendungsfelder der Agrarproduktion.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Spezielle Tierernährung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Tiergesundheits- und Umweltaspekte der Tierernährung",
+                "Effizienz bedarfsgerechter Nährstoffversorgung und Rationskalkulation"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Umwelt- und Tiergesundheitsaspekte werden in den Inhalten genannt, aber keinem bestimmten SDG-Gegenstand zugeordnet; Nachhaltigkeit fehlt in den Qualifikationszielen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Futtermittelzusatzstoffe und deren Wirkung"
+                ],
+                "andock_qualifikationsziele": [
+                    "hinsichtlich ihrer Effizienz im Zuge der bedarfsgerechten Nährstoffversorgung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Wirkung von Futterzusatzstoffen kann zusätzlich hinsichtlich Nährstoffausscheidungen und damit verbundener Umweltwirkungen behandelt werden. Das Qualifikationsziel zur Effizienzbewertung wird um diese Kriterien erweitert; sie gehören fachlich zur Tierernährung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Prognosemodelle Pflanzenschutz & Agrarmeteorologie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Interaktion von Klima, Boden und Pflanzenproduktion",
+                "Klimawandel und Anpassungsmöglichkeiten",
+                "Integrierter Pflanzenschutz und notwendiges Maß der Anwendungen"
+            ],
+            "ziele": [
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                1,
+                2
+            ],
+            "begruendung": "Klimaanpassung und integrierter Pflanzenschutz sind in Inhalten und Qualifikationszielen verankert, aber neben weiteren Themen; ein fachübergreifender Nachhaltigkeitskern fehlt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anwendung von Prognosemodellen (z.B. ISIP) in Getreide oder Raps"
+                ],
+                "andock_qualifikationsziele": [
+                    "das notwendige Maß im Sinne des Integrierten Pflanzenschutzes"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Bewertung modellgestützter Pflanzenschutzentscheidungen können Umweltwirkungen der Anwendungen als Kriterium einbezogen werden. Das Qualifikationsziel wird um dieses Kriterium erweitert; die Bewertung von Pflanzenschutzentscheidungen gehört fachlich zum integrierten Pflanzenschutz.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Zuchtstrategien Nutztiere",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Zuchtstrategien nach Nachhaltigkeitskriterien beurteilen",
+                "Schutz genetischer Vielfalt und tiergenetischer Ressourcen"
+            ],
+            "ziele": [
+                2,
+                15
+            ],
+            "kompetenzfelder": [
+                1
+            ],
+            "begruendung": "Nachhaltigkeitsbewertung und Schutz genetischer Ressourcen sind in Qualifikationszielen und Inhalten verankert; sie prägen das Modul mit, bilden aber nicht dessen alleinigen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Zuchtstrategien werden an aktuellen Beispielen aus der Praxis erläutert"
+                ],
+                "andock_qualifikationsziele": [
+                    "anhand Kriterien der Nachhaltigkeit beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Praxisbeispielen können Ressourcenbedarf und Treibhausgaswirkungen von Zuchtstrategien berücksichtigt werden. Das Qualifikationsziel wird um diese Kriterien erweitert; Umweltwirkungen der Tierzucht gehören fachlich zur Bewertung von Zuchtstrategien.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Politikanalyse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Agrarumweltpolitische Instrumente",
+                "Ökologische Bilanzierung bei der Wirkungsanalyse von Politikmaßnahmen"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Agrarumweltpolitische Instrumente und ökologische Bilanzierung werden genannt, aber ohne Zuordnung zu einem konkreten SDG-Wirkungsbereich.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsanalyse ausgewählter Politikmaßnahmen mit Fallbeispielen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Politikmaßnahmen auf Agrar-, Ernährungs- und Volkswirtschaften"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "In der Wirkungsanalyse können auch Folgen für Treibhausgasemissionen berücksichtigt werden. Das Qualifikationsziel zur Abschätzung von Maßnahmenfolgen wird um dieses Kriterium erweitert; Umwelt- und Klimawirkungen gehören fachlich zur Analyse agrarpolitischer Instrumente.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    3,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digital Farming",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Perspektiven digitaler Landwirtschaft für Kleinbetriebe und Betriebe in Entwicklungsländern",
+                "Sozioökonomische Herausforderungen der Veränderungen der Lebens- und Arbeitswelt"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kleinbetriebe und Veränderungen der Arbeitswelt werden angesprochen, aber menschenwürdige Arbeit oder ein konkreter Zugang zu Technologie nicht eindeutig behandelt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "sozioökonomische Herausforderungen der Veränderungen der Lebens- und Arbeitswelt"
+                ],
+                "andock_qualifikationsziele": [
+                    "ihre Chancen und Risiken beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Beurteilung digitaler Anwendungen können Auswirkungen auf Arbeitsbedingungen und Arbeitsschutz einbezogen werden. Das Qualifikationsziel wird um diese Kriterien erweitert; die Folgen digitaler Landwirtschaft für die Arbeitswelt gehören fachlich zum Gegenstand.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Züchtung Kulturpflanzen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Zuchtmethoden, Sortenziele und Zulassungsverfahren sind beschrieben, ohne einen bestimmten SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Definition von Zuchtzielen bei wichtigen Kulturen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei den Zuchtzielen können Eigenschaften zur Anpassung an Hitze und Trockenheit ergänzt werden; andere Zuchtziele werden dafür umgewichtet. Resilienz gegenüber Klimafolgen ist ein fachlicher Gegenstand der Kulturpflanzenzüchtung.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Steuern / Recht",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitsrecht"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Arbeitsrecht ist als Inhalt genannt, aber nicht in den Qualifikationszielen verankert; menschenwürdige Arbeit ist kein Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Arbeitsrecht"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhalt Arbeitsrecht kann um landwirtschaftliche Arbeitsbedingungen und Arbeitsschutz konkretisiert werden; andere Aspekte dieses Inhaltspunkts werden dafür umgewichtet. Diese Fragen gehören fachlich zum Arbeitsrecht.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grünlandsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Grünlandökologische Zusammenhänge",
+                "Ökosystemleistungen und Naturschutzziele des Grünlandes",
+                "Grünlandböden und Nährstoffhaushalt"
+            ],
+            "ziele": [
+                15
+            ],
+            "kompetenzfelder": [
+                1
+            ],
+            "begruendung": "Grünlandökologie ist in Inhalten und Qualifikationszielen verankert; Naturschutz und Ökosystemleistungen prägen das Modul mit, sind aber nicht dessen alleiniger Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische und futterbauliche Bewertungsmethoden"
+                ],
+                "andock_qualifikationsziele": [
+                    "erkennen ggf. Optimierungsmöglichkeiten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Optimierungsmöglichkeiten können zusätzlich nach ihrem Beitrag zu Naturschutzzielen und Ökosystemleistungen bewertet werden. Das Qualifikationsziel wird um diese Kriterien erweitert; ökologische Bewertung gehört fachlich zur Grünlandbewirtschaftung.",
+                "ziele": [
+                    15
+                ],
+                "kompetenzfelder": [
+                    1,
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

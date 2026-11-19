@@ -1,0 +1,259 @@
+[
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Messtechnik und Messverfahren, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Nachhaltigkeit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Klimawandel und soziale Ungleichheit",
+                "Fußabdrücke, Ökobilanzierung und Kreislaufwirtschaft",
+                "Energie- und Ressourceneffizienz",
+                "SDGs und Corporate Social Responsibility",
+                "Nachhaltigkeitsberichterstattung, Geschäftsmodelle und Unternehmensstrategien"
+            ],
+            "ziele": [
+                7,
+                10,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                1,
+                3,
+                4,
+                5,
+                7
+            ],
+            "begruendung": "Klimawandel, Ungleichheit, Ökobilanzierung und Kreislaufwirtschaft sind eigene Lerngegenstände; Nachhaltigkeit verbindet ökologische, soziale und wirtschaftliche Aspekte in Inhalten und Qualifikationszielen.",
+            "bezug": 5,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und Softwareentwicklung ohne einen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Algorithmen und Datenstrukturen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Laufzeitkomplexität und Algorithmen sind Fachgegenstände, behandeln aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Entwurf und Optimierung digitaler Schaltungen sind dokumentiert, aber ohne Bezug zu Energieeffizienz oder einem anderen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schaltungssynthese für Schaltnetze"
+                ],
+                "andock_qualifikationsziele": [
+                    "Schaltnetze mittels Schaltalgebra zu entwerfen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Schaltungssynthese wird Energieeffizienz als zusätzliches Entwurfskriterium aufgenommen und innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel zum Entwurf von Schaltnetzen wird um die Berücksichtigung des Energieverbrauchs erweitert. Energieeffizienz ist ein fachlich anerkanntes Kriterium im digitalen Hardwareentwurf.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die aufgeführten elektronischen Bauteile und Schaltungen sind beschrieben, behandeln aber im Modultext keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gleichrichter & Schaltnetzteile"
+                ],
+                "andock_qualifikationsziele": [
+                    "Schaltungskomponenten für verschiedene Anwendungen auszuwählen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei Gleichrichtern und Schaltnetzteilen wird Energieeffizienz als Auslegungskriterium ergänzt und der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel zur Auswahl von Schaltungskomponenten wird um die Berücksichtigung der Energieeffizienz erweitert. Die Effizienz von Wandlern gehört zur fachlichen Auslegung leistungselektronischer Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Schwingungen, Akustik und Optik sind Fachgegenstände; Inhalte und Qualifikationsziele weisen keinen SDG-Gegenstand aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aspekte der technischen Akustik"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt zur technischen Akustik wird um Lärmbelastung und deren gesundheitliche Auswirkungen ergänzt und entsprechend umgewichtet. Die gesundheitlichen Folgen von Lärm gehören fachlich zur technischen und physiologischen Akustik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Projektplanung, Ressourcenplanung und Stakeholder-Management sind dokumentiert, aber ohne Bezug zu einem SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Signalverarbeitung, Filterentwurf und Implementierungsaufwand sind Fachgegenstände; ein SDG-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Systematischer Entwurf und Realisierung von rekursiven Filtern (IIR)"
+                ],
+                "andock_qualifikationsziele": [
+                    "deren Implementierungsaufwand zu bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Beim Entwurf rekursiver Filter wird der Energiebedarf der Implementierung als zusätzliches Kriterium aufgenommen und der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel zur Bewertung des Implementierungsaufwands wird um die Energieeffizienz erweitert. Energiebedarf ist ein fachlich relevantes Entwurfskriterium bei digitalen Signalverarbeitungssystemen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnische Anwendungen",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Anwendungen und Inhalte variieren; verbindliche Vorgaben zu Nachhaltigkeitsgegenständen oder deren Bewertung sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

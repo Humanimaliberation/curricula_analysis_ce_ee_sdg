@@ -1,0 +1,97 @@
+[
+    {
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Projektmanagement, aber keine CE-Strategie. Es gibt keinen dokumentierten CE-Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele enthalten keinen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Teamorientiertes Unternehmensplanspiel",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeitsstrategien innerhalb eines Unternehmenskontextes",
+                "Ökologische Produktion und Rationalisierung",
+                "Effizienzsteigerung in der Materialbeschaffung"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeitsstrategien und umweltfreundliche Produktion klingen an; eine R-Strategie wird nicht benannt. Ein konkreter CE-Lerngegenstand ist weder in Inhalten noch Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ökologische Produktion und Rationalisierung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um Materialeffizienz und den Einsatz von Rezyklaten in der Produktion ergänzen; dafür innerhalb des bestehenden Umfangs umgewichten. Kreislaufführung und Rezyklateinsatz gehören fachlich zur ökologischen Produktion und zum betrieblichen Produktionsmanagement.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Planspiel behandelt einen Fahrradhersteller, aber keinen Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Wissenschaftliches Arbeiten",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Hausarbeitsthemen werden individuell aus BWL und VWL gewählt; verbindliche CE-Themen oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Forschungsgegenstände werden individuell gewählt; verbindliche Bezüge zur Elektro- und Elektronikindustrie sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false
+        }
+    }
+]

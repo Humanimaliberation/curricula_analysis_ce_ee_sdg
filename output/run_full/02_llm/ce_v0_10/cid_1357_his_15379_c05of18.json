@@ -1,0 +1,354 @@
+[
+    {
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lean-Management, Just-in-Time und Kanban begründen keinen expliziten Bezug zu einer R-Strategie. Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau von Industrierobotern, Baugruppen, Steuerungen und Sensoren",
+                "automatische Gestaltung technischer Abläufe in Fertigung und Montage"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Industrieroboter, Steuerungen und Sensoren sind Inhalte; die Ziele verankern die Gestaltung automatisierter Abläufe. Der E&E-Bezug prägt das Modul mit, bleibt aber Teil der allgemeinen Fertigungsautomatisierung.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Digitalisierung, Automatisierung und IoT werden nicht mit einer R-Strategie verknüpft. Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hardware-Aufbau und Engineering von speicherprogrammierbaren Steuerungen",
+                "Planung und Projektierung automatisierungstechnischer Aufgabenstellungen",
+                "Auswahl von Komponenten und Projektierung der Anlagentopologie"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Steuerungshardware und Automatisierungsaufgaben stehen in Inhalten und Zielen. Sie prägen das Modul mit; der E&E-Bezug bleibt auf industrielle Automatisierungstechnik begrenzt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele sind nicht angegeben; ein CE-Bezug ist daher nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele sind nicht angegeben; ein E&E-Bezug ist daher nicht feststellbar.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "verlustarme Umformung zur Weiterleitung und Verteilung",
+                "Leistungs- und Energiebeziehungen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verlustarme Umformung wird in den Zielen genannt; die Inhalte behandeln Energiebeziehungen, ohne Energieeffizienz ausdrücklich als Lerngegenstand auszuweisen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "rotierende elektrische Maschinen und elektromotorische Antriebe",
+                "Gleichstrommaschine, Synchronmaschine und Asynchronmaschine",
+                "Generator- und Motorbetrieb"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebe sind in Inhalten und Zielen verankert und bilden den fachlichen Kern. Das Modul bleibt auf elektrotechnische Fachgebiete ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieverbrauchsstrukturen analysieren und Energiemanagementsysteme integrieren",
+                "Abwärmenutzung und Koppelprozesse",
+                "Prozesswärme und Wärmerückgewinnung",
+                "energieeffiziente Komponenten und optimierte Druckluftsysteme"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energieeffizienz, Abwärmenutzung und Energieverbrauchsanalyse sind in Inhalten und Zielen verankert. Sie bilden den fachlichen Kern des Moduls und werden im Produktionskontext behandelt.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Angaben behandeln Energieeffizienz im betrieblichen Umfeld, benennen aber keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektroantriebe werden als Fahrzeugthema genannt, aber nicht mit einer R-Strategie verknüpft. Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "moderne hybride Systeme mit Elektroantrieb",
+                "Antriebstechnik, Motoren und Getriebe"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Hybride Systeme mit Elektroantrieb sind als Inhalte genannt, aber nicht in den Zielen verankert. Die Fahrzeugtechnik bleibt insgesamt der Modulgegenstand.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Finite Elemente",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Angaben behandeln FEM und mechanische Berechnungen, aber keine Kreislaufstrategie. Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Angaben behandeln mechanische Berechnung und FEM, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fügetechnik / Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verfahren guter Energieausnutzung",
+                "Umweltverträglichkeit und Wirtschaftlichkeit von Fügeverfahren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energieausnutzung wird in den Inhalten als Aspekt von Fügeverfahren behandelt; die Ziele verankern deren Beurteilung, benennen Energieeffizienz aber nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "bezüglich Werkstoffen, Konstruktion, Fertigungseinrichtungen, Umwelt und Wirtschaftlichkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einsatzmöglichkeit von Fügeverfahren beurteilt werden können."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung von Fügeverfahren um Reparierbarkeit und Demontierbarkeit von Verbindungen ergänzen; übrige Aspekte des Inhaltspunkts werden umgewichtet. Das bestehende Beurteilungsziel wird um diese Kriterien erweitert, die zur fachlichen Auswahl und Gestaltung von Fügeverbindungen gehören.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fügeverfahren werden allgemein für verschiedene Bau- und Werkstoffbereiche behandelt; ein E&E-spezifischer Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen des Leichtbaus",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leichtbau, Werkstoffauswahl und Strukturoptimierung werden nicht mit einer R-Strategie verknüpft. Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kriterien für deren Auswahl"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für Leichtbau-Komponenten vornehmen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffauswahl um Sekundärrohstoffanteil und Recyclingfähigkeit ergänzen; bestehende Auswahlkriterien werden innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die zur fachlichen Werkstoffauswahl gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Werkstoffe und Fertigungsverfahren werden allgemein für den Leichtbau behandelt; ein E&E-spezifischer Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Konstruktionselemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Konstruktionsmethoden und Maschinenelemente werden ohne Bezug zu einer R-Strategie behandelt. Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kraft- und formschlüssige Verbindungen insbesondere Welle-Nabe-Verbindungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Konstruktionen nach wirtschaftlichen und technisch machbaren Kriterien entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Gestaltung von Verbindungen um Demontierbarkeit und Reparaturzugänglichkeit ergänzen; der Inhaltspunkt wird entsprechend umgewichtet. Das Entwicklungsziel wird um diese Kriterien erweitert, die zur konstruktiven Auslegung von Maschinenelementen gehören.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Maschinenelemente und Konstruktionsmethoden werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,352 @@
+[
+    {
+        "modulbezeichnung": "Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ökologische Betrachtung der Verwendung von Kunststoffen",
+                "Nachhaltigkeitsbewertung stofflicher, energetischer und CO₂-Aspekte"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeitsaspekte werden in Inhalten und Zielen genannt, aber keine R-Strategie ausdrücklich behandelt; der Bezug bleibt allgemein.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ökologische Betrachtung der Verwendung von Kunststoffen"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für eine zu realisierende Komponente"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die ökologische Betrachtung wird um den Einsatz von Rezyklaten und deren Eignung für die jeweilige Anwendung ergänzt; dafür wird der Inhaltspunkt umgewichtet. Das Ziel zur Werkstoffauswahl wird um den Rezyklateinsatz als Kriterium erweitert, wie es zur Werkstoffauswahl in der Kunststofftechnik gehört.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Polymerwerkstoffe und Kunststoffverarbeitung ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mechatronische Systeme und deren Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Mechatronik, Automatisierung und Simulation, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Servo-Antriebstechnik",
+                "PLCopen-Realisierung",
+                "Mechatronischer Systementwurf im V-Modell",
+                "Anwendung auf Problemstellungen der Automatisierungstechnik"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Servo-Antriebstechnik und Automatisierung werden in den Inhalten behandelt; die Ziele verankern mechatronischen Systementwurf und Automatisierung, nicht den Antrieb selbst.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Messprinzipien und Messverfahren ohne Kreislaufbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messtechnische Grundverfahren der Elektrotechnik",
+                "Elektrische Messprinzipien und praktische Anwendungen",
+                "Messverstärkung und digitale Messverfahren",
+                "Operationsverstärker und A/D-Umsetzer",
+                "Messung nachrichtentechnischer Größen"
+            ],
+            "fachgebiete": [
+                3,
+                8
+            ],
+            "begruendung": "Elektrische Messverfahren sind zentral in Inhalten und Zielen verankert und bilden den Kern des Moduls; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mobile Arbeitsmaschinen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Auslegung und Einsatz mobiler Arbeitsmaschinen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische und teil-elektrische Antriebe",
+                "Fahrantriebsstrang mobiler Arbeitsmaschinen",
+                "Grundlegende Auslegung von Baugruppen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe stehen in den Inhalten; die Ziele verankern die Auslegung des Fahrantriebsstrangs, ohne den elektrischen Antrieb ausdrücklich zu nennen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energie, Materie und Energieverbrauch werden als physikalische Grundlagen behandelt, aber nicht mit einer Kreislaufstrategie verknüpft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Elektrische Energie, Magnetismus und Stoffeigenschaften erscheinen als allgemeine Physikgrundlagen, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schwingungen, Wellen, Akustik und Optik werden ohne Bezug zu einer Kreislaufstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Optische Geräte und Lichtwellenleiter",
+                "Optische Schalter und LCD",
+                "LASER: Funktionsweise, Typen, Anwendungen",
+                "Ausbreitung von Mikrowellen"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Photonische Anwendungen und elektronische Bauelementbeispiele stehen in den Inhalten; die Ziele verankern Optik und technische Anwendungen allgemein, nicht spezifisch E&E.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektlabor in der Fertigungstechnik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die konkrete Projektaufgabe ist nicht festgelegt; die verbindliche Vorgabe beschränkt sich auf eine Aufgabe der Fertigungstechnik ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die verbindliche Vorgabe betrifft eine nicht näher festgelegte Aufgabe der Fertigungstechnik ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Reglerentwurf und -optimierung werden behandelt, jedoch ohne Energieeffizienz oder eine andere Kreislaufstrategie in Inhalten und Zielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Der Reglerentwurf und -realisierung, Optimierung von Regelkreisen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Auswahl und die Dimensionierung von kontinuierlichen Reglern"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Reglerentwurf wird um Regelungsstrategien zur Senkung des Energiebedarfs ergänzt; bestehende Inhalte werden dafür umgewichtet. Das Ziel zur Reglerauswahl und -dimensionierung wird um Energieeffizienz als Kriterium erweitert, wie es zur Regelung technischer Systeme gehört.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Modellbildung technischer Regelstrecken",
+                "Auswahl und Dimensionierung kontinuierlicher Regler",
+                "Simulation und Optimierung von Regelkreisen",
+                "Realisierung an realen Regelstrecken mit SPS-System"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelkreise und ihre Analyse, Auslegung und Realisierung stehen in Inhalten und Zielen; Regelungstechnik bildet den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Robotik, Steuerung und Regelung werden behandelt, ohne eine Kreislaufstrategie zu adressieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Steuerungs- und regelungstechnische Umsetzung",
+                "Aktoren und Sensoren von Robotern",
+                "Robotersteuerung und Lageregelung",
+                "Automatisierte Roboterzelle"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Steuerungs- und regelungstechnische Umsetzung sowie Sensoren und Aktoren stehen in den Inhalten; die Ziele verankern Bewegungserzeugung und Steuerung, nicht E&E als Modulkern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spritzgießwerkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kunststoffverarbeitung und Werkzeugauslegung werden behandelt, aber weder Inhalte noch Ziele nennen eine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Dimensionierung und Auslegung von Spritzgießwerkzeugen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Werkzeugauslegung wird um Anforderungen bei der Verarbeitung von Rezyklaten ergänzt; der Inhaltspunkt wird dafür umgewichtet. Rezyklatverarbeitung gehört fachlich zur Kunststoffverarbeitung und beeinflusst die Prozessauslegung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Kunststoffverarbeitung und Werkzeugbau ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

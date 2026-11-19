@@ -411,6 +411,42 @@ table { border-collapse: collapse; width: 100%; }
 .fuss details { margin-top: 6px; }
 .fuss summary { cursor: pointer; }
 
+/* Prompts im Fuß: je Prompt ein aufklappbarer Kasten mit Angaben und formatiertem Text */
+.prompt-hinweis { margin: 6px 0 2px; max-width: 90ch; }
+.fuss details.prompt { margin-top: 8px; padding: 8px 14px 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+.fuss details.prompt > summary { color: var(--ink); }
+.fuss details.prompt > summary .neben { display: inline; margin-left: 6px; }
+.prompt-angaben { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 2px 14px; margin-top: 8px; }
+.prompt-angaben dt { color: var(--ink-3); }
+.prompt-angaben dd { color: var(--ink); min-width: 0; }
+.prompt-angaben .hash, .md code, .md pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+.prompt-angaben .hash { font-size: 12px; word-break: break-all; }
+.prompt-knoepfe { margin-top: 6px; }
+.prompt-text { margin-top: 10px; max-height: 70vh; overflow: auto; border-top: 1px solid var(--line); padding: 10px 6px 4px 0; }
+.prompt-fehlt { margin-top: 8px; color: var(--ink-2); }
+
+/* Markdown (Prompts): Größen an das Dashboard angepasst, Überschriften h4 bis h6 */
+.md { color: var(--ink); font-size: 13px; line-height: 1.55; }
+.md > :first-child { margin-top: 0; }
+.md h4 { font-size: 16px; font-weight: 650; line-height: 1.3; margin: 20px 0 6px; }
+.md h5 { font-size: 14.5px; font-weight: 650; line-height: 1.3; margin: 16px 0 5px; }
+.md h6 { font-size: 13.5px; font-weight: 650; margin: 14px 0 4px; }
+.md p { margin: 6px 0; max-width: 95ch; }
+.md ul, .md ol { margin: 6px 0; padding-left: 22px; max-width: 95ch; }
+.md ul { list-style: disc; } .md ol { list-style: decimal; }
+.md li { margin: 2px 0; }
+.md li > ul, .md li > ol { margin: 2px 0; }
+.md ul ul { list-style: circle; }
+.md code { font-size: 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 4px; padding: 0 3px; }
+.md pre { font-size: 12px; line-height: 1.45; background: var(--surface-2); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin: 8px 0; overflow: auto; }
+.md pre code { background: none; border: 0; padding: 0; }
+.md hr { border: 0; border-top: 1px solid var(--line); margin: 16px 0; }
+.md blockquote { margin: 8px 0; padding-left: 12px; border-left: 3px solid var(--line); color: var(--ink-2); }
+.md-tabelle { overflow-x: auto; margin: 8px 0; }
+.md table { width: auto; font-size: 12.5px; }
+.md th, .md td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+.md th { background: var(--surface-2); font-weight: 600; }
+
 .vorlagenhinweis { display: none; padding: 60px 24px; max-width: 60ch; margin: 0 auto; }
 .ohne-daten .vorlagenhinweis { display: block; }
 .ohne-daten .app { display: none; }
@@ -657,6 +693,10 @@ table { border-collapse: collapse; width: 100%; }
 <footer class="fuss rahmen">
   <p id="fuss-text"></p>
   <details id="fuss-quellen"><summary>Datengrundlage anzeigen</summary><ul id="fuss-liste"></ul></details>
+  <details id="fuss-prompts" hidden><summary id="fuss-prompts-titel">Prompts anzeigen</summary>
+    <p class="prompt-hinweis">Mit diesen Prompts hat das Sprachmodell die Module bewertet, im Wortlaut, wie er gesendet wurde. Der SHA-256-Wert kennzeichnet den Text eindeutig und stimmt mit dem der Prompt-Datei überein.</p>
+    <div id="fuss-prompt-liste"></div>
+  </details>
 </footer>
 </div>
 
@@ -2598,7 +2638,191 @@ table { border-collapse: collapse; width: 100%; }
     if (bereichRadio) bereichRadio.checked = true;
     if (!OFFEN_GESAMT) $('input[name="offen"]').closest('.filter-gruppe').hidden = true;
     SG.forEach(function (s) { $('#fuss-liste').append(el('li', { text: s.name + (s.datei ? ': ' + s.datei : '') })); });
+    // Ohne Personenangaben (Standard des Build-Skripts) sucht die Suche nur in Modulen und Inhalten
+    if (!MODULE.some(function (m) { return m.verantwortung || (m.lehrende || []).length; })) $('#suche').setAttribute('placeholder', 'Modul oder Inhalt suchen');
   })();
+
+  // ================================================================
+  // 15  Prompts im Fuß (Markdown als DOM, ohne innerHTML)
+  // ================================================================
+  // Je Prompt: Dateiname, SHA-256, Modell und Stufe, darunter der Text als formatiertes Markdown.
+  // Der Text wird erst beim ersten Aufklappen aufgebaut (Prompts sind lang).
+  function zeichnePrompts(prompts) {
+    if (!prompts.length) return;
+    $('#fuss-prompts').hidden = false;
+    $('#fuss-prompts-titel').textContent = prompts.length === 1 ? 'Prompt anzeigen' : 'Prompts anzeigen (' + prompts.length + ')';
+    var liste = $('#fuss-prompt-liste');
+    prompts.forEach(function (p) {
+      var name = p.datei || p.tag || 'Prompt';
+      var d = el('details', { class: 'prompt' }, el('summary', null, el('b', { text: name }),
+        p.tag && p.tag !== name ? el('span', { class: 'neben', text: 'Tag ' + p.tag }) : null));
+      var angaben = el('dl', { class: 'prompt-angaben' });
+      function angabe(n, w, cls) { if (w) angaben.append(el('dt', { text: n }), el('dd', { class: cls || null, text: w })); }
+      var zeit = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(p.erstmals || '');
+      angabe('Datei', p.datei);
+      angabe('SHA-256', p.sha256, 'hash');
+      angabe('Modell', (p.modelle || []).join(', '));
+      angabe('Stufe', (p.stufen || []).join(', '));
+      angabe('Erstmals verwendet', zeit ? zeit[3] + '.' + zeit[2] + '.' + zeit[1] + ', ' + zeit[4] + ':' + zeit[5] + ' Uhr' : null);
+      d.append(angaben);
+      if (p.text) {
+        d.append(el('div', { class: 'prompt-knoepfe' }, el('button', { type: 'button', class: 'textknopf',
+          text: 'Als Markdown-Datei speichern', onclick: function () { speichereText(p.datei || (p.tag || 'prompt') + '.md', p.text); } })));
+        var gebaut = false;
+        d.addEventListener('toggle', function () {
+          if (d.open && !gebaut) { gebaut = true; d.append(el('div', { class: 'prompt-text' }, mdBloecke(p.text))); }
+        });
+      } else {
+        d.append(el('p', { class: 'prompt-fehlt', text: 'Der Text dieses Prompts liegt nicht vor: Er wurde beim Lauf nicht erfasst, und die Prompt-Datei hat sich seither geändert.' }));
+      }
+      liste.append(d);
+    });
+  }
+  // Datei unverändert speichern (UTF-8, gleiche Zeilenenden): ihr SHA-256 entspricht dem angezeigten Wert
+  function speichereText(name, text) {
+    try {
+      var url = URL.createObjectURL(new Blob([text], { type: 'text/markdown;charset=utf-8' }));
+      var a = el('a', { href: url, download: name });
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    } catch (e) { /* in manchen eingebetteten Vorschauen nicht erlaubt */ }
+  }
+
+  // Kleiner Markdown-Leser für die Prompt-Dateien: Überschriften (# bis ######, als h4 bis h6), Absätze,
+  // Listen (auch verschachtelt), Tabellen, Codeblöcke, Zitate, Trennlinien; im Text fett, kursiv, Code und
+  // Links (nur http/https/mailto). Alles entsteht über el()/Textknoten. Hervorhebungen beginnen und enden
+  // nur an Wortgrenzen, damit Gender-Sternchen ("Anwender*innen und … Akteur*innen") Text bleiben.
+  var MD_WORT = /[0-9A-Za-zÀ-ɏ]/;
+  var MD_LISTE = /^(\s*)([-*+]|\d{1,9}[.)])\s+(.*)$/;
+  var MD_TRENNER = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$/;
+  var MD_LINIE = /^\s*([-*_])(\s*\1){2,}\s*$/;
+  function mdEinzug(z) { return /^[ \t]*/.exec(z)[0].replace(/\t/g, '    ').length; }
+  // Ende einer Codespanne ab Position i (i steht auf dem ersten `), sonst -1
+  function mdCodeEnde(s, i) {
+    var n = 1; while (s.charAt(i + n) === '`') n++;
+    var e = s.indexOf(s.substr(i, n), i + n);
+    return e < 0 ? -1 : e + n;
+  }
+  // Schließendes d (* ** _ __) ab Position ab: nicht nach Leerraum, nicht vor einem Wortzeichen;
+  // Codespannen werden übersprungen, ein einzelnes * schließt nicht innerhalb von **.
+  function mdSchluss(s, d, ab) {
+    for (var k = ab; k < s.length; k++) {
+      var c = s.charAt(k);
+      if (c === '\\') { k++; continue; }
+      if (c === '`') { var e = mdCodeEnde(s, k); if (e > 0) { k = e - 1; continue; } }
+      if (s.substr(k, d.length) !== d) continue;
+      if (d.length === 1 && s.charAt(k + 1) === d) { k++; continue; }
+      if (k > ab && !/\s/.test(s.charAt(k - 1)) && !MD_WORT.test(s.charAt(k + d.length))) return k;
+    }
+    return -1;
+  }
+  function mdInline(s) {
+    var out = [], puffer = '', i = 0;
+    function weg() { if (puffer) { out.push(puffer); puffer = ''; } }
+    while (i < s.length) {
+      var c = s.charAt(i);
+      if (c === '\\' && /[\\`*_\[\]()#+\-.!|>~]/.test(s.charAt(i + 1))) { puffer += s.charAt(i + 1); i += 2; continue; }
+      if (c === '`') {
+        var e = mdCodeEnde(s, i), n = 1;
+        while (s.charAt(i + n) === '`') n++;
+        if (e > 0) { weg(); out.push(el('code', { text: s.slice(i + n, e - n).replace(/^ ([\s\S]*) $/, '$1') })); i = e; continue; }
+        puffer += s.substr(i, n); i += n; continue;
+      }
+      if (c === '*' || c === '_') {
+        var d = s.charAt(i + 1) === c ? c + c : c, nach = s.charAt(i + d.length);
+        if (!MD_WORT.test(i ? s.charAt(i - 1) : ' ') && nach && !/\s/.test(nach)) {
+          var k = mdSchluss(s, d, i + d.length);
+          if (k > 0) { weg(); out.push(el(d.length === 2 ? 'strong' : 'em', null, mdInline(s.slice(i + d.length, k)))); i = k + d.length; continue; }
+        }
+        puffer += d; i += d.length; continue;
+      }
+      if (c === '[') {
+        var m = /^\[([^\]]+)\]\(([^)\s]+)\)/.exec(s.slice(i));
+        if (m && /^(https?:\/\/|mailto:)/i.test(m[2])) {
+          weg(); out.push(el('a', { href: m[2], target: '_blank', rel: 'noopener noreferrer' }, mdInline(m[1]))); i += m[0].length; continue;
+        }
+      }
+      puffer += c; i++;
+    }
+    weg();
+    return out;
+  }
+  // Tabellenzeile in Zellen; | in Codespannen und \| trennen nicht
+  function mdZellen(z) {
+    var zellen = [], teil = '', code = false;
+    z = z.trim().replace(/^\|/, '').replace(/\|$/, '');
+    for (var i = 0; i < z.length; i++) {
+      var c = z.charAt(i);
+      if (c === '\\' && z.charAt(i + 1) === '|') { teil += '\\|'; i++; continue; }
+      if (c === '`') code = !code;
+      if (c === '|' && !code) { zellen.push(teil.trim()); teil = ''; continue; }
+      teil += c;
+    }
+    zellen.push(teil.trim());
+    return zellen;
+  }
+  function mdListe(zeilen, i) {
+    var m = MD_LISTE.exec(zeilen[i]), einzug = mdEinzug(zeilen[i]), geordnet = /\d/.test(m[2]);
+    var liste = el(geordnet ? 'ol' : 'ul', geordnet && parseInt(m[2], 10) !== 1 ? { start: parseInt(m[2], 10) } : null);
+    while (i < zeilen.length) {
+      m = MD_LISTE.exec(zeilen[i]);
+      if (!m || mdEinzug(zeilen[i]) !== einzug || /\d/.test(m[2]) !== geordnet) break;
+      var text = [m[3]]; i++;
+      // Fortsetzungszeilen (eingerückt, kein neuer Listenpunkt) gehören zum Punkt
+      while (i < zeilen.length && zeilen[i].trim() && !MD_LISTE.test(zeilen[i]) && mdEinzug(zeilen[i]) > einzug) text.push(zeilen[i++].trim());
+      var li = el('li', null, mdInline(text.join(' ')));
+      while (i < zeilen.length && MD_LISTE.test(zeilen[i]) && mdEinzug(zeilen[i]) > einzug) { var r = mdListe(zeilen, i); li.append(r.el); i = r.i; }
+      liste.append(li);
+      // Leerzeilen zwischen Punkten derselben Liste überspringen
+      var j = i; while (j < zeilen.length && !zeilen[j].trim()) j++;
+      if (j > i && j < zeilen.length && (m = MD_LISTE.exec(zeilen[j])) && mdEinzug(zeilen[j]) === einzug && /\d/.test(m[2]) === geordnet) i = j;
+    }
+    return { el: liste, i: i };
+  }
+  function mdBloecke(text) {
+    var zeilen = String(text).replace(/\r\n?/g, '\n').split('\n'), i = 0, wurzel = el('div', { class: 'md' });
+    function blockStart(k) {
+      var z = zeilen[k];
+      return /^\s*(```|~~~)/.test(z) || /^#{1,6}\s/.test(z) || MD_LINIE.test(z) || MD_LISTE.test(z) || /^\s*>/.test(z) ||
+        (/^\s*\|/.test(z) && MD_TRENNER.test(zeilen[k + 1] || ''));
+    }
+    function zelle(tag, t, ausrichtung) { return el(tag, { style: ausrichtung ? 'text-align:' + ausrichtung : null }, mdInline(t)); }
+    while (i < zeilen.length) {
+      var z = zeilen[i], m;
+      if (!z.trim()) { i++; continue; }
+      if ((m = /^\s*(```|~~~)/.exec(z))) {                       // Codeblock
+        var zaun = m[1], code = []; i++;
+        while (i < zeilen.length && zeilen[i].trim().indexOf(zaun) !== 0) code.push(zeilen[i++]);
+        i++;
+        wurzel.append(el('pre', null, el('code', { text: code.join('\n') })));
+      } else if ((m = /^(#{1,6})\s+(.*?)\s*#*\s*$/.exec(z))) {   // Überschrift
+        wurzel.append(el('h' + Math.min(6, m[1].length + 3), null, mdInline(m[2]))); i++;
+      } else if (MD_LINIE.test(z)) {                              // Trennlinie
+        wurzel.append(el('hr')); i++;
+      } else if (/^\s*\|/.test(z) && MD_TRENNER.test(zeilen[i + 1] || '')) {   // Tabelle
+        var kopf = mdZellen(z), ausr = mdZellen(zeilen[i + 1]).map(function (t) { return /^:-+:$/.test(t) ? 'center' : /-:$/.test(t) ? 'right' : null; });
+        var kopfzeile = el('tr', null, kopf.map(function (t, k) { return zelle('th', t, ausr[k]); })), rumpf = el('tbody');
+        i += 2;
+        while (i < zeilen.length && /^\s*\|/.test(zeilen[i])) {
+          rumpf.append(el('tr', null, mdZellen(zeilen[i]).slice(0, kopf.length).map(function (t, k) { return zelle('td', t, ausr[k]); })));
+          i++;
+        }
+        wurzel.append(el('div', { class: 'md-tabelle' }, el('table', null, el('thead', null, kopfzeile), rumpf)));
+      } else if (/^\s*>/.test(z)) {                              // Zitat
+        var zitat = [];
+        while (i < zeilen.length && /^\s*>/.test(zeilen[i])) zitat.push(zeilen[i++].replace(/^\s*>\s?/, ''));
+        wurzel.append(el('blockquote', null, mdBloecke(zitat.join('\n'))));
+      } else if (MD_LISTE.test(z)) {                             // Liste
+        var r = mdListe(zeilen, i); wurzel.append(r.el); i = r.i;
+      } else {                                                   // Absatz
+        var absatz = [z.trim()]; i++;
+        while (i < zeilen.length && zeilen[i].trim() && !blockStart(i)) absatz.push(zeilen[i++].trim());
+        wurzel.append(el('p', null, mdInline(absatz.join(' '))));
+      }
+    }
+    return wurzel;
+  }
+  zeichnePrompts((DATEN.meta && DATEN.meta.prompts) || []);
 
   // Neu zeichnen, wenn sich die Breite ändert
   var breitenTakt = null, letzteBreite = 0;

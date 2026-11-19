@@ -1,0 +1,301 @@
+[
+    {
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Lern- und Arbeitsprozesse eigenständig und nachhaltig gestalten"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Nachhaltigkeit wird allgemein im Qualifikationsziel genannt, aber keinem SDG-Gegenstand zugeordnet; Inhalte und Qualifikationsziele verankern keinen spezifischen SDG-Bezug.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Qualitätssicherung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze Energiebedarf als Qualitätskriterium softwaretechnischer Systeme und gewichte dafür die Qualitätssicherung innerhalb des bestehenden Inhaltspunkts um. Energieeffizienz ist ein etabliertes Qualitätsmerkmal im Software Engineering.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Webtechnologie 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Webtechnologien und Kommunikation, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Basistechnologie des Webs: HTML und CSS"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden erlangen die Fähigkeit zur Entwicklung und Bewertung von Web-Technologien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Webentwicklung um barrierearme HTML- und CSS-Gestaltung und das Qualifikationsziel um die Bewertung der Zugänglichkeit für unterschiedliche Nutzergruppen. Webstandards zur Barrierefreiheit gehören zum Fachkanon der Webentwicklung.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Medien: Audio und Video",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Medientechnik und audiovisuelle Verarbeitung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Mensch-Computer-Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Usability, Software-Ergonomie und nutzerzentrierte Gestaltung sind Fachgegenstände, aber kein SDG-Bezug wird ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "nutzer-zentrierte Entwicklung"
+                ],
+                "andock_qualifikationsziele": [
+                    "methodische Erarbeitung von anwendungsfreundlichen Benutzeroberflächen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die nutzerzentrierte Gestaltung um Barrierefreiheit und ergänze das Qualifikationsziel um die Berücksichtigung unterschiedlicher Zugangsbedarfe. Barrierefreiheit ist anerkannter Bestandteil der Gestaltung von Benutzeroberflächen.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Biosensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "klinische Analytik und medizinische Diagnose",
+                "Biosensoren: Einsatzbereiche, Anforderungen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinische Diagnose ist als Anwendung in den Qualifikationszielen verankert; die Inhalte führen Einsatzbereiche allgemein auf, ohne den Diagnosebezug ausdrücklich auszuführen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronische Prothesen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Therapeutischer Nutzen und Patientennutzen",
+                "Wirkung und Implantation von Prothesen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Therapeutischer Nutzen und Wirkung am menschlichen Körper sind in Inhalten und Qualifikationszielen verankert; Gesundheit prägt das Modul mit, ist aber nicht sein fachlicher Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Laseranwendungen in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wechselwirkung von Laserstrahlung mit Gewebe",
+                "therapeutische und diagnostische Anwendungen",
+                "Lasersicherheit"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Therapeutische und diagnostische Anwendungen sowie Gewebewirkungen sind in Inhalten und Qualifikationszielen verankert; sie ergänzen den laserphysikalischen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wechselwirkung zwischen Laser und Gewebe"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie bewerten, welche Strahlung für den medizinischen Einsatz wichtig ist."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Beurteilung um die sichere Exposition von Gewebe und Patientinnen und Patienten; erweitere das Qualifikationsziel um Lasersicherheit als Bewertungskriterium. Sicherheit bei medizinischer Laseranwendung gehört zum Fachgebiet.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Medizinische Bildverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "medizinische Bildformate",
+                "Beispiel-Datensätze (MRT, CT)"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Bildgebung erscheint als Anwendungskontext; konkrete Gesundheitsziele werden nicht behandelt. Der Bezug bleibt randständig.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bildsegmentierung und Klassifikation"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden überblicken und beurteilen die verschiedenen Bildvorverarbeitungsschritte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Beurteilung von Segmentierungs- und Vorverarbeitungsschritten um ihre Bedeutung für diagnostische Bildqualität; erweitere das Qualifikationsziel um dieses Kriterium. Diagnostische Bildqualität ist ein fachlicher Bezugspunkt der medizinischen Bildverarbeitung.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Neue Photonische Systeme in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Relevanz in der Medizin entscheidet die Auswahl",
+                "Mikroskopie oder Endoskopie an medizinischen Beispielen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Relevanz und Beispiele sind genannt, bleiben aber Anwendungskontext; ein Gesundheitsziel wird nicht als eigener Lerngegenstand ausgeführt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Mikroskopie oder Endoskopie"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Abbildungsgüte einzelner Abbildungstechniken wird diskutiert und bewertet."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bewertung der Abbildungsgüte um ihre Eignung für diagnostische Fragestellungen und erweitere das Qualifikationsziel um dieses Kriterium. Die Beurteilung diagnostischer Bildqualität gehört zur Anwendung optischer Bildgebung in der Medizin.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Neuronale Netze",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Grundlagen und Leistungsfähigkeit neuronaler Netze, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fähigkeiten von neuronalen Netzen: Assoziation, Klassifikation, Generalisierung, Lernen"
+                ],
+                "andock_qualifikationsziele": [
+                    "testen und bewerten ihre Leistungsfähigkeit durch Beispielanwendungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bewertung von Klassifikationsleistungen um den Vergleich relevanter Nutzergruppen und erweitere das Qualifikationsziel um diese Fairnessprüfung. Die Prüfung gruppenbezogener Modellleistung ist fachlich in der Bewertung maschineller Lernverfahren verankert.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

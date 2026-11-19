@@ -1,0 +1,369 @@
+[
+    {
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln digitale Schaltungsentwicklung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurf und Analyse komplexer Logikschaltungen",
+                "VHDL, EDA-Tools und programmierbare Logikbausteine"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Digitaler Schaltungsentwurf und Implementierung sind zentrale Lerngegenstände in Inhalten und Zielen; sie bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Bauelemente und Schaltungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Dioden, Transistoren und Operationsverstärker",
+                "Schaltungsentwurf und Schaltungscharakterisierung",
+                "Leistungselektronik: Gleichrichter und Schaltnetzteile"
+            ],
+            "fachgebiete": [
+                3,
+                4
+            ],
+            "begruendung": "Elektronische Schaltungen sind in Inhalten und Zielen zentrale Lerngegenstände; das Modul ist fachspezifisch ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die wechselnden Themen enthalten keine verbindliche Vorgabe zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "die zu behandelnden Themenstellungen in den Gebieten"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Bei der Themenvergabe können auch aktuelle elektrotechnische Themen zu Reparatur oder Recycling elektronischer Produkte angeboten werden. Dies nutzt den wechselnden Seminarrahmen, ohne ein Thema für alle Studierenden verbindlich zu machen.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Vorgegebenes, aktuelles Gebiet der Elektrotechnik",
+                "Vertieftes Wissen zu einem ausgewählten Thema"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Das Seminar ist verbindlich auf Elektrotechnik ausgerichtet, legt aber kein technisches Fachgebiet fest; individuelle Themen bleiben offen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Analyseverfahren, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Wechselstrom- und Drehstromschaltungen",
+                "Analyse elektrischer und elektronischer Systeme",
+                "Leitungstheorie und Zweitortheorie"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Grundlagen elektrischer Systeme sind in Inhalten und Zielen zentral verankert; das Modul ist fachspezifisch ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Hochfrequenztechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln hochfrequente Schaltungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Besonderheiten hochfrequenter Schaltungen",
+                "Hochfrequente Eigenschaften von Transistoren",
+                "Filter, Oszillatoren, Phasenregelkreise und Mischer"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Hochfrequenzschaltungen und ihre Analyse sind in Inhalten und Zielen zentral verankert; das Modul ist fachspezifisch ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kommunikationsnetze 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Kommunikationsnetze, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Struktur und Technik verschiedener Kommunikationsnetze",
+                "Übertragungseigenschaften typischer Netzwerktechnologien",
+                "Industriekommunikation und Feldbus-Systeme"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationsnetze und ihre Übertragungseigenschaften sind in Inhalten und Zielen zentral verankert; das Modul ist fachspezifisch ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik und Automatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Systeme autonomer, energieeffizienter und nachhaltiger gestalten"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Systemgestaltung ist als Kompetenzziel genannt, jedoch nicht als eigener Inhalt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Auswahl und Integration geeigneter Sensoren und Aktoren",
+                "Vernetzung von Sensoren in Steuerungsstrukturen",
+                "Konzeption und Realisierung moderner Sensorsysteme"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Sensorik und Automatisierung sind in Inhalten und Zielen zentrale Lerngegenstände; das Modul ist fachspezifisch ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Aluminiumwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Aluminiumlegierungen unter Nachhaltigkeitsaspekten bewerten"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Bewertung unter Nachhaltigkeitsaspekten ist in den Zielen verankert, benennt aber keine R-Strategie.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Herstellung von Aluminium"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Nachhaltigkeitsbewertung kann um den Einsatz von Sekundäraluminium und die Recyclingfähigkeit ergänzt werden; dafür wird der bestehende Bewertungsschwerpunkt umgewichtet. Das ist fachlich naheliegend, da Aluminiumwerkstoffe und ihre Herstellung Gegenstand des Moduls sind.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Aluminiumwerkstoffe ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Windkraft und Wirkungsgrad werden behandelt, aber keine CE-Strategie; erneuerbare Energieerzeugung allein begründet keinen Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen der Windkraftanlagen",
+                "Leistung, Leistungsfaktor und Wirkungsgrad von Windkraftanlagen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Windkraftanlagen und ihre Leistung werden in Inhalten und Zielen behandelt, sind jedoch ein Teilaspekt des strömungsmechanischen Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrade",
+                "Hydraulische Leistungsermittlung an Prüfständen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade werden in den Inhalten genannt, sind aber nicht als Kompetenzziel zur Energieeffizienz verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auslegung u. Berechnung aller Komponenten"
+                ],
+                "andock_qualifikationsziele": [
+                    "zu entscheiden, ob eine hydraulische Lösung zum Ziel führt"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Auslegung und Auswahl von Antrieben kann Energieeffizienz als zusätzliches Entscheidungskriterium ergänzt werden. Das erweitert die bestehende Auswahlkompetenz; Wirkungsgradvergleiche gehören fachlich zur Antriebstechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Antriebe als Alternative zu hydraulischen Lösungen",
+                "Vergleich mit elektrischen Lösungen",
+                "Elektrische Pressen und Servoantriebe in Pressen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe sind in Inhalten und Zielen als Teilaspekt der Antriebsauswahl verankert, bilden aber nicht den Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    }
+]

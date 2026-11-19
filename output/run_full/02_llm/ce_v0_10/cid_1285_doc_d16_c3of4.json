@@ -1,0 +1,323 @@
+[
+    {
+        "modulbezeichnung": "Material- und Bauteileigenschaften der additiven Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialien, Pulver und Verarbeitungseigenschaften werden behandelt, aber keine Kreislaufstrategie. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Metallpulver: Größe, Form, Verteilung, Arten, Eigenschaften"
+                ],
+                "andock_qualifikationsziele": [
+                    "Metallpulver zu charakterisieren und deren Erzeugungscharakteristika sowie Verarbeitungseigenschaften zu deuten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Betrachtung von Metallpulvern kann um die Wiederverwendung ungenutzten Pulvers und die dafür relevanten Qualitätsmerkmale ergänzt werden. Das Qualifikationsziel wird um die Beurteilung der Eignung für eine Wiederverwendung erweitert. Pulvercharakterisierung und Wiederverwendung gehören zur fachlichen Praxis der additiven Fertigung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Additive Fertigung und Werkstoffe werden behandelt, jedoch ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Neuronale Netze und Deep Learning",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln neuronale Netze und Deep Learning, ohne CE-Aspekte oder R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Neuronale Netze, Programmierung und Frameworks sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Produkt- und Innovationsmanagement",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [
+                "Verantwortung für ein Produkt über den gesamten Produktlebenszyklus",
+                "nachhaltigen Markterfolg"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktlebenszyklus und nachhaltiger Markterfolg sind genannt, aber keine R-Strategie. Der Nachhaltigkeitsbezug ist allgemein und nicht in den Inhalten ausgeführt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Produktstrategien"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Produktstrategien können um langlebige und reparierbare Produkte ergänzt werden; dafür wird der Inhaltspunkt entsprechend umgewichtet. Langlebigkeit und Reparierbarkeit sind etablierte Aspekte des Produktmanagements.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktmanagement, Innovation und Vermarktung sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Prognosemodelle Pflanzenschutz &Agrarmeteorologie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Kennzahlen für den Betriebsmitteleinsatz, Ertrag, Qualität, Energiewirkungsgrad und Umweltbeanspruchung",
+                "nachhaltigen Pflanzenproduktion"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energiewirkungsgrad und nachhaltige Pflanzenproduktion sind genannt; eine R-Strategie ist nur in den Inhalten anklingend. Ziele verankern die Energieeffizienz nicht ausdrücklich.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Einsatz von Sensortechnologien",
+                "Mess-, Kontroll- und Steuerungstechniken in der Pflanzenproduktion"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensor- sowie Mess- und Steuerungstechniken stehen in Inhalten und Zielen; sie prägen das Modul nicht, sondern dienen der Pflanzenproduktion.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Smart Livestock Farming",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Smart Farming, Bestandsführung und Tierwohl werden behandelt, jedoch ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Managementprogramme und Smart-Farming-Anwendungen sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Smarte Produktionsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Automatisierung und Produktionsoptimierung werden behandelt, aber kein Material- oder Energieeinsatz als CE-Ziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kamerasysteme und Industriekameras",
+                "autonome Produktionssteuerung durch Kameraeinsatz",
+                "selbstregelnder cyber-physischer Systeme",
+                "kollaborierende Roboter"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Kamera- und Automatisierungstechnik stehen in Inhalten und Zielen und bauen entsprechende Kompetenzen auf; sie sind Teil eines branchenübergreifenden Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Strategie und Führung im Zeitalter künstlicher Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "KI-Geschäftsmodelle und organisationale Effizienz werden behandelt, aber ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "KI, digitale Geschäftsmodelle und Organisationen sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Systems Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Environmental Management: objectives and motivation of environmental protection",
+                "structure of ISO14000/14001"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltschutz und Umweltmanagement sind Inhalte des Moduls, ohne Bezug zu einer R-Strategie; Qualifikationsziele verankern keinen CE-Aspekt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "combining mechanical, electronical, and software systems",
+                "A running example of an cyber-physical system"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektronische und cyber-physische Systeme werden genannt, aber keinem der ausgewiesenen technischen Fachgebiete eindeutig zugeordnet.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Usability Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Usability, Nutzerbedürfnisse und Systementwicklung werden behandelt, ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Usability und Gebrauchstauglichkeit werden für Systeme allgemein behandelt, ohne spezifischen Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Verhaltens- und Neuroökonomie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bio-Signalverarbeitung und digitale Lösungen werden behandelt, aber ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Bio-Signalverarbeitung und UX digitaler Technologien sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

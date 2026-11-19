@@ -1,0 +1,326 @@
+[
+    {
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundschaltungen mit Operationsverstärkern und Transistoren",
+                "Analyse und Design linearer Transistorschaltungen",
+                "Simulation und Aufbau elektronischer Schaltungen"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Elektronische Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad und Anpassung elektrischer Netzwerke"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird in den Inhalten genannt, aber nicht als Effizienzmaßnahme ausgeführt; in den Zielen fehlt der Aspekt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Berechnung und Analyse elektrischer Gleichstromnetzwerke",
+                "Elektrische Felder und Kondensatoren",
+                "Elektrische Eigenschaften und Dimensionierung von Kondensatoren"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Netzwerke, Felder und Kondensatoren sind in Inhalten und Zielen verankert; sie prägen das Modul, ohne einen konkreten Industriekontext auszuführen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Magnetische Felder und Induktivität",
+                "Berechnung einfacher Wechselstromnetzwerke",
+                "Aufbau und Messung einfacher Gleich- und Wechselstromschaltungen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Felder und Wechselstromnetzwerke sind in Inhalten und Zielen verankert; das Modul behandelt elektrotechnische Grundlagen, ohne einen konkreten Industriekontext auszuführen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Symmetrische und unsymmetrische Dreiphasensysteme",
+                "Berechnung von Wechselstromnetzwerken",
+                "Aufbau und Messung komplexerer Wechselstromschaltungen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Dreiphasensysteme und Wechselstromschaltungen sind in Inhalten und Zielen verankert; sie prägen das Modul, ohne einen konkreten Industriekontext auszuführen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energieversorgung und Energieerzeugung werden behandelt, aber keine CE-Strategie oder Energieeffizienzmaßnahme.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Energieversorgung und Kraftwerksbetrieb",
+                "Betriebsmittel der Stromübertragung und -verteilung",
+                "Betrieb von Nieder-, Mittel- und Hochspannungsnetzen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Energieversorgung, Kraftwerke und Netze sind in Inhalten und Zielen verankert und bestimmen die Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fourier- und Laplacetransformation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Transformationen und technische Differentialgleichungen ohne E&E-spezifischen Gegenstand.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Themen der Bachelorarbeit sind individuell; verbindliche CE-bezogene Themen oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themen und fachliche Grundlagen der Bachelorarbeit sind individuell; verbindliche E&E-bezogene Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bauelemente und Schaltungen der Leistungselektronik",
+                "Stromrichter und Leistungssteuerungsverfahren",
+                "Berechnung von Kennwerten netzgeführter Schaltungen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Leistungselektronische Schaltungen und Stromrichter sind in Inhalten und Zielen verankert und prägen die fachspezifische Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Lernstrategien und Einführung in die Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Anwendungsgebiete und Berufsfelder der Elektrotechnik",
+                "Aktuelle Herausforderungen der Elektrotechnik",
+                "Praxisbeispiele aus der Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Anwendungsgebiete und Berufsfelder der Elektrotechnik werden allgemein genannt; konkrete E&E-Produkte, Prozesse oder Fachgebiete sind nicht ausgeführt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mathematische Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mathematische Grundlagen werden behandelt; ein E&E-spezifischer Gegenstand oder Anwendungskontext ist nicht angegeben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

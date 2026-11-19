@@ -1,0 +1,310 @@
+[
+    {
+        "modulbezeichnung": "Kryptographie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln IT-Sicherheit und Kryptographie, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kryptographische Verfahren und IT-Sicherheit werden allgemein behandelt, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Machine Learning im Internet of Things (IoT)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Machine Learning und IoT-Anwendungen werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IoT und Machine Learning werden ohne konkrete elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Modellbildung und Simulation",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Virtuelle Tests und Modellbildung werden genannt, aber keine Kreislaufstrategie oder Senkung des Ressourcen- beziehungsweise Energiebedarfs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrotechnik als Anwendungsfeld der Modellbildung"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnik wird nur allgemein als Anwendungsfeld in den Zielen genannt; die knappen Inhalte führen dies nicht aus und es ist nicht Kern.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Parallele und Verteilte Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Parallele und verteilte Programmierung wird behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Parallele Rechnerarchitekturen und Programmierung werden allgemein behandelt, ohne konkreten Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Schnelle Hochintegrierte I/O Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsentwurf und Leistungsaufnahme werden nicht als CE-Aspekt behandelt; eine Kreislaufstrategie ist nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf von verschiedenen Schaltungstypen"
+                ],
+                "andock_qualifikationsziele": [
+                    "beurteilen deren Eigenschaften und verbessern diese"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Das Ziel, Schaltungseigenschaften zu beurteilen und Entwürfe zu verbessern, wird um Energieeffizienz als Kriterium erweitert. Leistungsaufnahme und Verlustminimierung ergänzen den bestehenden Schaltungsentwurf; dafür erfolgt eine Umgewichtung innerhalb dieses Inhaltspunkts. Energieeffiziente Auslegung gehört zur fachlichen Praxis des integrierten Schaltungsentwurfs.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Architekturen universeller I/O-Schaltungen",
+                "Entwurf verschiedener Schaltungstypen",
+                "CAD-Methoden der analogen Schaltungsentwicklung"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "I/O-Architekturen und Schaltungsentwurf sind in Inhalten und Zielen verankert; sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Spezielle Gebiete der Technischen Informatik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themen und Lernergebnisse werden wechselnd festgelegt; verbindliche CE-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themen und Lernergebnisse werden wechselnd festgelegt; verbindliche Vorgaben zum E&E-Bezug fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Webtechnologie 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Webtechnologien und Kommunikationsnetzwerke werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Webtechnologien und Datenbankanwendungen werden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Webtechnologie 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Digitale Ökonomie und Supply Chain Management werden genannt, aber kein Bezug zu Kreislaufstrategien hergestellt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Supply Chain Management und digitale Geschäftsmodelle werden allgemein behandelt, ohne Bezug zur E&E-Wertschöpfungskette.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Maschinen werden behandelt, aber Energieeffizienz oder eine andere Kreislaufstrategie nicht als Lerngegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Transformatoren und elektrische Maschinen",
+                "Messungen an unterschiedlichen Maschinentypen",
+                "Asynchron- und Synchronmaschinen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebe sind in Inhalten und Zielen verankert und bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsanalyse und -simulation werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz als Lerngegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Lineare Transistorschaltungen",
+                "Grundschaltungen mit Operationsverstärkern",
+                "Analyse und Simulation von Schaltungen"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Transistor- und Operationsverstärkerschaltungen sind in Inhalten und Zielen verankert und prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

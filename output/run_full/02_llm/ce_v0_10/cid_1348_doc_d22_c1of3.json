@@ -1,0 +1,345 @@
+[
+    {
+        "modulbezeichnung": "Entwicklungsmethodik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Umweltgerechtes Konstruieren",
+                "umweltgerechte Produktentwicklung"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltgerechtes Konstruieren ist in Inhalten und Zielen genannt, aber keiner R-Strategie zugeordnet; daher bleibt der Bezug allgemein und randständig.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Umweltgerechtes Konstruieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "ein Konstruktionsprojekt vor allem unter Berücksichtigung wesentlicher Rahmendbedingungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Den Inhaltspunkt um reparatur- und recyclinggerechte Gestaltung ergänzen und dafür innerhalb des bestehenden Punkts umgewichten. Das Ziel zur Durchführung eines Konstruktionsprojekts um diese Kriterien erweitern; zirkuläres Design gehört zum Fachkanon der Produktentwicklung.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Produktentwicklung allgemein; ein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugelektrik und -elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Batterien und elektrische Fahrzeugkomponenten werden behandelt, aber weder Ressourceneinsatz noch eine andere R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Automobilelektrik/Elektronik",
+                "Generator/Integrierter Startergenerator",
+                "Batterien",
+                "Sensorik/Aktuatorik",
+                "Steuergeräte und Informationsverarbeitung"
+            ],
+            "fachgebiete": [
+                1,
+                4,
+                5,
+                6,
+                7,
+                8,
+                12
+            ],
+            "begruendung": "Fahrzeugelektrik und -elektronik sowie ihre Komponenten stehen in Inhalten und Zielen; sie bilden den fachlichen Kern, ohne ausdrücklich fachübergreifend angelegt zu sein.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Das Seminar behandelt wechselnde Fahrzeugthemen; verbindliche Vorgaben zu Kreislaufstrategien oder deren Bewertung sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Themen wechseln; verbindliche Vorgaben zu elektrotechnischen oder elektronischen Produkten oder Prozessen bestehen nicht.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Fahrzeugsicherheit und Fahrzeugzulassung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schadstoffminderung und Zulassung von Elektrofahrzeugen werden behandelt, aber keine R-Strategie für Stoff- oder Produktkreisläufe.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zulassungsaspekte für Hybridfahrzeuge und Elektromobile",
+                "On-Board-Diagnose-Funktionen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrifizierte Fahrzeuge und On-Board-Diagnose klingen in den Inhalten an; eine E&E-Fachkompetenz ist in den Zielen nicht verankert.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Powertrain Components and Systems (in Englisch)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Environmental effects of vehicle powertrains",
+                "Exhaust emissions & aftertreatment",
+                "Worldwide emissions certification regulations"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltwirkungen und Emissionen werden genannt, aber keiner R-Strategie zugeordnet; ein spezifischer Kreislaufbezug fehlt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Electrical drive system & components",
+                "Powertrain electronics",
+                "Hybrid powertrain characteristics"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebskomponenten und Powertrain-Elektronik sind Inhalt, während die Ziele allgemein Fahrzeugantriebstechnik und deren Darstellung behandeln.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Getriebelehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgradverluste",
+                "Wirkungsgradbestimmung (rechnerisch und experimentell)"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Wirkungsgradverluste und deren Bestimmung sind eigene Inhaltspunkte; die Ziele nennen jedoch keine Energieeffizienz als Kriterium.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsgradbestimmung (rechnerisch und experimentell)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Mehrgelenkgetriebe zu konzipieren sowie kinematisch und kinetisch zu analysieren und zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Getriebekonzeption und -bewertung um Energieeffizienz als Kriterium ergänzen und den bestehenden Inhaltspunkt entsprechend umgewichten. Das Qualifikationsziel um die Bewertung des Wirkungsgrads erweitern; Wirkungsgrad ist ein fachüblicher Auslegungsaspekt der Getriebelehre.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Getriebe und deren Komponenten sind mechanische Fachgegenstände; ein Bezug zur Elektro- und Elektronikindustrie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Höhere Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Konzepte und Methoden ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mathematische Konzepte und ingenieurwissenschaftliche Problemstellungen werden allgemein behandelt; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Höhere Technische Mechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Statische Systeme, Belastungen und Verformungen werden behandelt; Materialeinsatz, Lebensdauer oder Kreislaufstrategien sind nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die beschriebenen mechanischen Berechnungsverfahren weisen keinen Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen auf.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Vernetzte Automatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Prozessoptimierung wird genannt, aber weder eine Senkung des Energie- oder Materialbedarfs noch eine andere R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "dezentrale Steuerungen",
+                "Betriebseigenschaften elektrischer ... Transportsysteme",
+                "verschiedener Sensortypen",
+                "Programmierung der dezentralen Hardware",
+                "Roboter"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Steuerungen, Sensorik und elektrische Handlingsysteme sind Inhalt und Ziel der Anlagenentwicklung; sie prägen das Modul, das auch fachübergreifendes Systemdenken vermittelt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Entrepreneurship",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Unternehmensgründung und Personalführung werden allgemein behandelt; zirkuläre Geschäftsmodelle oder andere R-Strategien sind nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Gründung, Finanzierung und Personalführung sind ohne dokumentierten Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,345 @@
+[
+    {
+        "modulbezeichnung": "Regenerative Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln die Nutzung erneuerbarer Energiequellen, aber keine R-Strategie; Energieerzeugung allein ist keine Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Regenerative Energiequellen und deren technische Nutzung",
+                "Technische Umsetzung in Energieversorgungssystemen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Erneuerbare Energien und ihre technische Nutzung in Energieversorgungssystemen stehen in Inhalten und Zielen; sie bilden den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Sensorsysteme und Signalverarbeitung, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Entwicklung eines Sensorsystems",
+                "Analoge und digitale Sensorsignalverarbeitung",
+                "Induktive und kapazitive Näherungssensoren"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensorik ist in Inhalten und Zielen als eigener Lerngegenstand verankert und bildet den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Signale und Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Signal- und Systemtheorie, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zeitkontinuierliche und zeitdiskrete Signale und Systeme",
+                "Spektralanalysen sowie Abtastung und Digitalisierung",
+                "Signalverarbeitung mit Simulationssoftware Matlab"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signale, Systeme und Spektralanalysen werden in Inhalten und Zielen behandelt und bilden den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Gebäudeversorgung und Schutz, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Netze und Anlagen in Gebäuden",
+                "Planung und Berechnung von Niederspannungselektroanlagen",
+                "Schaltanlagen, Schutz- und Installationssysteme"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Gebäudeversorgung und Niederspannungsanlagen sind in Inhalten und Zielen verankert und bilden den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Gebäudeautomation zur Optimierung der Energieeffizienz",
+                "Sensoren, Aktoren und Regler energieeffizient einsetzen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz wird in Inhalten und Zielen als Optimierungs- und Einsatzkriterium behandelt; sie prägt das Modul mit, bildet aber nicht seinen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fernwartung / Ferndiagnose"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze Fernwartung und Ferndiagnose um vorbeugende Instandhaltung und Reparatur zur Verlängerung der Nutzungsdauer von Gebäudeautomationssystemen; dafür wird der Inhaltspunkt umgewichtet. Wartung und Diagnose gehören fachlich zur Gebäudeautomation.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gebäudeautomationssysteme, SPS und Sensor-Aktor-Netzwerke",
+                "BACnet, KNX, DALI, DMX und IP-Technologien",
+                "Sensoren, Aktoren und Regler energieeffizient einsetzen"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Automationssysteme, Kommunikationstechnik und Sensorik stehen in Inhalten und Zielen und bilden den Kern des fachspezifischen Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Diagnose von Kommunikationssystemen",
+                "Fehler in realen Systemen systematisch finden und beheben"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Fehlerdiagnose und -behebung sind in Inhalten und Zielen verankert; Reparaturkompetenz ist Teil, aber nicht Kern des fachtechnischen Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Protokolle und Verfahren zur Inbetriebnahme und Diagnose"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Diagnoseanteil um fachgerechte Reparatur- und Instandhaltungsmaßnahmen, die Kommunikationssysteme möglichst lange funktionsfähig halten; dafür wird dieser Inhaltspunkt umgewichtet. Die Ergänzung knüpft an die behandelte Diagnose realer Systeme an.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationssysteme und Netzwerktopologien im Gebäude",
+                "Drahtgebundene und drahtlose Kommunikationssysteme",
+                "Systeme planen, in Betrieb nehmen und Fehler beheben"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Gebäudekommunikation und drahtgebundene sowie drahtlose Systeme sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "App-Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln App-Entwicklung, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine App-Entwicklung ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Datenbanken",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Datenbanken und Datenverarbeitung, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Datenbankmodellierung und -auswertung ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln IT-Sicherheit und Kryptografie, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Softwaresicherheit ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Künstliche Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Machine Learning und IoT-Anwendungen, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeines Machine Learning und IoT ohne spezifischen Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

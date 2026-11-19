@@ -1,0 +1,286 @@
+[
+    {
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Themen wechseln; verbindliche SDG-bezogene Vorgaben für alle Teilnehmenden sind nicht dokumentiert.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Thermische Belastbarkeit von Bauteilen und Leitungen",
+                "Gefährdungen durch Elektrizität und sichere Routinen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Elektrische Gefährdungen und sichere Routinen werden in den Qualifikationszielen genannt, aber in den Inhalten nicht ausgeführt; der Bezug ist kein Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Widerstände und Gleichstromkreise"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei Gleichstromkreisen die sichere Dimensionierung und thermische Belastbarkeit anhand elektrischer Gefährdungen; andere Aspekte des Inhaltspunkts werden dafür umgewichtet. Elektrische Sicherheit gehört fachlich zur Elektrotechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energie- und Leistungsberechnungen sind elektrotechnische Grundlagen; ein SDG-Gegenstand wie Energieeffizienz wird in Inhalten und Qualifikationszielen nicht benannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Hochfrequenztechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Schaltungen, Komponenten und Simulation sind elektrotechnische Gegenstände; ein SDG-Gegenstand wird nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Kommunikationsnetze 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Netzwerktechnologien und ihre Übertragungseigenschaften werden behandelt; breiter Zugang zu Infrastruktur oder ein anderer SDG-Gegenstand ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Sensorik und Automatisierung",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Systeme autonomer, energieeffizienter und nachhaltiger gestalten"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Systemgestaltung steht in den Qualifikationszielen, wird in den variabel angelegten Inhalten aber nicht konkret ausgeführt; sie ist nicht der Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "eigenständig mechatronische Gesamtsysteme konzipieren und evaluieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "ganzheitliche \"Ökosysteme\" für den privaten und industriellen Bereich zu planen und technisch umzusetzen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei der Konzeption und Evaluation der Systeme den Energiebedarf als Gestaltungskriterium und erweitere das Qualifikationsziel entsprechend um energieeffiziente Planung und Umsetzung. Energiebedarf und Effizienz sind fachliche Kriterien der Systemauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Aluminiumwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Werkstoffauswahl unter energetischen, stofflichen und CO2-Aspekten bewerten",
+                "Herstellung und Verarbeitung von Aluminiumwerkstoffen"
+            ],
+            "ziele": [
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                3
+            ],
+            "begruendung": "Die Nachhaltigkeitsbewertung ist in den Qualifikationszielen verankert, aber nicht als Inhalt ausgeführt; Werkstoffbewertung ist kein Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Herstellung von Aluminium"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck) bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei der Aluminiumherstellung den Vergleich von Primär- und Recyclingaluminium hinsichtlich Energie- und Materialbedarf; erweitere das Qualifikationsziel um diesen Vergleich. Ressourceneinsatz und Herstellungsrouten sind fachliche Aspekte der Werkstoffkunde.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Grundlagen und Leistung von Windkraftanlagen",
+                "Leistungsfaktor, Wirkungsgrad und Betzsches Gesetz"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Windkraftanlagen und ihre Leistungsmerkmale stehen in Inhalten und Qualifikationszielen, sind aber ergänzende Themen neben Strömungsmaschinen und Anlagen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Wirkungsgrade und Antriebsvergleiche werden als technische Inhalte genannt, aber Energieeffizienz als SDG-Gegenstand wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vergleich mit elektrischen Lösungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "in seiner späteren Tätigkeit in der Industrie zu entscheiden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze den Vergleich der Antriebslösungen um deren Energieeffizienz und erweitere das Qualifikationsziel um dieses Auswahlkriterium. Wirkungsgrad und Energiebedarf gehören fachlich zur Auslegung und Auswahl von Antrieben.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitsschutz und betriebliche Gefährdungen",
+                "Gefahrstoffe und physikalische Gefährdungen",
+                "Umweltschutz, Immissionsschutz und Luftreinhaltung",
+                "Abluftreinigung und thermische Abfallverwertung",
+                "Klimaerwärmung und Feinstaub"
+            ],
+            "ziele": [
+                3,
+                8,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                2,
+                5,
+                6
+            ],
+            "begruendung": "Arbeits- und Gesundheitsschutz sowie Umweltschutz sind zentrale Themen in Inhalten und Qualifikationszielen; die konkrete Ausgestaltung ist teilweise wechselnd. Soziale, ökologische und rechtliche Aspekte sind verbunden.",
+            "bezug": 5,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

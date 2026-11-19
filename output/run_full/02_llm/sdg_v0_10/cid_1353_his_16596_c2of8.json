@@ -1,0 +1,262 @@
+[
+    {
+        "modulbezeichnung": "Datensicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Datensicherheit und Kryptografie, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Writing for Data Science and Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Wissenschaftliches Schreiben, Literaturarbeit und Peer Review sind Gegenstände des Moduls, nicht Bildung als SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Aktorik und Mechatronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Projekte ökonomisch und ökologisch bewerten",
+                "Energieeffizienz, Lebenszykluskosten und Wartungsaufwand"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz wird in den Qualifikationszielen als Bewertungskriterium genannt, aber nicht in den Inhalten ausgeführt; sie ist nicht Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Design mechatronischer Systeme: Ganzheitliche Entwurfsmethodik unter Einbeziehung von Software-Intelligenz und Embedded AI."
+                ],
+                "andock_qualifikationsziele": [
+                    "Mechatronische Systeme ganzheitlich zu konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Entwurfsmethodik wird um Energieeffizienz als Entwurfskriterium ergänzt und dafür innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel zur ganzheitlichen Konzeption wird um dieses Kriterium erweitert; Energieeffizienz ist ein fachüblicher Aspekt mechatronischer Systemauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Automatisierung und IOT 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sicherheitstechnische Aspekte können eingeordnet und projektiert werden",
+                "Sicherheitsfunktionen gemäß der Maschinenrichtlinie",
+                "Funktionale Sicherheit nach DIN EN ISO 13849"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Maschinen- und funktionale Sicherheit ist in Inhalten und Qualifikationszielen verankert; sie ist ein Teilaspekt, nicht der Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Integration und Erweiterung neuer Funktionen (z.B. zur Energieerfassung) in eine bestehende Automationsumgebung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um die Auswertung erfasster Energieverbräuche zur Identifikation von Effizienzpotenzialen erweitert und dafür umgewichtet. Energieerfassung und -auswertung sind fachnahe Aufgaben der industriellen Automatisierung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Betriebswirtschaftliche und rechtliche Aspekte der IT und TK",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Regelungen im Datenschutzgesetz",
+                "Rechtliche Regelungen im Bereich des Datenschutzes"
+            ],
+            "ziele": [
+                16
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Datenschutzrecht behandelt den Schutz personenbezogener Daten und ist in Inhalten und Qualifikationszielen verankert; es ist nicht Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Elektronische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Thermische und ökonomische Randbedingungen werden genannt, aber kein Gegenstand eines SDGs ist konkret ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Stromversorgungskonzepte"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie strukturieren eine zu entwerfende Schaltung in Funktionseinheiten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Stromversorgungskonzepte werden um Energieeffizienz als Entwurfskriterium ergänzt und dafür innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel zur Schaltungsstrukturierung wird um dieses Kriterium erweitert; Energieeffizienz gehört fachlich zum Entwurf elektronischer Stromversorgungen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Hochfrequenz-Schaltungen und Messsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Schaltungen, Messverfahren und Messfehler sind Fachgegenstände; ein Gegenstand eines SDGs wird nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Industriekommunikation",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele fehlen; aus dem Modultitel allein lässt sich kein SDG-Bezug belegen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Produktionscontrolling",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kostenmanagement, Wertströme und Optimierung werden behandelt, aber kein Gegenstand eines SDGs ist konkret ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Die Wertorientierung in der Produktion wird mit Hilfe von Wertstromkennzahlensystemen diskutiert."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt wird um Kennzahlen zum Materialverbrauch und zur Ressourceneffizienz ergänzt und dafür umgewichtet. Ressourcenkennzahlen sind fachlich anschlussfähig an Wertstromanalyse und Produktionscontrolling.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Radartechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die dokumentierten Inhalte und Qualifikationsziele behandeln Radarsysteme und Anwendungen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

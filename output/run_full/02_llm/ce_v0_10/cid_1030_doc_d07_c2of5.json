@@ -1,0 +1,331 @@
+[
+    {
+        "modulbezeichnung": "Grundgebiete Elektrotechnik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektromagnetische Feldtheorie, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektromagnetische Feldtheorie und elektrotechnische Gesetzmäßigkeiten",
+                "Elektrische und magnetische Felder in elektrotechnischen Anwendungen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrotechnische Grundlagen stehen in Inhalten und Zielen und bilden den fachlichen Kern; das Modul ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele nennen keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Computerhardware und Boolesche Algebra"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Computerhardware wird in den Inhalten genannt, aber nicht als E&E-Kompetenz in den Zielen verankert; sie bildet keinen ausgewiesenen fachlichen Schwerpunkt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leistungselektronische Anwendungen werden behandelt, aber keine CE-Strategie; Energieeffizienz wird nicht ausdrücklich thematisiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bauelemente und Grundschaltungen der Leistungselektronik",
+                "Komponentenauswahl für Antriebstechnik und Stromversorgung",
+                "Stromrichter für Gleichstrom- und Drehstromantriebe",
+                "KFZ-Anwendungen und Consumer-Anwendungen"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Leistungselektronik und ihre Anwendungen sind in Inhalten und Zielen verankert und prägen das Modul; es ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Grundlagen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mathematische Grundlagen für Ingenieurwissenschaften werden genannt, aber kein E&E-Fachgegenstand.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik / Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mess- und Elektronikgrundlagen sind dokumentiert, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Strom- und Spannungsmessung mit elektrischen Messgeräten",
+                "Halbleitermaterialien und PN-Übergang",
+                "Dioden und Bipolartransistoren",
+                "Schaltungsanalyse mit Bauelementkennlinien"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                8
+            ],
+            "begruendung": "Elektrische Messtechnik und Elektronik stehen in Inhalten und Zielen und bilden den fachlichen Kern; das Modul ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik / Elektronik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Messverfahren und elektronische Bauelemente werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Strom-, Spannungs- und Impedanzmessungen",
+                "MOS-Transistoren und Grundschaltungen",
+                "Grundschaltungen der Analog- und Digitaltechnik",
+                "Leistungshalbleiterbauelemente und Einsatzbeispiele"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4,
+                8
+            ],
+            "begruendung": "Elektrische Messtechnik und elektronische Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul; es ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Messtechnik / Elektronik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verlustarme Schaltungstechniken"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Verlustarme Schaltungstechniken sind ein eigener Inhaltsaspekt, aber in den Zielen nicht ausdrücklich verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Leistungsmessungen bei Gleich- und Wechselspannung",
+                "Mixed-Signal-Oszilloskope und Logikanalysatoren",
+                "Digitale Schaltungen und Speicherschaltungen",
+                "Verlustarme Schaltungstechniken"
+            ],
+            "fachgebiete": [
+                3,
+                8
+            ],
+            "begruendung": "Elektronische Schaltungen und Messtechnik stehen in Inhalten und Zielen und prägen das Modul; es ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mechanik, Energie und Wellen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine Mechanik sowie Schwingungen und Wellen werden behandelt, ohne E&E-Produkte oder -Prozesse zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Thermodynamik, Optik sowie Atom- und Kernphysik werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine physikalische Grundlagen werden behandelt, aber kein Bezug zu E&E-Produkten, Komponenten oder Prozessen ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Programmieren 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Programmiergrundlagen und Datenstrukturen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "C-Programmierung für den ingenieurwissenschaftlichen Bereich wird genannt, aber kein E&E-spezifischer Gegenstand.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

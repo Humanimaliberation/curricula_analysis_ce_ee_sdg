@@ -1,0 +1,358 @@
+[
+    {
+        "modulbezeichnung": "Kommunikationstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Signaloperationen und Systeme der Kommunikation",
+                "Analoge und digitale Modulationsverfahren",
+                "Übertragungssysteme wie Richtfunk, Audio oder Video"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signal- und Kommunikationstechnik ist in Inhalten und Zielen verankert, aber nicht der Kern des Moduls; der Schwerpunkt bleibt fachspezifisch.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mikrocomputertechnik und Signalprozessoren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiespar-Modi"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energiespar-Modi werden in den Inhalten genannt, aber nicht in den Qualifikationszielen verankert; sie sind kein Kern des Moduls.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiespar-Modi"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Behandlung der Energiespar-Modi um eine ressourcenschonende Konfiguration und Nutzung von Mikrocontrollern ergänzen und dafür innerhalb dieses Inhaltspunkts umgewichten. Energieeffizienz ist ein fachüblicher Aspekt eingebetteter Systeme.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mikrocomputer und Mikrocontroller",
+                "Hardwarenahe C-Programmierung",
+                "GPIO, Timer und serielle Schnittstellen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller und hardwarenahe Programmierung stehen in Inhalten und Zielen, prägen das Modul und sind fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "verlustarme Umformung elektrischer Energie"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verlustarme Energieumformung wird in den Qualifikationszielen genannt, aber nicht als Lerngegenstand in den Inhalten ausgeführt; sie bildet nicht den Kern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen vermittelt"
+                ],
+                "andock_qualifikationsziele": [
+                    "der stationäre Betrieb und Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Behandlung der Leistungs- und Energiebeziehungen um die Bewertung von Verlusten und Wirkungsgrad an Motorbetriebspunkten ergänzen und innerhalb des Inhaltspunkts umgewichten. Das Qualifikationsziel zur Auslegung der Motorprinzipien um Energieeffizienz als Kriterium erweitern; Wirkungsgrad und Verluste gehören fachlich zur Auslegung elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Rotierende elektrische Maschinen",
+                "Gleichstrom-, Synchron- und Asynchronmaschinen",
+                "Betrieb als Generator und Motor"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Maschinen und ihre Betriebsweisen stehen in Inhalten und Zielen und bilden den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Informationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zeitdiskrete Signale und Frequenzanalyse",
+                "Diskrete Fourier-Transformation",
+                "Grundlagen digitaler Filter"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung und digitale Filter stehen in Inhalten und Zielen, bilden den Kern des Moduls und bleiben fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Modellbildung technischer Regelstrecken",
+                "Reglerentwurf und Optimierung von Regelkreisen",
+                "Simulation und Messungen an Regelungen"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelungstechnik ist in Inhalten und Zielen verankert und bildet den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Fragestellungen sind individuell; verbindliche CE-bezogene Themen oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fragestellungen sind individuell; verbindliche Bezüge zu E&E-Produkten, -Komponenten oder -Prozessen fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Operationsverstärker-Schaltungen",
+                "Hochfrequente Eigenschaften von Transistoren",
+                "Simulation und Aufbau elektronischer Schaltungen"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Analoge Schaltungstechnik und Hochfrequenzaspekte stehen in Inhalten und Zielen; sie prägen den fachspezifischen Modulgegenstand.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Fourier-Methoden für Informations- und Kommunikationstechnik",
+                "Laplace-Transformation mit Anwendungen in der Elektrotechnik",
+                "Mathematische Methoden für weiterführende Veranstaltungen"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Mathematische Methoden für Informations- und Kommunikationstechnik sind in den Zielen benannt und durch Signalverarbeitungsinhalte gestützt; sie bilden nicht den Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklung und Simulation von Antennen",
+                "Antennen für Mobilfunk und Radartechnik",
+                "Planare Antennen und Messverfahren"
+            ],
+            "fachgebiete": [
+                7,
+                10
+            ],
+            "begruendung": "Antennenentwicklung, elektromagnetische Simulation und Kommunikationstechnik sind in Inhalten und Zielen verankert und prägen den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Das verbindliche Thema liegt in der Elektrotechnik; CE-bezogene Themen oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Vorgegebenes aktuelles Gebiet der Elektrotechnik",
+                "Vertiefung eines ausgewählten elektrotechnischen Themas"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Ein elektrotechnisches Thema ist verbindlich, bleibt aber individuell und keinem technischen Fachgebiet der E&E-Industrie konkret zugeordnet.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    }
+]

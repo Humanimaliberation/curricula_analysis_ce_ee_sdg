@@ -1,0 +1,357 @@
+[
+    {
+        "modulbezeichnung": "Elektrische Antriebe 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Drehzahlregelung und Antriebsauslegung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Drehzahlregelung elektrischer Antriebe",
+                "Dynamisches Verhalten von Drehstrom-Asynchronmaschinen",
+                "Design und Berechnung elektrischer Antriebssysteme"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe und Maschinen sind Gegenstand von Inhalten und Zielen; sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "LED-Technik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "LED-Leuchten: Lebensdauer"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Lebensdauer wird in den Inhalten genannt, aber nicht als Kreislaufstrategie behandelt; die Ziele verankern sie nicht.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer"
+                ],
+                "andock_qualifikationsziele": [
+                    "Außerdem können sie LED-Leuchten bzgl. ihres Aufbaus bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bewertung des Leuchtenaufbaus um Reparierbarkeit und Austauschbarkeit von Komponenten; andere Aspekte des Inhaltspunkts werden entsprechend umgewichtet. Das Qualifikationsziel wird um diese Bewertungskriterien erweitert, die zum fachlichen Entwurf und Aufbau von LED-Leuchten gehören.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "LED-Halbleiterphysik und LED-Eigenschaften",
+                "LED-Module und Leiterplattentechnologien",
+                "Leistungselektronikkonzepte und Ansteuerung",
+                "LED-Leuchten und Thermomanagement",
+                "Bussysteme und Vernetzung von Leuchten"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4,
+                6,
+                7,
+                9,
+                11
+            ],
+            "begruendung": "LED-Komponenten, Leuchtenaufbau und Steuerung stehen in Inhalten und Zielen; sie bilden den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungen, Stromrichter und Berechnungen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bauelemente der Leistungselektronik",
+                "Leistungselektronische Schaltungen",
+                "Stromrichter und Leistungssteuerungsverfahren"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Leistungselektronische Bauelemente und Schaltungen stehen in Inhalten und Zielen; sie bilden den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz eines Gebäudes optimieren",
+                "Sensoren, Aktoren und Regler energieeffizient einsetzen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist in den Zielen verankert, aber in den Inhalten nicht ausdrücklich ausgeführt; sie ist nicht Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dokumentation von Gebäudeautomatisierungssystemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie erarbeiten Realisierungskonzepte und teilen Funktionalitäten und Geräte gemäß der Automationspyramide der Leit-, Automatisierungs- und Feldebene zu."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze den Entwurf von Gebäudeautomatisierungssystemen um die Bewertung ihres Energiebedarfs im Betrieb und gewichte den Inhaltspunkt entsprechend um. Das Qualifikationsziel wird um Energieeffizienz als Kriterium der Realisierungskonzepte erweitert; energieeffiziente Regelung gehört zur Gebäudeautomation.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Automations- und Feldebene",
+                "Sensoren, Aktoren und Regler",
+                "BACnet, KNX, DALI und DMX",
+                "Kommunikationsnetze und Gebäudeautomatisierungssysteme"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Automation, Sensorik und Bussysteme sind in Inhalten und Zielen verankert und prägen den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Kompetitive Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Programmiermethoden und Algorithmen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Programmieraufgaben und Softwarethemen haben keinen dokumentierten Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Künstliche Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "KI, maschinelles Lernen und IoT-Anwendungen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "KI, Datenanalyse und IoT-Cloud-Plattformen sind nicht an elektrotechnische Produkte oder Prozesse gebunden.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Mensch-Computer-Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Usability und Gestaltung von Benutzeroberflächen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareergonomie und Benutzeroberflächen haben keinen dokumentierten Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Bildgebende Verfahren in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bildgebende Systeme und ihre physikalischen Grundlagen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Röntgenröhren und -detektoren für CT-Systeme",
+                "Detektionsarten und bildgebende Systeme",
+                "Ultraschallwandler und Ultraschalltechnik",
+                "Detektion der γ-Strahlung"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Detektoren und bildgebende Systeme sind in Inhalten und Zielen verankert; sie prägen den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Industrielle Kommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Industrielle Kommunikation und Automatisierungssysteme werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Verteilte Automatisierungssysteme",
+                "Feldbussysteme und deren Protokolle",
+                "Elektrische Signale auf Leitungen",
+                "Konfiguration ausgewählter Feldbussysteme"
+            ],
+            "fachgebiete": [
+                6,
+                7
+            ],
+            "begruendung": "Automatisierungskommunikation und Feldbusse sind in Inhalten und Zielen verankert; sie prägen den fachspezifischen Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modulbezeichnung": "Ausfallsichere Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fehlertoleranz und Systembewertung werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fehlermodelle und Fehlertoleranz beziehen sich allgemein auf technische Systeme, ohne konkreten E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

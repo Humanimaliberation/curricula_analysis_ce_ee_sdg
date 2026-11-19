@@ -1,0 +1,247 @@
+[
+    {
+        "modulbezeichnung": "Datenanalyse in Big Data",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Verteilte Datenverarbeitung und Infrastruktur werden behandelt, aber kein SDG-Gegenstand. Inhalte und Qualifikationsziele sind ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bereitstellung einer geeigneten Infrastruktur"
+                ],
+                "andock_qualifikationsziele": [
+                    "die zum Betrieb einer verteilten Anwendung erforderliche Infrastruktur zu konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Bereitstellung und Dimensionierung der Infrastruktur wird Energieeffizienz als Kriterium ergänzt; bestehende Aspekte werden dafür umgewichtet. Das Qualifikationsziel wird um die energieeffiziente Konzeption erweitert, gestützt auf Energieeffizienz als fachliches Kriterium im IT-Infrastrukturbetrieb.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Datenanalyse in Unternehmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenanalyse und Problemstellungen aus der Industrie bezeichnen keinen SDG-Gegenstand. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Datenvisualisierung und Exploration",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Visualisierung, statistische Analyse und Datensätze sind ohne benannten SDG-Gegenstand beschrieben. Inhalte und Qualifikationsziele enthalten keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Ethik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "KI-Verzerrungen können Diskriminierung marginalisierter Gruppen verstärken",
+                "Gerechte Ergebnisse bei der Nutzung von Daten",
+                "Gesellschaftliche Auswirkungen und verantwortungsvolle KI-Entwicklung"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Gerechtigkeit und Diskriminierungsrisiken bei KI werden in Inhalten und Qualifikationszielen behandelt; sie prägen das Modul mit, bilden aber nicht allein seinen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in MLOps",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Monitoring von Modellen und das Vorbeugen von Fehlentscheidungen sind ohne spezifischen SDG-Gegenstand beschrieben. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Explainable Al",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Fairness und Bias-Reduktion in transparenten KI-Modellen",
+                "Ethische Implikationen und gesellschaftliche Auswirkungen erklärbarer KI",
+                "Ethische Fragen im Zusammenhang mit erklärbarer künstlicher Intelligenz"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Fairness und Bias-Reduktion sind in den Qualifikationszielen verankert; die Inhalte behandeln ethische Fragen allgemeiner. Der konkrete Bezug ist nicht als Kern des Moduls ausgewiesen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Diskussion über ethische Fragen im Zusammenhang mit erklärbarer künstlicher Intelligenz."
+                ],
+                "andock_qualifikationsziele": [
+                    "Strategien zur Gewährleistung von Fairness, Bias-Reduktion und Ethik"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Diskussion wird um die Prüfung möglicher Diskriminierungsrisiken für betroffene Gruppen ergänzt und entsprechend umgewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert; Fairness und Bias-Prüfung sind anerkannte Aspekte der Entwicklung erklärbarer KI.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Generative Artificial Intelligence",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Generative Modelle, ihre Anwendungen und Leistungsbewertung werden ohne spezifischen SDG-Gegenstand behandelt. Inhalte und Qualifikationsziele enthalten keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "IT-Management",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IT-Strategie, Unternehmensarchitektur und regulative Vorgaben werden ohne ausgewiesenen SDG-Gegenstand behandelt. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Machine Learning Operations",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Deployment, Monitoring und Skalierung von ML-Modellen sind ohne spezifischen SDG-Gegenstand beschrieben. Inhalte und Qualifikationsziele enthalten keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Prädiktive Analytik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Prädiktive Wartung wird mit Ausfallzeiten und Kostenersparnis begründet, aber nicht mit einem SDG-Gegenstand. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

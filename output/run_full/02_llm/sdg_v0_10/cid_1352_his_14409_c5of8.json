@@ -1,0 +1,245 @@
+[
+    {
+        "modulbezeichnung": "Angewandtes In-Memory Computing",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln In-Memory-Computing, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Big Data Anwendungsfälle",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Projekte behandeln Data Science und Big Data, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Data Science Anwendungsfälle",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die verbindlichen Vorgaben betreffen Data Science und prototypische Softwarelösungen, nicht Gegenstände eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Datenanalyse in Big Data",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Verteilte Datenverarbeitung, Cloud-Infrastruktur und Skalierung sind technische Inhalte, kein belegter SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Datenanalyse in Unternehmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenanalyseprozesse und Problemstellungen aus der Industrie behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Datenvisualisierung und Exploration",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Visualisierungs- und Analysemethoden werden behandelt, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Digitale Ethik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "KI-Verzerrungen und Diskriminierung marginalisierter Gruppen",
+                "Gerechte Ergebnisse bei der Verwendung von Daten",
+                "Verantwortungsvolle Entwicklung von Künstlicher Intelligenz"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Diskriminierung und faire Ergebnisse sind in Inhalten und Qualifikationszielen verankert; sie prägen das Modul mit, bilden aber nicht den gesamten SDG-Bezugskern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verzerrungen in KI-Systemen thematisiert, die durch Datengrundlagen hervorgerufen werden können."
+                ],
+                "andock_qualifikationsziele": [
+                    "Systeme entwickeln können, die bei der Verwendung von Daten gerechte Ergebnisse erzielen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Entwicklung gerechter Systeme um die systematische Prüfung möglicher Benachteiligungen verschiedener Gruppen; gewichte dafür die Behandlung von Verzerrungen entsprechend. Das knüpft an fachliche Anforderungen der KI-Ethik und Fairnessprüfung an.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Einführung in MLOps",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Monitoring, Skalierung und der MLOps-Lifecycle sind technische Inhalte ohne belegten Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Explainable Al",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Fairness und Bias-Reduktion in transparenten KI-Modellen",
+                "Ethische Fragen und Auswirkungen transparenter KI-Systeme"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Fairness und Bias-Reduktion stehen in den Qualifikationszielen; die Inhalte behandeln allgemein ethische Fragen, nicht ausdrücklich diese Aspekte.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vertiefung in die Ethik und Verantwortung von XAI"
+                ],
+                "andock_qualifikationsziele": [
+                    "Anwendung von Strategien zur Gewährleistung von Fairness, Bias-Reduktion"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Strategien um eine systematische Prüfung, ob Erklärungen mögliche Benachteiligungen verschiedener Gruppen sichtbar machen; gewichte dafür den Ethikteil entsprechend. Das entspricht fachlichen Anforderungen an verantwortungsvolle und faire XAI.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modulbezeichnung": "Generative Artificial Intelligence",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Modelle, Anwendungen und Leistungsmetriken generativer KI behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]
