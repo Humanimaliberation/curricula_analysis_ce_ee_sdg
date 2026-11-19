@@ -40,8 +40,8 @@ prompts/
 output/run_<run-tag>/       # ein kompletter Lauf (Default: Zeitstempel, siehe `run.py --run-tag`)
   run_info.json             # Manifest: Tag, Prompts, Modell, Argumente je Schritt
   01_chunks/
-  02_llm_output/<prompt-tag>/
-  03_modules_enhanced/
+  02_llm/<prompt-tag>/      # je Prompt ein Ordner (Prompt-Tag aus prompt_<tag>.md, sonst 1, 2, ...)
+  03_modules_rated/
   04_dashboard/
 archive/legacy_runs/        # Läufe von vor der Umstellung auf run.py, nicht mehr gepflegt
 ```
@@ -58,10 +58,25 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 |------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen, Metadaten aus der Datenbank ergänzen und unter kurzem Namen speichern (`cid_<cid>_his_<his-id>.json` bzw. `cid_<cid>_doc_<his-id \| d<n>>.json`) |
 | `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
-| `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
-| `scripts/02_batch.py`                    | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm_output/<prompt-tag>/` | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                        |
-| `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm_output/<prompt-tag>/` | `output/run_<run-tag>/03_modules_enhanced/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
-| `scripts/04_dashboard.py`                | `output/run_<run-tag>/03_modules_enhanced/`                                | `output/run_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
+| `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
+| `scripts/02_batch.py`                    | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                        |
+| `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm/<prompt-tag>/` | `output/run_<run-tag>/03_modules_rated/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
+| `scripts/04_dashboard.py`                | `output/run_<run-tag>/03_modules_rated/`                                | `output/run_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
+
+**Dateinamen** (der Ordner zeigt den Verarbeitungsstand, die Namen tragen keine Suffixe wie `_rated`):
+
+| Schritt | Beispiel |
+|---|---|
+| 0 Auswahl | `modules/selection/cid_256_doc_d01.json`, `modules/selection/cid_835_his_8016.json` |
+| 1 Chunks | `01_chunks/cid_256_doc_d01_c01of11.json` (nicht gefundene Module: `01_chunks/nf/cid_256_doc_d01_nf.json`) |
+| 2 LLM | `02_llm/ce_v0_9/cid_256_doc_d01_c01of11.json`, roh: `02_llm/ce_v0_9/_raw/<gleicher Name>` |
+| 3 bewertet | `03_modules_rated/cid_256_doc_d01.json` + `.csv`, optional `_merged_chunks/ce_v0_9/cid_256_doc_d01.json` |
+| 4 Dashboard | `04_dashboard/dashboard.html` |
+
+Prompt-Tag und Modell stehen nicht im Dateinamen: je Prompt ein eigener Ordner unter `02_llm/`, für ein anderes Modell
+ein neuer `--run-tag`. Welche Prompts und Modelle in einen Ordner geschrieben haben, protokolliert
+`02_llm/<prompt-tag>/_prompts.json`; ein zweiter Prompt, ein zweites Modell oder ein geänderter Prompttext im selben
+Ordner führt zu einer Warnung.
 
 **Kompletter Durchlauf (**`run.py`**)**:
 
@@ -82,7 +97,7 @@ bestehenden Lauf neu. `python run.py --help` für alle Optionen.
 
 Schritt 2 lässt sich statt synchron (`02_process.py`) über die Batch API ausführen: Anfragen werden
 als Datei hochgeladen und beim Anbieter innerhalb von 24 h abgearbeitet, typischerweise zum halben Preis.
-Währenddessen muss nichts laufen; der Stand liegt in `02_llm_output/<prompt-tag>/_batches/` (Manifest
+Währenddessen muss nichts laufen; der Stand liegt in `02_llm/<prompt-tag>/_batches/` (Manifest
 mit Batch-IDs, Request-, Output- und Error-Dateien).
 
 ```bash
@@ -92,9 +107,9 @@ python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_9.md prompts/
 python run.py --run-tag full --batch --steps 2,3,4 --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
 
 # oder einzeln:
-python scripts/02_batch.py submit  -i output/run_full/01_chunks -o output/run_full/02_llm_output/ce_v0_9 --prompt prompts/prompt_ce_v0_9.md --tag ce_v0_9 --model gpt-5.5
-python scripts/02_batch.py status  -o output/run_full/02_llm_output/ce_v0_9
-python scripts/02_batch.py collect -o output/run_full/02_llm_output/ce_v0_9
+python scripts/02_batch.py submit  -i output/run_full/01_chunks -o output/run_full/02_llm/ce_v0_9 --prompt prompts/prompt_ce_v0_9.md --tag ce_v0_9 --model gpt-5.5
+python scripts/02_batch.py status  -o output/run_full/02_llm/ce_v0_9
+python scripts/02_batch.py collect -o output/run_full/02_llm/ce_v0_9
 ```
 
 Hinweise: Prompt-Entwicklung besser synchron (schnelles Feedback), Batch für Vollläufe mit fester
@@ -326,6 +341,21 @@ Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk ge
 # Changelog
 
 ###########
+
+[19.11.26] Ergebnisdateien von Schritt 2 ohne Modell-Präfix: `02_llm/<prompt-tag>/<chunk>.json` (gleicher Name wie der
+Chunk, auch in `_raw/`). Das Modell steht in `_prompts.json` (Warnung bei einem zweiten Modell im selben Ordner) und in
+`run_info.json`. `03_postprocess.py` ordnet Chunks über den exakten Namen zu. `--tag` in `02_process.py`/`02_batch.py`
+optional (Standard: aus `prompt_<tag>.md`, sonst Dateiname). `_common.llm_output_paths()`/`llm_output_exists()` ohne
+Parameter `model`, `register_prompt()` mit Parameter `model`. Altbestände umbenennen: `scripts/rename_02_outputs.fish`.
+
+[18.11.26] Kurze Dateinamen in allen Folgeschritten (siehe Tabelle „Dateinamen“ unter Workflow):
+`01_preprocess.py` schreibt `<name>_c<n>of<N>.json` und `nf/<name>_nf.json`; 02 schreibt `<modell>_<chunk>.json`
+(ohne `out_<tag>_`, Roh-Antworten unter gleichem Namen in `_raw/`) nach `02_llm/<prompt-tag>/` (statt `02_llm_output/`);
+`03_postprocess.py` schreibt `<name>.json`/`.csv` ohne `_rated` nach `03_modules_rated/` (statt `03_modules_enhanced/`),
+`--keep-merged-chunks` nach `_merged_chunks/<prompt-tag>/` ohne `_unchunked`, und verweigert `-o` = `-i`-Ordner;
+`04_dashboard.py` liest alle `*.json`. Prompt-Dateien ohne Schema `prompt_<tag>.md` werden nummeriert (`02_llm/1/`, ...).
+Neu: `_prompts.json` je 02-Ordner mit Warnung bei mehreren Prompts. `_common.llm_output_paths()`/`llm_output_exists()`
+ohne Parameter `tag`. Achtung: Läufe von vor der Umstellung sind mit 02/03 nicht mehr kompatibel (04 liest sie noch).
 
 [18.11.26] `00_auswahl_modulhandbuecher.py`: kurze, einheitliche Dateinamen in `modules/selection/`
 (gegen zu lange Pfade unter Windows in den Folgeschritten):

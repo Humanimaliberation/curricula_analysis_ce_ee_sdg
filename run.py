@@ -16,13 +16,18 @@ Steps:
   0 - curate modules/selection/ from modules/json/ with metadata from studiengaenge.db
       (scripts/00_auswahl_modulhandbuecher.py). Rarely re-run, opt-in only.
   1 - chunk module data into output/run_<run-tag>/01_chunks/
-  2 - one LLM-process call per --prompt, into output/run_<run-tag>/02_llm_output/<prompt-tag>/
-  3 - merge all prompt stages onto the module data, into output/run_<run-tag>/03_modules_enhanced/
+  2 - one LLM-process call per --prompt, into output/run_<run-tag>/02_llm/<prompt-tag>/
+  3 - merge all prompt stages onto the module data, into output/run_<run-tag>/03_modules_rated/
   4 - build the HTML dashboard, into output/run_<run-tag>/04_dashboard/
 
 --run-tag names only the top-level output/run_<run-tag>/ directory for this invocation.
---prompt-tag names the per-prompt subfolder/output-filename label (e.g. 'ce_v0_9'); the
-two are independent so a run folder and a prompt label never collide or get confused.
+--prompt-tag names the per-prompt subfolder 02_llm/<prompt-tag>/ (e.g. 'ce_v0_9'); the two
+are independent so a run folder and a prompt label never collide or get confused. Without
+--prompt-tag it is derived from the prompt file name 'prompt_<tag>.md'; a file name that
+doesn't follow this pattern gets its position in --prompt instead (02_llm/1/, 02_llm/2/, ...).
+Result files carry the chunk's own name (e.g. 02_llm/ce_v0_9/cid_256_doc_d01_c01of11.json),
+neither prompt tag nor model: every prompt gets its own folder, and a different --model
+needs a new --run-tag (02 warns if a second prompt or model writes into the same folder).
 
 Step 0 always writes to modules/selection/ regardless of --modules (it isn't part of the
 per-run output and has its own -o/--output if you need it elsewhere - call
@@ -30,7 +35,7 @@ scripts/00_auswahl_modulhandbuecher.py directly for that).
 
 Steps 2 and 3 need at least one of --prompt / --prompt-tag (step 2 needs the
 actual prompt file; step 3 only needs the tag to find the matching
-02_llm_output/<prompt-tag>/ subfolder, e.g. when re-running steps 3-4 with the
+02_llm/<prompt-tag>/ subfolder, e.g. when re-running steps 3-4 with the
 same --run-tag as an earlier invocation that already ran step 2).
 
 Batch mode (--batch): step 2 uses scripts/02_batch.py (OpenAI Batch API, typically
@@ -110,15 +115,16 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--prompt", nargs="+", default=[], metavar="PROMPT_FILE",
         help="Step 2: one or more system prompt files; each is sent to the LLM as its own "
-             "call, producing its own 02_llm_output/<prompt-tag>/ subfolder.",
+             "call, producing its own 02_llm/<prompt-tag>/ subfolder.",
     )
     parser.add_argument(
         "--prompt-tag", nargs="+", default=[], metavar="TAG",
-        help="Label(s) for --prompt, same order: used as the 02_llm_output/<prompt-tag>/ "
-             "subfolder name and embedded in output filenames. Missing entries are derived "
-             "from the prompt filename (e.g. 'prompt_ce_v0_9.md' -> 'ce_v0_9'). Can also be "
-             "given alone, without --prompt, to point step 3 at an existing run's "
-             "02_llm_output/ subfolders without re-calling the LLM.",
+        help="Label(s) for --prompt, same order: used as the 02_llm/<prompt-tag>/ subfolder "
+             "name. Missing entries are derived from the prompt filename (e.g. "
+             "'prompt_ce_v0_9.md' -> 'ce_v0_9'); a filename not following 'prompt_<tag>.md' "
+             "gets its position in --prompt (1, 2, ...). Can also be given alone, without "
+             "--prompt, to point step 3 at an existing run's 02_llm/ subfolders without "
+             "re-calling the LLM.",
     )
     parser.add_argument(
         "--model", metavar="MODEL",
@@ -152,20 +158,18 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--overwrite", action="store_true",
-        help="Step 2: re-send chunks whose output already exists. Step 3: re-merge handbooks "
-             "whose *_rated.json already exists. Does NOT affect step 0 (its own destructive "
-             "--ueberschreiben, which deletes modules/selection/ first, must be requested "
-             "directly via scripts/00_auswahl_modulhandbuecher.py).",
+        help="Step 2 only: re-send chunks whose output already exists. (Step 3 always "
+             "rewrites 03_modules_rated/; step 0 is not affected, see its --clean.)",
     )
     parser.add_argument(
         "--save-raw", action="store_true",
         help="Step 2 only: also keep each call's raw, unparsed model response, under "
-             "02_llm_output/<prompt-tag>/_raw/ (useful for debugging a flaky prompt/model).",
+             "02_llm/<prompt-tag>/_raw/ (useful for debugging a flaky prompt/model).",
     )
     parser.add_argument(
         "--keep-merged-chunks", action="store_true",
         help="Step 3 only: also save the re-assembled (but not yet metadata-enriched) chunks "
-             "per prompt stage, under 03_modules_enhanced/_merged_chunks/.",
+             "per prompt stage, under 03_modules_rated/_merged_chunks/<prompt-tag>/.",
     )
     parser.add_argument(
         "--dashboard-title", metavar="TITLE",
@@ -213,12 +217,18 @@ def parse_args() -> argparse.Namespace:
     if len(args.prompt_tag) > n_prompts and n_prompts > 0:
         parser.error("--prompt-tag has more entries than --prompt")
 
-    if n_prompts == 0:
-        prompt_tags = list(args.prompt_tag)
-    else:
-        prompt_tags = list(args.prompt_tag) + [
-            derive_prompt_id(p) for p in args.prompt[len(args.prompt_tag):]
-        ]
+    prompt_tags = list(args.prompt_tag)
+    prompt_labels = list(args.prompt_tag)  # shown in the dashboard footer (step 4)
+    for position, prompt_path in enumerate(args.prompt[len(args.prompt_tag):], start=len(args.prompt_tag) + 1):
+        tag = derive_prompt_id(prompt_path)
+        if tag is None:
+            tag = str(position)
+            print(f"Note: '{Path(prompt_path).name}' doesn't follow 'prompt_<tag>.md'; using "
+                  f"prompt tag '{tag}' (folder 02_llm/{tag}/). Pass --prompt-tag to name it.")
+            prompt_labels.append(Path(prompt_path).stem)
+        else:
+            prompt_labels.append(tag)
+        prompt_tags.append(tag)
     if len(set(prompt_tags)) != len(prompt_tags):
         parser.error(f"--prompt-tag values collide, pass --prompt-tag explicitly to disambiguate: {prompt_tags}")
 
@@ -237,6 +247,7 @@ def parse_args() -> argparse.Namespace:
         parser.error("need at least one of --prompt / --prompt-tag when step 2 or 3 is included")
 
     args.prompt_tags = prompt_tags
+    args.prompt_labels = prompt_labels
     return args
 
 
@@ -320,8 +331,8 @@ def main():
     output_root = REPO_ROOT / "output" / f"run_{run_tag}"
 
     dir_chunks = output_root / "01_chunks"
-    dir_llm_output = output_root / "02_llm_output"
-    dir_enhanced = output_root / "03_modules_enhanced"
+    dir_llm = output_root / "02_llm"
+    dir_rated = output_root / "03_modules_rated"
     dir_dashboard = output_root / "04_dashboard"
 
     print(f"Run-Tag: {run_tag}")
@@ -355,7 +366,7 @@ def main():
         if args.max_workers:
             print("Note: --max-workers has no effect with --batch (the provider schedules the requests).")
         for prompt_path, tag in zip(args.prompt, args.prompt_tags):
-            common = ["-o", str(dir_llm_output / tag)]
+            common = ["-o", str(dir_llm / tag)]
             if args.openai_api_key:
                 common += ["--openai-api-key", args.openai_api_key]
             if args.base_url:
@@ -386,7 +397,7 @@ def main():
             cmd = [
                 sys.executable, str(SCRIPTS_DIR / "02_process.py"),
                 "-i", str(dir_chunks),
-                "-o", str(dir_llm_output / tag),
+                "-o", str(dir_llm / tag),
                 "--prompt", prompt_path,
                 "--tag", tag,
             ]
@@ -410,7 +421,7 @@ def main():
     # Results still out at the Batch API: steps 3/4 would work on incomplete data.
     pending = {}
     if not args.dry_run and (3 in args.steps or 4 in args.steps):
-        pending = {tag: len(pending_batch_files(dir_llm_output / tag)) for tag in args.prompt_tags}
+        pending = {tag: len(pending_batch_files(dir_llm / tag)) for tag in args.prompt_tags}
         pending = {tag: n for tag, n in pending.items() if n}
     deferred = []
     if pending:
@@ -421,7 +432,7 @@ def main():
                   "deferred until all results are in.")
             print("This machine may be switched off now. Check progress with:")
             for tag in pending:
-                print(f"  python scripts/02_batch.py status -o {_display(dir_llm_output / tag)}")
+                print(f"  python scripts/02_batch.py status -o {_display(dir_llm / tag)}")
             print("Continue later (collects the results, then runs the remaining steps):")
             print(f"  {_rerun_command([2] + deferred)}")
             if args.openai_api_key:
@@ -435,8 +446,8 @@ def main():
     if 3 in args.steps and 3 not in deferred:
         cmd = [
             sys.executable, str(SCRIPTS_DIR / "03_postprocess.py"),
-            "-d", *[str(dir_llm_output / tag) for tag in args.prompt_tags],
-            "-o", str(dir_enhanced),
+            "-d", *[str(dir_llm / tag) for tag in args.prompt_tags],
+            "-o", str(dir_rated),
         ]
         if args.modules:
             cmd += ["-i", *args.modules]
@@ -448,11 +459,11 @@ def main():
     if 4 in args.steps and 4 not in deferred:
         cmd = [
             sys.executable, str(SCRIPTS_DIR / "04_dashboard.py"),
-            "-i", str(dir_enhanced),
+            "-i", str(dir_rated),
             "-o", str(dir_dashboard),
         ]
-        if args.prompt_tags:
-            cmd += ["--prompt-version", *args.prompt_tags]
+        if args.prompt_labels:
+            cmd += ["--prompt-version", *args.prompt_labels]
         if args.dashboard_title:
             cmd += ["--titel", args.dashboard_title]
         _run(cmd, args.dry_run)

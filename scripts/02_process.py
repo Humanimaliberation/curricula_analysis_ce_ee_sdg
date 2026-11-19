@@ -3,9 +3,14 @@ Send module JSON chunk files together with a system prompt to an LLM via the
 OpenAI-compatible API to evaluate the SDG/CE relevance of each module's content.
 
 -i/--input accepts one or more JSON files and/or directories (directories are
-expanded to their *.json files). Parsed results are written to -o/--output;
-the raw, unparsed model response is only saved if --save-raw is given, under
-<output>/_raw/. Existing output files are skipped unless --overwrite is set.
+expanded to their *.json files). Each result is written to -o/--output under the
+chunk's own file name (e.g. cid_256_doc_d01_c01of11.json); the raw, unparsed model
+response is only saved if --save-raw is given, under the same name in <output>/_raw/.
+Existing output files are skipped unless --overwrite is set.
+
+Use one output directory per prompt and model: neither is part of the file names.
+Which prompts and models wrote into a directory is recorded in <output>/_prompts.json;
+a second prompt, a second model or a changed prompt text there triggers a warning.
 
 Run `python scripts/02_process.py --help` for the full list of command line options.
 For the asynchronous, 50 %-discounted Batch API variant see scripts/02_batch.py;
@@ -19,8 +24,8 @@ from openai import OpenAI
 from pathlib import Path
 
 from _common import (
-    build_llm_request, collect_input_paths, llm_output_exists, llm_output_paths,
-    long_path, pending_batch_files, save_llm_result,
+    build_llm_request, collect_input_paths, derive_prompt_id, llm_output_exists, llm_output_paths,
+    long_path, pending_batch_files, register_prompt, save_llm_result,
 )
 
 DEFAULT_MODEL = "gpt-6-luna"  # e.g. "gpt-5.5" / "gpt-5-mini" / "gpt-4o"
@@ -60,7 +65,8 @@ def parse_args() -> argparse.Namespace:
         dest="output",
         required=True,
         metavar="DIR",
-        help="Output directory for the parsed 'out_<tag>_<model>_<filename>' results.",
+        help="Output directory for the parsed results (same file names as the chunks); "
+             "one directory per prompt and model.",
     )
     parser.add_argument(
         "--prompt",
@@ -70,15 +76,17 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--tag",
-        required=True,
         metavar="TAG",
-        help="Label embedded in output filenames to tell runs apart, e.g. 'ce_v0_9'.",
+        help="Label of the prompt, e.g. 'ce_v0_9' (default: derived from 'prompt_<tag>.md', "
+             "else the prompt file name). Only recorded in <output>/_prompts.json, to detect "
+             "a second prompt writing into the same output directory.",
     )
     parser.add_argument(
         "--model",
         default=DEFAULT_MODEL,
         metavar="MODEL",
-        help="LLM model used for the API call.",
+        help=f"LLM model used for the API call (default: {DEFAULT_MODEL}). Recorded in "
+             "<output>/_prompts.json, not in the file names.",
     )
     parser.add_argument(
         "--openai-api-key",
@@ -95,7 +103,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--save-raw",
         action="store_true",
-        help="Also save the raw, unparsed model response as '<name>_raw.json' under <output>/_raw/.",
+        help="Also save the raw, unparsed model response under <output>/_raw/ (same file name).",
     )
     parser.add_argument(
         "--overwrite",
@@ -187,10 +195,10 @@ def _format_budget_usage(call_cost, key_spend):
     return "BUDGET was: " + " ".join(parts)
 
 
-def process_input_file(fp_in: Path, output_dir, tag, model, api_key, base_url,
+def process_input_file(fp_in: Path, output_dir, model, api_key, base_url,
                         save_raw, overwrite, systemprompt):
     filename = fp_in.name
-    _, fp_out, fp_raw_out = llm_output_paths(filename, output_dir, tag, model, save_raw)
+    _, fp_out, fp_raw_out = llm_output_paths(filename, output_dir, save_raw)
 
     if long_path(fp_out).exists() and not overwrite:
         print(f"SKIP: {filename} \n-> output already exists: {fp_out}\n(use --overwrite to force)")
@@ -241,6 +249,7 @@ def main():
     api_key = args.openai_api_key or os.getenv("OPENAI_API_KEY")
     base_url = args.base_url or os.getenv("OPENAI_API_BASE_URL", DEFAULT_BASE_URL)
     systemprompt = Path(args.prompt).read_text(encoding="utf-8")
+    tag = args.tag or derive_prompt_id(args.prompt, fallback=Path(args.prompt).stem)
 
     try:
         input_files = collect_input_paths(args.input_paths, pattern="*.json")
@@ -249,14 +258,15 @@ def main():
     if not input_files:
         raise SystemExit(f"No JSON files found in: {args.input_paths}")
 
-    # Chunks submitted via 02_batch.py and not yet collected are skipped, so they're never paid twice.
-    pending = pending_batch_files(args.output, tag=args.tag, model=args.model)
+    # Chunks submitted via 02_batch.py and not yet collected are skipped, so they're never paid twice
+    # (regardless of tag and model: a result of another prompt/model here would have the same file name).
+    pending = pending_batch_files(args.output)
 
     selected = input_files
     if args.stop_after is not None and args.ignore_processed_files:
         selected = [
             fp for fp in input_files
-            if not llm_output_exists(fp.name, args.output, args.tag, args.model, args.save_raw, args.overwrite)
+            if not llm_output_exists(fp.name, args.output, args.save_raw, args.overwrite)
             and fp.name not in pending
         ]
     if args.stop_after is not None:
@@ -267,13 +277,17 @@ def main():
             print(f"SKIP: {fp.name} \n-> pending in a Batch API job (see: scripts/02_batch.py status -o {args.output})")
     selected = [fp for fp in selected if fp.name not in pending]
 
+    # One output directory per prompt and model (file names carry neither).
+    for warning in register_prompt(args.output, tag, args.prompt, systemprompt, args.model, write=bool(selected)):
+        print(f"WARNING: {warning}")
+
     if not selected:
         print("No files selected for processing.")
         return
 
     def _run_one(fp_in):
         return process_input_file(
-            fp_in, args.output, args.tag, args.model, api_key, base_url,
+            fp_in, args.output, args.model, api_key, base_url,
             args.save_raw, args.overwrite, systemprompt,
         )
 

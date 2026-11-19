@@ -1,5 +1,5 @@
 """
-Erstellt aus den bewerteten Modulhandbüchern (`*_rated.json`, via -i/--input) ein
+Erstellt aus den bewerteten Modulhandbüchern (`*.json` aus 03_postprocess.py, via -i/--input) ein
 eigenständiges HTML-Dashboard und speichert es nach -o/--output.
 
 Das Dashboard ist eine einzelne HTML-Datei ohne externe Abhängigkeiten
@@ -62,7 +62,7 @@ Gewichtung umschaltbar: je Modul gleich oder nach ECTS.
 
 Arbeitsschritte:
 
-1. Alle "*_rated.json" aus -i/--input einlesen
+1. Alle bewerteten Modulhandbücher ("*.json") aus -i/--input einlesen
    (ein Modulhandbuch = ein Studiengang).
 2. Einstufungen auf Formfehler und auf die Konsistenzregeln der
    Bewertungsschemata prüfen und Auffälligkeiten sammeln.
@@ -75,7 +75,7 @@ Arbeitsschritte:
 
 Aufruf:
 
-- `python scripts/04_dashboard.py -i output/run_<tag>/03_modules_enhanced -o output/run_<tag>/04_dashboard`:
+- `python scripts/04_dashboard.py -i output/run_<tag>/03_modules_rated -o output/run_<tag>/04_dashboard`:
   Dashboard aus einem Lauf bauen (siehe run.py für den kompletten Durchlauf).
 - `python scripts/04_dashboard.py -i <Ordner1> <Ordner2> -o <Output> --ohne-texte --ohne-personen`:
   Mehrere Ergebnis-Ordner zusammen einlesen, schlanke Fassung ohne Modultexte und ohne Namen.
@@ -130,6 +130,10 @@ Benötigt nur die Python-Standardbibliothek.
 # denselben Wert nennt. Neu: FACHBEREICH_ALIASE, Übersicht der Fachbereiche in
 # der Konsole, Hinweis bei abweichender CID. Die Seite im Modulhandbuch wird
 # nicht mehr exportiert.
+#
+# 18.11.26: (Claude) v0.10 - Kurzes Namensschema: 03_postprocess.py schreibt ohne
+# "_rated"-Suffix nach 03_modules_rated/, daher werden alle "*.json" aus -i/--input
+# gelesen (ältere "*_rated.json" ebenfalls). Die Kennung "cid_<n>" kommt weiterhin aus dem Dateinamen.
 
 
 import os
@@ -376,7 +380,7 @@ def _anknuepfung(obj, bezug, themenoffen, bewertbarkeit, eingabe, name, bereich,
     sondern aus bezug, eingriffstiefe und fachuebergreifend errechnet) entsprechen,
     und prüft mit den dazu passenden Regeln (siehe `_anknuepfung_v08`/`_anknuepfung_v09`).
 
-    eingabe: das Modul aus "*_rated.json" (für die Zitatprüfung ab v0.9).
+    eingabe: das bewertete Modul (für die Zitatprüfung ab v0.9).
     Rückgabe: dict mit tiefe, ziel, ziel_unsicher, vorschlag und den Codelisten.
     """
 
@@ -494,7 +498,7 @@ def _anknuepfung_v09(obj, a, bezug, bewertbarkeit, eingabe, name, bereich, codef
 
 def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_personen=False, leere_module_behalten=False):
     """
-    Reduziert ein Modul aus "*_rated.json" auf die Felder, die das Dashboard
+    Reduziert ein bewertetes Modul auf die Felder, die das Dashboard
     braucht, und prüft dabei die Regeln aus den Bewertungsprompts.
     sg_index verweist auf den Studiengang in der Liste von lade_module().
 
@@ -710,7 +714,7 @@ def _erkenne_bereiche(roh):
 
 def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module_behalten=False):
     """
-    Liest alle "*_rated.json" aus input_paths (Dateien und/oder Ordner) ein.
+    Liest alle bewerteten Modulhandbücher ("*.json") aus input_paths (Dateien und/oder Ordner) ein.
     Ein Modulhandbuch (eine Datei) ist dabei ein Studiengang; sein Name kommt
     aus dem Feld "studiengang" auf Dateiebene. Fehlerhafte Dateien werden
     übersprungen.
@@ -722,7 +726,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
     meldungen = []
     uebersprungen = []
 
-    for fp in collect_input_paths(input_paths, pattern="*_rated.json"):
+    for fp in collect_input_paths(input_paths, pattern="*.json"):
 
         try:
             with open(fp, "r", encoding="utf-8") as f:
@@ -968,7 +972,8 @@ def _parse_args():
     )
 
     parser.add_argument("-i", "--input", dest="input_paths", nargs="+", required=True,
-                        help="*_rated.json Datei(en) und/oder Ordner damit")
+                        help="Bewertete Modulhandbücher (JSON aus 03_postprocess.py, z.B. "
+                             "output/run_<tag>/03_modules_rated/): Datei(en) und/oder Ordner damit")
     parser.add_argument("-o", "--output", dest="dir_output", required=True,
                         help=f"Ordner für {DATEI_OUTPUT}")
     parser.add_argument("--vorlage", default=DATEI_VORLAGE,

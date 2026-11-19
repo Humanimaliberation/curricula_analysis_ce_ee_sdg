@@ -4,9 +4,11 @@ Evaluate module-chunk JSON files with an LLM via the OpenAI-compatible
 synchronous price.
 
 Same inputs and outputs as 02_process.py: one request per chunk file, built and
-validated with the same functions (_common.py), written to the same
-'out_<tag>_<model>_<filename>' result files - 03_postprocess.py can't tell
-which of the two scripts produced them. Unlike 02_process.py, nothing has to
+validated with the same functions (_common.py), written to the same result files
+(the chunk's own file name) - 03_postprocess.py can't tell which of the two
+scripts produced them. As there, use one output directory per prompt and model
+(neither is part of the file names; <output>/_prompts.json records them, 'submit'
+warns about a second prompt or model). Unlike 02_process.py, nothing has to
 keep running while the provider works on the batch:
 
   submit   build the requests, upload them and start the batch(es), then exit.
@@ -47,8 +49,8 @@ from pathlib import Path
 from openai import OpenAI
 
 from _common import (
-    BATCH_DIR_NAME, build_llm_request, collect_input_paths, llm_output_exists,
-    llm_output_paths, long_path, pending_batch_files, save_llm_result,
+    BATCH_DIR_NAME, build_llm_request, collect_input_paths, derive_prompt_id, llm_output_exists,
+    llm_output_paths, long_path, pending_batch_files, register_prompt, save_llm_result,
 )
 
 DEFAULT_MODEL = "gpt-6-luna"                    # keep in sync with 02_process.py
@@ -94,7 +96,7 @@ def parse_args(argv=None) -> argparse.Namespace:
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument(
         "-o", "--output", dest="output", required=True, metavar="DIR",
-        help="Output directory for the 'out_<tag>_<model>_<filename>' results; "
+        help="Output directory for the results (same file names as the chunks), one directory per prompt and model; "
              f"batch manifests live in <DIR>/{BATCH_DIR_NAME}/.",
     )
     common.add_argument(
@@ -117,13 +119,16 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="Module-chunk JSON file(s) and/or directories of them.")
     p.add_argument("--prompt", required=True, metavar="PROMPT_FILE",
                    help="Path to the system prompt markdown file to send to the LLM.")
-    p.add_argument("--tag", required=True, metavar="TAG",
-                   help="Label embedded in output filenames to tell runs apart, e.g. 'ce_v0_9'.")
+    p.add_argument("--tag", metavar="TAG",
+                   help="Label of the prompt, e.g. 'ce_v0_9' (default: derived from 'prompt_<tag>.md', else the "
+                        "prompt file name). Stored in the manifest and in <output>/_prompts.json "
+                        "(to detect a second prompt writing into the same output directory).")
     p.add_argument("--model", default=DEFAULT_MODEL, metavar="MODEL",
-                   help=f"LLM model, written into every request and into the output filenames (default: {DEFAULT_MODEL}).")
+                   help=f"LLM model, written into every request, the manifest and <output>/_prompts.json "
+                        f"(not into the file names; default: {DEFAULT_MODEL}).")
     p.add_argument("--save-raw", action="store_true",
-                   help="On collect, also save each raw model response as '<name>_raw.json' under <output>/_raw/ "
-                        f"(the complete batch output is always kept under <output>/{BATCH_DIR_NAME}/).")
+                   help="On collect, also save each raw model response under <output>/_raw/ (same file name as the result; "
+                        f"the complete batch output is always kept under <output>/{BATCH_DIR_NAME}/).")
     p.add_argument("--overwrite", action="store_true",
                    help="Also submit chunks whose result already exists; 'collect' then overwrites it.")
     p.add_argument("--stop-after", type=_positive_int, metavar="N",
@@ -150,7 +155,7 @@ def parse_args(argv=None) -> argparse.Namespace:
 
     # --- collect ------------------------------------------------------------
     p = sub.add_parser("collect", parents=[common], help="Download finished batches and write the results.",
-                       description="Download finished batches and write the 'out_...' result files.")
+                       description="Download finished batches and write the result files.")
     p.add_argument("--wait", action="store_true",
                    help="Keep polling until every batch is finished (needs the machine to stay on).")
     p.add_argument("--poll-interval", type=_positive_int, default=300, metavar="SECONDS",
@@ -277,15 +282,16 @@ def _select_files(args, manifests):
     if not input_files:
         raise SystemExit(f"No JSON files found in: {args.input_paths}")
 
-    pending = pending_batch_files(args.output, tag=args.tag, model=args.model)
+    # Pending regardless of tag and model: a result of another prompt/model here would have the same file name.
+    pending = pending_batch_files(args.output)
     attempts = _attempts_without_result(manifests, args.tag, args.model)
 
     def reason_to_skip(fp):
         if fp.name in pending:
             return "pending"   # always skipped, even with --overwrite: never pay twice for the same chunk
-        if llm_output_exists(fp.name, args.output, args.tag, args.model, args.save_raw, args.overwrite):
+        if llm_output_exists(fp.name, args.output, args.save_raw, args.overwrite):
             return "exists"
-        _, fp_out, _ = llm_output_paths(fp.name, args.output, args.tag, args.model, False)
+        _, fp_out, _ = llm_output_paths(fp.name, args.output, False)
         if attempts.get(fp.name, 0) >= args.max_attempts and not long_path(fp_out).exists():
             return "attempts"
         return None
@@ -332,14 +338,20 @@ def _split_into_parts(lines, max_requests, max_bytes):
 
 
 def cmd_submit(args):
+    args.tag = args.tag or derive_prompt_id(args.prompt, fallback=Path(args.prompt).stem)
     manifests = _load_manifests(args.output)
     files = _select_files(args, manifests)
-    if not files:
-        print("Nothing to submit.")
-        return 0
 
     prompt_bytes = Path(args.prompt).read_bytes()
     systemprompt = prompt_bytes.decode("utf-8")
+    # One output directory per prompt and model (file names carry neither).
+    for warning in register_prompt(args.output, args.tag, args.prompt, systemprompt, args.model,
+                                   write=bool(files) and not args.dry_run):
+        print(f"WARNING: {warning}")
+
+    if not files:
+        print("Nothing to submit.")
+        return 0
     base_url = args.base_url or os.getenv("OPENAI_API_BASE_URL", DEFAULT_BASE_URL)
 
     requests, lines = {}, []
@@ -548,8 +560,7 @@ def _collect_part(client, args, fp_manifest, manifest, part, totals):
         choice = body["choices"][0]
         raw = (choice.get("message") or {}).get("content") or ""
         truncated = choice.get("finish_reason") == "length"
-        _, fp_out, fp_raw_out = llm_output_paths(filename, args.output, manifest["tag"], manifest["model"],
-                                                 manifest.get("save_raw", False))
+        _, fp_out, fp_raw_out = llm_output_paths(filename, args.output, manifest.get("save_raw", False))
         if long_path(fp_out).exists() and not overwrite:
             skipped.append(filename)
             continue

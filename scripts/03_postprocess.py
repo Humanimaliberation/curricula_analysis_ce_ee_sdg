@@ -1,8 +1,17 @@
 
 """
-Dieses Script ergänzt die Ausgangsmodullisten um die LLM-Bewertungen (aus 02_process.py).
-Es nutzt für die Anreicherung die LLM-bewerteten Chunks aus den angegebenen Datenordnern
-und speichert die Ergebnisse als JSON + CSV.
+Dieses Script ergänzt die Ausgangsmodullisten um die LLM-Bewertungen (aus 02_process.py
+bzw. 02_batch.py). Es nutzt für die Anreicherung die LLM-bewerteten Chunks aus den
+angegebenen Datenordnern und speichert die Ergebnisse als JSON + CSV.
+
+Namensschema (der Ordner zeigt, ob Daten bewertet sind; die Dateinamen tragen kein Suffix):
+  Modulliste (-i)       cid_256_doc_d01.json                  (z.B. modules/selection/)
+  bewerteter Chunk (-d) cid_256_doc_d01_c01of11.json          (z.B. 02_llm/<prompt-tag>/, je Prompt und Modell ein Ordner)
+  Ergebnis (-o)         cid_256_doc_d01.json + cid_256_doc_d01.csv (z.B. 03_modules_rated/)
+
+Als -i taugen auch die Ergebnisse eines früheren Laufs (z.B. erst CE, später SDG ergänzen),
+aber nicht in denselben Ordner: -o darf keinen der -i-Ordner treffen, weil die
+Ergebnisse dieselben Namen wie die Eingaben tragen.
 
 Gebrauch:
   python scripts/03_postprocess.py -i <Modullisten-Ordner> -d <LLM-Daten-Ordner> -o <Output-Ordner>
@@ -27,6 +36,11 @@ from _common import REPO_ROOT, collect_input_paths, long_path
 # 02.10.26: (Matthias, Copilot) v0.3 - Data-Fix, Wert für `studiengang` je modulhandbuch vereinheitlicht
 # 20.10.26: (Matthias) v0.4 - Optional 03_ergebnisse_abc als Input und 03_ergebnisse_xyz als Output (z.B. Modulliste mit CE+E&E-Industriedaten mit SDG-Daten verbinden)
 # 10.11.26: (Copilot) v0.5 - -d/--data akzeptiert mehrere LLM-Daten-Ordner in einem Aufruf statt verketteter Einzelaufrufe
+# 18.11.26: (Claude) v0.6 - Kurzes Namensschema: Modulhandbuchname = Dateiname ohne .json (kein "-modulliste"),
+#           Chunks "<Modell>_<Name>_c<n>of<N>.json", Ergebnisse ohne "_rated"-Suffix,
+#           --keep-merged-chunks je Stufe in _merged_chunks/<Stufe>/ ohne "_unchunked"; -o darf kein -i-Ordner sein
+# 19.11.26: (Claude) v0.7 - Bewertete Chunks ohne Modell-Präfix ("<Name>_c<n>of<N>.json", je Prompt und Modell
+#           ein -d-Ordner): Zuordnung zum Modulhandbuch über exakte Gleichheit des Basisnamens
 
 # ============================================================
 # EINSTELLUNGEN
@@ -34,9 +48,12 @@ from _common import REPO_ROOT, collect_input_paths, long_path
 
 DIR_MODULES_DEFAULT = REPO_ROOT / "modules" / "selection"  # Modullisten (werden mit LLM-Daten angereichert)
 
-MUSTER_MODULLISTE = re.compile(r"^(.+)-modulliste\.json$") # Erfasst Modulhandbuch-Namen aus den Dateinamen (z.B. modules/selection/)
-MUSTER_MODULLISTE_RATED = re.compile(r"^(.+)_rated\.json$") # Erfasst Modulhandbuch-Namen aus bereits angereicherten Ergebnissen, die als Input für einen weiteren Anreicherungs-Durchlauf (z.B. SDG) dienen
-MUSTER_OUT_CHUNK = re.compile(r"^(.+)_chunk_(\d+)_of_(\d+)\.json$") # Erfasst Basisname, Chunk-Nummer und Gesamtzahl aus den Dateinamen der Chunks
+DIR_MERGED_CHUNKS = "_merged_chunks"  # Unterordner von -o für --keep-merged-chunks
+
+# Erfasst Basisname (= Modulhandbuchname), Chunk-Nummer und Gesamtzahl aus den
+# Dateinamen der bewerteten Chunks, z.B. "cid_256_doc_d01_c01of11.json"
+# (Chunk-Nummer mit führenden Nullen, siehe chunk_suffix() in 01_preprocess.py)
+MUSTER_LLM_CHUNK = re.compile(r"^(.+)_c(\d+)of(\d+)\.json$")
 
 # ============================================================
 # KOMMANDOZEILENARGUMENTE
@@ -56,19 +73,21 @@ def parse_args() -> argparse.Namespace:
         "-d", "--data",
         nargs="+",
         required=True,
-        help="Ein oder mehrere Ordner mit LLM-bewerteten Chunks, werden der Reihe nach "
-             "auf dieselben Module angewendet (z.B. erst CE-, dann SDG-Lauf).",
+        help="Ein oder mehrere Ordner mit LLM-bewerteten Chunks (je Prompt und Modell ein Ordner, z.B. "
+             "02_llm/<prompt-tag>/), werden der Reihe nach auf dieselben Module angewendet "
+             "(z.B. erst CE-, dann SDG-Lauf).",
     )
     parser.add_argument(
         "-o", "--output",
         required=True,
-        help="Zielverzeichnis für die fertigen, angereicherten Ergebnisse (JSON + CSV).",
+        help="Zielverzeichnis für die fertigen, angereicherten Ergebnisse (JSON + CSV, gleiche "
+             "Namen wie die Modullisten, z.B. 03_modules_rated/). Darf keiner der -i-Ordner sein.",
     )
     parser.add_argument(
         "--keep-merged-chunks",
         action="store_true",
         help="Zusätzlich die wieder zusammengefügten (aber noch nicht angereicherten) Chunks "
-             "je Stufe unter <output>/_merged_chunks/ speichern.",
+             f"je Stufe unter <output>/{DIR_MERGED_CHUNKS}/<Stufe>/ speichern.",
     )
     return parser.parse_args()
 
@@ -266,42 +285,26 @@ def erzeuge_code_spalten(feldname, code_dict, wert):
 def finde_modulhandbuecher(module_files):
     """
     Nimmt eine bereits aufgelöste Liste von Modulliste-JSON-Dateien (siehe
-    collect_input_paths()) und liefert für jede Datei nach dem Schema
-    "<Modulhandbuchname>-modulliste.json" oder "<Modulhandbuchname>_rated.json"
-    das Paar (modulhandbuch_name, dateipfad).
+    collect_input_paths()) und liefert für jede Datei das Paar
+    (modulhandbuch_name, dateipfad). Der Modulhandbuchname ist der Dateiname
+    ohne ".json" (z.B. "cid_256_doc_d01"); das gilt für Modullisten aus
+    modules/selection/ ebenso wie für Ergebnisse eines früheren Laufs.
     """
 
-    handbuecher = []
-
-    for fp in module_files:
-
-        dateiname = os.path.basename(fp)
-        treffer = MUSTER_MODULLISTE.match(dateiname) or MUSTER_MODULLISTE_RATED.match(dateiname)
-
-        if not treffer:
-            print(f"  WARNUNG: Datei passt nicht zum erwarteten Namensschema, wird ignoriert: {dateiname}")
-            continue
-
-        modulhandbuch_name = treffer.group(1)
-
-        handbuecher.append((modulhandbuch_name, str(fp)))
-
-    return handbuecher
+    return [(os.path.splitext(os.path.basename(fp))[0], str(fp)) for fp in module_files]
 
 
 # ============================================================
-# PASSENDE CHUNKS IN out/ FINDEN
+# PASSENDE CHUNKS IN DEN LLM-DATEN-ORDNERN (-d, z.B. 02_llm/<prompt-tag>/) FINDEN
 # ============================================================
 
-def indiziere_out_chunks(dir_llm_data):
+def indiziere_llm_chunks(dir_llm_data):
     """
     Liest alle Chunk-Dateien aus dir_llm_data ein und liefert je Datei
-    (basisname, chunk_nummer, gesamtzahl, dateiname).
-
-    Der Basisname enthält bewusst noch den vollständigen Präfix
-    "out_<Promptname>_<LLM-Name>_", damit unterschiedliche
-    Prompt-/Modell-Läufe für dasselbe Modulhandbuch unterscheidbar
-    bleiben (siehe gruppiere_chunks_fuer_handbuch()).
+    (basisname, chunk_nummer, gesamtzahl, dateiname). Der Basisname ist der
+    Modulhandbuchname (z.B. "cid_256_doc_d01"); Prompt und Modell stehen nicht
+    im Dateinamen, Läufe verschiedener Prompts oder Modelle liegen in getrennten
+    Ordnern (je Prompt und Modell ein -d-Ordner, protokolliert in _prompts.json).
     """
 
     chunks = []
@@ -311,7 +314,7 @@ def indiziere_out_chunks(dir_llm_data):
 
     for dateiname in sorted(os.listdir(dir_llm_data)):
 
-        treffer = MUSTER_OUT_CHUNK.match(dateiname)
+        treffer = MUSTER_LLM_CHUNK.match(dateiname)
 
         if not treffer:
             continue
@@ -325,25 +328,22 @@ def indiziere_out_chunks(dir_llm_data):
     return chunks
 
 
-def gruppiere_chunks_fuer_handbuch(modulhandbuch_name, alle_out_chunks):
+def gruppiere_chunks_fuer_handbuch(modulhandbuch_name, alle_llm_chunks):
     """
-    Filtert alle_out_chunks danach, ob der Basisname mit
-    "<Modulhandbuchname>-modulliste" ENDET (statt nur "enthält"), und
-    gruppiert die Treffer nach Basisname (= ein Präfix pro
-    Prompt-/Modell-Lauf). Das endswith() statt eines reinen
-    Substring-Vergleichs verhindert Fehlzuordnungen, falls der
-    Modulhandbuchname zufällig auch im Prompt- oder Modellnamen vorkäme.
+    Filtert alle_llm_chunks auf die Chunks, deren Basisname exakt dem
+    Modulhandbuchnamen entspricht (exakte Gleichheit statt "enthält" oder
+    "endet auf" verhindert Fehlzuordnungen wie "demo" zu "mydemo"), und
+    gruppiert sie nach Basisname. Je -d-Ordner gibt es damit höchstens eine Gruppe.
 
     Rückgabe:
     { basisname: {"gesamtzahl": N, "chunks": {chunk_nr: dateiname, ...}} }
     """
 
-    erwartetes_suffix = f"{modulhandbuch_name}-modulliste"
     gruppen = {}
 
-    for basisname, chunk_nummer, gesamtzahl, dateiname in alle_out_chunks:
+    for basisname, chunk_nummer, gesamtzahl, dateiname in alle_llm_chunks:
 
-        if not basisname.endswith(erwartetes_suffix):
+        if basisname != modulhandbuch_name:
             continue
 
         gruppe = gruppen.setdefault(
@@ -375,9 +375,9 @@ def waehle_vollstaendigen_lauf(gruppen):
     darf "entchunkt" werden.
 
     Gibt (basisname, sortierte_dateinamen) zurück, oder None, falls
-    kein vollständiger Lauf existiert. Existieren mehrere vollständige
-    Läufe (z.B. mehrere Prompt-/Modell-Versuche), wird der mit den
-    meisten Chunks gewählt und eine Warnung ausgegeben.
+    kein vollständiger Lauf existiert. Seit dem Namensschema ohne Modell-Präfix
+    gibt es je -d-Ordner höchstens einen Lauf; existierten dennoch mehrere
+    vollständige, würde der mit den meisten Chunks gewählt und gewarnt.
     """
 
     vollstaendige = []
@@ -428,7 +428,7 @@ def waehle_vollstaendigen_lauf(gruppen):
 
 def lese_und_fuege_chunks_zusammen(dir_llm_data, dateinamen):
     """
-    Liest die (sortierten) Chunk-Dateien aus out/ und hängt ihre
+    Liest die (sortierten) Chunk-Dateien aus dir_llm_data und hängt ihre
     Modullisten aneinander. Fehlerhafte Chunks werden übersprungen, was
     zu einer inkonsistenten Modulanzahl führen kann - das wird vom
     Aufrufer über den Längenvergleich mit dem Original abgefangen.
@@ -510,8 +510,8 @@ def pruefe_reihenfolge(original_module, bewertete_module):
 
 def fuege_metadaten_hinzu(original_module, bewertete_module):
     """
-    Führt für jedes Modul die Original-Felder (aus modules/) mit den
-    neuen, vom LLM erzeugten Feldern (aus out/) zusammen.
+    Führt für jedes Modul die Original-Felder (aus der Modulliste, -i) mit den
+    neuen, vom LLM erzeugten Feldern (aus den bewerteten Chunks, -d) zusammen.
 
     Reihenfolge: erst alle Original-Felder, danach die neuen Felder,
     die noch NICHT im Original vorhanden sind (z.B. "modulbezeichnung"
@@ -688,10 +688,21 @@ def main():
             print(f"FEHLER: '--data' Eintrag ist kein Ordner: {dir_llm_data}")
             return
 
+    # Ergebnisse tragen dieselben Namen wie die Modullisten: -o darf keinen -i-Ordner treffen.
+    dir_output_abs = os.path.realpath(args.output)
+    if any(os.path.dirname(os.path.realpath(fp)) == dir_output_abs for fp in module_files):
+        print(f"FEHLER: -o/--output ({args.output}) enthält Eingabedateien aus -i/--input; "
+              "die Ergebnisse würden sie überschreiben. Bitte einen anderen Zielordner wählen.")
+        return
+
     os.makedirs(args.output, exist_ok=True)
-    dir_merged_chunks = os.path.join(args.output, "_merged_chunks") if args.keep_merged_chunks else None
-    if dir_merged_chunks:
-        os.makedirs(dir_merged_chunks, exist_ok=True)
+
+    # --keep-merged-chunks: je -d-Ordner (Stufe) ein Unterordner, benannt nach dem Ordner
+    # (z.B. "ce_v0_9"), damit sich die Stufen nicht überschreiben (gleicher Dateiname je Modulhandbuch).
+    stufen_namen = [os.path.basename(os.path.normpath(d)) for d in args.data]
+    if len(set(stufen_namen)) < len(stufen_namen):
+        stufen_namen = [f"{nr}_{name}" for nr, name in enumerate(stufen_namen, start=1)]
+    dir_merged_chunks = os.path.join(args.output, DIR_MERGED_CHUNKS) if args.keep_merged_chunks else None
 
     print()
     print(f"Module-Dateien: {len(module_files)}")
@@ -699,12 +710,12 @@ def main():
     print(f"Output-Ordner:  {args.output}")
 
     handbuecher = finde_modulhandbuecher(module_files)
-    chunks_je_stufe = [indiziere_out_chunks(d) for d in args.data]
+    chunks_je_stufe = [indiziere_llm_chunks(d) for d in args.data]
 
     print()
     print(f"Gefundene Modulhandbücher: {len(handbuecher)}")
-    for dir_llm_data, alle_out_chunks in zip(args.data, chunks_je_stufe):
-        print(f"Gefundene Chunk-Dateien in '{dir_llm_data}': {len(alle_out_chunks)}")
+    for dir_llm_data, alle_llm_chunks in zip(args.data, chunks_je_stufe):
+        print(f"Gefundene Chunk-Dateien in '{dir_llm_data}': {len(alle_llm_chunks)}")
 
     if len(handbuecher) == 0 or not any(chunks_je_stufe):
         print()
@@ -729,9 +740,9 @@ def main():
 
         mindestens_eine_stufe_erfolgreich = False
 
-        for dir_llm_data, alle_out_chunks in zip(args.data, chunks_je_stufe):
+        for dir_llm_data, alle_llm_chunks, stufe in zip(args.data, chunks_je_stufe, stufen_namen):
 
-            gruppen = gruppiere_chunks_fuer_handbuch(modulhandbuch_name, alle_out_chunks)
+            gruppen = gruppiere_chunks_fuer_handbuch(modulhandbuch_name, alle_llm_chunks)
 
             if not gruppen:
                 print(f"  [{dir_llm_data}] Noch keine prozessierten Chunks gefunden. Stufe übersprungen.")
@@ -762,7 +773,9 @@ def main():
             mindestens_eine_stufe_erfolgreich = True
 
             if dir_merged_chunks:
-                fp_tmp = os.path.join(dir_merged_chunks, f"{basisname}_unchunked.json")
+                dir_stufe = os.path.join(dir_merged_chunks, stufe)
+                os.makedirs(long_path(dir_stufe), exist_ok=True)
+                fp_tmp = os.path.join(dir_stufe, f"{basisname}.json")
                 with open(long_path(fp_tmp), "w", encoding="utf-8") as f:
                     json.dump(bewertete_module, f, ensure_ascii=False, indent=2)
                 print(f"  [{dir_llm_data}] Zusammengefügt (--keep-merged-chunks): {fp_tmp}")
@@ -771,19 +784,19 @@ def main():
             print("  Keine Stufe erfolgreich zusammengeführt. Übersprungen.")
             continue
 
-        # Struktur von modules/*.json übernehmen (inkl. studiengang und
+        # Struktur der Modulliste (-i) übernehmen (inkl. studiengang und
         # modules_not_found), nur "modules" durch die angereicherte Liste ersetzen.
         ergebnis = dict(modulliste_daten)
         ergebnis["modules"] = aktuelle_module
 
-        fp_json = os.path.join(args.output, f"{modulhandbuch_name}_rated.json")
+        fp_json = os.path.join(args.output, f"{modulhandbuch_name}.json")
 
         with open(long_path(fp_json), "w", encoding="utf-8") as f:
             json.dump(ergebnis, f, ensure_ascii=False, indent=2)
 
         print(f"  JSON erstellt: {fp_json}")
 
-        fp_csv = os.path.join(args.output, f"{modulhandbuch_name}_rated.csv")
+        fp_csv = os.path.join(args.output, f"{modulhandbuch_name}.csv")
 
         erstelle_csv(fp_csv, aktuelle_module)
 

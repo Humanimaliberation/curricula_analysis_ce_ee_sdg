@@ -9,9 +9,11 @@ the request/response handling shared by 02_process.py and 02_batch.py.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
+from datetime import datetime
 from pathlib import Path
 
 # scripts/_common.py -> scripts/ -> repo root
@@ -60,27 +62,25 @@ def collect_input_paths(inputs, pattern="*.json"):
     return resolved
 
 
-_PROMPT_PREFIX_RE = re.compile(r"^prompt_(.+)$", re.IGNORECASE)
+# 'prompt_<tag>.<ext>'; the tag must be safe as a folder name on every OS
+# (letters, digits, '.', '_', '-'; starting and ending with a letter or digit).
+_PROMPT_TAG_RE = re.compile(r"^prompt_([A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?)$", re.IGNORECASE)
 
 
-def derive_prompt_id(prompt_path) -> str:
+def derive_prompt_id(prompt_path, fallback=None):
     """
     Derives a short label from a prompt filename, e.g.
     'prompt_ce_v0_9.md' -> 'ce_v0_9'. Used by run.py as the default
     --prompt-tag (forwarded as 02_process.py's --tag) and as the
-    02_llm_output/<tag>/ subfolder name, when --prompt-tag isn't given
-    explicitly.
+    02_llm/<tag>/ subfolder name, when --prompt-tag isn't given explicitly.
 
-    If the filename doesn't follow the 'prompt_<id>.md' convention (e.g. a
-    typo like 'pormt_ce_v0_10.md'), falls back to the full filename
-    including its extension, so the mismatch stays visible instead of
-    silently producing a confusing or empty tag.
+    If the filename doesn't cleanly follow the 'prompt_<tag>.md' convention
+    (e.g. a typo like 'pormt_ce_v0_10.md', or spaces in the tag), returns
+    `fallback` instead (default None); run.py then uses the prompt's position
+    in --prompt ('1', '2', ...), giving folders 02_llm/1/, 02_llm/2/, ...
     """
-    p = Path(prompt_path)
-    match = _PROMPT_PREFIX_RE.match(p.stem)
-    if match:
-        return match.group(1)
-    return p.name
+    match = _PROMPT_TAG_RE.match(Path(prompt_path).stem)
+    return match.group(1) if match else fallback
 
 
 def long_path(path) -> Path:
@@ -89,8 +89,8 @@ def long_path(path) -> Path:
     filesystem calls (open/read_text/write_text/mkdir/exists), so the legacy
     260-character MAX_PATH limit doesn't apply - even if the OS-level opt-in
     (registry `LongPathsEnabled`) isn't set on the machine. Chunk/output
-    filenames in this pipeline are built from module list names and can get
-    long enough (base folder + "out_<tag>_<model>_" prefix + original name)
+    paths in this pipeline are built from module list names and can get
+    long enough (deep base folder + run/step/prompt folders + file name)
     to cross that limit, which Windows then reports as a generic
     FileNotFoundError - for the *output* path, even while writing/reading it,
     which is easy to mistake for a sync or permissions problem.
@@ -129,29 +129,92 @@ def write_run_info(output_dir, info: dict) -> Path:
 #
 # Both scripts build the request and handle the response with exactly these
 # functions, so a chunk gets the same prompt and the same validation either
-# way, and both write the same 'out_<tag>_<model>_<filename>' files that
-# 03_postprocess.py expects.
+# way, and both write the same result files that 03_postprocess.py expects:
+# the result of a chunk carries the chunk's own file name, e.g.
+# 02_llm/<prompt-tag>/cid_256_doc_d01_c01of11.json.
+#
+# Neither the prompt tag nor the model is part of the file names: each prompt
+# and model needs its own output directory (run.py: 02_llm/<prompt-tag>/ per
+# run). Which prompts and models wrote into a directory is recorded in
+# <output>/_prompts.json, so a second one in the same directory is reported
+# (see register_prompt()).
 # ---------------------------------------------------------------------------
 
-BATCH_DIR_NAME = "_batches"  # subfolder of a 02 output dir holding 02_batch.py manifests
+BATCH_DIR_NAME = "_batches"    # subfolder of a 02 output dir holding 02_batch.py manifests
+RAW_DIR_NAME = "_raw"          # subfolder of a 02 output dir holding the raw model responses (--save-raw)
+PROMPT_LOG_NAME = "_prompts.json"  # file in a 02 output dir recording the prompts/models that wrote into it
 
 
-def llm_output_paths(filename, output_dir, tag, model, save_raw):
-    """Returns (output dir, parsed result path, raw response path or None) for one chunk file."""
+def llm_output_paths(filename, output_dir, save_raw):
+    """
+    Returns (output dir, parsed result path, raw response path or None) for one chunk file:
+    <output>/<filename> and <output>/_raw/<filename> (same name as the chunk file).
+    """
     fp_dir_out = Path(output_dir).resolve()
-    fp_out = fp_dir_out / f"out_{tag}_{model}_{filename}"
-    fp_raw_out = None
-    if save_raw:
-        fp_raw_out = fp_dir_out / "_raw" / f"out_{tag}_{model}_{filename.replace('.json', '_raw.json')}"
+    fp_out = fp_dir_out / filename
+    fp_raw_out = fp_dir_out / RAW_DIR_NAME / filename if save_raw else None
     return fp_dir_out, fp_out, fp_raw_out
 
 
-def llm_output_exists(filename, output_dir, tag, model, save_raw, overwrite) -> bool:
+def llm_output_exists(filename, output_dir, save_raw, overwrite) -> bool:
     """True if the chunk is skipped because its (raw) output already exists and --overwrite is not set."""
     if overwrite:
         return False
-    _, fp_out, fp_raw_out = llm_output_paths(filename, output_dir, tag, model, save_raw)
+    _, fp_out, fp_raw_out = llm_output_paths(filename, output_dir, save_raw)
     return long_path(fp_out).exists() or (fp_raw_out is not None and long_path(fp_raw_out).exists())
+
+
+def register_prompt(output_dir, tag, prompt_file, prompt_text, model, write=True) -> list:
+    """
+    Records in <output>/_prompts.json which prompt (tag, file, SHA-256 of its text)
+    and which model write into output_dir, and returns warnings if other prompts,
+    other models or an earlier version of this prompt already did. Result files
+    carry neither the prompt tag nor the model, so such results can't be told apart:
+    existing results are skipped as done and 03_postprocess.py would merge them as
+    one stage. With write=False the directory is only checked, nothing is written.
+    """
+    fp_log = Path(output_dir) / PROMPT_LOG_NAME
+    sha = hashlib.sha256(prompt_text.encode("utf-8")).hexdigest()
+    try:
+        log = json.loads(long_path(fp_log).read_text(encoding="utf-8"))
+        entries = log.get("prompts", []) if isinstance(log, dict) else []
+    except (OSError, ValueError):
+        entries = []
+
+    consequence = ("File names carry neither prompt tag nor model: existing results count as done, "
+                   "and 03_postprocess.py can't tell them apart.")
+    warnings = []
+    other_tags = sorted({str(e.get("tag")) for e in entries if e.get("tag") != tag})
+    if other_tags:
+        warnings.append(
+            f"{output_dir} already contains results of other prompt(s) {other_tags} (see {PROMPT_LOG_NAME}). "
+            f"{consequence} Use a separate -o/--output per prompt."
+        )
+    other_models = sorted({str(e.get("model")) for e in entries if e.get("model") != model})
+    if other_models:
+        warnings.append(
+            f"{output_dir} already contains results of other model(s) {other_models} (see {PROMPT_LOG_NAME}), "
+            f"now: '{model}'. {consequence} Use a separate -o/--output (run.py: a new --run-tag) per model."
+        )
+    if any(e.get("tag") == tag and e.get("prompt_sha256") != sha for e in entries):
+        warnings.append(
+            f"Prompt '{tag}' ({prompt_file}) has changed since earlier results in {output_dir} were created. "
+            "Existing results are kept and skipped; use --overwrite or a new output directory "
+            "to evaluate all chunks with the current version."
+        )
+
+    if write:
+        now = datetime.now().astimezone().isoformat(timespec="seconds")
+        entry = next((e for e in entries if e.get("tag") == tag and e.get("prompt_sha256") == sha
+                      and e.get("model") == model), None)
+        if entry is None:
+            entry = {"tag": tag, "model": model, "prompt_file": str(Path(prompt_file).resolve()),
+                     "prompt_sha256": sha, "first_used": now}
+            entries.append(entry)
+        entry["last_used"] = now
+        long_path(fp_log.parent).mkdir(parents=True, exist_ok=True)
+        long_path(fp_log).write_text(json.dumps({"prompts": entries}, ensure_ascii=False, indent=2), encoding="utf-8")
+    return warnings
 
 
 def build_llm_request(fp_in, systemprompt):
@@ -187,7 +250,7 @@ def save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out=None) -> l
     """
     Saves one model response: the raw text first (if fp_raw_out is given, kept
     even when parsing fails, for debugging), then the parsed and validated
-    module list as 'out_...' file. Raises ValueError if the response is not
+    module list as result file (fp_out). Raises ValueError if the response is not
     a JSON array (or an object with key 'modules') with expected_count entries.
     Returns the parsed module list.
     """
@@ -224,8 +287,9 @@ def pending_batch_files(output_dir, tag=None, model=None) -> set:
     Chunk filenames that 02_batch.py has submitted to the Batch API for this
     output dir but not yet collected (read from <output_dir>/_batches/batch_*.json),
     optionally only for batches of the given tag and/or model.
-    Used by 02_batch.py to avoid paying twice for the same chunk and by run.py
-    to decide whether steps 3/4 can run yet.
+    Used by 02_batch.py/02_process.py to avoid paying twice for the same chunk (without
+    filters: result names carry neither tag nor model) and by run.py to decide whether
+    steps 3/4 can run yet.
     """
     pending = set()
     dir_batches = Path(output_dir) / BATCH_DIR_NAME
