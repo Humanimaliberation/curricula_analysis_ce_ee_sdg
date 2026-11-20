@@ -1,0 +1,343 @@
+[
+    {
+        "modul_id": "m_aa194a6bc771",
+        "modulbezeichnung": "Maschinelles Lernen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Lernverfahren, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Lernverfahren ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d91ec92c1103",
+        "modulbezeichnung": "Projektgruppe Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Softwareprojekte und Projektmanagement, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Hardware-/Software-Projekte werden allgemein erwähnt; ein Bezug zu elektrischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d627614db5c6",
+        "modulbezeichnung": "Embedded Systems 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourceneffizienter Entwurf, insbesondere Energieeffizienz",
+                "Eingebettete Software modellbasiert entwerfen und realisieren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Auslegung ist Inhalt und Qualifikationsziel; sie ist Teil des Entwurfs, aber nicht der Kern. Weitere Kreislaufstrategien oder fachübergreifende Perspektiven sind nicht ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklungsmethodiken für eingebettete Systeme",
+                "Embedded Hardware Beschleuniger",
+                "Test und Verifikation von Echtzeitsystemen",
+                "Eingebettete Software als Teilsystem modellbasiert entwerfen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme und ihre Software sind durch Inhalte und Ziele als zentraler Lerngegenstand verankert; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3127bfa0579d",
+        "modulbezeichnung": "Kommunikationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Kommunikationssysteme, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Feldbusse und Ethernet-basierte Bussysteme",
+                "Funkbasierte industrielle Kommunikationssysteme"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Industrielle Kommunikationssysteme sind in Inhalten und Zielen verankert und bilden den Kern des Moduls; weitere Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ce7147c100a7",
+        "modulbezeichnung": "Projektmodul Technik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die individuell zu bearbeitende technische Aufgabe hat keine verbindlichen CE-Vorgaben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die individuell zu bearbeitende Aufgabe hat keine verbindlichen E&E-Vorgaben.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4e415e7f88e8",
+        "modulbezeichnung": "Entwurf eingebetteter Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourceneffizienter Entwurf, insbesondere Energieeffizienz",
+                "Systeme energieeffizient auszulegen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Auslegung ist in Inhalten und Zielen verankert und Teil des Systementwurfs, aber nicht der Kern. Andere Kreislaufstrategien oder fachübergreifende Perspektiven sind nicht ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Architekturen für eingebettete Systeme",
+                "High-Level-Hardwareentwicklung mittels VHDL",
+                "Leiterplattenentwicklung für mikroelektronische Bausteine",
+                "Aufbau- und Verbindungstechniken für eingebettete Systeme"
+            ],
+            "fachgebiete": [
+                3,
+                11,
+                12
+            ],
+            "begruendung": "Entwurf und Realisierung eingebetteter Systeme prägen Inhalte und Ziele. Leiterplatten- sowie Aufbau- und Verbindungstechniken sind ebenfalls ausgewiesen; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_de71dbcf4a8f",
+        "modulbezeichnung": "Energietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Energieerzeugung und -versorgung, aber keine CE-Strategie; Energieerzeugung allein begründet keinen R10-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Erzeugung, Transport, Verteilung und Wandlung",
+                "Konventionelle und nukleare Kraftwerksformen",
+                "Nieder-, Mittel- und Hochspannungsnetze"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Energieerzeugung und -netze sind in Inhalten und Zielen verankert und bilden den Kern des Moduls; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_642f4e98834d",
+        "modulbezeichnung": "Digitalisierung und Nachhaltigkeit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Agenda 2030: die 17 Nachhaltigkeitsziele",
+                "Beispiele digitaler Transformation für nachhaltiges Wirtschaften"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit und nachhaltiges Wirtschaften werden genannt, aber keiner R-Strategie zugeordnet; die Themen sind in Inhalten und Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Digitale Transformation und Unternehmensverantwortung werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0ea127dc68ca",
+        "modulbezeichnung": "Algorithmen und Optimierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Algorithmen und Optimierungsprobleme, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Algorithmen und Optimierung werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9c8da7c015fc",
+        "modulbezeichnung": "Angewandte Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Batterien und Akkumulatoren werden als Bestandteile von Stromversorgungsschaltungen genannt; Kreislaufaspekte sind nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundschaltungen zur Signalverarbeitung",
+                "Strom- und Spannungsstabilisierung",
+                "Leiterplattendesign und Leiterplatten-Layout"
+            ],
+            "fachgebiete": [
+                1,
+                3
+            ],
+            "begruendung": "Schaltungstechnik und Leiterplattendesign sind durch Inhalte und Ziele als Kern des Moduls verankert; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

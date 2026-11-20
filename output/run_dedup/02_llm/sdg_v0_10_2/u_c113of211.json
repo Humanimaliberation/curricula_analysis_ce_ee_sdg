@@ -1,0 +1,239 @@
+[
+    {
+        "modul_id": "m_807ef1990964",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die KI-Fragestellungen sind nicht thematisch festgelegt; verbindliche Nachhaltigkeitsvorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_76cd8d6ba61f",
+        "modulbezeichnung": "Business Intelligence (Container Datenanalyse)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenanalyse und Unternehmensentscheidungen werden behandelt, aber kein SDG-Gegenstand; Nachhaltigkeitsaspekte sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5df4ef238258",
+        "modulbezeichnung": "Cloud Computing (Container Verteilte Systeme und Betriebssysteme)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Cloud-Technologien und deren technische Grundlagen sind Gegenstand; ein SDG-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_decb6cd3a6c6",
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme für das IoT",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT, Kommunikation und maschinelles Lernen werden behandelt; ein SDG-Gegenstand oder Nachhaltigkeitszweck ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_eee0ed915c83",
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT, Kommunikation und maschinelles Lernen werden behandelt; ein SDG-Gegenstand oder Nachhaltigkeitszweck ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_53312c5a3416",
+        "modulbezeichnung": "Intelligente Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieeffizienz als Optimierungskriterium cyber-physischer Systeme"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energieeffizienz erscheint als einzelnes Optimierungskriterium in den Inhalten, nicht in den Qualifikationszielen; sie prägt den Modulkern nicht.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierungskriterien für cyber-physische Systeme (Energieeffizienz, Echtzeitfähigkeit, …)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um energieeffiziente Auslegung und den Zielkonflikt zwischen Energiebedarf und Echtzeitfähigkeit erweitern; andere Kriterien innerhalb des Punkts umgewichten. Energieeffizienz ist ein etabliertes Optimierungskriterium cyber-physischer Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6b48fd964e2d",
+        "modulbezeichnung": "Patentrecht (Container IT-Recht und Datenschutz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitnehmererfindungen, Verfahren und Vergütung"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                5,
+                6
+            ],
+            "begruendung": "Arbeitnehmererfindungen und Vergütung werden in Inhalten und Qualifikationszielen behandelt; der arbeitsrechtliche Aspekt ist nicht Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_df3f4f322ea5",
+        "modulbezeichnung": "Smart City (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Smart-City-Systeme und Lichtmasterpläne werden behandelt, aber nachhaltige oder resiliente Stadtentwicklung ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_38d909ac2891",
+        "modulbezeichnung": "Wissensbasierte Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "KI-Methoden und Wissensrepräsentation sind Gegenstand; die genannten Anwendungsbeispiele verankern keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_cacaafb4e3be",
+        "modulbezeichnung": "Algorithmen (Container)",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Angaben beschreiben keine konkreten fachlichen Inhalte oder Qualifikationsziele mit SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

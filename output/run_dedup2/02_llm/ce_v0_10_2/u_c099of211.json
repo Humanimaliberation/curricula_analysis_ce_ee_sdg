@@ -1,0 +1,333 @@
+[
+    {
+        "modul_id": "m_6110c2d5899e",
+        "modulbezeichnung": "Höhere Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Methoden ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mathematische Verfahren und Beispiele zu Signalen oder Daten sind nicht als Bezug zur E&E-Industrie ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_229bd7932853",
+        "modulbezeichnung": "Angewandte Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln statistische Methoden, Prüfungen und Versuchsplanung ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Biologische Prüfungen und technische Prozesse werden statistisch ausgewertet, aber nicht mit der E&E-Industrie verknüpft.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e4540a7342b5",
+        "modulbezeichnung": "Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Signalverarbeitung, Filterung und Messgeräte werden ohne Bezug zu einer R-Strategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Eigenschaften von Messgeräten und Messsignalen",
+                "Filter, Modulation und Abtastung",
+                "Signale untersuchen und Informationen durch Filterung gewinnen"
+            ],
+            "fachgebiete": [
+                7,
+                8
+            ],
+            "begruendung": "Messsignale, Filterung und Messgeräte sind in Inhalten und Zielen verankert und bilden den fachlichen Kern; weitere Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6c9458ea4bae",
+        "modulbezeichnung": "Business Intelligence",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "BI, Datenarchitekturen und Produktionsdaten sind ohne Bezug zu einer R-Strategie beschrieben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Anwendungsbeispiel zur aseptischen Produktion belegt keinen Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7a15d06d9eff",
+        "modulbezeichnung": "Corporate Entrepreneurship",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Entrepreneurial culture for economic success and sustainability",
+                "Creation and evaluation of a business model based on a technological solution"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird allgemein genannt, ohne eine R-Strategie zu behandeln; der Geschäftsmodellbezug ist nicht ausdrücklich zirkulär.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "creation and evaluation of a business model based on a technological solution"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Projektinhalt um die Entwicklung eines zirkulären Geschäftsmodells, etwa als Produkt-als-Dienstleistung für die technologische Lösung; der bestehende Inhalt wird dafür umgewichtet. Zirkuläre Geschäftsmodelle sind ein etablierter Gegenstand des Innovations- und Entrepreneurship-Fachs.",
+                "r_strategien": [
+                    1
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die technologische Lösung und der Reaktorbezug weisen keinen spezifischen Bezug zur E&E-Industrie aus.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_868c149cd4e4",
+        "modulbezeichnung": "Life Science Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialvergleich, Fertigungsverfahren und Produktentwicklung werden behandelt, aber nicht mit Kreislaufstrategien verknüpft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die medizintechnische Produktentwicklung und Materialauswahl beziehen sich nicht ausdrücklich auf elektrotechnische oder elektronische Produkte.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_084010d848fa",
+        "modulbezeichnung": "Prozessintensivierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verringerung von Abfall und Emissionen",
+                "Bewertung von Konzepten hinsichtlich Ressourceneinsatz",
+                "Stoff- und Energiebilanzen"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Abfallverringerung und Ressourceneinsatz sind in Inhalten und Zielen verankert; sie ergänzen den Kern der biotechnologischen Prozessoptimierung.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verringerung von Abfall und Emissionen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Konzepte hinsichtlich Effizienz, Produktqualität und Ressourceneinsatz bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Prozessoptimierung um die Bewertung der Materialeffizienz und der Vermeidung stofflicher Verluste; der bestehende Inhalt wird dafür umgewichtet. Das Bewertungsziel wird um diese Kriterien erweitert, die fachlich zur verfahrenstechnischen Prozessoptimierung gehören.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele betreffen biotechnologische Produktionsprozesse, ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_18d30c2072d2",
+        "modulbezeichnung": "Medical Device Technologies",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffprüfung und Werkstoffauswahl behandeln medizinische Anforderungen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkstoffauswahl für medizinische Anwendungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Alternativen zu vergleichen und die Auswahl zu begründen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Werkstoffauswahl um Recyclinganteil und Rohstoffkritikalität, unter Wahrung der medizinischen Anforderungen; bestehende Kriterien werden entsprechend umgewichtet. Das Auswahlziel wird um diese Kriterien erweitert, die zur fachlichen Werkstoffauswahl gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Metallische Werkstoffe für Medizinprodukte werden behandelt, aber kein Bezug zu elektrotechnischen oder elektronischen Komponenten ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_be483b3835b0",
+        "modulbezeichnung": "Projektarbeit zur Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die individuellen Praxisprojekte haben keine verbindlichen CE-bezogenen Themen oder Bewertungskriterien.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die individuell gewählten Praxisprojekte haben keine verbindlichen Vorgaben mit E&E-Bezug.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1b8f8f413f22",
+        "modulbezeichnung": "Aseptic Production",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Reinigung, Desinfektion und aseptische Produktion werden ohne Bezug zu einer Kreislaufstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Aseptische Herstellungsprozesse und Reinraumtechnik sind nicht mit der E&E-Industrie verknüpft.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,285 @@
+[
+    {
+        "modul_id": "m_30b61206625e",
+        "modulbezeichnung": "Grundlagen des Konstruierens",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Werkstoffauswahl nach Nachhaltigkeit und Kosten",
+                "Wirtschaftliche, ressourcenschonende Produktgestaltung",
+                "Produktlebenszykluskosten konstruktiver Entscheidungen",
+                "Nachhaltige und umweltgerechte Lösungen",
+                "Ressourcenschonende und langlebige Produktlösungen"
+            ],
+            "ziele": [
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Ressourcenschonende und langlebige Produktgestaltung ist in Inhalten und Qualifikationszielen verankert; sie ist ein Aspekt des Konstruktionsmoduls, nicht dessen Kern, und bleibt fachspezifisch.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Produktentwicklungsmethoden zum strukturierten Gestalten von Bauteilen, Baugruppen und Produkten"
+                ],
+                "andock_qualifikationsziele": [
+                    "ressourcenschonende und langlebige Produktlösungen im Team entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Produktgestaltung um Reparierbarkeit, Demontage und Recyclingfähigkeit. Das Qualifikationsziel wird um diese Kriterien erweitert; sie gehören fachlich zur konstruktiven Produktentwicklung und Werkstoffauswahl.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ca2767b34a56",
+        "modulbezeichnung": "Fertigungstechnik II",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Fertigungsverfahren und CNC-Technik, aber keine SDG-Gegenstände; Rationalisierung und industrielle Anwendung allein begründen keinen Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkzeugmaschinen: Überblick über die verschiedenen Arten von Werkzeugmaschinen und dere Funktion"
+                ],
+                "andock_qualifikationsziele": [
+                    "Werkzeugmaschinen basierend auf apezfischen Anforderungen eines Projektes auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Werkzeugmaschinenauswahl um Energiebedarf und Materialverluste. Das Qualifikationsziel wird um Energie- und Ressourceneffizienz als Auswahlkriterien erweitert; diese Kriterien gehören zur fachlichen Bewertung von Fertigungstechnik.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a5a392c00f20",
+        "modulbezeichnung": "Produktionsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Produktionsplanung, Materialversorgung und Geschäftsprozesse werden ohne Nachhaltigkeitsaspekte behandelt; Effizienz und betriebswirtschaftliche Inhalte allein belegen keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Strategien der kurzfristigen Materialversorgung mit Fallbeispielen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Geschäftsprozessen im Produktionsmanagement im Hinblick auf Korrektheit, Effizienz und Vollständigkeit beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Fallbeispiele um den Materialeinsatz und vermeidbare Materialverluste. Das Qualifikationsziel wird um Ressourceneffizienz als Beurteilungskriterium erweitert; sie gehört fachlich zur Produktions- und Materialplanung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f70d8ca9b7fc",
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Projektziele, Kosten, Termine, Qualität und Teamarbeit werden allgemein behandelt; ein bestimmter SDG-Gegenstand oder Nachhaltigkeitskriterium ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_eded360f0acc",
+        "modulbezeichnung": "Qualitätsmanagement und Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitssicherheit als gesetzlicher Rahmen des Qualitätsmanagements"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5,
+                6
+            ],
+            "begruendung": "Arbeitssicherheit wird als Inhalt des Rechtsrahmens behandelt, aber nicht in den Qualifikationszielen verankert; weitere QM- und Statistikthemen bilden den Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "QM und Recht: Produktverantwortung, Arbeitssicherheit, Umweltschutz, Datenschutz und Datensicherheit"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einsatz von QM zur Optimierung von Prozessen und Kosten im Unternehmen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Prozessoptimierung um die Berücksichtigung von Gefährdungen und Arbeitsschutzanforderungen. Das Qualifikationsziel wird um Arbeitssicherheit als Bewertungskriterium erweitert; Arbeitsschutz ist im Qualitäts- und Prozessmanagement fachlich verankert.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_fe52db91bef2",
+        "modulbezeichnung": "Datenbanksysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenbankarchitekturen, Datenbankprogrammierung und IT-Projektorganisation werden ohne einen SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b8a3ea02ca83",
+        "modulbezeichnung": "Data Science",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Bias in Data Science und algorithmisch schlechte Entscheidungen"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Algorithmischer Bias wird in Inhalten und Qualifikationszielen genannt, aber nicht mit Ungleichheit oder Gleichbehandlung verknüpft; ein SDG-Gegenstand ist damit nur angedeutet.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bias in Data Science"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie lernen, diesen Bias sichtbar zu machen und Methoden, diesem entgegenzuwirken."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bias-Analyse um mögliche ungleiche Auswirkungen auf soziale Gruppen und deren Prüfung. Das Qualifikationsziel wird um die Erkennung solcher Unterschiede erweitert; Bias-Prüfung gehört fachlich zur Bewertung datenbasierter Modelle.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    3,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c135a03f8cad",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Softwarelebenszyklus, Entwicklungsverfahren und Projektarbeit werden ohne Nachhaltigkeitsbezug behandelt; Beispiele und technische Entwicklung allein belegen keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f9688c349df7",
+        "modulbezeichnung": "Grundlagen der Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmierkonzepte und Java werden vermittelt; Anwendungsfelder aus Wirtschaft und Soziales bezeichnen Kontexte, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d1b1b8dbe1b6",
+        "modulbezeichnung": "Fortgeschrittene Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fortgeschrittene Java-Konzepte, Datenstrukturen und APIs werden ohne Bezug zu einem SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

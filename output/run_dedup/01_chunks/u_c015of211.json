@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_170129a70b17",
+    "modulbezeichnung": "Business Analytics",
+    "inhalte": "- Introduction to the BA Model.\n- Enterprise Data Model, focusing on creating an entity-relationship diagram.\n- Business Analytics at the Strategic, Functional, Analytical and Data Warehouse Level.\n- The Three Question Model in connection with choice of methods and information mapping data management competencies, qualitative analytical competencies, hypothesis-driven methods, data-driven methods, exploratory techniques and data mining with a target variable.\n- The use of lead/lag information to effect change within functional level objectives to meet an organisation's strategic vision.\n- Building on the Excel skills accuired in PSuS to effectively use and interpret analytic models\n- Modelling simple business processes using BPMN.\n- Design, model and implement a dashboard solution.\n\nThe first six weeks shall cover the first five chapters of the book 'Business Analytics for Managers' in a lecture format, with exercise classes to reinforce the learning objectives and develop their practical skills utilising Excel and Tableau. The students will then complete a midterm multiple-choice test to evaluate their understanding of the first part. During the second part of the course, students will design and build a dashboard to represent data for managerial decision-making, utilising the methods and tools previously learnt during the theoretical section. The leading data visualisation tool Tableau shall be used to design and implement their final dashboard.",
+    "qualifikationsziele": "- present a sustainable business analytics model focusing on the interaction of IT technology, strategy and business processes\n- differentiate between various forms of data / information, how these are acquired and utilised to improve business decision-making\n- understand the integration between strategy and the BA function\n- understand the relationship between BA and the operational level, how to operationalise strategic plans\n- understand the analyst's role within the BA Model and the requirements they must meet\n- understand how to effectively use and interpret analytic models to make better business decisions through the use of Excel exercises\n- understand the use of dashboards as a tool for decision-making and analysis, identify and evaluate various KPI's and CSF's within relevant functional areas\n\nThis class shall provide an insight into the usage of data to help managers make better business decisions. Students shall learn to present a sustainable business analytics (BA) model focusing on the interaction of IT technology, strategy and business processes. Learning objectives include: An understanding of BA as a holistic information discipline with links to business strategy. Practical insights for planning and implementing BA. How to use information as a strategic asset."
+  },
+  {
+    "modul_id": "m_62b1f06fd867",
+    "modulbezeichnung": "Business Process Analysis",
+    "inhalte": "In Business Process Analysis, students will first dive into the Business Process Management lifecycle (shared with 4090 Business Process Automation) using a serious game. The theoretical element will cover qualitative and quantitative process analysis, culminating in a process simulation task that needs to be completed before beginning the project phase. The final element will be a group project in which students will apply their theoretical knowledge and develop a business tool to support decision-making.",
+    "qualifikationsziele": "Upon successful completion of the module, students should be able to: Comprehend the stages of the Business Process Management (BPM) lifecycle. Gain an overview of qualitative and quantitative Process Analysis techniques. Synthesise theoretical knowledge and analytical skills to enhance decision-making capabilities within an organisational context. Work effectively in a team to apply learned concepts to a practical project."
+  },
+  {
+    "modul_id": "m_c4d7d42a677c",
+    "modulbezeichnung": "Business Process Automation",
+    "inhalte": "In Business Process Automation, we will first dive into the Business Process Management lifecycle (shared with the module Business Process Analysis) using a serious game. Next, students will learn the fundamentals of process implementation and automation, including the use of Robotic Process Automation (RPA). Finally, students will apply their theoretical knowledge individually by implementing an automated process using low-code/no-code technology.",
+    "qualifikationsziele": "Upon successful completion of the module, students should be able to: Comprehend the stages of the Business Process Management (BPM) lifecycle; Understand the fundamentals of process automation and describe automation use cases; Understand and effectively apply key low-code concepts."
+  },
+  {
+    "modul_id": "m_21eaab7d64eb",
+    "modulbezeichnung": "Digital Process Transformation",
+    "inhalte": "This module delves into the concept of business process transformation, emphasizing its crucial role in today's dynamic business environment. Students will explore the driving forces behind process transformation, including technological advancements, competitive pressures, regulatory shifts, and evolving customer demands. The course will also cover end-to-end business processes using SAP S/4HANA as a case study, providing practical insights into intelligent enterprise systems. Additionally, students will learn principles of process redesign and develop strategies for effective change management to ensure successful transformation outcomes.",
+    "qualifikationsziele": "Upon successful completion of the module, students should be able to: Define business process transformation and explain its critical importance in the current business landscape. Identify and analyse the key factors driving the need for business process transformation. Understand and assess end-to-end business processes within SAP S/4HANA, applying theoretical concepts to practical scenarios in intelligent enterprise systems. Develop and apply effective change management strategies to guide organisational change and secure stakeholder buy-in during business process transformation initiatives."
+  },
+  {
+    "modul_id": "m_fe727dcb64f7",
+    "modulbezeichnung": "ERP Application Programming",
+    "inhalte": "Set of Case Studies from the SAP University Alliance Program; ABAP Workbench and the most important features of the ABAP language; Fundamentals of ABAP programming, including the ABAP runtime environment; Two ABAP programming models - classical and object-oriented - and their relevant statements; Advanced concepts of OO programming with ABAP Objects; Programming the SAP user interface; Database access with OpenSQL",
+    "qualifikationsziele": "Students understand and experience SAP application programming with the programming language ABAP (Advanced Business Application Programming)"
+  },
+  {
+    "modul_id": "m_8d7cf1f5845a",
+    "modulbezeichnung": "ERP Configuration",
+    "inhalte": "Enterprise Structure, especially in Sales and Distribution; details of a sales order process, especially the business process 'order to cash'; details of customer and material master data and info records; data determination in a sales process (plant, shipping point, route); control of sales documents; configuration of a new sales document; creating new enterprise structure in sales and distribution and a new order type; pricing in sales and distribution; pricing control in configuration; text control in configuration; output control in configuration.",
+    "qualifikationsziele": "Upon successful completion of the module, students should be able to: understand the process of configuration and the difference between SAP application programming and SAP configuration; understand and experience SAP configuration depending on the enterprise organization and its business processes; learn how to implement different business processes in the SAP system by changing the configuration of the system."
+  },
+  {
+    "modul_id": "m_172e90af67ca",
+    "modulbezeichnung": "ERP Lab Exercises",
+    "inhalte": "Introduction to ERP5 as an open source ERP-System; Major business processes in ERP5; Guidelines for the consulting process for an ERP implementation; Spreadsheet-based configuration.",
+    "qualifikationsziele": "Upon successful completion of the module, students should be able to: learn universal and fundamental workflows of companies; get to know Open Source ERP-Systems as an alternative to commercial systems; learn to perform a consulting process for an ERP implementation; understand spreadsheet configuration."
+  },
+  {
+    "modul_id": "m_dceabc1d8986",
+    "modulbezeichnung": "Introduction to Programming (Python)",
+    "inhalte": "Introduction - motivations and genesis, getting started, introduction into IDEs (VS Code), GitHub Copilot, Hello World!; Coding practices, basic syntax, data structures (Lists, Tuples, Sets, Dictionaries), functions; Object-Oriented Programming (Classes, Inheritance, Encapsulation, Polymorphism), Error Handling, File Operations; Common Packages (NumPy, Matplotlib, Pandas, h5py), Data Analysis, Data Visualisation, Statistical Analysis, Optimisation, Database Operations; Machine Learning using PyTorch, Neural Networks, Hands-on Exercises, Real-world Examples.",
+    "qualifikationsziele": "This comprehensive course aims to equip students with a solid foundation in Python programming. By covering fundamental concepts such as syntax, variables, control structures, and object-oriented programming, students will develop proficiency in writing efficient and organised Python code. The exploration of essential Python packages, including NumPy, SciPy, Pandas, and tools for data analysis and visualisation, provides a practical understanding of their applications in real-world scenarios. Additionally, the course delves into machine learning fundamentals using Scikit-learn and PyTorch, offering students the ability to implement and understand basic machine learning models. The course aims to create both solid theoretical foundation as well as practical experience which is achieved through the student engagement into the group project work on the real case studies from the electrical engineering, robotics and energy markets' industries. Overall, the course aims to prepare students for versatile applications of Python across various domains, from general programming to data analysis and machine learning, with a specific focus on practical applications across business, economics, and engineering contexts."
+  },
+  {
+    "modul_id": "m_70353aa435b2",
+    "modulbezeichnung": "Net Economy",
+    "inhalte": "Blockchain; Business Models; Sustainability; EcoInnovation. The course is structured into a preparation phase, a knowledge development phase and a case study phase. In preparation phase, the students set up their international teams and get to know the course environment. During knowledge development phase, they are provided with e-lectures and assignments on the above mentioned topics. In case study phase, the students develop ideas for business models or business model innovations in a defined domain.",
+    "qualifikationsziele": "Net Economy is a cross-location, virtual collaborative learning (VCL) setting, aiming at E-Commerce knowledge and improved media skills, but also at increased intercultural experience. Upon successful completion of the module, students should be able to: understand specific characteristics and concepts of entrepreneurship in e-commerce; experience and understand opportunities and challenges in intercultural and virtual collaboration; develop media skills for virtual collaboration. Students from various international universities participate in this module, which is offered as part of an international learning network."
+  },
+  {
+    "modul_id": "m_f424199c5376",
+    "modulbezeichnung": "Programming",
+    "inhalte": "Introduction to Programming; Elementary Java Programming; Variables, primitive Data Types; Basic Operations; Basic Input- and Output-commands; Use of Methods; Decisions; Loops; Classes and Objects",
+    "qualifikationsziele": "know basic Java as an exemplary up-to-date, hardware independent, programming language; understand object orientation and concepts like classes and objects; understand and experience the approach and the complexity of programming"
+  }
+]

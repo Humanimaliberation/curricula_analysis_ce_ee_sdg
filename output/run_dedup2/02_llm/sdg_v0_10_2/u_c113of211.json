@@ -1,0 +1,260 @@
+[
+    {
+        "modul_id": "m_807ef1990964",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Themen sind individuell; verbindliche Vorgaben betreffen KI, nicht Gegenstände der SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_76cd8d6ba61f",
+        "modulbezeichnung": "Business Intelligence (Container Datenanalyse)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenanalyse und Entscheidungsfindung in Unternehmen behandeln keine SDG-Gegenstände.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5df4ef238258",
+        "modulbezeichnung": "Cloud Computing (Container Verteilte Systeme und Betriebssysteme)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Cloud-Architekturen und -Dienste werden technisch behandelt, ohne SDG-Gegenstände zu benennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf Cloud-basierter Anwendungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "haben erfahren, wie problemspezifische Cloud-Lösungen entworfen werden können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung Cloud-basierter Anwendungen um Energieeffizienz als Entwurfskriterium ergänzen und den Energiebedarf bei der Auswahl der Architektur berücksichtigen. Das Qualifikationsziel erweitert sich um den Entwurf energieeffizienter Lösungen; Energieeffizienz ist ein fachliches Kriterium der Cloud-Architektur.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_decb6cd3a6c6",
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme für das IoT",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT, Kommunikation und Machine Learning werden behandelt, aber kein SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_eee0ed915c83",
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT, Kommunikation und Machine Learning werden behandelt, aber kein SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_53312c5a3416",
+        "modulbezeichnung": "Intelligente Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieeffizienz als Optimierungskriterium für cyber-physische Systeme"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist eigener Inhaltsgegenstand, aber nicht als Kriterium in den Qualifikationszielen verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Optimierungskriterien für cyber-physische Systeme (Energieeffizienz, Echtzeitfähigkeit, …)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Optimierungspunkt um die Bewertung des Energiebedarfs KI-gestützter cyber-physischer Systeme konkretisieren und bestehende Kriterien innerhalb des Inhaltspunkts umgewichten. Energieeffizienz ist ein fachliches Auslegungskriterium cyber-physischer Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6b48fd964e2d",
+        "modulbezeichnung": "Patentrecht (Container IT-Recht und Datenschutz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitnehmererfindungen und deren Vergütungsberechnung"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Arbeitnehmererfindungen und Vergütung stehen in Inhalten und Qualifikationszielen; sie sind Teil, nicht Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Arbeitnehmererfindungen - Verfahren und Vergütung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um den Schutz von Beschäftigten und faire Vergütung bei Arbeitnehmererfindungen ergänzen und dafür innerhalb dieses Punkts umgewichten. Beschäftigtenrechte und Vergütung gehören fachlich zum Recht der Arbeitnehmererfindungen.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_df3f4f322ea5",
+        "modulbezeichnung": "Smart City (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Smart-City-Anwendungen und Lichttechnik werden genannt, aber keine nachhaltigen Stadtziele oder SDG-Gegenstände behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Die Rolle der Lichttechnik in Smart-City-Anwendungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um Energieeffizienz und den Energiebedarf von Beleuchtung in Smart-City-Anwendungen ergänzen und bestehende Aspekte innerhalb des Punkts umgewichten. Energieeffizienz ist ein fachliches Kriterium der Lichttechnik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_38d909ac2891",
+        "modulbezeichnung": "Wissensbasierte Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Suchverfahren, Wissensrepräsentation und Fallbeispiele behandeln keine dokumentierten SDG-Gegenstände.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_cacaafb4e3be",
+        "modulbezeichnung": "Algorithmen (Container)",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Angaben verweisen nur auf spätere Konkretisierung; fachliche Themen sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,378 @@
+[
+    {
+        "modul_id": "m_62ff8a7cefce",
+        "modulbezeichnung": "Automatisierungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automatisierung, aber keine CE-Strategie. Ein CE-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bedeutung und Ziele der Automatisierung in der Produktion"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Automatisierungssysteme zu entwerfen und zu konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Automatisierungssysteme und ihre Entwurfskriterien könnten um Energieeffizienz im Produktionsbetrieb erweitert werden. Das Qualifikationsziel würde um die Berücksichtigung des Energiebedarfs ergänzt; energieeffiziente Prozessführung ist eine fachliche Auslegungsfrage der Automatisierungstechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Regelungstechnik und Steuerungstechnik",
+                "Sensoren, Aktoren und Automatisierungssysteme",
+                "Speicherprogrammierbare Steuerungen (SPS)"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Regelungs-, Steuerungs- und Sensortechnik sind in Inhalten und Zielen verankert. Sie prägen das Modul als technisches Fachgebiet; weitere fachübergreifende Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_350bfe128cb7",
+        "modulbezeichnung": "Web-Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Webanwendungen und Datenbanken ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Webanwendungen und Datenbanken ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_aeee9e612640",
+        "modulbezeichnung": "Unternehmenssimulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Unternehmensentscheidungen und Business Model Canvas sind Gegenstände des Moduls, aber keine CE-Strategie ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Business Model Canvas (BMC) eingesetzt"
+                ],
+                "andock_qualifikationsziele": [
+                    "können die Auswirkungen auf Finanzdaten und qualitative Unternehmensziele"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Simulation könnte ein zirkuläres Geschäftsmodell als Entscheidungs- und Bewertungskontext im Business Model Canvas aufnehmen. Das Qualifikationsziel würde die Bewertung der Auswirkungen um Zirkularität ergänzen; Geschäftsmodelle gehören zum betriebswirtschaftlichen Gegenstand des Moduls.",
+                "r_strategien": [
+                    1
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Industrieunternehmen ist lediglich der allgemeine Simulationskontext; ein Bezug zur Elektro- und Elektronikindustrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f418ac29816e",
+        "modulbezeichnung": "Grundlagen der Verfahrenstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energie- und Stoffflüsse sowie Prozesskreisläufe werden als verfahrenstechnische Grundlagen behandelt, aber keine CE-Strategie ausdrücklich als Ziel oder Gegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiebilanz und Exergiebilanz"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Effizienz und Wirtschaftlichkeit von Prozessen im Sinne der Nachhaltigkeit beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bilanzierung könnte um den Materialeinsatz und die Kreislaufführung von Stoffströmen erweitert werden. Das Qualifikationsziel würde die Beurteilung um Materialeffizienz ergänzen; Stoff- und Energiebilanzen sind verfahrenstechnische Grundlagen.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Verfahrenstechnische Anlagen und Prozesse werden allgemein behandelt; ein Bezug zur Elektro- und Elektronikindustrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1c6271abeaf8",
+        "modulbezeichnung": "Informations- und Kommunikationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Internet-, Kommunikations- und Netzwerktechnologien ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mobilfunknetze, Ethernet und WLAN",
+                "Netztopologien und Weitverkehrsnetze",
+                "Internet- und Kommunikationstechnologien"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikations- und Netzwerktechnologien sind in Inhalten und Zielen verankert. Sie bilden den Kern des Moduls als technisches Fachgebiet; weitere fachübergreifende Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_edf18afdf593",
+        "modulbezeichnung": "Operations Management 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialwirtschaft und Produktionsmanagement sind Gegenstände des Moduls, aber keine CE-Strategie ist dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Betriebsmittel, Material und Prozesse"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhaltspunkt könnte um den Umgang mit Sekundärmaterialien und deren Einplanung in Materialprozesse ergänzt werden; dafür würden andere Aspekte des Punktes umgewichtet. Materialwirtschaft und Produktionsplanung bilden die fachliche Grundlage.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsmanagement und Materialwirtschaft werden branchenübergreifend behandelt; ein Bezug zur Elektro- und Elektronikindustrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_eea1a7f2a973",
+        "modulbezeichnung": "Fertigungsverfahren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Fertigungstechniken hinsichtlich Ressourcen- und Energieverbrauch bewerten",
+                "volkswirtschaftliche, soziale und ökologische Aspekte berücksichtigen"
+            ],
+            "r_strategien": [
+                2,
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Ressourcen- und Energieverbrauch sind in den Qualifikationszielen als Bewertungskriterien verankert, aber nicht als eigener Inhaltsgegenstand ausgewiesen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einführung und Übersicht über die Fertigungsverfahren"
+                ],
+                "andock_qualifikationsziele": [
+                    "Fertigungstechniken hinsichtlich Ressourcen- und Energieverbrauch sowie Umweltverträglichkeit bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Fertigungsverfahren könnten um Materialeffizienz und die Vermeidung von Fertigungsabfällen ergänzt werden. Das Qualifikationsziel würde die Bewertung um Materialkreisläufe erweitern; Ressourcen- und Verfahrensbetrachtung gehören zur Fertigungstechnik.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungsverfahren werden allgemein behandelt; ein Bezug zu elektronischen Produkten, Komponenten oder Fertigungsprozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_63f030c0d019",
+        "modulbezeichnung": "Marketing 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeitsmarketing",
+                "Treiber und Barrieren nachhaltigen Konsumverhaltens"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeitsmarketing und nachhaltiges Konsumverhalten werden genannt, ohne eine konkrete CE-Strategie zu behandeln.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Nachhaltigkeitsmarketing (Treiber und Barrieren nachhaltigen Konsumverhaltens"
+                ],
+                "andock_qualifikationsziele": [
+                    "aus den individuellen Unternehmenszielen und Marktsituationen entsprechende Marketingstrategien ableiten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Das Nachhaltigkeitsmarketing könnte um die Positionierung langlebiger und reparierbarer Produkte ergänzt werden. Das Qualifikationsziel würde die Ableitung von Marketingstrategien auch auf solche Angebote beziehen; Produkt- und Angebotspositionierung gehört zum Marketing.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Marketing wird branchenübergreifend behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1f4725d33f29",
+        "modulbezeichnung": "Internet of Things IoT/Industrie 4.0",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialprozesse und Sensoren werden genannt, aber eine Kreislaufstrategie oder Materialeinsparung ist nicht als Gegenstand oder Ziel ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aufbau und Betrieb einer IoT-Infrastruktur"
+                ],
+                "andock_qualifikationsziele": [
+                    "Materialprozesse durch den Einsatz von Sensoren in größere Steuerungskontexte zu integrieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Integration von Sensoren in Materialprozesse könnte um die Erfassung und Verringerung des Materialeinsatzes erweitert werden. Das Qualifikationsziel würde die Integration auch auf Materialeffizienz ausrichten; Sensorik und Prozessintegration sind fachliche Grundlagen des IoT.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensoren in Materialprozessen",
+                "cyber-physische Systeme",
+                "IoT-Anwendungen implementieren"
+            ],
+            "fachgebiete": [
+                8,
+                12
+            ],
+            "begruendung": "Sensorik und cyber-physische Systeme sind in den Zielen mit IoT-Anwendungen verknüpft. Sie prägen den technischen Modulgegenstand; organisatorische Aspekte ergänzen ihn.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8f482c14b250",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Softwareentwicklung und IT-Qualität ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareentwicklung und IT-Systeme werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

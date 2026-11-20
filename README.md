@@ -22,6 +22,8 @@ README.md
 requirements.txt           # pip install -r requirements.txt
 scripts/
   _common.py                # gemeinsame Hilfsfunktionen (REPO_ROOT, -i/--input-Handling, ...)
+  _modulindex.py            # Inhaltskennung inhalt_id, Verwendungen, Dokument-Aliase, Varianten (auch als Skript: Kennzahlen)
+  _reliabilitaet.py         # Reliabilität aus Mehrfachbewertungen bzw. Vergleich zweier Läufe (ohne API-Kosten)
   00_auswahl_modulhandbuecher.py
   01_preprocess.py
   02_process.py
@@ -34,12 +36,12 @@ modules/
   selection/                # kuratierte Auswahl je Studiengang (00_auswahl_modulhandbuecher.py) (übernommen von extern)
   studiengaenge.db          # Metadaten zu den Modulhandbüchern (übernommen von extern)
 prompts/
-  prompt_ce_v0_9.md
-  prompt_sdg_v0_9.md
-  begleitdokument_bewertungsschemata_v0_9.md
+  prompt_ce_v0_10_2.md      # aktuell: v0.10.1 + modul_id (v0.9.1: v0.9 + modul_id, für Vergleiche mit Läufen v0.9)
+  prompt_sdg_v0_10_2.md
+  begleitdokument_bewertungsschemata_v0_10.md   # Abschnitt 10: Whitelist, Deduplizierung, modul_id
 output/run_<run-tag>/       # ein kompletter Lauf (Default: Zeitstempel, siehe `run.py --run-tag`)
   run_info.json             # Manifest: Tag, Prompts, Modell, Argumente je Schritt
-  01_chunks/
+  01_chunks/                # mit _modulindex/ (module.json, verwendungen.csv, index_info.json)
   02_llm/<prompt-tag>/      # je Prompt ein Ordner (Prompt-Tag aus prompt_<tag>.md, sonst 1, 2, ...)
   03_modules_rated/
   04_dashboard/
@@ -57,7 +59,7 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 | Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
 |------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen, Metadaten aus der Datenbank ergänzen und unter kurzem Namen speichern (`cid_<cid>_his_<his-id>.json` bzw. `cid_<cid>_doc_<his-id \| d<n>>.json`) |
-| `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen, unnötige Metadaten vorab entfernen                                                                                                             |
+| `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen; ans LLM gehen nur `modul_id`, `modulbezeichnung`, `inhalte`, `qualifikationsziele` (Whitelist); `--dedup`: jedes inhaltsgleiche Modul nur einmal |
 | `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
 | `scripts/02_batch.py`                    | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                        |
 | `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm/<prompt-tag>/` | `output/run_<run-tag>/03_modules_rated/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
@@ -68,9 +70,9 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 | Schritt | Beispiel |
 |---|---|
 | 0 Auswahl | `modules/selection/cid_256_doc_d01.json`, `modules/selection/cid_835_his_8016.json` |
-| 1 Chunks | `01_chunks/cid_256_doc_d01_c01of11.json` (nicht gefundene Module: `01_chunks/nf/cid_256_doc_d01_nf.json`) |
-| 2 LLM | `02_llm/ce_v0_9/cid_256_doc_d01_c01of11.json`, roh: `02_llm/ce_v0_9/_raw/<gleicher Name>` |
-| 3 bewertet | `03_modules_rated/cid_256_doc_d01.json` + `.csv`, optional `_merged_chunks/ce_v0_9/cid_256_doc_d01.json` |
+| 1 Chunks | `01_chunks/cid_256_doc_d01_c01of11.json` (nicht gefundene Module: `01_chunks/nf/cid_256_doc_d01_nf.json`); mit `--dedup`: `01_chunks/u_c001of211.json` |
+| 2 LLM | `02_llm/ce_v0_9/cid_256_doc_d01_c01of11.json`, roh: `02_llm/ce_v0_9/_raw/<gleicher Name>`; mit `--dedup`: `02_llm/<tag>/u_c001of211.json` |
+| 3 bewertet | `03_modules_rated/cid_256_doc_d01.json` + `.csv`, optional `_merged_chunks/ce_v0_9/cid_256_doc_d01.json`; Modulindex `03_modules_rated/_modulindex/` |
 | 4 Dashboard | `04_dashboard/dashboard.html` |
 
 Prompt-Tag und Modell stehen nicht im Dateinamen: je Prompt ein eigener Ordner unter `02_llm/`, für ein anderes Modell
@@ -81,7 +83,7 @@ Modell oder ein geänderter Prompttext im selben Ordner führt zu einer Warnung.
 Dateien mit `_` am Anfang (`_prompts.json`, `_raw/`, `_batches/`, `_merged_chunks/`) sind Metadaten und werden beim
 Einlesen von Ordnern übergangen.
 
-**Namen von Personen** (Modulverantwortliche, Lehrende): gehen nie ans LLM (Blacklist in Schritt 1), fehlen im
+**Namen von Personen** (Modulverantwortliche, Lehrende): gehen nie ans LLM (Whitelist in Schritt 1), fehlen im
 Dashboard standardmäßig (`04_dashboard.py --mit-personen` bzw. `run.py --dashboard-with-names` nimmt sie auf) und
 lassen sich schon in Schritt 3 entfernen (`03_postprocess.py --ohne-personen` bzw. `run.py --remove-names`).
 
@@ -99,6 +101,35 @@ Schritt 0 (`00_auswahl_modulhandbuecher.py`) ist optional (`--steps 0,1,2,3,4`),
 `modules/selection/` meist schon aktuell ist. `--dry-run` zeigt die geplanten Aufrufe, ohne sie
 auszuführen; `--steps 4` mit demselben `--run-tag` baut z.B. nur das Dashboard für einen
 bestehenden Lauf neu. `python run.py --help` für alle Optionen.
+
+**Eindeutige Module und Deduplizierung (**`--dedup`**, experimentell)**:
+
+Die Prompts stützen die Bewertung ausschließlich auf Modulbezeichnung, Inhalte und Qualifikationsziele.
+Module mit gleichem Text (nach Normalisierung von Leerraum, Trennung, Groß-/Kleinschreibung und Satzzeichen)
+haben deshalb dieselbe Bewertung und tragen dieselbe Kennung `inhalt_id` (`m_` + 12 Hex-Zeichen SHA-256, siehe
+`scripts/_modulindex.py`). Eine Verwendung ist ein Modul in einem Modulhandbuch; Studiengang, Semester,
+Pflicht/Wahlpflicht, Modulgruppe und Personen gehören zur Verwendung, nicht zur Bewertung.
+
+- `python run.py --dedup ...` (neuer `--run-tag`): Schritt 1 schreibt jede zu bewertende Einheit einmal
+  (`01_chunks/u_c<n>of<N>.json`), geteilte Modulhandbücher (gleiche `mhb_id`, z.B. `doc_d05` für CID 896, 1420,
+  1427) werden nur einmal ausgewertet (alphanumerisch erste Datei, „Dokument-Alias“), Module ohne Inhalte und
+  Qualifikationsziele nicht gesendet. Schritt 3 verteilt die Ergebnisse auf alle Verwendungen; die Ausgabe je
+  Modulhandbuch bleibt im bisherigen Format.
+- Auswahl 19.11.2026: 4.397 Verwendungen → 2.230 Einheiten, davon 2.107 zu bewerten (−49 % der Einheiten,
+  −53 % der Zeichen); 211 statt 470 Chunks je Prompt.
+- Jedes Modul in `03_modules_rated/` trägt `inhalt_id`, `verwendungen` (alle Modulhandbücher mit demselben
+  Inhalt) und ggf. `variante` (ähnliche, nicht gleiche Fassungen: gleiche HIS-Modulnummer oder gleicher Titel
+  mit ähnlichem Text; nur Anzeige, nie Übertragung einer Bewertung). Die kanonische Zuordnung steht in
+  `_modulindex/verwendungen.csv` (eine Zeile je Modul und Modulhandbuch).
+- `modul_id` (= `inhalt_id`) geht in beiden Modi ans LLM und kommt zurück (Prompts ab v0.10.2 bzw. v0.9.1);
+  02 ordnet die Antwort darüber zu und fällt nur bei fehlender Kennung auf die Position zurück.
+- Dashboard: „Alle Studiengänge“ zählt standardmäßig je Modul (umschaltbar auf je Verwendung); Spalte und
+  Schlagwort „Reichweite“ (Zahl der Studiengänge); im Modulblatt „Verwendet in …“ und „Ähnliche Fassungen“.
+  Gleiche Inhalte mit verschiedener Bewertung (Läufe ohne `--dedup`) sind gekennzeichnet.
+- Voraussetzung: Kein Prompt zieht den Studiengang heran (Begleitdokument, Abschnitt 10.2).
+- `python scripts/_modulindex.py` zeigt die Kennzahlen für eine Auswahl, `python scripts/_reliabilitaet.py -i
+  output/run_<tag>/03_modules_rated` wertet die Mehrfachbewertungen eines Laufs ohne `--dedup` aus
+  (Krippendorffs Alpha u.a.), `--gegen <Lauf B>` vergleicht zwei Läufe.
 
 **Batch-Modus (OpenAI Batch API,** `scripts/02_batch.py`**)**:
 
@@ -155,6 +186,7 @@ Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise ab
   + Feld `andere_studiengaenge` --> Benennung oft kryptisch mit Abkürzungen und ungleich den Werten in den Feldern `studiengang` ...
 - Identische Module "Geschäftsmodelle in der 'Green Economy' (Business modelling for the 'Green Economy') (6 CP)" und "Green Economy" in der selben modulliste.json wie auch in der PDF Vorlage. --> Zwei JSON Objekte, wegen fehlerhaftem Eintrag in PDF (`Modulhandbuch_IM_Teilzeit_2026_05.pdf`)
 - Identische Module in verschiedenen Studiengängen kaum zu identifizieren, da die Felder `studiengang` und `verwendung_andere_studiengaenge` keinem einheitlichen Benennungsschema folgen und kaum korrekterweise miteinander abgeglichen werden können.
+  + Gelöst seit 19.11.2026 über die Inhaltskennung `inhalt_id` (siehe „Eindeutige Module und Deduplizierung“). `his_unit_id` ist je Vorkommen eindeutig und taugt nicht; die HIS-Modulnummer ist meist studiengangsübergreifend, aber mit Platzhaltern (50, 60, 100) und Doppelvergaben.
   + Theoretisch für statistische Auswertungen, wenn z.B. nach Fachbereichen oder über alle Module hinweg ausgewertet werden soll, braucht es Infos wie:
     * Dict mit Studiengängen, Fachbereichen, Standorten (ggf. standortübergreifend!), und ein eindeutiges Mapping welche Module in welchen Studiengängen vorkommen. Letzteres ist nicht wirklich machbar, ohne eindeutige Kennung der Module. (Prüfungsnummer???) (Feld `fachbereich` vorhanden, aber oft `null` als Wert, zum Teil inkorrekte Angaben in Input Daten? Beispiel `"fachbereich": "Logistik und Supply Chain Management"` in `cid_20672_doc_Modulhandbuch_WiPsy_Master_berufsbegleitend_2026_05-modulliste.json`)
 
@@ -166,6 +198,16 @@ Hinweis: Die Logs unten sind ein historisches, chronologisches Protokoll - die d
 verwendeten Skriptpfade/Ordnernamen (`00_xml2json.py`, `00_modulliste_all_20261109/`,
 `systemprompt_ce_v0_8.md`, ...) entsprechen dem Stand VOR der Umstrukturierung vom
 10.11.26 (siehe oben) und werden hier nicht nachträglich umgeschrieben.
+
+## 19.11.2026: Whitelist, Modulindex, --dedup (noch kein API-Lauf)
+
+- Fehler behoben: Die Blacklist in `01_preprocess.py` nannte `nachhaltigkeit_sdg`, das Feld heißt in
+  `modules/selection/` aber `nachhaltigkeit`. Die vorbefüllte SDG-Selbstauskunft (848 Module) ging dadurch ans LLM,
+  ebenso `studiengaenge`, Semesterangaben, `modulgruppe`, `his_unit_id`, `modul_url`. Jetzt Whitelist.
+  Läufe bis 17.11. sind deshalb nur eingeschränkt mit neuen Läufen vergleichbar (v. a. SDG).
+- Vorschlag für den nächsten Lauf: `python scripts/_reliabilitaet.py -i output/run_<17.11>/03_modules_rated -o ...`
+  (Reliabilität ohne Kosten), dann `python run.py --run-tag dedup_v0_10_2 --dedup --batch --prompt
+  prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md --model gpt-6-luna` und Vergleich mit `--gegen`.
 
 ## Full Run 17.11.2026, prompts v0.9, gpt-6-luna, modules/selection/
 

@@ -1,0 +1,306 @@
+[
+    {
+        "modul_id": "m_020dbca692e0",
+        "modulbezeichnung": "Lehrer/in am Berufskolleg",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln weder E&E-Produkte noch deren Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c994cad63d9c",
+        "modulbezeichnung": "Advanced CAD / CAE",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktoptimierung und digitale Entwicklung werden ohne Kreislaufstrategie oder Ressourcenkriterium behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "CAD/CAE, Produktentwicklung und AR/VR werden ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f857b6b20818",
+        "modulbezeichnung": "Arbeitsvorbereitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Optimierung und Verkürzung betreffen Arbeitsabläufe und Durchlaufzeiten, nicht Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Arbeitsvorbereitung wird allgemein und ohne Bezug zu E&E-Produkten oder -Fertigungsprozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_86416776d14d",
+        "modulbezeichnung": "Automation in der Fertigung und Montage",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Automatisierung und flexible Fertigung werden ohne Kreislaufstrategie behandelt; wirtschaftliche Vorteile belegen keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Komponenten einer CNC-Maschine und eines Industrieroboters",
+                "CNC, SPS, Wegmesssysteme, Motoren, Getriebe",
+                "Sensoren in der Automatisierungstechnik",
+                "Automatisierungssysteme in Fertigung und Montage planen"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Elektronische Steuerungs- und Sensorkomponenten sind eigene Inhalte; die Planung von Automatisierungssystemen ist auch in den Zielen verankert. Sie prägen das Modul mit, neben mechanischen und fertigungstechnischen Aspekten.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a097c017414f",
+        "modulbezeichnung": "Automobilaufbau/Karosserie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Karosseriebauweisen und Werkstoffe werden behandelt, jedoch ohne Kreislaufkriterium; Leichtbau allein begründet keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwicklungsmethodik in der Karosserieentwicklung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Karosserieentwicklung könnte um Demontage- und Recyclinggerechtheit sowie die Trennbarkeit von Werkstoffen ergänzt werden; andere Aspekte des Inhaltspunkts würden dafür umgewichtet. Recyclinggerechte Konstruktion gehört fachlich zur Entwicklung von Fahrzeugkarosserien.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele beziehen sich auf Automobilkarosserien, nicht auf E&E-Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9bcb87f958ee",
+        "modulbezeichnung": "Automotive-Testing",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Verschleiß und konstruktive Optimierung werden tribologisch behandelt, aber nicht als Kreislaufstrategie oder Lebensdauerziel ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Tribologische Systeme und Dichtungen werden ohne Bezug zu E&E-Produkten oder -Komponenten behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b2b518903c8f",
+        "modulbezeichnung": "Bachelorarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Aufgabenstellung bestimmt das Thema individuell; verbindliche CE-Gegenstände oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Themenwahl ist individuell; verbindliche E&E-Gegenstände oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4d62ff774cbc",
+        "modulbezeichnung": "CAD 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Modellierung, Baugruppen und Zeichnungsableitung werden ohne Kreislaufstrategie oder entsprechendes Kriterium behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die CAD-Kompetenzen sind allgemein beschrieben und nicht auf E&E-Produkte oder deren Entwicklung bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b349f74e8117",
+        "modulbezeichnung": "CAD 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Blechmodellierung und Zuschnittsermittlung werden ohne ausgewiesenes Materialeffizienz- oder Kreislaufkriterium behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die CAD- und Analyseinhalte werden allgemein und ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b51018c1f374",
+        "modulbezeichnung": "CAx Prozessketten",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "CAM, Rapid Prototyping und Bauteilherstellung werden ohne Kreislaufstrategie oder Ressourcenkriterium behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "CAD/CAM-Prozessketten und Bauteilherstellung sind allgemein beschrieben, ohne E&E-Produkte oder -Prozesse zu benennen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

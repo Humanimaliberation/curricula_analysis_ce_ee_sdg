@@ -1,0 +1,318 @@
+[
+    {
+        "modul_id": "m_a6f673e2c076",
+        "modulbezeichnung": "Rechnerorganisation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Rechnerarchitektur und effiziente Softwarenutzung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hardwaretechnischer Aufbau von 32(64)-Bit-Systemen",
+                "32/64-Bit-Prozessoren und Beispielarchitekturen ARM, RISC-V"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Prozessorarchitekturen und der Hardwareaufbau werden in Inhalten und Zielen behandelt. Sie prägen das Modul, sind aber in den allgemeinen Rechnerkontext eingebettet.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f918c71080b1",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Lern- und Arbeitsprozesse eigenständig und nachhaltig gestalten"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird allgemein in einem Qualifikationsziel genannt; Inhalte und Ziele benennen keine R-Strategie.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Methoden der Softwareentwicklung ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7c41658126f0",
+        "modulbezeichnung": "Softwareprojekt",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Projektgegenstände sind individuell; verbindliche Vorgaben zu Projektablauf und Softwareentwicklung enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Projekte sind themenoffen; verbindliche Vorgaben legen keinen Bezug zu E&E-Produkten oder -Prozessen fest.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d992d3c76f10",
+        "modulbezeichnung": "Stochastik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wahrscheinlichkeitsrechnung und statistische Verfahren werden ohne Bezug zu CE-Strategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Statistische Methoden und Ausfallwahrscheinlichkeiten werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_837f7eb1ffca",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Ziele nennen technische Produkte und Produktionsprozesse allgemein, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Ziele beziehen sich auf technische Produkte und Produktionsprozesse, ohne einen E&E-Bezug festzulegen; Inhalte fehlen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_61a2ea966bf5",
+        "modulbezeichnung": "Energieeffiziente Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Funktionsprinzipien zur Senkung der Verlustleistung",
+                "Mechanismen zur Senkung statischer und dynamischer Verlustleistung",
+                "Entwurf und Optimierung verschiedener Schaltungstypen",
+                "Entwerfen energieeffizienter integrierter Schaltungen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz und Verlustleistungsreduktion sind in Inhalten und Zielen verankert und prägen Titel und Ausrichtung des Moduls. Der Bezug ist auf die technische Schaltungsentwicklung fokussiert.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurf verschiedener Schaltungstypen",
+                "Optimierung der Verlustleistung integrierter Schaltungen",
+                "Verifikation von Schaltungen auf Schaltplan- und Layoutebene"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Entwurf, Optimierung und Verifikation integrierter Schaltungen sind in Inhalten und Zielen verankert und bilden den fachlichen Kern. Der Bezug ist technisch und fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6c881595f213",
+        "modulbezeichnung": "Ethisches Hacking",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Sicherheitsverfahren und Gegenmaßnahmen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte betreffen IT- und Netzwerksicherheit allgemein; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f0ff0b95b337",
+        "modulbezeichnung": "Fast Data: Verarbeitung von Ereignisströmen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Anwendungen: Predictive Maintenance"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Predictive Maintenance klingt als Anwendungsbeispiel an; als CE-Aspekt ist es nicht in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Anwendungsbeispiele und Datenverarbeitungsmethoden legen keinen spezifischen Bezug zu E&E-Produkten oder -Prozessen fest.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9acd0b99aac9",
+        "modulbezeichnung": "Kompetitive Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Programmiermethoden und Optimierungsverfahren werden ohne Bezug zu CE-Strategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Programmieraufgaben, Paradigmen und Bibliotheken werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cbcbfe2459f9",
+        "modulbezeichnung": "Kryptographie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kryptographische Verfahren und deren Sicherheit werden ohne Bezug zu CE-Strategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kryptographische Verfahren und Implementierungen werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

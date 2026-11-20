@@ -1,0 +1,268 @@
+[
+    {
+        "modul_id": "m_aa194a6bc771",
+        "modulbezeichnung": "Maschinelles Lernen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln maschinelles Lernen und seine Methoden, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d91ec92c1103",
+        "modulbezeichnung": "Projektgruppe Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Softwareentwicklung und Projektarbeit, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d627614db5c6",
+        "modulbezeichnung": "Embedded Systems 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Funktionale Sicherheit wird als technischer Inhalt genannt, aber nicht mit Gesundheit oder einem anderen SDG-Gegenstand verknüpft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_3127bfa0579d",
+        "modulbezeichnung": "Kommunikationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln industrielle Kommunikationssysteme, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ce7147c100a7",
+        "modulbezeichnung": "Projektmodul Technik",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Projektaufgabe legt keinen fachlichen Gegenstand fest; verbindliche Vorgaben zu SDG-Themen oder Nachhaltigkeitskriterien fehlen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_4e415e7f88e8",
+        "modulbezeichnung": "Entwurf eingebetteter Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Möglichkeiten des ressourceneffizienten Entwurfs, insbesondere Energieeffizienz",
+                "Systeme energieeffizient auszulegen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienter Entwurf ist in Inhalten und Qualifikationszielen verankert; er ist Teil des Entwurfs, aber nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Möglichkeiten des ressourceneffizienten Entwurfs, insbesondere Energieeffizienz"
+                ],
+                "andock_qualifikationsziele": [
+                    "verschiedene Zielarchitekturen auf Prozessor- und Systemebene zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung verschiedener Zielarchitekturen wird um den Energiebedarf als Kriterium erweitert. Der Entwurfsinhalt wird entsprechend umgewichtet; Energiebedarf ist ein fachüblicher Entwurfsparameter eingebetteter Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_de71dbcf4a8f",
+        "modulbezeichnung": "Energietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wasserkraftwerke (Laufwasserkraftwerke, Pumpspeicherwerke)"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Wasserkraft wird als Energieerzeugung behandelt, jedoch nur in den Inhalten; Qualifikationsziele verankern diesen Aspekt nicht ausdrücklich.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_642f4e98834d",
+        "modulbezeichnung": "Digitalisierung und Nachhaltigkeit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Digitale Transformation von Unternehmen",
+                "Corporate Digital Responsibility",
+                "Agenda 2030: die 17 Nachhaltigkeitsziele",
+                "Die deutsche Nachhaltigkeitsstrategie",
+                "Digitale Transformation und nachhaltiges Wirtschaften"
+            ],
+            "ziele": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+            ],
+            "kompetenzfelder": [
+                4,
+                7
+            ],
+            "begruendung": "Nachhaltigkeitsziele, CDR und nachhaltiges Wirtschaften sind in Inhalten und Qualifikationszielen verankert und prägen den Kern; mehrere Nachhaltigkeitsdimensionen oder Zielkonflikte sind nicht ausdrücklich ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0ea127dc68ca",
+        "modulbezeichnung": "Algorithmen und Optimierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Algorithmen und Optimierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9c8da7c015fc",
+        "modulbezeichnung": "Angewandte Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Batterien, Akkumulatoren und Stromversorgungsschaltungen werden als technische Gegenstände behandelt, nicht mit einem SDG-Zweck verknüpft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

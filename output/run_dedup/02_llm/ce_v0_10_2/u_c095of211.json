@@ -1,0 +1,310 @@
+[
+    {
+        "modul_id": "m_412a4894b89f",
+        "modulbezeichnung": "Präsentieren, Argumentieren, Verhandeln",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Kommunikation, Präsentation und Argumentation ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Kommunikationskompetenzen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f73cf64ad1ac",
+        "modulbezeichnung": "Produktionslogistik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "aktuelle Themen der Digitalisierung und Nachhaltigkeit von Produktionslogistik"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird in den Inhalten allgemein genannt, ohne konkrete R-Strategie; in den Qualifikationszielen fehlt ein entsprechender Bezug.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionslogistik und Supply Chain sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c972e713e5c9",
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Aufgabenstellung ist individuell; verbindliche CE-bezogene Themen oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Aufgabenstellung ist individuell; verbindliche E&E-bezogene Themen oder Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b7c37984cf00",
+        "modulbezeichnung": "Qualitätsmanagement 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "ISO Managementsystem-Standards, darunter Umwelt- und Energie-Management"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umwelt- und Energiemanagement werden als Standards erwähnt, aber keine R-Strategie als Lerngegenstand oder Ziel ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Qualitätsmanagement und Managementsysteme sind branchenübergreifend beschrieben; ein E&E-Bezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6cdd2da591b6",
+        "modulbezeichnung": "Roboter- und Maschinensimulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Simulation, Automatisierung und Wirtschaftlichkeit behandeln keine CE-Strategie; Energie- oder Materialeinsatz wird nicht als Ziel ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zellen mit mehreren Robotern modellieren und simulieren",
+                "Maschinen- und Roboterabläufe programmieren und deployen",
+                "Anforderungen der Produktionstechnik an die Automatisierung"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Robotik und Automatisierung werden in Inhalten und Zielen als Lerngegenstände behandelt; sie prägen das Modul, ohne ausdrücklich mit weiteren Fachbereichen verknüpft zu sein.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_30ec08fa025f",
+        "modulbezeichnung": "Schmelz- und Gießtechnik hoch beanspruchbarer NE-Gusswerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffauswahl, Schmelzebehandlung und Fehlervermeidung werden behandelt, aber kein Rohstoffeinsatz oder Kreislaufaspekt ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Behandelt werden Nichteisen-Gusswerkstoffe und Gießverfahren ohne dokumentierten Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_932733d39922",
+        "modulbezeichnung": "Sensorsysteme",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die wechselnden Themen betreffen Sensorsysteme; verbindliche CE-Themen oder entsprechende Bewertungskriterien sind nicht vorgegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Funktionsweise verschiedener Sensoren",
+                "Signalverarbeitung und Automatisierung",
+                "Anwendung komplexer Problemstellungen im Bereich der Sensorsysteme"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensorik ist in den verbindlichen Themenbereichen und den Qualifikationszielen verankert und bildet den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_da6fb4562194",
+        "modulbezeichnung": "Simulation technischer Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Modellierung, Simulation und Produktoptimierung sind beschrieben, aber ohne ausgewiesenes CE-Kriterium oder eine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "gesteuerte oder geregelte elektromechanische Baugruppen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektromechanische Baugruppen erscheinen als Beispiele; die Inhalte und Ziele behandeln überwiegend technische Systeme allgemein.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_276f3bc608d3",
+        "modulbezeichnung": "Softwareentwicklung für Echtzeitsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Echtzeitprogrammierung und mögliche Anwendungsgebiete enthalten keinen dokumentierten Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Echtzeitsoftware ist allgemein beschrieben; die genannten Anwendungsfelder sind wechselnd und nicht als verbindlicher E&E-Bezug festgelegt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ed9c2ef7e336",
+        "modulbezeichnung": "Sondergebiete der Form- und Gießverfahren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Prozessinstabilität, Produktqualität und Anlageneffektivität werden behandelt, jedoch ohne ausgewiesenen Rohstoff-, Material- oder Energieeffizienzbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Industrielle Gießverfahren für Eisen- und Nichteisenlegierungen werden behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

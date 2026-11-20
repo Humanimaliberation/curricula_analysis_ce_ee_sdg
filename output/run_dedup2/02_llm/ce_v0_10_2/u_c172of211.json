@@ -1,0 +1,373 @@
+[
+    {
+        "modul_id": "m_983c681b12d9",
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln weder Kreislaufstrategien noch entsprechende Kriterien; Programmiereffizienz allein belegt keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hardwareaufbau von Mikrocontroller-Systemen",
+                "Hardwarenahe Programmierung in C",
+                "Peripherieanschluss einschließlich der softwaretechnischen Behandlung",
+                "Steuerungsaufgaben mittels eines Mikrocontrollers"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller-Hardware und hardwarenahe Programmierung sind Inhalte und Ziele; sie bilden den Kern des Moduls. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0f3ac45bfeae",
+        "modulbezeichnung": "Modellbildung und Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kostendruck und regulative Randbedingungen werden erwähnt, aber keine Kreislaufstrategie oder Energieeffizienz behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Schritte zur Schaltungsentwicklung: Design, Simulation, Layout",
+                "Beispiele aus der Schaltungsentwicklung und aus der Bauteilsimulation"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Schaltungsentwicklung und Bauteilsimulation sind in Inhalten und Zielen verankert, bleiben Beispiele neben der allgemeinen Modellbildung und bilden nicht den Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9c71db8d186d",
+        "modulbezeichnung": "Modellierung und Regelung von Robotern 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Roboterregelung, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kinematik mobiler Roboter",
+                "Trajektorienfolgeregelung",
+                "Trajektorien- und Bahnplanung",
+                "Navigation mittels ROS 2"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Modellierung und Regelung mobiler Roboter sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug ist technisch und fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_226e667ecb92",
+        "modulbezeichnung": "Modellierung und Regelung von Robotern 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Modellierung und Regelung von Roboterarmen, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kinematik von Roboterarmen",
+                "Dynamik von Roboterarmen",
+                "Bewegungsregelung für Roboterarme",
+                "Kraft- und Impedanzregelung"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Modellierung und Regelung von Roboterarmen sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug ist technisch und fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a66f60fa4bfe",
+        "modulbezeichnung": "Physik 2 - Schwingungen und Wellen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine mechanische Schwingungen und Wellen ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln mechanische Oszillatoren und Wellen allgemein, ohne elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9bee0c05ac6f",
+        "modulbezeichnung": "Sicherheitsanforderungen in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Medizinproduktsicherheit, Schutzmaßnahmen und Regulierung werden behandelt, aber kein Aspekt einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sicherheit in der MRT",
+                "Risiken im Umgang mit starken Magnetfeldern, Gradientenfeldern und Hochfrequenzfeldern"
+            ],
+            "fachgebiete": [],
+            "begruendung": "MRT-Sicherheit und elektromagnetische Felder klingen als medizinischer Anwendungskontext an; elektrotechnische Kompetenzen werden nicht als eigener Lerngegenstand ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6c811ab78b62",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Ziele nennen allgemeine technische Produkte und Produktionsprozesse, aber keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Ziele beziehen sich allgemein auf technische Produkte und Prozesse; ein Bezug zu Elektro- oder Elektronikprodukten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_db26384bf4ed",
+        "modulbezeichnung": "LED-Technik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "LED-Leuchten: Lichtausbeute",
+                "LED-Module: Leiterplattentechnologien",
+                "LED-Leuchten bzgl. ihres Aufbaus bewerten",
+                "verschiedene Systeme vergleichen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Lichtausbeute steht in den Inhalten; die Ziele verankern das Anwenden und Vergleichen von LED-Systemen, aber nicht ausdrücklich deren Energieeffizienz. Weitere Kreislaufaspekte fehlen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer"
+                ],
+                "andock_qualifikationsziele": [
+                    "verschiedene Systeme vergleichen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Beim Vergleich von LED-Leuchten wird die Lichtausbeute als Energieeffizienzkriterium berücksichtigt; die Gewichtung anderer Vergleichsaspekte wird angepasst. Das Qualifikationsziel zum Systemvergleich wird um die Bewertung der Energieeffizienz erweitert, da die Lichtausbeute zur fachlichen Auslegung von LED-Leuchten gehört.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "LED: Halbleiterphysik",
+                "LED-Module: Leiterplattentechnologien, Realisierung von Leiterplatten",
+                "LED-Ansteuerung: Leistungselektronikkonzepte",
+                "Regelungskonzepte insbesondere von Lichtstrom, Lichtspektrum und der Lichtfarbe",
+                "Aufbau von LED-Leuchten und ihrer Komponenten"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4,
+                6,
+                11
+            ],
+            "begruendung": "Halbleiter, Leiterplatten, Leistungselektronik und Ansteuerung sind in Inhalten und Zielen verankert und bestimmen den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_5d6af3c4aad8",
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Einsatzgebiete, Aufgaben und Ziele der Gebäudeautomation",
+                "Energieeffizienz ... eines Gebäudes optimiert",
+                "Sensoren, Aktoren und Regler ... energieeffizient einsetzen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist in den Zielen ausdrücklich verankert, nicht aber als eigener Inhaltspunkt ausgeführt. Sie ist ein Ziel unter mehreren, nicht der Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dokumentation von Gebäudeautomatisierungssystemen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Entwurf von Gebäudeautomatisierungssystemen um Energieeffizienz als Auslegungskriterium ergänzen und dafür andere Aspekte dieses Inhaltspunkts umgewichten. Energieeffiziente Automatisierung gehört fachlich zur Planung solcher Systeme.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Geräte und Verfahren der Automations- und Feldebene",
+                "drahtlose und drahtgebundene Aktor-Sensor-Netzwerke",
+                "Geräte und Verfahren der Leitebene",
+                "Sensoren, Aktoren und Regler bedarfsgerecht und energieeffizient einsetzen"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Automationssysteme, Netzwerke sowie Sensoren und Aktoren sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8b705fea5ebc",
+        "modulbezeichnung": "Mensch-Computer-Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Usability und Benutzeroberflächen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Software-Ergonomie und Benutzeroberflächen werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

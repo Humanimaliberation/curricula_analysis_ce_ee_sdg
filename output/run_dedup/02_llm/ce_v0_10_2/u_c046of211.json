@@ -1,0 +1,355 @@
+[
+    {
+        "modul_id": "m_523ffb5d19c7",
+        "modulbezeichnung": "Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energieversorgung, Kraftwerke und Netze behandeln keinen CE-Aspekt wie Materialkreisläufe oder Energieeffizienz; entsprechende Lernziele fehlen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Betrieb von Nieder-, Mittel- und Hochspannungsnetzen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Berechnungen selbständig durchführen und die Ergebnisse auswerten und hinterfragen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Netzbetriebsberechnungen um Übertragungsverluste und deren Verringerung; eine Umgewichtung innerhalb des Inhaltspunkts genügt. Das Qualifikationsziel wird um die Auswertung der Energieeffizienz erweitert, ein übliches Bewertungskriterium im Betrieb elektrischer Netze.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Energieversorgung und Kraftwerksbetrieb",
+                "Betrieb von Stromübertragungs- und -verteilungsnetzen",
+                "Erzeugung, Transport und Verteilung elektrischer Energie"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Energieversorgung, Kraftwerke und Netze werden in Inhalten und Zielen behandelt und bilden den Kern; der Bezug bleibt elektrotechnisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a106343064b1",
+        "modulbezeichnung": "Fourier- und Laplacetransformation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Transformationen und technische Differentialgleichungen, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die mathematischen Verfahren und ihre Anwendungen in technischen Differentialgleichungen sind nicht auf E&E-Produkte oder -Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_54908a12e16b",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Bachelorarbeitsthemen sind individuell; verbindliche Vorgaben zu CE-Gegenständen oder -Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Bachelorarbeitsthemen sind individuell; verbindliche Vorgaben zu E&E-Produkten, -Komponenten oder -Prozessen fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0192f6d11627",
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungen, Stromrichter und Steuerungsverfahren werden behandelt, aber weder Inhalte noch Ziele benennen Energieeffizienz oder andere CE-Aspekte.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungselektronische Schaltungen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die Behandlung leistungselektronischer Schaltungen um Wirkungsgrad und Verlustminimierung; eine Umgewichtung innerhalb des Inhaltspunkts genügt. Energieeffizienz ist ein fachübliches Beurteilungskriterium leistungselektronischer Schaltungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bauelemente der Leistungselektronik",
+                "Leistungselektronische Schaltungen und Stromrichter",
+                "Leistungssteuerungsverfahren"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Leistungselektronische Bauelemente, Schaltungen und Stromrichter stehen in Inhalten und Zielen und bilden den fachlichen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8a16fd305f4f",
+        "modulbezeichnung": "Lernstrategien und Einführung in die Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lernstrategien und Elektrotechnik werden behandelt, jedoch ohne erkennbaren Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aktuelle Herausforderungen der Elektrotechnik",
+                "Praxisbeispiele aus der Elektrotechnik",
+                "Anwendungsgebiete und Berufsfelder der Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnik und ihre Herausforderungen klingen in Inhalten und Zielen allgemein an; konkrete E&E-Fachgebiete oder Produkte werden nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0c5633f5c441",
+        "modulbezeichnung": "Mathematische Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mathematische Grundlagen und deren Anwendung in weiterführenden Veranstaltungen behandeln keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die allgemeinen mathematischen Inhalte und Ziele beziehen sich nicht auf E&E-Produkte, -Komponenten oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a4bcac234088",
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mikrocontroller-Hardware und -Programmierung werden behandelt, aber Energiebedarf oder andere CE-Aspekte sind nicht verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "hardwarenahe Programmierung in C"
+                ],
+                "andock_qualifikationsziele": [
+                    "kleinere Aufgabenstellungen unter Beachtung von Robustheit, Wiederverwendbarkeit und Effizienz anwenden."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die hardwarenahe Programmierung um energiearme Ausführung und Leistungsaufnahme; dafür genügt eine Umgewichtung innerhalb des Inhaltspunkts. Das Qualifikationsziel wird um den Energiebedarf als Effizienzkriterium erweitert, ein übliches Kriterium hardwarenaher Softwareentwicklung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Funktionsweise von Mikrocontroller-Systemen",
+                "Prozessoren und Mikrocontroller-Hardware",
+                "Hardwarenahe Programmierung in Assembler und C",
+                "Steuerungsaufgaben mit Mikrocontrollern"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller-Hardware, eingebettete Programmierung und Steuerungsaufgaben sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_edb20e3ebd79",
+        "modulbezeichnung": "Modellbildung und Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produkt- und Systementwicklung sowie regulative Randbedingungen werden erwähnt, aber ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Modellbildung in der Elektrotechnik zur Entwicklungsunterstützung"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Modellbildung für die elektrotechnische Entwicklung wird in den Zielen kurz erwähnt, aber nicht als eigenes E&E-Fachgebiet ausgeführt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e63d1b5827ec",
+        "modulbezeichnung": "Objektorientierte Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte und Ziele behandeln allgemeine objektorientierte Programmierung ohne erkennbaren CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "C++ und objektorientierte Softwareentwicklung werden allgemein behandelt, ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_413650d0eff7",
+        "modulbezeichnung": "Optik und Einführung in die Lichttechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Optik, Lichterzeugung und Beleuchtungssysteme werden behandelt, aber Energieeffizienz oder andere CE-Aspekte nicht ausdrücklich verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Innenbeleuchtung"
+                ],
+                "andock_qualifikationsziele": [
+                    "bei der Auswahl und Gestaltung von Beleuchtungssystemen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Behandlung der Innenbeleuchtung um energieeffiziente Beleuchtungssysteme; eine Umgewichtung innerhalb des Inhaltspunkts genügt. Das Qualifikationsziel wird um Energiebedarf und Wirkungsgrad als Auswahl- und Gestaltungskriterien erweitert, die zur Lichttechnik gehören.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Optische Systeme und optische Instrumente",
+                "Erzeugung von Licht und Lichttechnik",
+                "Licht- und Farbmesstechnik",
+                "Auswahl und Gestaltung von Beleuchtungssystemen"
+            ],
+            "fachgebiete": [
+                8,
+                9
+            ],
+            "begruendung": "Optik, Lichttechnik und Beleuchtungssysteme sind in Inhalten und Zielen zentral; deren Auswahl verbindet biologische, physiologische, physikalische und technische Grundlagen.",
+            "bezug": 5,
+            "unsicher": false
+        }
+    }
+]

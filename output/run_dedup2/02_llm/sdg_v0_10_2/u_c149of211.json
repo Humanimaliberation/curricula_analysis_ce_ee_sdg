@@ -1,0 +1,259 @@
+[
+    {
+        "modul_id": "m_fda1d163cc42",
+        "modulbezeichnung": "Mathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen ohne Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6a9a5dd28674",
+        "modulbezeichnung": "Mechatronikprojekt-Automation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Automatisierung, Prozessoptimierung und Normen werden behandelt, aber kein Gegenstand eines SDGs selbst.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f0c3cef37e6b",
+        "modulbezeichnung": "Mechatronikprojekt (Embedded Systems)",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die konkreten Projektgegenstände wechseln; verbindliche Vorgaben zu SDG-Gegenständen oder Nachhaltigkeitskriterien fehlen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_00b1c60caba6",
+        "modulbezeichnung": "Mikrocomputerprogrammierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energiesparmodi"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energiesparmodi klingen als Inhalt an; die Qualifikationsziele verankern keine Energieeffizienzkompetenz.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiesparmodi, erweiterte Funktionen und Einblick in weitere Prozessorfamilien"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Behandlung der Energiesparmodi kann um den Einfluss von Betriebsmodi und Programmierung auf den Energiebedarf ergänzt werden; dafür lässt sich der Überblick über weitere Prozessorfamilien geringer gewichten. Energieeffiziente Mikrocontrolleranwendungen gehören zur Fachpraxis der Mikrocomputerprogrammierung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0fd3e19e7353",
+        "modulbezeichnung": "Mess-, Steuerungs- und Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Funktionale Sicherheit"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Funktionale Sicherheit ist Inhalt; die allgemeinen Qualifikationsziele verankern Kenntnisse zu den Modulinhalten und technischen Anwendungen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_02275b2c6d74",
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Beschichtungsverfahren, Werkstoffe, Qualität und Wirtschaftlichkeit werden behandelt, aber kein SDG-Gegenstand ausdrücklich benannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Systematische Vorgehensweise zur Auswahl von Beschichtungsverfahren."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der Auswahl von Beschichtungsverfahren können Umweltwirkungen und der Umgang mit beschichtungsrelevanten Gefahrstoffen als Kriterien ergänzt werden; andere Auswahlaspekte werden dafür umgewichtet. Umwelt- und Gefahrstoffaspekte sind fachlich in der Beschichtungstechnik verankert.",
+                "ziele": [
+                    3,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1c3bafb71022",
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Physikalische Grundlagen zu Energie und Effizienz werden behandelt, aber keine Energieversorgung oder Energieeffizienz als SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_98d9160200dd",
+        "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Aktive und passive Sicherheitsaspekte"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Sicherheitsaspekte sind ein eigener Inhaltspunkt; die Qualifikationsziele umfassen die Beurteilung des Fahrzeugkonzepts unter Einbeziehung seiner Anforderungen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "aktive und passive Sicherheitsaspekte"
+                ],
+                "andock_qualifikationsziele": [
+                    "unter Einbeziehung aller Baugruppen und Anforderungen beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Sicherheitsbetrachtung von Fahrzeugkonzepten kann die Sicherheit besonders gefährdeter Verkehrsteilnehmender ergänzen. Das Qualifikationsziel wird um die Beurteilung dieser Sicherheitsanforderungen erweitert; Verkehrssicherheit ist ein fachlicher Bestandteil der Fahrzeugentwicklung.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c5fe83579200",
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die individuelle Praxisaufgabe und der Tätigkeitsbereich variieren; verbindliche SDG-bezogene Vorgaben oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2b4bf4de41db",
+        "modulbezeichnung": "Produktionsmaschinen und -systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Produktionsmaschinen, Fertigungsverfahren und Herstellkosten sind Gegenstände des Moduls; Nachhaltigkeitsaspekte sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

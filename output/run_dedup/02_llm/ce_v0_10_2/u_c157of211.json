@@ -1,0 +1,344 @@
+[
+    {
+        "modul_id": "m_f2fdead18fdc",
+        "modulbezeichnung": "Mathematik 3 / Numerik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln weder Kreislaufstrategien noch Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a34196acc4b1",
+        "modulbezeichnung": "Strömungslehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Druckverluste, hydraulische Leistung und Strömungen werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz als eigener Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kräfte auf Tragflügel und Rotoren von Windkraftanlagen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Windkraftanlagen werden als Anwendung genannt; der E&E-Bezug klingt nur an und prägt weder Inhalte noch Ziele als elektrotechnischer Lerngegenstand.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a2cd6289f935",
+        "modulbezeichnung": "Technische Mechanik - Dynamik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Arbeit, Energie und Leistung sind mechanische Lerngegenstände; eine Kreislaufstrategie oder Energieeffizienz wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Mechanik, nicht elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2400699e01b0",
+        "modulbezeichnung": "Thermodynamik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Isentroper Wirkungsgrad",
+                "Polytroper Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade werden in den Inhalten genannt, aber in den Qualifikationszielen nicht verankert; sie bilden nicht den Modulkern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Isentropengleichung, isentroper Wirkungsgrad"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein Rechenbeispiel zur Energieeffizienz thermodynamischer Prozesse kann den bestehenden Wirkungsgradbegriff als CE-Aspekt (R10) veranschaulichen, ohne Inhalte oder Ziele zu ändern; Wirkungsgradbetrachtungen gehören fachlich zur Thermodynamik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Thermodynamik, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_864fef65de85",
+        "modulbezeichnung": "Ingenieurinformatik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Programmierung und eingebettete Systeme werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen der Programmierung eingebetteter Systeme",
+                "Digitale und analoge Eingabe und Ausgabe",
+                "Eingebettete Systeme zu programmieren"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Programmierung eingebetteter Systeme ist in Inhalten und Zielen verankert, bleibt aber ein Teil des breiteren Informatikmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_171c4cec3886",
+        "modulbezeichnung": "Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Messungen und Sensoren werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messung elektrischer Größen",
+                "Verwendung von elektrischen Messgeräten",
+                "Sensoren im Maschinenbau"
+            ],
+            "fachgebiete": [
+                1,
+                8
+            ],
+            "begruendung": "Elektrische Messungen und Sensorik sind in Inhalten und Zielen verankert; sie sind ein wesentlicher, aber nicht alleiniger Modulbestandteil.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c7027fa05850",
+        "modulbezeichnung": "Steuerungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Steuerungen, SPS, Sensoren und Aktoren werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "SPS-Programmierung mit CodeSys V3",
+                "SPS-Aufbau im WAGO-System",
+                "Implementierung von Sensoren und Aktoren in die SPS"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "SPS-Systeme und ihre Einbindung von Sensoren und Aktoren sind in Inhalten und Zielen verankert und prägen die Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_10e561511dd6",
+        "modulbezeichnung": "Thermodynamik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wärmeübertragung, Wärmeübertrager und Kreisprozesse sind Inhalte, aber Energieeffizienz oder andere Kreislaufstrategien werden nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wärmeübertragung und Wärmeübertrager"
+                ],
+                "andock_qualifikationsziele": [
+                    "Wärmeübertrager auslegen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung von Wärmeübertragern kann um Energieeffizienz als Bewertungskriterium ergänzt werden. Das erweitert das bestehende Auslegungsziel; Wärmeübertragerauslegung und Effizienzbetrachtung gehören fachlich zur Thermodynamik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln thermische Prozesse, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_866f8ae26949",
+        "modulbezeichnung": "Pneumatik und Hydraulik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Fluidmanagement und Verbrauchsreduzierung sind eigener Inhaltspunkt, aber nicht in den Qualifikationszielen verankert; sie bilden nicht den Modulkern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Planung und Erstellung von Grundschaltungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Planung von Grundschaltungen kann um die Verringerung des Verbrauchs von Druckflüssigkeiten ergänzt werden. Das erweitert das bestehende Planungsziel und gewichtet den Inhaltspunkt stärker; Fluidmanagement und Verbrauchsreduzierung gehören fachlich zur Auslegung hydraulischer Systeme.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Pneumatik und Hydraulik werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2bf098274f8e",
+        "modulbezeichnung": "Projektmodul",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die verbindlichen Vorgaben betreffen allgemeine Projektarbeit und legen keine CE-bezogenen Gegenstände oder Bewertungskriterien fest.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die verbindlichen Vorgaben legen keine elektrotechnischen oder elektronischen Themen fest; der Studienschwerpunkt ist nur vorzugsweise gewählt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,361 @@
+[
+    {
+        "modul_id": "m_e05e4282f25f",
+        "modulbezeichnung": "Standardisierte Systeme in der Medizintechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine Kreislaufstrategie; medizinische Systeme allein begründen keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitale Detektoren und Systeme der medizinischen Bildgebung",
+                "Endoskopie- und Kamerasysteme",
+                "Medizintechnische Systeme und Verfahren aus Diagnostik und Therapie"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Medizintechnische Bildgebungs- und Kamerasysteme werden in Inhalten und Zielen behandelt. Sie prägen das Modul, der Bezug ist jedoch auf medizinische Anwendungen ausgerichtet.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_07e1d8976dd2",
+        "modulbezeichnung": "Sensorsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Sensorik, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Eigenschaften von Sensorsystemen",
+                "Analoge und digitale Sensorsignalverarbeitung",
+                "Konzeption und Entwicklung eines Sensorsystems"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensoren und Sensorsysteme sind in Inhalten und Zielen ausdrücklich verankert. Sie bilden den Kern des Moduls und sind ein technisches Fachgebiet der E&E-Industrie.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_5e263e30381c",
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Energieversorgung und Anlagenplanung werden behandelt, aber keine Senkung des Energie- oder Materialbedarfs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Netze für Hoch- und Niederspannung in Gebäuden",
+                "Planung und Berechnung von Niederspannungselektroanlagen",
+                "Aufbau von Schaltanlagen und Verteilern"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Energieversorgung und Anlagen werden in Inhalten und Zielen behandelt. Sie bilden den fachlichen Kern; der Bezug bleibt auf elektrische Energietechnik beschränkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_173aa4d451ae",
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz eines Gebäudes optimieren",
+                "Sensoren, Aktoren und Regler bedarfsgerecht und energieeffizient einsetzen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist in den Qualifikationszielen ausdrücklich verankert, nicht aber in den Inhalten. Die Studierenden sollen ihre Umsetzung in Gebäudeautomationssystemen analysieren und anwenden.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fernwartung / Ferndiagnose"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Punkt „Fernwartung / Ferndiagnose“ um vorbeugende Instandhaltung und Reparatur von Automationsgeräten zur Verlängerung ihrer Nutzungsdauer ergänzen; dafür innerhalb des Punkts umgewichten. Wartung und Fehlerdiagnose gehören zur fachlichen Betriebspraxis der Gebäudeautomation.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gebäudeautomatisierungssysteme und ihre Geräte und Verfahren",
+                "Speicherprogrammierbare Steuerungen",
+                "Aktor-Sensor-Netzwerke und gewerkeübergreifende Kommunikation",
+                "Gebäudemanagementsysteme"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Automationssysteme, Steuerungen sowie Sensoren und Aktoren stehen in Inhalten und Zielen. Sie bestimmen den Kern des Moduls; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3cedea21afcd",
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kommunikationssysteme und energieautarke Systeme werden behandelt, aber keine Kreislaufstrategie oder Senkung des Energiebedarfs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationssysteme und Übertragungsprotokolle in Gebäuden",
+                "Drahtgebundene und drahtlose Kommunikationssysteme",
+                "Aufbau von Busteilnehmern und Funkknoten",
+                "Systeme planen, in Betrieb nehmen und Fehler beheben"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationssysteme und ihre Komponenten werden in Inhalten und Zielen behandelt. Sie prägen das Modul, dessen Anwendungskontext Gebäudesystemtechnik ist.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_892e6112b541",
+        "modulbezeichnung": "Mensch-Computer-Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Software-Ergonomie und Benutzeroberflächen, jedoch keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Software-Ergonomie und Benutzeroberflächen ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6bd83287369d",
+        "modulbezeichnung": "Biosensorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Biosensoren und ihre Herstellungstechnologien werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrochemische und feldeffektbasierte Sensoren",
+                "Optische Biosensoren und photonische Sensoren",
+                "Technologien zur Herstellung von Biosensoren",
+                "Funktion und Anwendung von Biosensoren"
+            ],
+            "fachgebiete": [
+                8,
+                9
+            ],
+            "begruendung": "Elektronische und optische Sensoren sind in Inhalten und Zielen verankert. Sie sind ein wesentlicher, aber nicht alleiniger Teil des biosensorischen Fachgebiets.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a00929edfcb1",
+        "modulbezeichnung": "Laseranwendungen in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lasertechnik und medizinische Anwendungen werden behandelt, jedoch keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Physikalische Grundlagen und Betrieb von Lasern",
+                "Lasertypen und Eigenschaften der Laserstrahlung",
+                "Therapeutische und diagnostische Anwendungen des Lasers",
+                "Laseraufbau und Gerätetechnik"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Laser und ihre optischen Eigenschaften werden in Inhalten und Zielen behandelt. Sie bilden den fachlichen Kern, mit Schwerpunkt auf medizinischen Anwendungen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c9adb626e8b2",
+        "modulbezeichnung": "Medizinische Bildverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln medizinische Bildverarbeitung, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Bildverarbeitungssoftware und medizinische Bilddaten werden behandelt, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d9e330227023",
+        "modulbezeichnung": "Neue Photonische Systeme in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Optische Bildgebungssysteme und Bildsensoren werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bildsensoren als Schlüsselelement optischer Systeme",
+                "Mikroskopie und Endoskopie",
+                "Kameras und Bildsensortechnologien und -architekturen",
+                "Planung und Aufbau eines Systems der optischen Bildgebung"
+            ],
+            "fachgebiete": [
+                8,
+                9
+            ],
+            "begruendung": "Bildsensoren und photonische Bildgebungssysteme stehen in Inhalten und Zielen. Sie bilden den Kern des Moduls; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

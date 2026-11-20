@@ -1,0 +1,368 @@
+[
+    {
+        "modul_id": "m_39ed9cec9934",
+        "modulbezeichnung": "Digitale Bildverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Industrielle Bildverarbeitung, Kameras, Optik und Beleuchtung",
+                "Auswahl von Komponenten für industrielle Anwendungsfälle",
+                "Programmierung und Anwendung von Bildverarbeitungsalgorithmen"
+            ],
+            "fachgebiete": [
+                7,
+                8
+            ],
+            "begruendung": "Bildverarbeitung und Kameraauswahl stehen in Inhalten und Zielen; sie sind ein Teil des Moduls, dessen Kern Bildverarbeitungsmethoden bilden.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8673261dcf38",
+        "modulbezeichnung": "Eignungs- und Orientierungspraktikum",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele ohne Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1df4ffbc0655",
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Pulsweitenmodulation, Phasenanschnitt und -abschnitt sowie Rekuperation",
+                "Pulsweitenmodulation und Vollbrücke/Rekuperation im Praktikum"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Rekuperation ist in den Inhalten genannt, aber nicht als Kompetenz in den Zielen verankert; ein Handlungsfeld ist nicht belegt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterphysik und diskrete Halbleiter-Bauelemente",
+                "Leistungshalbleiter, Halb- und Vollbrücke",
+                "Analyse, Berechnung und Dimensionierung einfacher Schaltungen"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "begruendung": "Halbleiter, Schaltungen und Leistungselektronik prägen Inhalte und Ziele; diese elektrotechnischen Fachgebiete bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cde8b8cd44b9",
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Erst-Inbetriebnahme und Fehlersuche bei elektronischen Baugruppen",
+                "Vorgehen zur Erst-Inbetriebnahme und Fehlersuche bei elektronischen Baugruppen"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Fehlersuche an elektronischen Baugruppen steht in Inhalten und Zielen; sie ist ein Teil des Moduls, nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwicklung und Herstellung von Elektronik-Baugruppen einschließlich Schaltplan, Layout und Fertigung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um reparaturgerechte Auslegung elektronischer Baugruppen ergänzen und dafür innerhalb des Punktes umgewichten. Reparaturzugänglichkeit ist ein fachlich anschlussfähiges Kriterium der Entwicklung und Herstellung von Elektronikbaugruppen.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Operationsverstärker und analoge Signalverarbeitung",
+                "Halbleitertechnologie und Fertigung integrierter Schaltungen",
+                "CAD-basierter Schaltungsentwurf und Herstellung von Elektronik-Baugruppen"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                8,
+                11
+            ],
+            "begruendung": "Elektronische Schaltungen, Bauelemente und Baugruppen stehen in Inhalten und Zielen; sie bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d69a48adb36e",
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Elektrische Arbeit, Leistung und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird als Begriff in den Inhalten genannt, aber nicht als Effizienzmaßnahme oder Kompetenz in den Zielen behandelt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gleichstrom- und Wechselstromkreise",
+                "Elektrische und magnetische Felder",
+                "Gleichstrom-, Synchron- und Asynchronmaschine"
+            ],
+            "fachgebiete": [
+                1,
+                4,
+                5
+            ],
+            "begruendung": "Elektrotechnische Gesetze, Schaltungen und Maschinen stehen in Inhalten und Zielen und bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_98f825a2c305",
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialfluss und Planung werden behandelt, aber ohne Bezug zu Kreislaufstrategien; Ziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fabrikplanung ist branchenübergreifend beschrieben; ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_dd3611c698b8",
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerkskonstruktion und -auslegung werden behandelt, aber ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Geregelte Bremssysteme und Fahrdynamikregelung",
+                "Aufbau und Funktionsweise geregelter Bremssysteme"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Geregelte Bremssysteme und Fahrdynamikregelung stehen in Inhalten und Zielen; sie sind Teil des fahrwerktechnischen Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b1e171ec0dc3",
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Federungs-, Dämpfungs- und Lenkungssysteme werden behandelt, aber ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Geregelte Federungs- und Dämpfungssysteme",
+                "Bewertung geregelter Federungs- und Dämpfungssysteme"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Geregelte Federungs- und Dämpfungssysteme stehen in Inhalten und Zielen; sie sind Teil des fahrwerktechnischen Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0d3ed75565c4",
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgradverluste, Energiebilanz"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgradverluste und Energiebilanz stehen in den Inhalten, sind aber nicht als Kompetenz in den Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsgradverluste, Energiebilanz"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt um die Analyse von Motorwirkungsgrad und Möglichkeiten zur Verringerung von Energieverlusten ergänzen und innerhalb des Punktes umgewichten. Wirkungsgrad und Verlustanalyse gehören fachlich zur Thermodynamik und Auslegung von Verbrennungsmotoren.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Verbrennungsmotoren, Kraftstoffe und Abgas; ein Bezug zu elektrotechnischen oder elektronischen Fachgebieten ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7eb72215e9f0",
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bauteilauslegung und Optimierung werden behandelt, aber ohne ausgewiesenen Bezug zu Materialeinsatz, Lebensdauer oder Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die lineare FEM und Bauteilauslegung sind branchenübergreifend beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

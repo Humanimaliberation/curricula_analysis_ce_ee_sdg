@@ -1,0 +1,289 @@
+[
+    {
+        "modul_id": "m_e05e4282f25f",
+        "modulbezeichnung": "Standardisierte Systeme in der Medizintechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Diagnostische Systeme und medizinische Bildgebung",
+                "Dialyse und Beatmung bei chronischen Erkrankungen",
+                "Laparoskopische und interventionelle Therapieverfahren"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Diagnostik und Therapien für Erkrankungen sind Inhalte und Qualifikationsziele. Sie prägen die medizinischen Anwendungen des Moduls, dessen Schwerpunkt jedoch auf den technischen Systemen liegt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_07e1d8976dd2",
+        "modulbezeichnung": "Sensorsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Sensorik und Signalverarbeitung, ohne einen Gegenstand eines SDGs zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5e263e30381c",
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Schutzziele und Schutzkonzepte elektrischer Anlagen",
+                "Schutzmaßnahmen gegen den elektrischen Schlag"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Schutz vor elektrischem Schlag ist in Inhalten und Qualifikationszielen verankert. Der Gesundheitsbezug ist Teil der elektrischen Gebäudeausrüstung, aber nicht ihr Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Planung und Berechnung von Niederspannungselektroanlagen im Gebäude"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei der Planung die Betrachtung von Energieverlusten und Energieeffizienz; dafür wird der Inhaltspunkt entsprechend umgewichtet. Energieeffizienz gehört zur fachlichen Planung elektrischer Anlagen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_173aa4d451ae",
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Optimierung der Energieeffizienz durch Gebäudeautomation",
+                "Bedarfsgerechter und energieeffizienter Einsatz von Sensoren, Aktoren und Reglern"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz wird in Qualifikationszielen behandelt, aber nicht ausdrücklich in den Inhalten. Die effiziente Nutzung ist ein Teil der Gebäudeautomation, nicht der gesamte Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einsatzgebiete, Aufgaben und Ziele der Gebäudeautomation"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sensoren, Aktoren und Regler bedarfsgerecht und energieeffizient einsetzen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze den Inhaltspunkt um die Ermittlung und Reduktion des Energiebedarfs automatisierter Gebäudefunktionen. Das Qualifikationsziel wird um die Beurteilung des Energiebedarfs als Kriterium erweitert; Energieeffizienz ist ein fachlicher Zweck der Gebäudeautomation.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_3cedea21afcd",
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kommunikationssysteme und energieautarke Systeme werden als technische Gegenstände behandelt; ein SDG-Gegenstand wie Energieeffizienz oder erneuerbare Energie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_892e6112b541",
+        "modulbezeichnung": "Mensch-Computer-Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Usability und nutzerzentrierte Gestaltung sind fachliche Gegenstände, aber Inklusion oder gleichberechtigter Zugang werden nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Usability/Gebrauchstauglichkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "methodische Erarbeitung von anwendungsfreundlichen Benutzeroberflächen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Usability-Inhalte um barrierefreie Gestaltung und die Berücksichtigung unterschiedlicher Nutzerbedarfe. Ergänze das Qualifikationsziel um Barrierefreiheit als Gestaltungskriterium; sie ist Bestandteil fachgerechter HCI-Praxis.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6bd83287369d",
+        "modulbezeichnung": "Biosensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Bedeutung für klinische Analytik und medizinische Diagnose",
+                "Vergleich mit etablierten diagnostischen Methoden"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Klinische Analytik und medizinische Diagnose sind in den Qualifikationszielen verankert, nicht als eigener Inhaltspunkt ausgewiesen. Der Bezug ergänzt die technischen Biosensor-Themen, bildet aber nicht den Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Biosensoren: Generelle Aspekte, Einsatzbereiche, Anforderungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "diese vergleichend mit etablierten Methoden bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die klinischen Einsatzbereiche um die Beurteilung diagnostischer Aussagekraft und Grenzen. Erweitere das Vergleichsziel um diagnostische Eignung als Kriterium; dies gehört zur fachlichen Bewertung klinischer Biosensoren.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a00929edfcb1",
+        "modulbezeichnung": "Laseranwendungen in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wechselwirkung zwischen Laserstrahlung und menschlichem Gewebe",
+                "Therapeutische und diagnostische medizinische Laseranwendungen",
+                "Lasersicherheit und Gerätetechnik"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinische Anwendungen, Gewebewirkungen und Lasersicherheit stehen in Inhalten und Qualifikationszielen. Gesundheit und medizinische Behandlung prägen das Modul, bleiben aber fachlich auf Laseranwendungen bezogen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c9adb626e8b2",
+        "modulbezeichnung": "Medizinische Bildverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Bilddaten und ihre Verarbeitung dienen als fachlicher Anwendungskontext; diagnostische oder gesundheitliche Fragestellungen werden nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d9e330227023",
+        "modulbezeichnung": "Neue Photonische Systeme in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Bildgebung ist Anwendungskontext der optischen Systeme; ein Gesundheitsgegenstand oder eine medizinische Versorgungsfrage wird nicht eigenständig behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

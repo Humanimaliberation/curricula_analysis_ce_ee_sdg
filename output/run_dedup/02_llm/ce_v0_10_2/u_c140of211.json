@@ -1,0 +1,331 @@
+[
+    {
+        "modul_id": "m_e48904bf2532",
+        "modulbezeichnung": "Einführung in die Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Regelung und PID-Regler sind fachliche Lerngegenstände, behandeln aber keine CE-Strategie. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Regelung dynamischer Systeme",
+                "Entwurf von PID-Reglern"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelung dynamischer Systeme und Reglerentwurf sind in Inhalten und Zielen verankert und bilden den Kern des Moduls. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1a886bc08d19",
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsentwurf und elektronische Bauelemente sind Lerngegenstände, ohne dass eine CE-Strategie behandelt wird. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlegendes zu Design und Aufbau elektronischer Schaltungen."
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden bewerten verschiedene Optionen zur Optimierung einer Schaltung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Schaltungsentwurf wird um energieeffiziente Entwurfsoptionen und ihren Energiebedarf ergänzt; andere Optimierungsoptionen werden innerhalb des bestehenden Schwerpunkts umgewichtet. Das Ziel, Optimierungsoptionen zu bewerten, wird um den Energiebedarf als Kriterium erweitert. Energieeffizienz ist ein etablierter Entwurfsparameter elektronischer Schaltungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterphysik und elektronische Bauelemente",
+                "Design und Aufbau elektronischer Schaltungen"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3
+            ],
+            "begruendung": "Elektronische Bauelemente und Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_018b6fb0270e",
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Magnetische Felder und Wechselstromnetzwerke sind fachliche Lerngegenstände, aber keine CE-Strategie. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Magnetische Feldgrößen und Induktionsgesetz",
+                "Wechselstromnetzwerke und Wechselstromschaltungen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrizitätslehre, Magnetismus und Wechselstromschaltungen sind in Inhalten und Zielen verankert und bilden den Kern. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ff34d63eaaf4",
+        "modulbezeichnung": "Ereignisbasierte Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Ereignisverarbeitung und Remote Monitoring behandeln keine CE-Strategie. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Ereignisbasierte Architekturen, MQTT und GUI-Anwendungen sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3880fc1541bc",
+        "modulbezeichnung": "Funktionale Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Software-Entwicklung, Verifikation und Tests behandeln keine CE-Strategie. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Behandelt werden sichere Softwareentwicklung und Softwarequalität, jedoch ohne dokumentierten Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_58243db5ada0",
+        "modulbezeichnung": "Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsentwurf und Schaltungsoptimierung werden behandelt, aber nicht als CE-Strategie. Inhalte und Ziele nennen weder Materialkreisläufe noch Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurf digitaler CMOS-Schaltungen",
+                "Schaltungsauslegung auf Layoutebene",
+                "Entwurf und Bewertung integrierter Schaltungen"
+            ],
+            "fachgebiete": [
+                2,
+                3
+            ],
+            "begruendung": "Entwurf und Auslegung integrierter Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_17d94f33f169",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Arbeitsthemen sind individuell; verbindliche Vorgaben zu CE-Inhalten oder -Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Arbeitsthemen sind individuell; verbindliche Vorgaben zu E&E-Inhalten fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_70098fb0a0ac",
+        "modulbezeichnung": "Lernstrategien und Einführung in die Technische Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lernstrategien und allgemeine Herausforderungen der Technischen Informatik behandeln keine CE-Strategie. Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Informatik wird allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3af86753d359",
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mikrocontrollerprogrammierung und Effizienz als allgemeine Randbedingung behandeln keine CE-Strategie. Energie- oder Materialeffizienz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau von Mikrocontroller-Systemen",
+                "Hardwarenahe Programmierung und Peripherieanschluss",
+                "Steuerungsaufgaben mit Mikrocontrollern"
+            ],
+            "fachgebiete": [
+                6,
+                12
+            ],
+            "begruendung": "Mikrocontroller-Hardware und deren Einsatz für Steuerungsaufgaben sind in Inhalten und Zielen verankert und bilden den Kern. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d21caa6e767a",
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die fachlichen Inhalte hängen vom gewählten Thema ab; verbindliche Vorgaben zu CE-Inhalten oder -Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die fachlichen Projektinhalte hängen vom gewählten Thema ab; verbindliche Vorgaben zu E&E-Inhalten fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    }
+]

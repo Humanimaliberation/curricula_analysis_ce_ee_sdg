@@ -1,0 +1,259 @@
+[
+    {
+        "modul_id": "m_e02cc18856d2",
+        "modulbezeichnung": "Wissenschaftstheorie & Forschungskonzeption",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Wissenschaftstheorie, Forschungsdesigns und Reflexivität behandeln keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5f27eb6823e8",
+        "modulbezeichnung": "Methoden der Unternehmens- und Wirtschaftsforschung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Forschungsmethoden, Feldzugang und Modellierung behandeln keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_12f54ac9e0f2",
+        "modulbezeichnung": "Evidenzbasiertes Management",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Unternehmensentscheidungen auf Grundlage wissenschaftlicher Erkenntnisse behandeln keinen bestimmten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6000288e0ed7",
+        "modulbezeichnung": "Aktorik und Mechatronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Projektbewertung nach Energieeffizienz und Lebenszykluskosten"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz wird als Kriterium der Projektbewertung in den Qualifikationszielen genannt, nicht in den Inhalten. Die mechatronische Systemgestaltung selbst ist nicht als energieeffizient ausgewiesen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Design mechatronischer Systeme: Ganzheitliche Entwurfsmethodik unter Einbeziehung von Software-Intelligenz und Embedded AI."
+                ],
+                "andock_qualifikationsziele": [
+                    "Mechatronische Systeme ganzheitlich zu konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Entwurfsmethodik wird um Energieeffizienz als Gestaltungskriterium ergänzt; andere Aspekte des Inhaltspunkts werden entsprechend umgewichtet. Das Qualifikationsziel wird um die Konzeption energieeffizienter Systeme erweitert, ein fachüblicher Entwurfsmaßstab der Mechatronik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ea8797865edd",
+        "modulbezeichnung": "Automatisierung und IOT 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Entwicklung und Validierung der funktionalen Sicherheit nach DIN EN ISO 13849",
+                "Sicherheitstechnische Aspekte können eingeordnet und projektiert werden"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2,
+                6
+            ],
+            "begruendung": "Funktionale Maschinensicherheit ist Inhalt und Qualifikationsziel. Sie ist ein Bestandteil der Automatisierung, aber nicht der Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Integration und Erweiterung neuer Funktionen (z.B. zur Energieerfassung) in eine bestehende Automationsumgebung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können automatisierungstechnische Systeme für die Steuerung und Datenerfassung an Anlagen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Energieerfassung wird um die Auswertung des Verbrauchs zur Identifikation von Effizienzpotenzialen ergänzt. Das Qualifikationsziel wird um die Erfassung und Visualisierung des Energieverbrauchs als Effizienzgrundlage erweitert; Energieüberwachung gehört zur industriellen Automatisierungspraxis.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_59f59d58de88",
+        "modulbezeichnung": "Betriebswirtschaftliche und rechtliche Aspekte der IT und TK",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Regelungen im Telekommunikations-, Telemedien-, und Datenschutzgesetz",
+                "wesentlichen rechtlichen Regelungen im Bereich von Telekommunikationsnetzen, ihren Anwendungen sowie des Datenschutzes"
+            ],
+            "ziele": [
+                16
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Datenschutzrecht wird in Inhalten und Qualifikationszielen behandelt. Es ist Teil des breiteren Moduls zu Telekommunikationsrecht und Unternehmensplanung, nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_120d3e389e78",
+        "modulbezeichnung": "Elektronische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Thermomanagement und Stromversorgung sind technische Inhalte; ein Zweck wie Energieeffizienz oder Umweltschutz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9c4f93302b28",
+        "modulbezeichnung": "Hochfrequenz-Schaltungen und Messsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Hochfrequenzschaltungen und Messverfahren behandeln keinen bestimmten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d6484604d8b7",
+        "modulbezeichnung": "Produktionscontrolling",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Produktionscontrolling, Kostenmanagement und Wertorientierung sind ohne ausgewiesenen Nachhaltigkeitsbezug beschrieben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b43e7632989e",
+        "modulbezeichnung": "Radartechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Radar-Anwendungen in Verkehr und Industrie allein behandeln keinen bestimmten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

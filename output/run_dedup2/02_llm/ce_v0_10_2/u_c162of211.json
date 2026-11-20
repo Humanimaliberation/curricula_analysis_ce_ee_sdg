@@ -1,0 +1,369 @@
+[
+    {
+        "modul_id": "m_16554b01d08f",
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine R-Strategie; digitale Schaltungen allein begründen keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitalschaltungen, Schaltnetze und sequenzielle Schaltungen",
+                "Grundlagen Programmierbare Logik"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Digitalschaltungen und programmierbare Logik sind Inhalte und Qualifikationsziele; sie prägen das Modul als elektrotechnisches Grundlagengebiet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4d9b85c98b0e",
+        "modulbezeichnung": "Digitale Transformation in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Digitalisierung und Geschäftsmodelle, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aktoren und Sensoren",
+                "Messen physikalischer Größen"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensorik und Messungen sind in den Inhalten benannt; die Ziele verweisen allgemein auf physikalische Größen, nicht auf Sensorik als Kompetenz.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0a7154c34582",
+        "modulbezeichnung": "Einführung Machine Learning",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Machine-Learning-Methoden ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine KI- und Softwaremethoden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0a16cf40a415",
+        "modulbezeichnung": "Elektrische Antriebe/ Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Antriebe und Aktoren werden hinsichtlich Funktion und Betrieb behandelt; eine Kreislaufstrategie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Konventionelle elektrische Motoren und Lineardirektantriebe",
+                "Leistungssteuerungen und Regelstrukturen für Antriebsaufgaben",
+                "Antriebssysteme in Laborpraktika konfigurieren und in Betrieb nehmen"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                8
+            ],
+            "begruendung": "Motoren, Antriebssteuerungen und Messungen sind in Inhalten und Zielen verankert und bilden den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b7f7efd91bb5",
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rekuperation als Praktikumsthema"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Rekuperation ist als Praktikumsthema genannt, aber nicht in den Qualifikationszielen verankert; sie bildet keinen Modulschwerpunkt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "4-Quadrantensteller, Rekuperation"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Schaltungen selbst dimensionieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei der Schaltungsdimensionierung die Bewertung von Wirkungsgrad und rückspeisbarer Energie; innerhalb des Praktikumsthemas wird umgewichtet. Das Ziel zur Schaltungsdimensionierung wird um Energieeffizienz erweitert; Wirkungsgrad und Rekuperation gehören zur Leistungselektronik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiter-Bauelemente und integrierte Schaltungen",
+                "Transistor- und Operationsverstärker-Schaltungen",
+                "Schaltungen aufbauen und mit Messtechnik charakterisieren",
+                "4-Quadrantensteller und Rekuperation"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "begruendung": "Elektronische Bauelemente und Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul; Leistungselektronik kommt zusätzlich im Praktikum vor.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a9a0b12c5b69",
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Leistung und Stromwärme werden als elektrotechnische Grundlagen behandelt, nicht als Energieeffizienzstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrophysikalische Grundlagen und elektrische Felder",
+                "Gleich- und Wechselstromkreise",
+                "Magnetostatik, Elektromagnetismus und Elektrodynamik"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrotechnische Grundlagen sind in Inhalten und Zielen verankert und bestimmen die Gesamtausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_41825f201722",
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verlustleistungen und Wirkungsgrad von Gleichstrommaschinen",
+                "Transformatorverluste und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Verluste und Wirkungsgrad sind eigene Inhaltspunkte, aber in den Qualifikationszielen nicht ausdrücklich verankert; der Modulschwerpunkt liegt auf Maschinen und Transformatoren.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gleichstrommaschinen und Synchronmaschinen",
+                "Transformatoren und Drehstromtransformatoren",
+                "Betriebsverhalten rotierender elektrischer Maschinen"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Maschinen und Transformatoren sind in Inhalten und Zielen verankert und bilden den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0d4f762bd7f1",
+        "modulbezeichnung": "Energie- und ressourceneffiziente Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourceneffiziente Zerspanung und Umformung",
+                "Prozessketten ressourceneffizient gestalten",
+                "Fertigungsprozesse hinsichtlich Ressourcen und Energie optimieren"
+            ],
+            "r_strategien": [
+                2,
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Ressourcen- und Energieeffizienz sind in Inhalten und Zielen verankert und prägen den Fertigungsschwerpunkt; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fertigungsverfahren sind allgemein beschrieben; ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d51477d0a87f",
+        "modulbezeichnung": "Fertigungsplanung und -steuerung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialwirtschaft und Produktionsplanung werden behandelt, jedoch ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsplanung und PPS-Systeme sind branchenübergreifend beschrieben; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_10c94b3afc90",
+        "modulbezeichnung": "Fertigungstechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Fertigungsverfahren werden nach technischen und wirtschaftlichen Kriterien behandelt; eine Kreislaufstrategie wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anwendungsschwerpunkte und Grenzen in Bezug auf Abmessungen, Gewicht, Werkstoff"
+                ],
+                "andock_qualifikationsziele": [
+                    "das bestgeeignete Fertigungsverfahren auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Auswahlkriterien um Materialausnutzung und Ausschussvermeidung; andere Kriterien innerhalb des Inhaltspunkts werden umgewichtet. Das Ziel zur Verfahrensauswahl wird um Ressourceneffizienz erweitert; Materialeinsatz und Ausschuss sind etablierte Kriterien der Fertigungstechnik.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fertigungsverfahren und Auswahlkriterien sind allgemein auf Aufgaben des Maschinenbaus bezogen; E&E-Produkte oder -Prozesse sind nicht genannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

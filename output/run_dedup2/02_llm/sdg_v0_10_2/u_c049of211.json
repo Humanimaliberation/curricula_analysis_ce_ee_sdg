@@ -1,0 +1,292 @@
+[
+    {
+        "modul_id": "m_6b7c053f82e4",
+        "modulbezeichnung": "App-Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine SDG-Gegenstände.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "App Programmierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Lösungen (Apps) für technische Problemstellungen für mobile Endgeräte entwerfen, implementieren und veröffentlichen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die App-Entwicklung kann um den Energieverbrauch als Gestaltungskriterium ergänzt werden; andere Kriterien werden innerhalb des bestehenden Umfangs umgewichtet. Das Qualifikationsziel wird um energieeffiziente Lösungen erweitert, da Energieverbrauch ein fachlicher Aspekt mobiler Softwareentwicklung ist.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9351db3faa09",
+        "modulbezeichnung": "Datenbanken",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Datenmodellierung und SQL, aber keine SDG-Gegenstände.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_307322457230",
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IT-Sicherheit und Kryptographie sind fachliche Gegenstände, behandeln hier aber keine SDG-Ziele selbst.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Prozessmodelle für Security Engineering, Misuse Cases, Attack Trees"
+                ],
+                "andock_qualifikationsziele": [
+                    "sichere Softwaresysteme zu modellieren, zu entwerfen und zu analysieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Security Engineering kann Datenschutz- und Privatsphärenrisiken als Sicherheitsanforderungen aufnehmen; andere Anforderungen werden innerhalb des bestehenden Umfangs umgewichtet. Das Qualifikationsziel wird um den Schutz personenbezogener Daten erweitert, da dieser zur fachlichen Praxis der IT-Sicherheit gehört.",
+                "ziele": [
+                    16
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d6300b667b28",
+        "modulbezeichnung": "Künstliche Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Maschinelles Lernen und seine Anwendungen sind beschrieben, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Methoden zur Lösung von Aufgaben aus den Bereichen Klassifikation, Regression und Clustering"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Methoden anhand ihrer Eigenschaften zu beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Beurteilung von Lernverfahren können Verzerrungen und mögliche Benachteiligungen als Kriterium ergänzt werden; andere Eigenschaften werden innerhalb des bestehenden Umfangs umgewichtet. Das Qualifikationsziel wird um die Prüfung auf diskriminierende Verzerrungen erweitert, ein anerkannter Aspekt der Bewertung von KI-Verfahren.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_70ad6fa7f58e",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Lern- und Arbeitsprozesse eigenständig und nachhaltig gestalten"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Nur das Qualifikationsziel nennt allgemein nachhaltiges Gestalten; ein bestimmter SDG-Gegenstand ist nicht erkennbar.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Softwarearchitekturen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Softwarearchitekturen können um Energieeffizienz als Qualitätsaspekt ergänzt werden; die Gewichtung anderer Aspekte wird innerhalb des Inhaltspunkts angepasst. Energieeffizienz ist ein fachlicher Qualitätsaspekt von Softwarearchitekturen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ff9a08fda18f",
+        "modulbezeichnung": "Webtechnologie 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Webtechnologien und Kommunikationsnetzwerke werden behandelt, aber kein SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_7dc5c2c4ab40",
+        "modulbezeichnung": "Digitale Medien: Audio und Video",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Medien- und Übertragungstechnik ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_790860d19c6c",
+        "modulbezeichnung": "Mensch-Computer-Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Usability und nutzerzentrierte Gestaltung sind Gegenstände des Moduls; Gleichstellung oder Inklusion werden nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "nutzer-zentrierte Entwicklung"
+                ],
+                "andock_qualifikationsziele": [
+                    "methodische Erarbeitung anwendungsfreundlicher Benutzeroberflächen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die nutzerzentrierte Gestaltung kann um Barrierefreiheit und die Bedürfnisse unterschiedlicher Nutzergruppen ergänzt werden; andere Gestaltungskriterien werden innerhalb des Umfangs umgewichtet. Das Qualifikationsziel wird um barrierearme Oberflächen erweitert, ein etablierter Aspekt der Software-Ergonomie und Interaktionsgestaltung.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_7234c3facd31",
+        "modulbezeichnung": "Bildgebende Verfahren in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Medizinische Bildgebung: CT, MRT, Ultraschall und Nuklearmedizin",
+                "Vergleich bildgebender Systeme nach Anwendungsfeldern"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinische Bildgebung und ihre Anwendungsfelder prägen Inhalte und Qualifikationsziele; der Gesundheitsbezug bildet den fachbezogenen Kern.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Röntgenröhren und -detektoren für CT-Systeme"
+                ],
+                "andock_qualifikationsziele": [
+                    "auf die Qualität und Leistungsfähigkeit der unterschiedlichen Detektionsarten wiedergeben und beurteilen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung von CT-Systemen kann die Patientinnen- und Patientenexposition als Kriterium neben der Bildqualität berücksichtigen; andere Aspekte werden innerhalb des Umfangs umgewichtet. Das Qualifikationsziel wird um die Beurteilung der Dosis erweitert, ein fachlicher Aspekt der medizinischen Bildgebung und Patientensicherheit.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c8fba4299a90",
+        "modulbezeichnung": "Biosensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Biosensoren für klinische Analytik und medizinische Diagnose"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Klinische Analytik und medizinische Diagnose sind in den Qualifikationszielen verankert, aber nicht als eigener Inhaltspunkt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Biosensoren: Generelle Aspekte, Einsatzbereiche, Anforderungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "vergleichend mit etablierten Methoden bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung von Biosensoren kann um diagnostische Zuverlässigkeit als Kriterium erweitert werden; andere Bewertungskriterien werden innerhalb des Umfangs umgewichtet. Das Qualifikationsziel wird entsprechend ergänzt, da diagnostische Leistungsfähigkeit zur fachlichen Bewertung medizinischer Sensorverfahren gehört.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

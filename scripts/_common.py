@@ -13,6 +13,7 @@ import hashlib
 import json
 import os
 import re
+from collections import defaultdict, deque
 from datetime import datetime
 from pathlib import Path
 
@@ -303,12 +304,83 @@ def build_llm_request(fp_in, systemprompt):
     return messages, expected_count
 
 
-def save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out=None) -> list:
+def chunk_keys(fp_in) -> list:
+    """
+    Kennungen der Module eines Chunks in Eingabereihenfolge: Liste von
+    {"modul_id": ..., "modulbezeichnung": ...}. Chunks ohne `modul_id` (vor dem
+    19.11.2026 erzeugt) liefern modul_id None; dann wird nur nach Position zugeordnet.
+    """
+    input_modules = json.loads(long_path(fp_in).read_text(encoding="utf-8"))
+    return [{"modul_id": m.get("modul_id"), "modulbezeichnung": m.get("modulbezeichnung")}
+            for m in input_modules if isinstance(m, dict)]
+
+
+def order_by_modul_id(parsed_modules, expected_keys) -> tuple:
+    """
+    Ordnet die Modellausgabe den Eingabemodulen über `modul_id` zu und bringt sie in die
+    Reihenfolge der Eingabe. Ergebnisse ohne oder mit unbekannter Kennung füllen die übrigen
+    Positionen der Reihe nach (Rückfall auf die Position, mit Titelprüfung). Jedes Ergebnis
+    trägt danach die erwartete `modul_id` als erstes Feld.
+
+    Rückgabe: (geordnete Liste, Hinweise als Liste von Texten). Ohne Kennungen in der
+    Eingabe bleibt die Liste unverändert.
+    """
+    if not expected_keys or not any(k.get("modul_id") for k in expected_keys):
+        return parsed_modules, []
+
+    warteschlange = defaultdict(deque)
+    for i, r in enumerate(parsed_modules):
+        warteschlange[r.get("modul_id") if isinstance(r, dict) else None].append(i)
+
+    zuordnung = [None] * len(expected_keys)
+    for pos, k in enumerate(expected_keys):
+        q = warteschlange.get(k.get("modul_id"))
+        if k.get("modul_id") and q:
+            zuordnung[pos] = q.popleft()
+    vergeben = {i for i in zuordnung if i is not None}
+    rest = deque(i for i in range(len(parsed_modules)) if i not in vergeben)
+
+    hinweise, ohne_id, fremde_ids = [], 0, []
+    for pos, k in enumerate(expected_keys):
+        if zuordnung[pos] is not None or not rest:
+            continue
+        i = rest.popleft()
+        zuordnung[pos] = i
+        r = parsed_modules[i] if isinstance(parsed_modules[i], dict) else {}
+        if r.get("modul_id"):
+            fremde_ids.append(str(r.get("modul_id")))
+        else:
+            ohne_id += 1
+        titel = str(r.get("modulbezeichnung") or "").strip()
+        erwartet = str(k.get("modulbezeichnung") or "").strip()
+        if titel and erwartet and titel != erwartet:
+            hinweise.append(f"Position {pos + 1}: Zuordnung nach Position, Titel weicht ab "
+                            f"('{titel}' statt '{erwartet}')")
+    if ohne_id:
+        hinweise.insert(0, f"{ohne_id} von {len(expected_keys)} Ergebnissen ohne modul_id "
+                           "(Prompt ohne modul_id?); Zuordnung nach Position")
+    if fremde_ids:
+        hinweise.insert(0, f"unbekannte oder doppelte modul_id {fremde_ids}; Zuordnung nach Position")
+    if [i for i in zuordnung if i is not None] != sorted(i for i in zuordnung if i is not None):
+        hinweise.append("Reihenfolge der Antwort wich ab und wurde über modul_id korrigiert")
+
+    geordnet = []
+    for pos, i in enumerate(zuordnung):
+        r = parsed_modules[i]
+        if isinstance(r, dict):
+            r = {"modul_id": expected_keys[pos]["modul_id"], **{k: v for k, v in r.items() if k != "modul_id"}}
+        geordnet.append(r)
+    return geordnet, hinweise
+
+
+def save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out=None, expected_keys=None) -> list:
     """
     Saves one model response: the raw text first (if fp_raw_out is given, kept
     even when parsing fails, for debugging), then the parsed and validated
     module list as result file (fp_out). Raises ValueError if the response is not
     a JSON array (or an object with key 'modules') with expected_count entries.
+    With expected_keys (see chunk_keys()) the results are matched to the input via
+    `modul_id` and stored in input order (see order_by_modul_id()); notes are printed.
     Returns the parsed module list.
     """
     long_path(Path(fp_out).parent).mkdir(parents=True, exist_ok=True)
@@ -334,6 +406,10 @@ def save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out=None) -> l
             "Inspect raw output for truncation or prompt non-compliance "
             "(rerun with --save-raw to keep the raw response for inspection)."
         )
+
+    parsed_modules, notes = order_by_modul_id(parsed_modules, expected_keys)
+    for note in notes:
+        print(f"NOTE: {filename}: {note}")
 
     long_path(fp_out).write_text(json.dumps(parsed_modules, indent=4, ensure_ascii=False), encoding="utf-8")
     return parsed_modules

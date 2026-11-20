@@ -1,38 +1,55 @@
 """
-Zerlegt die Modullisten von Modulhandbüchern in Chunks und filtert die Einträge.
+Zerlegt die Modullisten von Modulhandbüchern in Chunks für die Bewertung durch das LLM.
 
-Die Modulliste-JSON-Datei hat die Struktur: 
+Die Modulliste-JSON-Datei hat die Struktur:
 {
-    "studiengang": ..., 
+    "studiengang": ...,
     ...,
     "modules": [
         {"modulbezeichnung": "...", ...},
-        {"modulbezeichnung": "...", ...},
-        {...},
-        ...,
+        ...
         ],
     "modules_not_found": [...]
 }.
 
-Die Einträge der Liste "modules" werden nach einer Blacklist gefiltert, die Felder 
-"studiengang" und "verwendung_andere_studiengaenge" werden zu einem Array
-zusammengeführt.
+Ans LLM gehen je Modul nur die Felder der Whitelist (siehe _modulindex.nutzlast):
+`modul_id`, `modulbezeichnung`, `inhalte`, `qualifikationsziele`. Die Bewertungsprompts
+stützen sich ausschließlich auf diese Felder; alle übrigen (Studiengang, Semester,
+Modulgruppe, Personen, die vorbefüllte SDG-Angabe `nachhaltigkeit` aus HISinOne usw.)
+werden nicht gesendet. `modul_id` ist die Inhaltskennung (`inhalt_id`, siehe
+_modulindex.py), mit der 02/03 die Ergebnisse den Modulen zuordnen.
 
-Ausgabe: pro Chunk eine Datei <dir_out>/<basename>_c<n>of<N>.json. Dabei wird <n>
-mit führenden Nullen auf die Stellenzahl von <N> aufgefüllt (z.B. c3of9, c03of12,
-c003of312), damit alle Chunk-Dateien eines Modulhandbuchs gleich lange Namen haben
-und sich in jedem Dateimanager korrekt alphanumerisch sortieren.
+Zwei Modi:
+
+- Standard: je Modulhandbuch eigene Chunks, <dir_out>/<basename>_c<n>of<N>.json. <n> wird
+  mit führenden Nullen auf die Stellenzahl von <N> aufgefüllt (z.B. c3of9, c03of12), damit
+  alle Chunk-Dateien eines Modulhandbuchs gleich lange Namen haben und sich korrekt sortieren.
+- --dedup (experimentell): jedes inhaltsgleiche Modul nur einmal, über alle
+  Modulhandbücher hinweg, <dir_out>/u_c<n>of<N>.json. Geteilte Modulhandbücher (gleiche
+  mhb_id) werden nur einmal ausgewertet (Dokument-Alias), Module ohne Inhalte und
+  Qualifikationsziele nicht gesendet. 03_postprocess.py verteilt die Ergebnisse anschließend
+  über den Modulindex auf alle Verwendungen.
+
+In beiden Modi steht der Modulindex unter <dir_out>/_modulindex/ (module.json,
+verwendungen.csv, index_info.json). Ein Chunk-Ordner enthält immer nur einen Modus; liegen
+dort schon Chunks des anderen Modus, bricht das Skript ab (neuen --run-tag verwenden).
 
 Die Einträge in "modules_not_found" werden nicht weiterverarbeitet, sondern nur
 nach <dir_out>/nf/<basename>_nf.json protokolliert.
 """
 
-import argparse
-import json
-import re
-import os
+# 19.11.26: (Claude) v0.2 - Whitelist statt Blacklist (Felder `nachhaltigkeit`, `studiengaenge`,
+#           Semesterangaben, Modulgruppe, his_unit_id, modul_url gingen bisher unbeabsichtigt mit);
+#           `modul_id` je Modul; Modus --dedup; Modulindex unter _modulindex/
 
-from _common import REPO_ROOT, collect_input_paths, long_path
+import argparse
+import glob
+import json
+import os
+import sys
+
+from _common import REPO_ROOT, long_path
+import _modulindex as mi
 
 # ---------------------------------------------------------------------------
 # Konfiguration (Default-Werte, über Kommandozeile mit argparse überschreibbar)
@@ -42,90 +59,7 @@ CHUNKSIZE = 10  # Anzahl der Module pro Chunk (für die spätere Verarbeitung mi
 
 DIR_IN_DEFAULT = REPO_ROOT / "modules" / "selection"
 
-# Keys, die NICHT in die einzelnen Modul-JSON-Dateien übernommen werden sollen.
-BLACKLIST = {
-    "seite",
-    "modulverantwortung",
-    "lehrende",
-    "workload_stunden",
-    "credits",
-    "studiensemester",
-    "dauer",
-    "haeufigkeit_angebot",
-    "kontaktzeit",
-    "selbststudium",
-    "lehrformen",
-    "lehr_und_lernform",
-    "besondere_teilnahmevoraussetzungen",
-    "pruefungsvoraussetzungen",
-    "pruefungsformen",
-    "voraussetzungen_credits",
-    "stellenwert_note",
-    "lehr_und_lernformen",
-    "ist_pflichtmodul",
-    "vertiefungen",
-    "literatur",
-    "sonstige_informationen",
-    # "verwendung_andere_studiengaenge",  # wird separat via merge_studiengaenge() verarbeitet
-    # "studiengang",                      # wird separat via merge_studiengaenge() verarbeitet
-    # Zusatzfelder, die nur bei der XML-Extraktion anfallen (00_xml2json.py):
-    "modulnummer",
-    "modulart",  # redundant zu "ist_pflichtmodul" (nur Werte "Pflichtfach"/"Wahlpflichtfach", geprueft ueber ganzen Korpus)
-    "zuordnung_studiengang",  # redundant zu "studiengang" (im gesamten Korpus nie abweichend)
-    "lehrveranstaltungen",  # Kursform-Liste (Vorlesung/Labor/...), kein Inhalt - wie "lehrformen" bereits ausgeschlossen
-    "sws",  # i.d.R. redundant zu "kontaktzeit" (Ausnahme: fehlende Kontaktzeit-Angabe trotz vorhandenem sws, <0.2% der Module)
-    "gruppengroesse",
-    # Vorbefüllte Nachhaltigkeits-/SDG-Einschätzung: nicht ans LLM geben, da der
-    # Systemprompt die Bewertung "ausschließlich" auf modulbezeichnung, inhalte
-    # und qualifikationsziele stützen soll; außerdem je nach PO-Version komplett
-    # fehlend oder nur mit Platzhaltern ("ggf. möglich", "keine") gefüllt, was zu
-    # inkonsistenter Beeinflussung des Modells zwischen Modulen führen würde.
-    "nachhaltigkeit_sdg",
-}
-
-def filter_module(module: dict, blacklist: set) -> dict:
-    """Gibt eine Kopie von `module` zurück, ohne die Keys aus `blacklist`."""
-    return {k: v for k, v in module.items() if k not in blacklist}
-
-
-def merge_studiengaenge(module: dict) -> dict:
-    """
-    Führt die Felder "studiengang" (der Studiengang, zu dem die Modulliste
-    gehört) und "verwendung_andere_studiengaenge" (kommagetrennter String,
-    in dem oft "Studiengang <Name>" steht) zu einem einzigen Feld
-    "studiengaenge" (Liste von Strings, ohne Duplikate) zusammen.
-
-    Beide Ursprungsfelder werden aus dem zurückgegebenen dict entfernt.
-    Ein leerer/fehlender Wert liefert einfach keinen Beitrag zur Liste.
-    """
-    module = dict(module)  # Kopie, um das Original nicht zu verändern
-
-    studiengang = module.pop("studiengang", "") or ""
-    andere = module.pop("verwendung_andere_studiengaenge", "") or ""
-
-    studiengaenge = []
-
-    if studiengang.strip():
-        studiengaenge.append(studiengang.strip())
-
-    if andere.strip():
-        for teil in andere.split(","):
-            teil = teil.strip()
-            # "Studiengang "-Präfix entfernen, falls vorhanden (z.B. "Studiengang NE" -> "NE")
-            teil = re.sub(r"^Studiengang\s+", "", teil)
-            if teil:
-                studiengaenge.append(teil)
-
-    # Duplikate entfernen, Reihenfolge beibehalten
-    seen = set()
-    studiengaenge_dedup = []
-    for sg in studiengaenge:
-        if sg not in seen:
-            seen.add(sg)
-            studiengaenge_dedup.append(sg)
-
-    module["studiengaenge"] = studiengaenge_dedup
-    return module
+DEDUP_BASISNAME = "u"  # Chunks im Modus --dedup: u_c<n>of<N>.json
 
 
 def chunk_suffix(n: int, total: int) -> str:
@@ -141,56 +75,107 @@ def chunk_suffix(n: int, total: int) -> str:
     return f"c{n:0{width}d}of{total}"
 
 
-def process_modulliste_file(fp_in: str, dir_out: str, blacklist: set = BLACKLIST,
-                             chunksize: int = CHUNKSIZE) -> None:
-    """
-    Liest eine einzelne Modulliste-JSON-Datei ein und schreibt für jeden Chunk von
-    Modulen aus "modules" eine gefilterte JSON-Datei nach:
-        <dir_out>/<basename_ohne_endung>_c<n>of<N>.json
-    (<n> mit führenden Nullen auf die Stellenzahl von <N>, siehe chunk_suffix()).
-    """
+def _schreibe_json(fp, daten):
+    with open(long_path(fp), "w", encoding="utf-8") as f_out:
+        json.dump(daten, f_out, ensure_ascii=False, indent=2)
 
-    with open(long_path(fp_in), "r", encoding="utf-8") as f:
-        data = json.load(f)
 
-    studiengang = data.get("studiengang", "")
-    modules = data.get("modules", [])
-    modules_not_found = data.get("modules_not_found", [])
-
-    basename = os.path.splitext(os.path.basename(fp_in))[0]
+def _protokolliere_nicht_gefundene(basename, modules_not_found, dir_out):
+    if not modules_not_found:
+        return
     dir_not_found = os.path.join(dir_out, "nf")
-    os.makedirs(long_path(dir_out), exist_ok=True)
+    os.makedirs(long_path(dir_not_found), exist_ok=True)
+    fp_not_found = os.path.abspath(os.path.join(dir_not_found, f"{basename}_nf.json"))
+    _schreibe_json(fp_not_found, modules_not_found)
+    print(f"  -> {len(modules_not_found)} nicht gefundene Module protokolliert in {fp_not_found}")
 
-    print(f"[{basename}] Studiengang: {studiengang}")
 
-    chunks = (len(modules) + chunksize - 1) // chunksize  # Gesamtzahl der Chunks (= <N>)
-    for chunk, i in enumerate(range(0, len(modules), chunksize), start=1):
-        chunk_modules = modules[i:i + chunksize]
+def _schreibe_chunks(basename, nutzlasten, dir_out, chunksize):
+    chunks = (len(nutzlasten) + chunksize - 1) // chunksize  # Gesamtzahl der Chunks (= <N>)
+    for chunk, i in enumerate(range(0, len(nutzlasten), chunksize), start=1):
         file_out = f"{basename}_{chunk_suffix(chunk, chunks)}.json"
-        fp_out = os.path.abspath(os.path.join(dir_out, file_out))
-
-        filtered_modules = [merge_studiengaenge(filter_module(m, blacklist)) for m in chunk_modules]
-
-        with open(long_path(fp_out), "w", encoding="utf-8") as f_out:
-            json.dump(filtered_modules, f_out, ensure_ascii=False, indent=2)
-        
-        print(f"  -> Chunk {chunk} von {chunks} geschrieben nach: {os.path.join(dir_out, file_out)}")
-
-    if modules_not_found:
-        # optional: separat protokollieren, welche Module nicht gefunden wurden
-        os.makedirs(long_path(dir_not_found), exist_ok=True)
-        fp_not_found = os.path.abspath(os.path.join(dir_not_found, f"{basename}_nf.json"))
-        with open(long_path(fp_not_found), "w", encoding="utf-8") as f_out:
-            json.dump(modules_not_found, f_out, ensure_ascii=False, indent=2)
-        print(f"  -> {len(modules_not_found)} nicht gefundene Module protokolliert in "
-              f"{fp_not_found}")
+        _schreibe_json(os.path.abspath(os.path.join(dir_out, file_out)), nutzlasten[i:i + chunksize])
+    return chunks
 
 
-def process_all(input_paths, dir_out: str, blacklist: set = BLACKLIST,
-                 chunksize: int = CHUNKSIZE) -> None:
+def pruefe_modus(dir_out, dedup: bool):
+    """
+    Bricht ab, wenn dir_out schon Chunks des anderen Modus enthält: 02 würde sonst beide
+    Sorten senden (doppelte Kosten) und 03 könnte sie nicht eindeutig zuordnen.
+    """
+    vorhanden = [os.path.basename(p) for p in glob.glob(os.path.join(str(dir_out), "*_c*of*.json"))]
+    dedup_chunks = [n for n in vorhanden if n.startswith(DEDUP_BASISNAME + "_c")]
+    andere = [n for n in vorhanden if not n.startswith(DEDUP_BASISNAME + "_c")]
+    konflikt = andere if dedup else dedup_chunks
+    if konflikt:
+        modus = "je Modulhandbuch" if dedup else "--dedup"
+        sys.exit(f"FEHLER: {dir_out} enthält bereits {len(konflikt)} Chunk(s) im Modus {modus} "
+                 f"(z.B. {konflikt[0]}). Bitte einen neuen Ausgabeordner (run.py: neuer --run-tag) verwenden "
+                 "oder die vorhandenen Chunks entfernen.")
+
+
+def process_modulliste_file(datei: dict, dir_out: str, chunksize: int = CHUNKSIZE) -> None:
+    """
+    Modus je Modulhandbuch: schreibt für jeden Chunk von Modulen aus "modules" eine
+    Datei <dir_out>/<basename>_c<n>of<N>.json mit den Nutzlasten (Whitelist + modul_id).
+    """
+    data = datei["daten"]
+    basename = datei["stamm"]
+    modules = data.get("modules", [])
+    print(f"[{basename}] Studiengang: {data.get('studiengang', '')}")
+
+    nutzlasten = [mi.nutzlast(m, mi.inhalt_id(m)) for m in modules if isinstance(m, dict)]
+    if len(nutzlasten) != len(modules):
+        print(f"  WARNUNG: {len(modules) - len(nutzlasten)} Einträge in 'modules' sind keine Objekte, übersprungen.")
+    chunks = _schreibe_chunks(basename, nutzlasten, dir_out, chunksize)
+    print(f"  -> {chunks} Chunk(s) geschrieben")
+    _protokolliere_nicht_gefundene(basename, data.get("modules_not_found", []), dir_out)
+
+
+def process_dedup(dateien, aliase, dir_out: str, chunksize: int = CHUNKSIZE):
+    """
+    Modus --dedup: bildet den Modulindex und schreibt jede zu bewertende Einheit genau
+    einmal in die Chunks <dir_out>/u_c<n>of<N>.json (Reihenfolge des ersten Vorkommens).
+    Gibt den Index zurück.
+    """
+    index = mi.baue_index(dateien, aliase)
+    module = index["module"]
+    zu_bewerten = [k for k in index["reihenfolge"] if not module[k]["ohne_beschreibung"]]
+    nutzlasten = [mi.nutzlast(module[k], k) for k in zu_bewerten]
+    chunks = _schreibe_chunks(DEDUP_BASISNAME, nutzlasten, dir_out, chunksize)
+    print(f"[--dedup] {len(nutzlasten)} Einheiten in {chunks} Chunk(s) geschrieben "
+          f"({DEDUP_BASISNAME}_c..of{chunks}.json)")
+    for d in dateien:
+        _protokolliere_nicht_gefundene(d["stamm"], d["daten"].get("modules_not_found", []), dir_out)
+    return index
+
+
+def process_all(input_paths, dir_out: str, chunksize: int = CHUNKSIZE, dedup: bool = False) -> None:
     """Verarbeitet alle Modulliste-JSON-Dateien aus `input_paths` (Dateien und/oder Ordner)."""
-    for fp_in in collect_input_paths(input_paths, pattern="*.json"):
-        process_modulliste_file(os.path.abspath(fp_in), dir_out, blacklist, chunksize)
+    os.makedirs(long_path(dir_out), exist_ok=True)
+    pruefe_modus(dir_out, dedup)
+
+    dateien, meldungen = mi.lade_modullisten(input_paths)
+    for text in meldungen:
+        print(f"WARNUNG: {text}")
+
+    aliase, alias_meldungen = mi.dokument_aliase(dateien) if dedup else ({}, [])
+    if dedup:
+        index = process_dedup(dateien, aliase, dir_out, chunksize)
+    else:
+        for datei in dateien:
+            process_modulliste_file(datei, dir_out, chunksize)
+        index = mi.baue_index(dateien)
+
+    dir_index = os.path.join(dir_out, mi.INDEX_ORDNER)
+    mi.schreibe_index(index, dir_index, {"modus": "dedup" if dedup else "je_modulhandbuch", "chunksize": chunksize})
+    print()
+    print(mi.kennzahlen_text(mi.kennzahlen(index)))
+    for stamm, quelle in sorted(index["aliase"].items()):
+        print(f"Dokument-Alias: {stamm} -> Module aus {quelle}")
+    for text in alias_meldungen:
+        print(f"WARNUNG: {text}")
+    print(f"Modulindex: {dir_index}")
 
 
 # ---------------------------------------------------------------------------
@@ -225,7 +210,7 @@ def parse_args() -> argparse.Namespace:
         dest="input_paths",
         nargs="+",
         default=[DIR_IN_DEFAULT],
-        help="Modulliste-JSON-Datei(en) und/oder Ordner damit."
+        help="Modulliste-JSON-Datei(en) und/oder Ordner damit. "
         f"Default: {os.path.relpath(DIR_IN_DEFAULT)}",
     )
     parser.add_argument(
@@ -241,6 +226,12 @@ def parse_args() -> argparse.Namespace:
         default=CHUNKSIZE,
         help="Anzahl der Module pro Chunk",
     )
+    parser.add_argument(
+        "--dedup",
+        action="store_true",
+        help="Experimentell: jedes inhaltsgleiche Modul nur einmal bewerten (Chunks u_c<n>of<N>.json); "
+             "03_postprocess.py --dedup verteilt die Ergebnisse auf alle Verwendungen",
+    )
     return parser.parse_args()
 
 
@@ -248,7 +239,7 @@ if __name__ == "__main__":
     args = parse_args()
 
     # Alle Modullisten im Eingabeverzeichnis verarbeiten:
-    process_all(args.input_paths, args.dir_out, chunksize=args.chunksize)
+    process_all(args.input_paths, args.dir_out, chunksize=args.chunksize, dedup=args.dedup)
 
 
 # NOTES

@@ -1,0 +1,308 @@
+[
+    {
+        "modul_id": "m_43d1d28a3ed5",
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Projektmanagement, aber keine Kreislaufstrategie. Ein CE-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Angaben behandeln allgemeines Projektmanagement ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4ece6e66c40d",
+        "modulbezeichnung": "Marketing 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produkt- und Sortimentsgestaltung ist allgemein behandelt; Inhalte und Ziele nennen keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Marketing und Produktgestaltung sind branchenübergreifend beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cf0b524d9f14",
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Leistung und Energie sind Gegenstände der Inhalte und Ziele, jedoch ohne Bezug zu Energieeffizienz oder einer anderen Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistung und Energie in DC-Netzwerk"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Analyse von DC-Netzwerken um Verlustleistung und Wirkungsgrad ergänzen und dafür die Behandlung von Leistung und Energie umgewichten. Verlust- und Wirkungsgradbetrachtungen sind fachübliche elektrotechnische Inhalte.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Felder, Spannung, Strom und Widerstand",
+                "Gleichstromnetzwerke und Kirchhoffsche Regeln",
+                "Leistung und Energie in Gleichstromnetzwerken",
+                "Kondensatoren, Induktivitäten und Wechselstromnetzwerke",
+                "Berechnung elektrischer Leistungen und Wechselstromnetzwerke"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrotechnische Grundlagen sind in Inhalten und Zielen verankert und bilden den Kern des Moduls. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8d0f8b1428c7",
+        "modulbezeichnung": "Prozessmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Prozessverbesserung, Effizienz und Lean sind behandelt, aber keine Material- oder Energieeinsparung im Sinne einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsprozesse und Prozessoptimierung sind allgemein beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_dca1fae8d271",
+        "modulbezeichnung": "Produktionsautomatisierung und Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungssysteme und Automatisierung sind behandelt, ohne eine Kreislaufstrategie oder Ressourceneinsparung als Gegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungsautomatisierung und Robotik sind branchenübergreifend beschrieben; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4a7af9e47d5a",
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Praxisaufgabe ist individuell; verbindliche CE-bezogene Gegenstände oder Bewertungskriterien sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Praxisaufgabe ist individuell; verbindliche E&E-bezogene Gegenstände oder Bewertungskriterien sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_29d2fbb79d70",
+        "modulbezeichnung": "International Management",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeit"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird in den Qualifikationszielen allgemein genannt, ohne erkennbaren Bezug zu einer Kreislaufstrategie; Inhalte führen sie nicht aus.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Der Bezug auf Industriegüterunternehmen ist allgemein; elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse werden nicht benannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_46e451c33eeb",
+        "modulbezeichnung": "Transformationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Transformation, Innovation und Organisationsentwicklung sind allgemein behandelt; eine Kreislaufstrategie wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Unternehmen, Produkte und Prozesse werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e89918c729a8",
+        "modulbezeichnung": "Recht im Unternehmen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Vertrags-, Insolvenz-, Arbeits- und Produkthaftungsrecht sind behandelt; Kreislaufwirtschaftsrecht oder eine Kreislaufstrategie wird nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produkthaftung und Unternehmensrecht sind allgemein behandelt; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_29f538646716",
+        "modulbezeichnung": "Qualitätsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lean und die Arten der Verschwendung sind genannt, behandeln aber keine Kreislaufstrategie oder spezifische Material- beziehungsweise Energieeinsparung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Qualitätsmethoden, Produktentwicklung und Serienfertigung sind branchenübergreifend beschrieben; ein E&E-Bezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

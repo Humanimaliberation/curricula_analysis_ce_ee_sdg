@@ -1,0 +1,333 @@
+[
+    {
+        "modul_id": "m_b805bf2a5e85",
+        "modulbezeichnung": "Mathematik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Methoden ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Methoden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_aa6839c038c8",
+        "modulbezeichnung": "Mechatronik Projekt Automation 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Automatisierung und mechatronische Systeme, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Steuerungskonzepte bei der Produkt- und Anlagenautomatisierung",
+                "Hardware-/Buskonfiguration",
+                "IEC 61131-konforme SPS-Programmierung",
+                "Programmierung zweier Montageroboter unterschiedlicher Kinematik"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Automatisierung, Steuerungen und SPS-Programmierung sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachlich auf Automatisierungstechnik ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6cc8c2f546be",
+        "modulbezeichnung": "Mechatronik Projekt Automation 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln automatisierte Montageanlagen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Steuerungseinrichtungen",
+                "ASI-Bus-, ProfiBus-, Ethernet-Strukturen",
+                "Implementierung der Steuerungsprogramme",
+                "HMI-Geräte zum Bedienen und Beobachten zu programmieren"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Steuerungstechnik und industrielle Bussysteme sind in Inhalten und Zielen verankert und bestimmen die Ausrichtung auf Automatisierungstechnik.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_79cbddb93306",
+        "modulbezeichnung": "Mechatronikprojekt Embedded Systems",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Embedded Systems, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau/Inbetriebnahme eines kompletten Eingebetteten Systems",
+                "Programmierung des eingebetteten Systems",
+                "Messung und Analyse an Inter-Chip-Bus-Systemen",
+                "Vernetzung Eingebetteter Systeme",
+                "Fehlersuche/Debugging"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Aufbau und Programmierung eingebetteter Systeme sind in Inhalten und Zielen verankert und bilden den Kern. Individuelle Projektarbeiten schränken die Detailbewertung ein.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_99ca282ee044",
+        "modulbezeichnung": "Mikrocomputertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiespar-Modi"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energiespar-Modi werden in den Inhalten genannt, aber nicht in den Qualifikationszielen als Kompetenz verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen eines Mikrocomputers",
+                "Kommunikation mit der Peripherie",
+                "einen aktuellen Mikroprozessor ... programmieren",
+                "hardwarenahe Steuer- und Regelungsaufgaben"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocomputer, Mikroprozessoren und hardwarenahe Programmierung sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_39dab903f0a6",
+        "modulbezeichnung": "Modelle und Methoden der Simulation im Betrieb",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Simulation von Fertigungsprozessen ohne CE-Strategiebezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungstechnik und Simulation werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_54341bae3515",
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Beschichtungsverfahren, Prüfung und Schadensanalyse werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffbeschichtungen und Bauteile werden behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e6bdb3142a0a",
+        "modulbezeichnung": "Operations Research",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verschnittproblem"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Das Verschnittproblem erscheint als Beispiel in den Qualifikationszielen, nicht als eigener Lerngegenstand in den Inhalten.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Optimierungsverfahren und Beispiele aus Produktion, Transport und Investition werden ohne E&E-Bezug behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2015260386d8",
+        "modulbezeichnung": "Personalmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Personalmanagement ohne Bezug zu CE-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Personalmanagement wird allgemein behandelt; ein Bezug zur E&E-Industrie oder ihren Produkten und Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f02284318af6",
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Effizienz und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz und Wirkungsgrad werden als physikalische Grundlagen genannt, aber nicht als Kompetenz in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine physikalische Grundlagen und Experimente werden behandelt; ein spezifischer E&E-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

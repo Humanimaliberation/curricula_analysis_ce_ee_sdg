@@ -1,0 +1,256 @@
+[
+    {
+        "modul_id": "m_ef6c9c480d4c",
+        "modulbezeichnung": "Usability-Engineering und Interaktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Interaktion und Gebrauchstauglichkeit, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_3645d7e0af6e",
+        "modulbezeichnung": "Data Science",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Datenverarbeitung, Datenbanken und Cloud Computing sind technische Gegenstände; ein SDG-Gegenstand wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_41a873c41b17",
+        "modulbezeichnung": "Software-Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Planung, Entwurf, Implementierung und Qualitätssicherung von Software behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_50842faea142",
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Zusammenhang zwischen IT-Sicherheit und Datenschutz",
+                "Rechtliche und ethische Aspekte des Umgangs mit Daten",
+                "Rechtliche und ethische Konsequenzen des IT-Einsatzes"
+            ],
+            "ziele": [
+                16
+            ],
+            "kompetenzfelder": [
+                6,
+                7
+            ],
+            "begruendung": "Datenschutz sowie rechtliche und ethische Folgen des IT-Einsatzes sind in Inhalten und Qualifikationszielen verankert; neben den Sicherheitsgrundlagen bilden sie nicht den Modulkern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Der Zusammenhang zwischen IT-Sicherheit und Datenschutz."
+                ],
+                "andock_qualifikationsziele": [
+                    "rechtlichen und ethischen Konsequenzen des Einsatzes von Informationstechnologie"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Datenschutzbetrachtung wird um Privacy-by-Design und Datenminimierung bei der Einschätzung von Anwendungsfällen erweitert. Das zitierte Qualifikationsziel wird um die Bewertung dieser Kriterien ergänzt; die fachliche Grundlage sind Datenschutzrecht und etablierte Praktiken der IT-Sicherheit.",
+                "ziele": [
+                    16
+                ],
+                "kompetenzfelder": [
+                    6,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_df99ca1014e2",
+        "modulbezeichnung": "Betriebliche Informationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Betriebliche Informationssysteme, Geschäftsprozesse und ihre Einführung werden ohne SDG-spezifische Gegenstände behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c06ee58a1321",
+        "modulbezeichnung": "Elektrische Maschinen und Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Elektrische Maschinen, Antriebe und Energiebilanzen sind technische Fachgegenstände; Energieeffizienz oder erneuerbare Energie werden nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Antriebsphysik: Struktur von Antriebssystemen, Bewegungsdifferentialgleichung, Betriebsquadranten, Energiebilanz"
+                ],
+                "andock_qualifikationsziele": [
+                    "für eine Antriebsaufgabe den geeigneten Maschinentyp auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Energiebilanz wird um Verluste und Energieeffizienz verschiedener Antriebe ergänzt; dafür wird der Inhaltspunkt entsprechend umgewichtet. Das Qualifikationsziel wird um die Auswahl unter Berücksichtigung der Energieeffizienz erweitert, ein fachüblicher Maßstab der Antriebsauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b60cdbcaa5d7",
+        "modulbezeichnung": "Elektronik und elektrische Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Halbleiterbauelemente, Schaltungen und elektrische Messverfahren werden ohne SDG-spezifischen Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c17bcf956498",
+        "modulbezeichnung": "Sensorik und Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Sensoren und Messwertverarbeitung für physikalische Größen werden behandelt, ohne einen SDG-Gegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_233a2c70bffc",
+        "modulbezeichnung": "Mobile Applications",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energie wird als Randbedingung mobiler Systeme genannt, aber Energieeffizienz oder saubere Energieversorgung nicht als eigener Lerngegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anforderungen an mobile Anwendungen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Energie und Vernetzung analysieren und in die Umsetzung der Problemlösung einbringen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Anforderungen an mobile Anwendungen werden um energieeffiziente Implementierung ergänzt und dafür umgewichtet. Das Qualifikationsziel wird um die Berücksichtigung des Energieverbrauchs bei der Umsetzung erweitert; Energieeffizienz ist ein fachlicher Entwurfsmaßstab für mobile Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d50578084a74",
+        "modulbezeichnung": "Embedded Systems 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Mikrocontroller, Embedded-Software und Kommunikationsschnittstellen werden ohne SDG-spezifischen Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

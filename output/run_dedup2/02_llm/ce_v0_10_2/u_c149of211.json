@@ -1,0 +1,352 @@
+[
+    {
+        "modul_id": "m_fda1d163cc42",
+        "modulbezeichnung": "Mathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Methoden ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Mathematik ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6a9a5dd28674",
+        "modulbezeichnung": "Mechatronikprojekt-Automation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Prozessoptimierung und Automatisierung sind genannt, aber keine Kreislaufstrategie wird behandelt; Ziele verankern keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "SPS-Steuerung und Profibuskommunikation",
+                "Programmierung und Einbindung von Gelenkarm- und Scara-Robotern",
+                "elektrische und pneumatische Transport- und Handlingsysteme",
+                "Vertiefung von Elektrotechnik und Elektronik",
+                "elektrischen Antrieben/Aktorik und Robotertechnik"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                8
+            ],
+            "begruendung": "Automatisierung, Sensorik und elektrische Antriebe sind Inhalte und Ziele; sie prägen das Modul, ohne fachübergreifende Perspektiven außerhalb der Technik.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f0c3cef37e6b",
+        "modulbezeichnung": "Mechatronikprojekt (Embedded Systems)",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die wechselnden Projekte setzen keine verbindlichen CE-Themen oder -Bewertungskriterien; feste Inhalte und Ziele behandeln keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau eingebetteter Systeme",
+                "Entwurfsstrategien für Hard- und Software",
+                "Entwicklung und Programmierung eines eingebetteten Mikrocontrollersystems",
+                "Anbindung von Sensoren und Aktoren",
+                "Hardware-Auswahl und Software-Tools"
+            ],
+            "fachgebiete": [
+                6,
+                8,
+                12
+            ],
+            "begruendung": "Eingebettete Systeme, Mikrocontroller und Sensor-Aktor-Anbindung stehen in den verbindlichen Inhalten; Hardware-Auswahl und Projektarbeit sind in den Zielen verankert. Das Thema bildet den technischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_00b1c60caba6",
+        "modulbezeichnung": "Mikrocomputerprogrammierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiesparmodi"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energiesparmodi klingen in den Inhalten an, sind aber nicht in den Qualifikationszielen verankert; eine Kompetenz zur Energieeffizienz ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mikrocomputer-Grundlagen und Speicherarchitekturen",
+                "Besonderheiten der Microchip AVR-Serie",
+                "Digitale I/O-Ports und serielle Schnittstellen",
+                "Atmel-AVR-Prozessoren und Zumo-Roboter",
+                "hardwarenahe Programmierung in C"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocomputerhardware und hardwarenahe Programmierung prägen Inhalte und Ziele; das Modul ist fachspezifisch auf Mikrocomputer ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0fd3e19e7353",
+        "modulbezeichnung": "Mess-, Steuerungs- und Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Mess-, Steuerungs- und Regelungstechnik ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensoren in der industriellen Messtechnik",
+                "Grundlagen der Digitaltechnik",
+                "speicherprogrammierbare Steuerungen (SPS)",
+                "strukturierte Programmierung nach IEC 61131",
+                "Anwendung und Entwicklung automatisierungstechnischer Systeme"
+            ],
+            "fachgebiete": [
+                1,
+                6,
+                8
+            ],
+            "begruendung": "Sensorik, Digitaltechnik und Automatisierung sind in Inhalten und Zielen verankert und bilden den fachlichen Kern; weitere interdisziplinäre Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_02275b2c6d74",
+        "modulbezeichnung": "Oberflächentechnik Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Beschichtung, Materialauswahl und Schadensanalyse sind genannt, aber keine Kreislaufstrategie; Ziele verankern keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffbeschichtungen sind behandelt, aber ohne dokumentierten Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1c3bafb71022",
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Effizienz und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz und Wirkungsgrad werden in den Inhalten genannt, aber nicht als CE-Maßnahmen behandelt oder in den Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Physikalische Grundlagen und technische Anwendungen werden allgemein behandelt, ohne E&E-Produkte, Komponenten oder Prozesse zu benennen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_98d9160200dd",
+        "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrzeugkonzepte, Vorschriften und Entwicklungsprozesse sind genannt, aber kein CE-Aspekt; die Ziele verankern keinen Kreislaufbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fahrzeugentwicklung und Baugruppen werden allgemein behandelt; ein Bezug zu elektrischen oder elektronischen Komponenten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c5fe83579200",
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die individuelle Praxisaufgabe hat keine verbindlichen CE-Themen oder -Bewertungskriterien; mögliche Tätigkeitsbereiche legen keinen CE-Bezug fest.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Praxisaufgabe ist individuell; verbindliche Vorgaben zu E&E-Produkten, Komponenten oder Prozessen fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2b4bf4de41db",
+        "modulbezeichnung": "Produktionsmaschinen und -systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Inbetriebnahme, Wartung, Lagerung und Verwaltung"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Wartung ist als Inhalt genannt, aber nicht in den Qualifikationszielen ausdrücklich verankert; der CE-Aspekt ist kein Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Inbetriebnahme, Wartung, Lagerung und Verwaltung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Produktionsmaschinen und -systeme in der beruflichen Praxis planen, auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei Wartung die Auswahl und Bewertung reparaturfreundlicher Produktionsmaschinen, etwa mit austauschbaren Baugruppen. Erweitere das Planungs- und Auswahlziel um Reparierbarkeit als Kriterium; Wartbarkeit und Instandhaltung gehören zum Fachkanon der Produktionsmaschinentechnik.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktionsmaschinen und Automatisierung sind allgemein beschrieben; ein Bezug zu E&E-Produkten, Komponenten oder Fertigungsprozessen der E&E-Industrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,316 @@
+[
+    {
+        "modul_id": "m_2fa5d11f9bf7",
+        "modulbezeichnung": "Datenbanken",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Datenbanken, SQL und Datenmodellierung sind ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cb5289e72760",
+        "modulbezeichnung": "IT-Sicherheit und Netzwerke",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IT-Sicherheit und Netzwerke sind allgemein beschrieben; ESD und Stromversorgung stehen im Kontext physischer Sicherheit.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_477691639654",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Softwarequalität, Refactoring und Entwicklungsmethoden behandeln keine R-Strategie; ein CE-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareentwicklung und -qualität sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_eeeb4cd67912",
+        "modulbezeichnung": "Rechnersysteme und Rechnernetze",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Rechnerhardware und digitale Schaltungen werden behandelt, aber keine R-Strategie oder Kreislaufwirkung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlegende Techniken des digitalen Schaltungsentwurfes",
+                "Aufbau von PC-Hardware und Peripherie",
+                "Grundlegende Schaltungen der Digitaltechnik entwerfen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Digitale Schaltungen und Rechnerhardware sind in Inhalten und Zielen verankert; sie sind Teil eines breiter angelegten Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_99ec13c4f045",
+        "modulbezeichnung": "Teamorientiertes Unternehmensplanspiel",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ökologische Produktion und umweltfreundliche Produktionsprozesse",
+                "Nachhaltigkeitsstrategien im Unternehmenskontext",
+                "Investitionsentscheidungen entlang des Produktlebenszyklus"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Ökologische Produktion und Nachhaltigkeitsstrategien sind genannt, aber ohne Bezug zu einer R-Strategie; Ziele verankern Nachhaltigkeit allgemein.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Strategische Planung und Entscheidungsfindung zur Verbesserung der Unternehmensperformance."
+                ],
+                "andock_qualifikationsziele": [
+                    "Investitionsentscheidungen entlang des Produktlebenszyklus fundiert treffen und beurteilen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die strategische Planung um die Bewertung von Investitionen nach Langlebigkeit und Reparierbarkeit von Fahrrädern; andere Aspekte des Inhaltspunkts werden umgewichtet. Erweitere das Investitionsziel um diese Kriterien, die zur unternehmerischen Produktlebenszyklusbewertung gehören.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Planspiel behandelt einen Fahrradhersteller, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a0ebb1b1ba3d",
+        "modulbezeichnung": "Software Lab",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die praktisch relevante Projektaufgabe ist variabel; verbindliche Vorgaben zu CE-Gegenständen oder -Kriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Projektaufgaben können wechseln; verbindliche Vorgaben mit E&E-Bezug fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7b7313826f18",
+        "modulbezeichnung": "Rechnungswesen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Buchführung, Jahresabschluss und Bilanzanalyse behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Rechnungswesen und externe Rechnungslegung sind ohne Bezug zur E&E-Industrie beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_27af47e910d7",
+        "modulbezeichnung": "Algorithmen und Datenstrukturen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Algorithmuseffizienz und Datenstrukturen sind ohne Bezug zu einer R-Strategie beschrieben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Algorithmen und Datenstrukturen sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ea5ee8b2c19b",
+        "modulbezeichnung": "Angewandte Algorithmen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Zeit- und Platzbedarf von Algorithmen sind Effizienzmaße, behandeln aber keine CE-Ressourcen- oder Energieeffizienzstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Algorithmik und Optimierungsverfahren sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7335f8539b22",
+        "modulbezeichnung": "Echtzeitsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Echtzeitscheduling, Betriebssysteme und Echtzeitkommunikation behandeln keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Interrupts und Treiber",
+                "Realisierung von Echtzeitanwendungen mit dem Betriebssystem freeRTOS",
+                "Grundlagen von Echtzeitsteuerungen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Echtzeitbetriebssysteme, Interrupts, Treiber und Echtzeitsteuerungen sind in Inhalten und Zielen verankert und prägen das Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

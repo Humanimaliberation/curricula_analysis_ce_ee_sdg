@@ -1,0 +1,336 @@
+[
+    {
+        "modul_id": "m_c3174f7b8f04",
+        "modulbezeichnung": "Projektmanagement 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Sustainability als aktueller Trend im Projektmanagement"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit klingt als aktueller Trend an, ohne eine R-Strategie zu benennen. Sie steht nur in den Inhalten, nicht in den Qualifikationszielen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln weder E&E-Produkte noch deren Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_138b9b96858c",
+        "modulbezeichnung": "Unternehmensgründung und -führung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Geschäftsmodelle und Innovationen werden allgemein behandelt; ein Bezug zu zirkulären Strategien fehlt in Inhalten und Qualifikationszielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Unternehmensführung und Geschäftsmodelle werden branchenunabhängig behandelt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e51ee0af1c0f",
+        "modulbezeichnung": "Planungs- und Entscheidungstechniken",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Planungs- und Entscheidungsmethoden werden allgemein behandelt; Inhalte und Qualifikationsziele weisen keinen Bezug zu R-Strategien auf.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Planungs- und Entscheidungstechniken werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c9466a6a877e",
+        "modulbezeichnung": "Nachhaltigkeit im Maschinenbau",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourceneffizienz und CO₂-Reduktion in der Produktion",
+                "Nachhaltige Produktentwicklung und Vermeidung von Obsoleszenz",
+                "Nachhaltige Werkstoffherstellung und -recycling",
+                "Wiederverwendung, Reparaturmöglichkeiten und Ersatzteilmanagement",
+                "Sortenreine Konstruktionen für Recycling oder Wiederverwendung"
+            ],
+            "r_strategien": [
+                2,
+                3,
+                4,
+                8
+            ],
+            "handlungsfelder": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Ressourceneffizienz, Recycling, Reparatur und Wiederverwendung sind in Inhalten und Zielen verankert. Sie bilden einen wichtigen, aber nicht den Kern des breiteren Nachhaltigkeitsmoduls; technische und ökologische Perspektiven sind verbunden.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Möglichkeiten zur nachhaltigen Werkstoffherstellung und -recycling mit dem Ziel der Treibhausgasemissionsreduzierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einblick in die Auswahl nachhaltiger Materialien und Prozesse, um umweltfreundlichere Produkte herzustellen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Werkstoffauswahl um Recyclingfähigkeit und den Einsatz von Sekundärrohstoffen; dafür kann der bestehende Inhaltspunkt entsprechend umgewichtet werden. Erweitere das Qualifikationsziel um diese Auswahlkriterien, die fachlich zur nachhaltigen Werkstoffentwicklung und zum Recycling gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1,
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Reduzierung von Elektronikschrott im Ökodesign",
+                "Photovoltaik und Batteriespeicher",
+                "Silizium, Gallium und weitere Werkstoffe"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Photovoltaik, Batteriespeicher und Elektronikschrott werden in den Inhalten behandelt; die Ziele nennen innovative Technologien nur allgemein. Ein spezifischer E&E-Bezug ist daher nicht in beiden Quellen verankert.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_98ea09a1da9c",
+        "modulbezeichnung": "Internationales Projektmanagement",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Internationale Projektarbeit, Normen und Rechtskreise werden allgemein behandelt; ein Bezug zu R-Strategien ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Internationale Projekte und Kooperationen werden branchenübergreifend behandelt; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_abeecb290fe6",
+        "modulbezeichnung": "Agiles Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Agile Methoden und Flow-Kennzahlen werden allgemein behandelt; ein Bezug zu Kreislaufstrategien ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Agile Vorgehensmodelle und ein PLM-Werkzeug werden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d209c1b49b06",
+        "modulbezeichnung": "Wasserstoff-Mobilität",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wasserstofferzeugung, -speicherung und energetische Nutzung werden behandelt, aber keine R-Strategie; Energieerzeugung allein begründet keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Brennstoffzelle und Elektrolyse",
+                "Berechnung eines elektrischen Antriebs",
+                "Zwischenspeicherung elektrischer Energie",
+                "Brennstoffzellen-Technik im Antriebsstrang"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrischer Antrieb, Brennstoffzelle und elektrische Energiespeicherung sind in Inhalten und Qualifikationszielen verankert. Diese elektrotechnischen Aspekte prägen das Modul neben der Wasserstofftechnik.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_41e08f70efb5",
+        "modulbezeichnung": "3D-Druck: Rapid Prototyping und Additive Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Additive Fertigung, Werkstoffe und Reverse Engineering werden behandelt, aber kein Kreislaufaspekt wie Reparatur, Ressourceneinsatz oder Recycling.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungsverfahren und Werkstoffe werden allgemein behandelt, ohne Bezug zu elektronischen Produkten, Komponenten oder Fertigungsprozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4e00532b5094",
+        "modulbezeichnung": "Füge- und Schweißtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fügeverfahren und Konstruktionsregeln werden behandelt, aber ohne Bezug zu Demontage, Reparatur, Wiederverwendung oder anderen R-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Schweißverfahren werden für die Industrie allgemein behandelt; ein Bezug zur Fertigung elektronischer Produkte oder Komponenten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8f79511cde67",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Thema und Umfeld richten sich nach der individuellen Bachelorarbeit; verbindliche CE-bezogene Vorgaben oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thema und Umfeld richten sich nach der individuellen Bachelorarbeit; verbindliche E&E-bezogene Vorgaben oder Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    }
+]

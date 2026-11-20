@@ -1,0 +1,240 @@
+[
+    {
+        "modul_id": "m_a276cb3cbda6",
+        "modulbezeichnung": "Einführung in MLOps",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln ML-Lifecycle, Deployment, Monitoring und Skalierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ac6217751ef5",
+        "modulbezeichnung": "Explainable Al",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ethische Fragen im Zusammenhang mit erklärbarer KI",
+                "Auswirkungen transparenter KI-Systeme auf die Gesellschaft",
+                "Fairness, Bias-Reduktion und Ethik in KI-Modellen"
+            ],
+            "ziele": [
+                10
+            ],
+            "kompetenzfelder": [
+                5,
+                7
+            ],
+            "begruendung": "Ethische Folgen, Fairness und Bias-Reduktion werden in Inhalten und Qualifikationszielen behandelt. Sie sind ein Teilbereich des zentralen XAI-Themas, nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bewertung von XAI-Modellen anhand erweiterter Evaluierungsmetriken"
+                ],
+                "andock_qualifikationsziele": [
+                    "Methoden zur Evaluierung der Erklärbarkeit von KI-Modellen verstehen und anwenden können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Evaluierung kann um die Prüfung auf Verzerrungen und ungleiche Auswirkungen ergänzt werden; dafür werden bestehende Evaluierungskriterien umgewichtet. Das Qualifikationsziel wird um die Beurteilung möglicher Bias- und Fairnessfolgen erweitert, wie es fachlichen Anforderungen an verantwortungsvolle KI entspricht.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f89d78b50b46",
+        "modulbezeichnung": "Generative Artificial Intelligence",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln generative Modelle, Anwendungen und Leistungsbewertung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_44ac31ea6ec6",
+        "modulbezeichnung": "IT-Management",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln IT-Strategie, Unternehmensarchitektur und regulative Anforderungen allgemein, ohne einen SDG-Gegenstand auszuführen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_dcaae09cafdd",
+        "modulbezeichnung": "Machine Learning Operations",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln MLOps, Infrastruktur, Monitoring und Skalierung, ohne einen Gegenstand eines SDGs zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_180dcb6fdb81",
+        "modulbezeichnung": "Prädiktive Analytik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Prädiktive Wartung soll Ausfallzeiten und Kosten reduzieren; ein Bezug zu Ressourcen, Umwelt oder Arbeitsbedingungen wird nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ef81a2604c38",
+        "modulbezeichnung": "Programmierung für statistische Datenanalyse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln R-Programmierung, statistische Datenanalyse und Visualisierung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_49b55805553d",
+        "modulbezeichnung": "Spezialgebiete der Business Intelligence",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Themen wechseln; verbindlich sind allgemeine BI-Anwendungsfelder ohne dokumentierten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_56ab090a2bab",
+        "modulbezeichnung": "Statistik für Data Science und Ingenieurwissenschaften",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln statistische Methoden und deren Anwendung, ohne einen Gegenstand eines SDGs zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_babb50663e20",
+        "modulbezeichnung": "Web Mining",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Text-, Web-Structure- und Web-Usage-Mining sowie Wissensrepräsentation, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

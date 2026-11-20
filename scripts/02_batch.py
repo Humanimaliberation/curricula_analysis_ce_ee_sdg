@@ -49,7 +49,7 @@ from pathlib import Path
 from openai import OpenAI
 
 from _common import (
-    BATCH_DIR_NAME, build_llm_request, collect_input_paths, derive_prompt_id, llm_output_exists,
+    BATCH_DIR_NAME, build_llm_request, chunk_keys, collect_input_paths, derive_prompt_id, llm_output_exists,
     llm_output_paths, long_path, pending_batch_files, register_prompt, save_llm_result,
 )
 
@@ -361,7 +361,8 @@ def cmd_submit(args):
         line = {"custom_id": cid, "method": "POST", "url": ENDPOINT,
                 "body": {"model": args.model, "messages": messages}}
         lines.append((cid, (json.dumps(line, ensure_ascii=False) + "\n").encode("utf-8")))
-        requests[cid] = {"file": fp_in.name, "input": str(Path(fp_in).resolve()), "expected_count": expected_count}
+        requests[cid] = {"file": fp_in.name, "input": str(Path(fp_in).resolve()), "expected_count": expected_count,
+                         "keys": chunk_keys(fp_in)}
 
     max_bytes = int(args.max_mb_per_batch * 1_000_000)
     parts = _split_into_parts(lines, args.max_requests_per_batch, max_bytes)
@@ -530,6 +531,16 @@ def _add_usage(totals, usage):
     totals["reasoning_tokens"] += (usage.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
 
 
+def _request_keys(request):
+    """Expected module keys of a request: from the manifest, else from the chunk file (older manifests)."""
+    if request.get("keys") is not None:
+        return request["keys"]
+    try:
+        return chunk_keys(request["input"])
+    except (OSError, ValueError, KeyError):
+        return None
+
+
 def _collect_part(client, args, fp_manifest, manifest, part, totals):
     """Writes the results of one finished batch part; marks it collected in the manifest."""
     dir_batches = Path(fp_manifest).parent
@@ -568,7 +579,8 @@ def _collect_part(client, args, fp_manifest, manifest, part, totals):
             failed[cid] = "Empty model response." + (" (finish_reason=length: output token limit hit)" if truncated else "")
             continue
         try:
-            parsed = save_llm_result(raw, request["expected_count"], filename, fp_out, fp_raw_out)
+            parsed = save_llm_result(raw, request["expected_count"], filename, fp_out, fp_raw_out,
+                                     expected_keys=_request_keys(request))
         except ValueError as exc:  # includes json.JSONDecodeError
             failed[cid] = f"{exc}" + (" (finish_reason=length: output truncated)" if truncated else "")
             continue

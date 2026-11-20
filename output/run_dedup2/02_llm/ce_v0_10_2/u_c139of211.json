@@ -1,0 +1,317 @@
+[
+    {
+        "modul_id": "m_2fa5d11f9bf7",
+        "modulbezeichnung": "Datenbanken",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Datenbanken, Datenmodellierung und SQL ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Datenbanken ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cb5289e72760",
+        "modulbezeichnung": "IT-Sicherheit und Netzwerke",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln IT-Sicherheit und Netzwerke ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IT-Sicherheit, ESD und Stromversorgung sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_477691639654",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Softwareentwicklung und -qualität ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareentwicklung ist ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_eeeb4cd67912",
+        "modulbezeichnung": "Rechnersysteme und Rechnernetze",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Rechnersysteme, Hardware und Digitaltechnik, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aufbau von PC-Hardware und Peripherie"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei PC-Hardware Kriterien für Reparatur- und Aufrüstbarkeit; dafür wird der bestehende Hardwareüberblick umgewichtet. Reparierbarkeit und Aufrüstbarkeit sind anerkannte Kriterien für die längere Nutzung von IT-Geräten.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitale Schaltungen entwerfen",
+                "Aufbau von PC-Hardware und Peripherie",
+                "Hardwarekomponenten installieren und auf Fehler untersuchen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Digitale Schaltungen und PC-Hardware sind in Inhalten und Zielen verankert; sie sind neben Rechnernetzen Teil des Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_99ec13c4f045",
+        "modulbezeichnung": "Teamorientiertes Unternehmensplanspiel",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Implementierung umweltfreundlicher Produktionsprozesse",
+                "Methoden zur Bewertung und Steuerung von Nachhaltigkeitsstrategien"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltfreundliche Produktion und Nachhaltigkeitsstrategien sind genannt, aber ohne erkennbaren Bezug zu einer R-Strategie.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Implementierung umweltfreundlicher Produktionsprozesse"
+                ],
+                "andock_qualifikationsziele": [
+                    "Methoden zur Bewertung und Steuerung von Nachhaltigkeitsstrategien innerhalb eines Unternehmenskontextes."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die umweltfreundlichen Produktionsprozesse um Materialeinsparung und den Einsatz wiederverwendeter Materialien; der Inhaltspunkt wird dafür umgewichtet. Erweitere die Bewertung und Steuerung von Nachhaltigkeitsstrategien um diese Kriterien, die zur betrieblichen Umsetzung von Kreislaufstrategien gehören.",
+                "r_strategien": [
+                    2,
+                    3
+                ],
+                "handlungsfelder": [
+                    3,
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Planspiel bezieht sich auf einen Fahrradhersteller, nicht auf die Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a0ebb1b1ba3d",
+        "modulbezeichnung": "Software Lab",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die praktisch relevante Projektaufgabe ist nicht thematisch festgelegt; verbindliche CE-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Projektaufgabe ist nicht thematisch festgelegt; verbindliche Vorgaben mit E&E-Bezug fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7b7313826f18",
+        "modulbezeichnung": "Rechnungswesen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Rechnungswesen und Rechnungslegung ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Rechnungswesen ohne Bezug zur Elektro- und Elektronikindustrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_27af47e910d7",
+        "modulbezeichnung": "Algorithmen und Datenstrukturen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Algorithmen und Datenstrukturen ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Informatikgrundlagen ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ea5ee8b2c19b",
+        "modulbezeichnung": "Angewandte Algorithmen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Algorithmen und Optimierungsprobleme ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Algorithmen und Optimierungsverfahren sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7335f8539b22",
+        "modulbezeichnung": "Echtzeitsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Echtzeitprogrammierung und -systeme ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Echtzeitprogrammierung und freeRTOS sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

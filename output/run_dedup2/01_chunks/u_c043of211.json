@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_f41ddf898935",
+    "modulbezeichnung": "Hochspannungstechnik 1",
+    "inhalte": "Hochspannung: Begriffsdefinition, Vorkommen und Anwendungen; Hochspannungsnetze: Spannungshöhen, Aufgaben; Das Übertragungs- und Verteilnetz; Hochspannungslabor: Aufbau, Sicherheit; Hochspannungserzeugung (AC, DC, Blitzstoßspannung, Stoßstrom); Messung hoher Spannungen; Teilentladungsmessung als zerstörungsfreie Prüfung; Praktische Berechnung elektrischer Felder; Wanderwellen; Das Hochspannungspraktikum begleitet die Vorlesung mit anschaulichen Übungen. Für die einzelnen Praktikumsversuche ist ein Bericht abzugeben. Die Teilnahme an den Praktika und die Abgabe der Praktikumsberichte sind Voraussetzungen für die Zulassung zur Prüfung.",
+    "qualifikationsziele": "Die Studierenden kennen die Grundlagen des Hochspannungsnetzes und den Aufbau von Hochspannungs-Schaltanlagen. Sie kennen die Spannungsbeanspruchungen der Apparate der Energieübertragung mit Hochspannung und können diese in einfachen Anordnungen berechnen. Sie kennen die Methoden der Erzeugung und Messung hoher Spannungen im Labor und in der Energieversorgung. Darüber hinaus kennen sie die Methoden zur zerstörungsfreien Werkstoffprüfung von Hochspannungsisolierungen. Sie beherrschen die Wanderwellengesetze."
+  },
+  {
+    "modul_id": "m_bbd5461be87c",
+    "modulbezeichnung": "Hochspannungstechnik 2",
+    "inhalte": "Isolierstoffe, Definitionen und Abgrenzungen; Gasförmige Isolierstoffe: Entladungen / Durchschlag, Anwendungen; Flüssige Isolierstoffe: Entladungen / Durchschlag, Anwendungen; Feste Isolierstoffe: Entladungen / Durchschlag, Anwendungen; Der dielektrische Verlustfaktor; Oberflächenentladungen; Das Praktikum begleitet die Vorlesung mit anschaulichen Übungen.",
+    "qualifikationsziele": "Die Studierenden kennen die Methoden zur Berechnung der elektrischen Feldstärke an technischen Apparaten. Sie kennen die wesentlichen Isolierstoffe, die Theorie der Gasentladungen und die Theorie des Durchschlags in flüssigen wie in festen Isolierstoffen. Sie können Apparate der Stromübertragung nach der Art der auftretenden Spannungsbeanspruchung dimensionieren."
+  },
+  {
+    "modul_id": "m_d7f82b29a143",
+    "modulbezeichnung": "Automatisierungstechnik 2",
+    "inhalte": "1. Motion Control Systeme: Koordinatentransformationen, Bewegungssteuerung, Bahninterpolation, CNC-Programmierung, Kurvenscheiben, Lageregelung. 2. Mobile Robotik: Umweltmodelle, Positionsbestimmung und Lokalisierung, Navigation, Bahnplanung. 3. Prozessleittechnik und Regelung in der Prozessindustrie: Prozess- und anlagentechnische Planung, Regelung kontinuierlich betriebener Anlagen, Aufbau von Prozessleitsystemen, Rezeptsteuerung von Chargenprozessen, Prozess- und Betriebsleitsysteme. 4. Laborpraktika: Industrieroboter (S7, ABB); Regelung von 2-Tank-System (S7); Bedieneroberfläche/WinCC (S7); Inbetriebnahme RFID-System (S7).",
+    "qualifikationsziele": "Nach diesem Modul können die Studierenden: Steuerungssysteme zur Bewegungssteuerung entwickeln und programmieren; Grundlagen intelligenter Automatisierungssysteme definieren und zugehörige Beispiele anwenden; weitere Automatisierungskomponenten programmieren und in Systeme einbinden."
+  },
+  {
+    "modul_id": "m_d6ce1fc6cde7",
+    "modulbezeichnung": "Automatisierungstechnik 3",
+    "inhalte": "• Engineering von Automatisierungsprojekten • Einführung in die Software E-Plan • Explosionsschutz • Funktionale Sicherheit und sicherheitsgerichtete Steuerungen • Einführung in das maschinelle Lernen (Klassifikation, Regression, Clustering, Reinforcement Learning) • Laborpraktikum: Einführung E-Plan; Engineering von Automatisierungsprojekten",
+    "qualifikationsziele": "Die Studierenden sind in der Lage, • prozessleittechnische Systeme und Automatisierungssysteme engineeren zu können • Software-Werkzeuge wie E-Plan zur Problemlösung einzusetzen • Ausarbeitungen und Präsentationen zu aktuellen Aufgaben zu erstellen."
+  },
+  {
+    "modul_id": "m_d6de8d3e5559",
+    "modulbezeichnung": "Industrielle Kommunikation",
+    "inhalte": "Einführung; ISO/OSI Model; Profibus DP, CAN und CANopen, Sercos, ASI, Interbus; Industrial Ethernet basierte Feldbusse: Profinet, EtherCAT, Sercos III; OPC-UA; Funkbasierte industrielle Kommunikationssysteme: IWLAN, RFID, Bluetooth",
+    "qualifikationsziele": "Die Studierenden haben grundlegende Kenntnisse im Bereich der Einsatzgebiete, Eigenschaften und Funktionsprinzipien von Feldbussen. Außerdem haben die Studierenden Kenntnisse von Ethernet-basierten Bussystemen und können die Unterschiede zu Feldbussen beschreiben und bewerten. Ferner haben sie grundlegende Kenntnisse von funkbasierten Kommunikationssystemen im industriellen Umfeld und können deren Vor- und Nachteile benennen."
+  },
+  {
+    "modul_id": "m_0e81abc95b89",
+    "modulbezeichnung": "Messwerterfassung und -umformung 1",
+    "inhalte": "Einführung, Elemente einer Messwertverarbeitungskette; Sensoren im Industrie 4.0-Umfeld; Übertragungsfunktion; Fehlerquellen, statistische und deterministische Fehler, Fehlerfortpflanzung; Dynamisches Verhalten von Sensoren: Frequenzgang, Sprungantwort; Messprinzipien und Sensoren für physikalische Größen; Weg, Winkel (optisch, resistiv, kapazitiv, induktiv); Temperatur (resistiv, Thermoelemente, Pyrometer); Druck, Kraft (DMS, piezoelektrisch und -resistiv); Durchfluss, Füllstand; Analoge Signalaufbereitung: Verstärker, Filter, Trägerfrequenzverfahren; Elektrische Messschaltungen; Messwerterfassung und -verarbeitung mit LabVIEW",
+    "qualifikationsziele": "Die Studierenden haben grundlegende Kenntnisse im Bereich der Messung physikalischer Größen, Messwertaufbereitung und -verarbeitung."
+  },
+  {
+    "modul_id": "m_4547a733bf2c",
+    "modulbezeichnung": "Messwerterfassung und -umformung 2",
+    "inhalte": "Einführung in zeitdiskrete Signale und Systeme; z-Transformation; Abtastung zeitkontinuierlicher Signale: A/D-Wandlung, Aliasing, Quantisierungsrauschen, etc.; Digitale Filter: FIR/IIR-Filter; Verfahren für den Filterentwurf: Bilineare Transformation, Fensterfunktionen, etc.; FFT/DFT; Grundlagen der digitalen Bildverarbeitung und des maschinellen Sehens",
+    "qualifikationsziele": "Die Studierenden haben grundlegende Kenntnisse im Bereich der digitalen Messwertverarbeitung, -analyse und -übertragung, sowie der digitalen Bildverarbeitung."
+  },
+  {
+    "modul_id": "m_9503c9246b38",
+    "modulbezeichnung": "Mikroprozessortechnik",
+    "inhalte": "V-Entwicklungsmodell für Software; Mikroprozessoren und einfache Mikroprozessorsysteme; Speicher und Peripheriebausteine; Mikrocontroller: Überblick, Beispielanwendungen; Vergleich von Mikrocontrollerfamilien; Projektabläufe und Entwicklungswerkzeuge (SW-Entwicklungsumgebungen, Logic Analyser, ...); Softwareentwicklung für Embedded Systeme; Scheduling und Task-basierte Programmstrukturen; ADC, Timer, Interrupts, LCD (Programmierübungen in 'C'); Kommunikation: USART, I2C, SPI, CAN",
+    "qualifikationsziele": "Nach diesem Modul sind die Studierenden in der Lage: Eigenschaften von Mikroprozessor- und Mikrocontrollerarchitekturen sowie IO-Interfaces und Peripheriemodulen zu vergleichen und zu bewerten; Entwicklungswerkzeuge für die Entwicklung von Mikrocontroller-Applikationen auszuwählen und einzusetzen; Programme für einfache Mikrocontrolleranwendungen zu entwickeln und zu testen."
+  },
+  {
+    "modul_id": "m_20ef83be68a1",
+    "modulbezeichnung": "Schaltungssimulation",
+    "inhalte": "Einführung in das Arbeiten mit PSpice, Eigenschaften von PSpice; Analyseoptionen (u.a. Arbeitspunktbestimmung, DC-, AC-Analyse, transientes und Frequenz-Verhalten); Optionen zur Ergebnisdarstellung (Zeit- und Frequenzbereich); Kennlinien nichtlinearer Bauelemente; Grundschaltungen und Arbeitspunktbestimmung; Schwingkreise; aktive Filter im Frequenz- und im Zeitbereich; Operationsverstärkerschaltungen: aktive Gleichrichter, Schmitt-Trigger, Integrator, etc.; lineare Verstärkerschaltungen mit Transistoren; digitale Schaltungen auf Gatterebene; Stromquellen und Spannungsreferenzquellen",
+    "qualifikationsziele": "Am Ende der Lehrveranstaltung sind die Studierenden in der Lage, elektronische Schaltungen mittels Schaltplan-Editor am PC aufzubauen und das Betriebsverhalten mit einem Spice-Simulator zu simulieren und zu analysieren sowie Spice-Modelle von Herstellern in die Simulation einzubinden und zu bearbeiten."
+  },
+  {
+    "modul_id": "m_d7dccde1fd0a",
+    "modulbezeichnung": "Berufliche Bildung als Forschungs- und Praxisfeld",
+    "inhalte": "Berufsbildungsstatistik: Absolvent*innen und Übergänge der Beruflichen Bildung; Arbeit, Beruf, Beruflichkeit und ihre soziale Bedeutung; Aufbau und Gestaltung des beruflichen Bildungssystems Schwerpunkt NRW: Duales System, Schulberufssystem, Weiterbildungssystem; Konzept des 'Übergangssystems' und die Wege in die berufliche Ausbildung; Konstrukt der Ausbildungsreife der Bundesagentur für Arbeit; Methoden und Medien betrieblichen Lernens: kompetenzorientierter Unterricht, SOL, gendersensible Gesprächsführung, Fachgespräch, Wissensarten; Berufsbildung in der digitalen Welt; Strukturen beruflicher Erstausbildung und beruflicher Weiterbildung sowie Umgang mit Lernenden mit besonderem Förderbedarf; Inklusionsrelevante Fragestellungen zur Entwicklung von Unterricht",
+    "qualifikationsziele": "Die Studierenden kennen die aktuelle Berufsbildungsstatistik und die Situation am Ausbildungsmarkt und können Entwicklungen zwischen Beschäftigungs- und Ausbildungssystem einschätzen. Sie kennen die unterschiedlichen Teilbereiche des beruflichen Bildungssystems und die spezifischen Institutionen. Die Studierenden sind in der Lage, die Rahmenbedingungen der aktuellen und perspektivischen Lebens- und Arbeitsbedingungen ihrer Lernenden einzuschätzen und bei ihren professionellen Entscheidungen zu berücksichtigen. Sie lernen Instrumente, Methoden und Medien der betrieblichen Bildungsarbeit kennen, auch unter dem Aspekt der Unterstützung von Lernenden mit besonderem Förderbedarf. Sie verfügen über Kenntnisse zur Gestaltung und Umsetzung des selbstgesteuerten und selbstorganisierten Lernens. Dieses Modul ist Bestandteil der Studienoption Lehramt Edu-Tech Net OWL."
+  }
+]

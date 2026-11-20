@@ -1,0 +1,258 @@
+[
+    {
+        "modul_id": "m_210d735ff8fe",
+        "modulbezeichnung": "Datenschutz",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Privater Datenschutz und einschlägige Datenschutzgesetze",
+                "Datensparsamkeit und Datenvermeidung",
+                "Gesetzeskonformer Umgang mit personenbezogenen Daten"
+            ],
+            "ziele": [
+                16
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Datenschutz und der Umgang mit personenbezogenen Daten behandeln den Schutz der Privatsphäre; Inhalte und Qualifikationsziel verankern ihn als Modulkern. Der Bezug ist rechtlich-technisch fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2c43afee49c2",
+        "modulbezeichnung": "Deep Learning",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Deep Learning und Modellgüte, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0815131533da",
+        "modulbezeichnung": "Effiziente Algorithmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Ressourcen- und Zeiteffizienz beziehen sich auf algorithmische Eigenschaften; ein SDG-Gegenstand wie Energieeffizienz wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ressourcen und Effizienz"
+                ],
+                "andock_qualifikationsziele": [
+                    "ihre Auswirkungen auf den Zeit- und Platzbedarf des Algorithmus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Den Energiebedarf als weiteres Effizienzkriterium bei Algorithmusauswahl und -analyse berücksichtigen; die genannten Ressourcen- und Effizienzaspekte werden innerhalb des Inhaltspunkts umgewichtet. Das Qualifikationsziel wird um Auswirkungen auf den Energiebedarf ergänzt; energieeffiziente Algorithmen sind ein fachlicher Gegenstand der Informatik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f00c1f626b5e",
+        "modulbezeichnung": "Einführung in die Theoretische Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Formale Sprachen, Berechenbarkeit und Komplexität behandeln keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_7e1b2c9e57b0",
+        "modulbezeichnung": "Einführung Machine Learning",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Machine-Learning-Verfahren und Gütekriterien werden behandelt, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1a56e5b6d1db",
+        "modulbezeichnung": "Fortgeschrittene Internettechnologien",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Webanwendungen, Frameworks und Datenbankanbindungen werden behandelt, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_8a5ea5196a0e",
+        "modulbezeichnung": "Funktionale Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Funktionale Programmierung und Clojure werden behandelt, aber kein Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5712875ac602",
+        "modulbezeichnung": "Frontend-Frameworks für Webanwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Usability und Sicherheit sind als Eigenschaften von Webanwendungen genannt, behandeln aber keinen bestimmten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "JavaScript-basierte Frontend-Frameworks: Vue.js, React, Angular."
+                ],
+                "andock_qualifikationsziele": [
+                    "Kompetenzen für Design, Entwicklung, Test und Deployment von Single-Page-Applications."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Barrierefreiheitskriterien bei der Gestaltung von Single-Page-Applications ergänzen und innerhalb der bestehenden Framework-Inhalte umgewichten. Das Qualifikationsziel wird um barrierearme Nutzung erweitert; Barrierefreiheit ist etablierte Praxis der professionellen Webentwicklung.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a169fe349aad",
+        "modulbezeichnung": "Gender und Diversity in der Informatik",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Gender, Diversity und Intersektionalität in der Informatik",
+                "Fachkultur in Studium und Arbeitsleben",
+                "Gender- und Diversity-gerechte IT-Gestaltung",
+                "Bias in Algorithmen und IT-Prozessen"
+            ],
+            "ziele": [
+                5,
+                10
+            ],
+            "kompetenzfelder": [
+                2,
+                5
+            ],
+            "begruendung": "Gendergleichheit, Vielfalt und inklusive IT-Gestaltung sind in Inhalten und Qualifikationszielen als Kern verankert. Der Bezug ist sozial-fachspezifisch; ein Lernzielsatz ist unvollständig.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_55400a9ee45f",
+        "modulbezeichnung": "Hardwarenahe Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "C-Programmierung, eingebettete Systeme und Sensoren werden behandelt, ohne einen SDG-Gegenstand ausdrücklich zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,318 @@
+[
+    {
+        "modul_id": "m_ececceb08130",
+        "modulbezeichnung": "Mikrosystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Analyse medizinischer Prozesse in Therapie und Diagnose",
+                "Medizinische Anwendungen und Beispiele aus der Medizin",
+                "Bewertung von Gefahren und Zulassung"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Therapie und Diagnose werden in Inhalten und Qualifikationszielen behandelt; Gefahren werden ebenfalls bewertet. Der Kern bleibt Mikrosystemtechnik, nicht Gesundheit als übergreifender Schwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_182a9af790ed",
+        "modulbezeichnung": "Neuroprothesen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Therapeutischer Nutzen der Neuroprothese",
+                "Diagnostik und Stimulation des Gehirns",
+                "Vor- und Nachteile gegenüber anderen Therapien",
+                "Moralische Aspekte in einer technikaffinen Gesellschaft"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Therapeutischer Nutzen und Therapieansätze werden in Inhalten und Qualifikationszielen behandelt. Sie prägen das Modul mit, dessen fachlicher Kern Neuroprothesentechnik bleibt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Moralische Aspekte in einer technikaffinen Gesellschaft"
+                ],
+                "andock_qualifikationsziele": [
+                    "Bewerten: Vor- und Nachteile der Neuroprothesen gegenüber anderen Therapien."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung der Neuroprothesen wird um Patientensicherheit und Autonomie der Betroffenen ergänzt. Das Qualifikationsziel erweitert sich um diese Kriterien; medizinethische Abwägungen gehören zur fachlichen Beurteilung neuroprothetischer Therapien.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5,
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2f0a3158ed11",
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die fachlichen Inhalte hängen vom individuell gewählten Thema ab; verbindliche SDG-bezogene Vorgaben für alle Arbeiten sind nicht ausgewiesen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f710ba790790",
+        "modulbezeichnung": "Schlüsselkompetenzen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln personale und soziale Kompetenzen, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5cbdb0047332",
+        "modulbezeichnung": "Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Anwendungen bilden den technischen Anwendungskontext; ein SDG-Gegenstand wie Gesundheit oder Zugang zu Versorgung wird nicht eigenständig behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schaltungsdesign und Systemaufbau"
+                ],
+                "andock_qualifikationsziele": [
+                    "entwickeln unter Anleitung einen Aufbau aus dem Themenfeld der Sensorik in der Medizin"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Systemaufbau kann um die Berücksichtigung eines möglichst geringen Energiebedarfs ergänzt werden. Das Qualifikationsziel erweitert sich entsprechend um Energieeffizienz als Gestaltungskriterium; Energiebedarf ist ein etablierter Aspekt des Schaltungs- und Systementwurfs.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_34ba06ec53c7",
+        "modulbezeichnung": "Sicherheit in der IT",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IT-Sicherheit wird an medizintechnischen Systemen behandelt; Patientenschutz, Datenschutz oder entsprechende Rechts- und Governance-Fragen sind nicht ausdrücklich ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "typische Angriffstechniken am Beispiel von medizintechnischen HW/SW-Systemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "medizintechnische HW/SW-Systeme unter Berücksichtigung von IT-Sicherheitsaspekten zu modellieren, zu entwerfen und zu analysieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Beim Entwurf kann der Schutz sensibler Patientendaten und die Verfügbarkeit sicherheitskritischer Funktionen als Kriterium ergänzt werden. Das Qualifikationsziel wird um diese Aspekte erweitert; Datenschutz und Patientensicherheit gehören zur fachlichen Sicherheitsbetrachtung medizintechnischer Systeme.",
+                "ziele": [
+                    3,
+                    16
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_fec28fe3a09b",
+        "modulbezeichnung": "Spezielle Bildgebungstechniken in der Magnetresonanztomographie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Spezifische Absorptionsrate",
+                "Risiken und Gefahren bei Bildgebungssequenzen",
+                "Risiken und Gefahren bei Spulen und Radiofrequenzkomponenten"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Risiken der Bildgebung werden in Inhalten und Qualifikationszielen behandelt. Der Sicherheitsaspekt ist Teil des Moduls, dessen Kern MRT-Sequenzen und Radiofrequenzhardware sind.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_03262a3c5559",
+        "modulbezeichnung": "Tauch- und Überdruckmedizin",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Physiologische Auswirkungen dysbarer Expositionen",
+                "Gastoxizitäten und Dekompressionstheorie",
+                "Überdrucktherapie und ihre Indikationen",
+                "Diagnose und Therapie in der Tauchmedizin"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Gesundheitliche Auswirkungen sowie Diagnose und Therapie sind in Inhalten und Qualifikationszielen zentral verankert. Die Ausrichtung bleibt fachspezifisch auf Tauch- und Überdruckmedizin.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_85c18c7e0cd5",
+        "modulbezeichnung": "Aktuelle Forschungsfelder der Medienpädagogik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Forschungsfelder der Medienpädagogik",
+                "Gesellschaftliche und pädagogische Problemstellungen",
+                "Transfer von Forschungsergebnissen in die medienpädagogische Praxis"
+            ],
+            "ziele": [
+                4
+            ],
+            "kompetenzfelder": [
+                8
+            ],
+            "begruendung": "Medienpädagogik und ihre Praxis sind in Inhalten und Qualifikationszielen zentral verankert; Bildung selbst ist damit Gegenstand des Moduls. Forschungs- und Transferkompetenzen betreffen diesen Bildungsbereich.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Transfer von Forschungsergebnissen in die medienpädagogische Praxis"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Praxistransfer kann um die Frage ergänzt werden, wie medienpädagogische Angebote gleichberechtigte und inklusive Teilhabe unterstützen. Der bestehende Inhaltspunkt wird entsprechend umgewichtet; Inklusion und Teilhabe sind etablierte Gegenstände der Medienpädagogik.",
+                "ziele": [
+                    4,
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_26168b9e80ab",
+        "modulbezeichnung": "Aktuelle Herausforderungen der Medienbildung und -erziehung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Soziale Ungleichheit im Umgang mit Medien",
+                "Mediengewalt und Medienabhängigkeit",
+                "Medienbildung und erforderliche Kompetenzen",
+                "Medienpädagogische Konzepte für aktuelle Herausforderungen"
+            ],
+            "ziele": [
+                3,
+                4,
+                10
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Bildung, soziale Ungleichheit und gesundheitliche Herausforderungen der Mediennutzung sind in Inhalten und Qualifikationszielen verankert. Medienbildung bildet den Kern, die Betrachtung bleibt fachbezogen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Soziale Ungleichheit im Umgang mit Medien"
+                ],
+                "andock_qualifikationsziele": [
+                    "passende handlungsorientierte medienpädagogische Konzepte entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Entwicklung medienpädagogischer Konzepte wird um gleichberechtigte Teilhabe und den Abbau von Zugangsbarrieren ergänzt. Das Qualifikationsziel erweitert sich um diese Kriterien; soziale Ungleichheit und Inklusion gehören zum Fachgegenstand der Medienbildung.",
+                "ziele": [
+                    4,
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

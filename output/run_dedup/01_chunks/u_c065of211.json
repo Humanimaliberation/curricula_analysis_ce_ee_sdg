@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_df4b3be2b002",
+    "modulbezeichnung": "Einführung in die Programmierung",
+    "inhalte": "Einführung in die Python-Programmierung: Ausführen von Python-Code in interaktiven Sitzungen, über die Befehlszeile und in Jupyter Notebooks; Datentypen und Operationen, Bezeichner, skalare und sequenzielle Datentypen, Kontrollfluss und String-Manipulation. Funktionen: Argumente, Rückgabewerte und Rekursion. Ein-/Ausgabe: Standardausgabe und Dateien. Modularisierung: Module, Pakete und Standardbibliothek. Nicht-imperative Programmierparadigmen: Objektorientierung mit Klassen, Objekten, Attributen, Methoden und Vererbung; funktionale Programmierung mit Lambda-Funktionen und Funktionen höherer Ordnung; aspektorientierte Programmierung mit Dekoratoren. Programmierstil: Ausnahmebehandlung, Testen, effiziente Programmierung und Benchmarking. Ausgewählte Pakete der Standardbibliothek: Systemzugriffe (os, sys, subprocess), Mathematik und Statistik (math, random), Daten und I/O einschließlich JSON, CSV und Objektserialisierung (json, csv, pickle, io) sowie Webzugriffe und Web-Services (http, urllib, socket).",
+    "qualifikationsziele": "Die Studierenden erwerben Grundlagen der Programmierung mit Python und lernen, reale Probleme mit prozeduralen, objektorientierten und in begrenztem Umfang funktionalen Ansätzen zu lösen. Sie können kleine bis mittelgroße Python-Programme entwickeln und debuggen, bestehenden Code analysieren und verbessern, Datenstrukturen effektiv nutzen sowie grundlegende Algorithmen implementieren. Sie verstehen Funktionen und Klassen zur Förderung von Modularität und Wiederverwendbarkeit, erweitern Programme mit Modulen der Python-Standardbibliothek und erwerben Grundlagen von Entwurfsmustern, professionellen Programmiertechniken und gutem Programmierstil."
+  },
+  {
+    "modul_id": "m_daee29959750",
+    "modulbezeichnung": "Rechnerarchitektur",
+    "inhalte": "Aufbau von Computersystemen; Grundlagen der Digitaltechnik; Befehlssätze; Mikroarchitektur; Speicherhierarchie; Leistungsbewertung; moderne Prozessorarchitekturen.",
+    "qualifikationsziele": "Die Studierenden erhalten einen Einblick in die Technologie und Architektur moderner Computersysteme. Sie können den Aufbau eines Rechners beschreiben und das Zusammenwirken von Hardware und Software erklären. Sie kennen die Grundprinzipien von Befehlssätzen und können kleine Assemblerprogramme für einen bekannten Befehlssatz entwickeln. Sie können Elemente der Prozessorarchitektur auf Mikroarchitekturebene benennen und Methoden zur Leistungsbewertung von Prozessoren einsetzen."
+  },
+  {
+    "modul_id": "m_1cefc7fae3ba",
+    "modulbezeichnung": "Programmierpraktikum (Einführung in das projektorientierte Arbeiten)",
+    "inhalte": "Clean Code und Designprinzipien für effizient wartbaren Programmcode, Vermeidung typischer Fallstricke; Versionsverwaltung und Softwareentwicklungsumgebung, Einführung in Entwicklungs- und Versionsverwaltungswerkzeuge; Arbeit an vorgegebenen, strukturierten Programmierprojekten in Kleingruppen; systematische Fehlersuche und Unittests; Profiling-Tools; Dokumentation und Reporting einschließlich Tools; Einführung in Prozesse und Tools für Continuous Integration / Continuous Delivery.",
+    "qualifikationsziele": "Die Studierenden kennen gängige Werkzeuge der Softwareentwicklung und Versionsverwaltung und können diese für die eigene Programmiertätigkeit und die projektorientierte Zusammenarbeit in Kleingruppen produktiv einsetzen. Sie kennen Designprinzipien für Clean Code und wenden diese praktisch an. Für vorgegebene Programmieraufgaben moderater Komplexität können sie die Zerlegung in Teilaufgaben vornehmen, die zeitliche und organisatorische Zusammenarbeit in der Kleingruppe selbständig planen und mit den Lehrenden abstimmen. Sie können den Arbeitsfortschritt selbständig dokumentieren und berichten bzw. vorstellen und nutzen dafür gängige Methoden und Tools. Sie können Programme automatisiert testen und aussagekräftige Fehlerberichte erstellen. Sie kennen die Grundlagen und grundlegende Werkzeuge von Continuous Integration / Continuous Delivery."
+  },
+  {
+    "modul_id": "m_9d9c52880045",
+    "modulbezeichnung": "Grundlagen der Informatik 2",
+    "inhalte": "Algorithmen und einfache Analyse hinsichtlich Korrektheit, Terminierung und numerischer Stabilität; Einführung in O-Notation, Laufzeitklassen und einfache Abschätzungen; Funktionen erkennen und visualisieren, logisches Schließen; Graphalgorithmen und -visualisierung in Python; Sortieralgorithmen; Datenaufbereitung, -analyse und Visualisierung einschließlich Geodaten und Zeitreihen; Patternmatching.",
+    "qualifikationsziele": "Elementare Methoden zum Entwurf und zur Analyse von Algorithmen kennen und anwenden; Daten aus unterschiedlichen Quellen einlesen, bereinigen, transformieren und adressatengerecht visualisieren; reguläre Ausdrücke verstehen, erzeugen und für Patternmatching anwenden; Besprechungen mit anderen Studierenden und Lehrpersonen eigenständig planen, initiieren und durchführen. Kompetenzen: algorithmisches Denken, Methodenkompetenz, Analyse- und Synthesefähigkeit, effiziente Steuerung und Reflexion des eigenen Lernprozesses, Mitarbeit in und Steuerung von Gruppenprozessen sowie reflektierter und kommentierter Einsatz von KI-Tools."
+  },
+  {
+    "modul_id": "m_0d26ff45008b",
+    "modulbezeichnung": "Mathematik 2",
+    "inhalte": "Vektoren und Verknüpfungen von Vektoren; Vektorrechnung im 2- und 3-dimensionalen Raum; Matrizen und Determinanten; Lösung linearer Gleichungssysteme; Eigenwerte und Eigenvektoren; Wahrscheinlichkeitsrechnung; Grundlagen der Statistik.",
+    "qualifikationsziele": "Das Modul legt die Grundlagen der Linearen Algebra und gibt eine Einführung in die Kombinatorik und die Grundlagen der Statistik. Die Studierenden sollen ein Verständnis für die grundlegenden Prinzipien der Linearen Algebra, Wahrscheinlichkeitsrechnung und Statistik entwickeln und die Grundbegriffe und -techniken sicher beherrschen. Darüber hinaus sollen sie die mathematische Arbeitsweise an konkreten Fragestellungen erlernen, mathematische Intuition entwickeln und die Entwicklung der Linearen Algebra, Wahrscheinlichkeitsrechnung und Statistik exemplarisch an zentralen Begriffen nachvollziehen."
+  },
+  {
+    "modul_id": "m_d80b541b8e0a",
+    "modulbezeichnung": "Objektorientierte Programmierung",
+    "inhalte": "Systematische Einführung in die objektorientierte Programmierung mit Java und Verbindung theoretischer Grundlagen mit praktischer Anwendung: grundlegende Syntax und Sprachkonstrukte, Variablen, Datentypen, Operatoren, Kontrollstrukturen, Methoden und Sichtbarkeiten; Klassen und Objekte, Konstruktoren, Vererbung, Interfaces, Polymorphie, abstrakte Klassen, Packages und Entwurf grundlegender Klassenhierarchien; ausgewählte Java-Bibliotheken, Collections Framework, Exception Handling, Ein- und Ausgabe, Utility-Klassen und Einführung in Generics; Grundlagen der Softwareentwicklung mit moderner IDE, Debugging, einfachen Tests und Build-Prozessen. Die Inhaltsbeschreibung im Auszug endet unvollständig bei „grundlegende Prinzipien guter“.",
+    "qualifikationsziele": "Nach erfolgreichem Abschluss können die Studierenden grundlegende Probleme der Softwareentwicklung analysieren und geeignete objektorientierte Lösungsansätze entwickeln; Programme in Java strukturiert entwerfen, umsetzen und testen; zentrale Konzepte der Objektorientierung sicher anwenden und auf neue Problemstellungen übertragen; ausgewählte Bibliotheken der Java Standard Edition zielgerichtet einsetzen; Entwicklungswerkzeuge wie IDE, Debugger und Versionsverwaltung kompetent nutzen; im Praktikum in Kleingruppen effektiv zusammenarbeiten und Feedback in die eigene Lösungsgestaltung integrieren."
+  },
+  {
+    "modul_id": "m_48baa138603a",
+    "modulbezeichnung": "Datenbanken 1",
+    "inhalte": "Einführung in die Datenmodellierung; Normalisierung; prinzipieller Aufbau einer relationalen Datenbank; kurze Einführung ins Relationenmodell; Vorgehensmodell zur Herleitung einer Datenbankstruktur; Einführung in SQL, insbesondere Tabellenstrukturanweisungen, Abfragen einzelner Tabellen, einfache Verbundanweisungen und Anzeigeaufbereitungen; Einbindung von SQL in Programmierumgebungen über standardisierte Schnittstellen.",
+    "qualifikationsziele": "Vertiefte Kenntnisse in der Datenmodellierung, der Nutzung der Structured Query Language (SQL) vorwiegend auf eine Tabelle und dem Zusammenwirken mit Programmiersprachen."
+  },
+  {
+    "modul_id": "m_89879fac6eeb",
+    "modulbezeichnung": "Grundlagen der Betriebssysteme",
+    "inhalte": "Einführung in C und x86_64-Assembler; Prozesse und Threads; Geräte und Interrupts; Scheduling-Verfahren; Synchronisation und Deadlocks; Speicherverwaltung.",
+    "qualifikationsziele": "Die Studierenden kennen die Kernfunktionen eines Betriebssystems und verstehen, wie Anwendungen durch das Betriebssystem von der Hardware ferngehalten werden. Sie erkennen Abstraktion und Virtualisierung als wesentliche Mechanismen für stabiles Multitasking. Sie können kleine Anwendungen in C schreiben, um parallele Programmausführung mit mehreren Prozessen oder Threads sowie Synchronisation zu testen. Aufgrund ihres vertieften Verständnisses der Betriebssystemabläufe achten sie bei der Softwareentwicklung auf eine günstige Nutzung der Rechnerressourcen."
+  },
+  {
+    "modul_id": "m_ddab9f053878",
+    "modulbezeichnung": "Grundlagen der Informatik 3",
+    "inhalte": "Fortgeschrittene Datenstrukturen; verkettete Listen und Suchbäume einschließlich Struktur- und Laufzeitanalyse; Hashing und Hashfunktionen; schneller Multiplikationsalgorithmus nach Karazuba; Vertiefung zu Profiling, Laufzeitanalyse und O-Notation; Verarbeitung großer Datenmengen und praxisbezogener Echtdaten, z. B. Geodaten und Klimadaten.",
+    "qualifikationsziele": "Fortgeschrittene Datenstrukturen kennen, einsetzen und anhand ihrer Eigenschaften analysieren; Methoden für Entwurf und Analyse von Algorithmen kennen und anwenden; exemplarische Algorithmen für grundlegende Probleme der Informatik kennen und verstehen; geeignete Datenstrukturen für typische Einsatzszenarien auswählen und das Zusammenspiel von Algorithmen und Computertechnik verstehen; fachliches Feedback zu Lösungsansätzen erarbeiten und geben; Besprechungen mit Studierenden und Lehrpersonen eigenständig planen, initiieren und durchführen. Kompetenzen: algorithmisches Denken, Methodenkompetenz, Analysefähigkeit, Synthesefähigkeit und Geben von fachlichem Feedback."
+  },
+  {
+    "modul_id": "m_439b62c06493",
+    "modulbezeichnung": "Rechnernetze",
+    "inhalte": "Aktive Komponenten, strukturierte Verkabelung, Analysewerkzeuge; Ethernet: Standards, Topologie, Signalübertragung, Ethernetrahmen; Vermittlungsschicht: IPv4, IPv6, IP-Subnetting, Routing, ARP, RARP, ICMP; Transportschicht: UDP, TCP; Anwendungsprotokolle und Dienste: HTTP, FTP, SMTP, POP3, IMAP, RARP, BootP, DHCP, Netbios, DNS, WINS; Firewall: Architekturen, DMZ, Paketfilter, Content Filter; WLAN: Standards, Komponenten, Protokolle; Multimediaanwendungen: VoIP sowie Audio- und Video-Streaming; virtuelle private Netze: L2TP, IPSec, SSL; Netzwerkmanagement: SNMP, MIB.",
+    "qualifikationsziele": "Theoretische und praktische Kompetenzen zur bedarfsgerechten Planung und Weiterentwicklung sowie zum Betrieb der Netzwerkinfrastruktur eines Unternehmens. Kenntnisse praxisrelevanter Techniken und Protokolle zur Realisierung von Rechnernetzen mit Schwerpunkt auf der Internet-Protokoll-Familie; Methoden und Protokolle für sichere Kommunikation und die Übermittlung multimedialer Inhalte. Modellierung von Netzwerken mit dem TCP/IP- und dem OSI-Modell."
+  }
+]

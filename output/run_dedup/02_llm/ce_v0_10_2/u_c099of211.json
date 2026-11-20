@@ -1,0 +1,317 @@
+[
+    {
+        "modul_id": "m_6110c2d5899e",
+        "modulbezeichnung": "Höhere Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine R-Strategie. Mathematische Verfahren bilden den Modulgegenstand, aber keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die mathematischen Verfahren und Signalbeispiele sind nicht auf elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_229bd7932853",
+        "modulbezeichnung": "Angewandte Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine R-Strategie. Statistische Methoden für biologische Prüfungen und technische Prozesse bilden keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die statistischen Methoden und technischen Prozesse sind nicht auf elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e4540a7342b5",
+        "modulbezeichnung": "Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine R-Strategie. Messsignalverarbeitung bildet den Modulgegenstand, jedoch ohne CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Eigenschaften von Messgeräten und Messsignalen",
+                "Verarbeitung von Messsignalen mit Filtern und Abtastung",
+                "Fouriertransformation, Modulation und Digitalisierung von Signalen"
+            ],
+            "fachgebiete": [
+                7,
+                8
+            ],
+            "begruendung": "Signalverarbeitung und Messsignale sind in Inhalten und Zielen als eigener Lerngegenstand verankert. Sie prägen das Modul, ohne weitere fachübergreifende Perspektiven.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6c9458ea4bae",
+        "modulbezeichnung": "Business Intelligence",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte nennen BI-Anwendungen für aseptische Produktionsdaten, aber keine R-Strategie. Die Qualifikationsziele sind am Ende unvollständig; ein CE-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "BI und Datenarchitekturen sind allgemein beschrieben; das Beispiel aseptischer Produktionsdaten weist keinen E&E-Bezug auf. Die Ziele sind am Ende unvollständig.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7a15d06d9eff",
+        "modulbezeichnung": "Corporate Entrepreneurship",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Unternehmerische Kultur als Voraussetzung für wirtschaftlichen Erfolg und Nachhaltigkeit"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird in den Inhalten allgemein genannt, ohne Bezug zu einer R-Strategie; ein CE-Aspekt ist nicht in den Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Geschäftsmodell bezieht sich auf eine technologische Lösung, aber nicht auf elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_868c149cd4e4",
+        "modulbezeichnung": "Life Science Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialauswahl und Fertigungsverfahren werden nach biologischen, technischen und fertigungstechnischen Anforderungen behandelt, nicht nach Kreislaufkriterien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medizintechnische Materialien und Herstellungsverfahren sind genannt, jedoch ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Komponenten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_084010d848fa",
+        "modulbezeichnung": "Prozessintensivierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Prozessintegration zur Verringerung von Abfall und Emissionen",
+                "Prozesskonzepte hinsichtlich Ressourceneinsatz bewerten",
+                "Lean-Methoden zur Vermeidung von Verschwendung einsetzen"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Abfallverringerung und Ressourceneinsatz sind in Inhalten und Zielen verankert und als Prozessoptimierungskompetenz ausgewiesen. Sie prägen das Modul mit, bilden aber nicht dessen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "zur Effizienzsteigerung und Verringerung von Abfall und Emissionen"
+                ],
+                "andock_qualifikationsziele": [
+                    "hinsichtlich Effizienz, Produktqualität und Ressourceneinsatz bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Prozessintegration um die gezielte Bewertung von Materialeinsatz und Abfallvermeidung; andere Aspekte des Inhaltspunkts können dafür umgewichtet werden. Erweitere das Bewertungsziel um Materialeffizienz und die Verringerung von Prozessabfällen, fachlich gestützt durch die ausdrücklich behandelte Prozessoptimierung und Ressourceneinsatzbewertung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Prozessoptimierung bezieht sich auf biotechnologische Produktionsprozesse und Bioreaktoren, nicht auf die E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_18d30c2072d2",
+        "modulbezeichnung": "Medical Device Technologies",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffe werden nach Eigenschaften, Korrosionsverhalten und medizinischer Eignung ausgewählt; Kreislaufstrategien sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Modul behandelt metallische Werkstoffe für medizinische Anwendungen und Komponenten, ohne Bezug zu elektrotechnischen oder elektronischen Komponenten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_be483b3835b0",
+        "modulbezeichnung": "Projektarbeit zur Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die individuellen Projektgegenstände sind nicht festgelegt; verbindliche Vorgaben enthalten keinen CE-Bezug.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die individuellen Projektgegenstände sind nicht festgelegt; verbindliche Vorgaben enthalten keinen E&E-Bezug.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1b8f8f413f22",
+        "modulbezeichnung": "Aseptic Production",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Reinigung, Desinfektion und Reinraumbetrieb werden unter Hygiene- und Qualitätsanforderungen behandelt, nicht als Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Aseptische Produktionsprozesse und Reinraumtechnik sind beschrieben, aber nicht mit elektrotechnischen oder elektronischen Produkten oder Prozessen verknüpft.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

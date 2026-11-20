@@ -1,0 +1,352 @@
+[
+    {
+        "modul_id": "m_62d9b579497b",
+        "modulbezeichnung": "Biosignale und ihre Verarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Signalverarbeitung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Signalakquisition und Digitalisierung",
+                "digitale Filter",
+                "Signalverarbeitung im Zeit- und Frequenzbereich",
+                "EKG-Anwendungsbeispiel"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung ist in Inhalten und Zielen verankert und prägt das Modul; EKG bleibt Anwendungsbeispiel. Ein konkreter Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgeführt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e1baf70afbed",
+        "modulbezeichnung": "Elektronische Prothesen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Prothesentechnik und Patientennutzen werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Systemkomponenten mit Kommunikation und Regelung",
+                "Mensch-Maschine-Schnittstellen",
+                "Anforderungen an intelligente Prothesen"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Prothesentechnik und ihre technischen Möglichkeiten stehen in Inhalten und Zielen im Mittelpunkt; Kommunikation und Regelung sind fachliche Aspekte. Die Betrachtung verbindet Technik mit therapeutischen und moralischen Fragen.",
+            "bezug": 5,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8c25d2e7e9d5",
+        "modulbezeichnung": "Medizinische Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Medizinische Schaltungen und Bauelemente werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schaltungen zur Blutdruckmessung, EKG-Messung, Pulsoximetrie"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie entwerfen ein Schaltungsdesign und setzen dieses in ein Layout um."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Schaltungs- und Layoutentwicklung kann um Reparatur- und Demontagegerechtigkeit sowie die Rückgewinnung von Materialien ergänzt und dafür innerhalb des Inhaltspunkts umgewichtet werden. Das Qualifikationsziel wird um diese Gestaltungskriterien erweitert; sie gehören zum fachlichen Kanon der Elektronikentwicklung.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterbauelemente",
+                "Schaltungen zur Blutdruckmessung, EKG-Messung, Pulsoximetrie",
+                "Herzschrittmacher",
+                "Defibrillator",
+                "Schaltungsdesign und Layout"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                7,
+                8
+            ],
+            "begruendung": "Bauelemente, medizinische Schaltungen und deren Entwicklung sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Die Anwendung ist auf Medizintechnik ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b9b085b478bd",
+        "modulbezeichnung": "Neuronale Netze",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln neuronale Netze und Anwendungen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln neuronale Netze allgemein, ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_26b206a46a52",
+        "modulbezeichnung": "Auslegung mechatronischer Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialeigenschaften und Systemauslegung werden behandelt, aber kein sparsamer Ressourceneinsatz oder anderer Kreislaufaspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurfsmethoden"
+                ],
+                "andock_qualifikationsziele": [
+                    "typischen Frage- und Aufgabenstellungen rund um die Auslegung mechatronischer Systeme anwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Entwurfsmethoden können um langlebige sowie reparatur- und demontagegerechte Gestaltung ergänzt und dafür innerhalb des Inhaltspunkts umgewichtet werden. Das Qualifikationsziel wird um diese Gestaltungskriterien erweitert; sie gehören zum fachlichen Kanon der Systemauslegung.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zusammenwirken von Elektrotechnik, Maschinenbau und Informationstechnik",
+                "Auslegung mechatronischer Systeme"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnik wird als Teil der Mechatronik genannt, aber kein konkretes E&E-Fachgebiet oder Produkt wird behandelt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f8141b3ce41a",
+        "modulbezeichnung": "Ausfallsichere Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fehlertoleranz und Systembewertung werden behandelt, aber kein Aspekt der Kreislaufwirtschaft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Systemzuverlässigkeit und Fehlertoleranz werden allgemein behandelt, ohne dokumentierten E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a5ad16d61b21",
+        "modulbezeichnung": "Betriebssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Betriebssysteme und technische Anwendungen werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Betriebssysteme und technische Anwendungen werden allgemein behandelt, ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_22fffe42162b",
+        "modulbezeichnung": "Echtzeitsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Echtzeitprogrammierung und Betriebssysteme werden behandelt, aber kein Aspekt der Kreislaufwirtschaft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Echtzeitanwendungen und freeRTOS werden behandelt, ohne dokumentierten Bezug zu elektronischer Hardware oder E&E-Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e6ec9e1fdd54",
+        "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Hardwareentwurf und programmierbare Bausteine werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurf von Schaltnetzen und Schaltwerken mit VHDL",
+                "PLDs, CPLDs, FPGAs, ASICs",
+                "Hardwareentwicklung und Verifikation"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Entwurf und Umsetzung programmierbarer Logik sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_90b51ea1579b",
+        "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "IoT-Anwendungen und vernetzte Systeme werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "IoT-Plattformen (Hardware/Software)",
+                "eingebettete Sensornetze",
+                "Cyber-Physikalische Systeme",
+                "Kommunikationsprotokolle und Standards"
+            ],
+            "fachgebiete": [
+                7,
+                12
+            ],
+            "begruendung": "IoT-Plattformen, eingebettete Sensornetze und Kommunikation sind in Inhalten und Zielen verankert. Sie bilden einen Modulschwerpunkt, aber neben allgemeinen verteilten Systemen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    }
+]

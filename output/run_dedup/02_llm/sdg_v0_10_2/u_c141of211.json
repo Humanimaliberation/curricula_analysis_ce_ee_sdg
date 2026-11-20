@@ -1,0 +1,250 @@
+[
+    {
+        "modul_id": "m_a6f673e2c076",
+        "modulbezeichnung": "Rechnerorganisation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Prozessoraufbau, Beschleunigung und effizienter Softwareeinsatz behandeln keinen SDG-Gegenstand. Inhalte und Qualifikationsziele weisen keinen SDG-Bezug aus.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f918c71080b1",
+        "modulbezeichnung": "Software Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Lern- und Arbeitsprozesse eigenständig und nachhaltig gestalten"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die nachhaltige Gestaltung von Lern- und Arbeitsprozessen wird allgemein genannt, ohne den Gegenstand eines bestimmten SDGs zu behandeln.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Softwarearchitekturen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Im Abschnitt zu Softwarearchitekturen werden Energie- und Ressourcenbedarf als Qualitätskriterien für Architekturentscheidungen ergänzt; andere Aspekte werden dafür umgewichtet. Energieeffizienz und Ressourceneinsatz sind anerkannte Aspekte des Softwareentwurfs.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_7c41658126f0",
+        "modulbezeichnung": "Softwareprojekt",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Projektthemen werden individuell bestimmt; verbindliche Vorgaben zu SDG-Gegenständen oder deren Bewertung sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d992d3c76f10",
+        "modulbezeichnung": "Stochastik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Wahrscheinlichkeitsrechnung und statistische Methoden werden allgemein behandelt; ein SDG-Gegenstand ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_837f7eb1ffca",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Qualifikationsziele betreffen Sprachfertigkeiten und technische Kommunikation; ein SDG-Gegenstand ist nicht dokumentiert. Inhalte sind nicht angegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_61a2ea966bf5",
+        "modulbezeichnung": "Energieeffiziente Integrierte Schaltungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Verlustleistung auf verschiedenen Hierarchieebenen senken",
+                "Verlustleistung von Schaltungen optimieren",
+                "Energieeffiziente integrierte Schaltungen entwerfen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz und die Senkung der Verlustleistung sind in Inhalten und Qualifikationszielen verankert und prägen den Modulgegenstand; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6c881595f213",
+        "modulbezeichnung": "Ethisches Hacking",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Hackerparagraph und ethische, rechtliche Verantwortung"
+            ],
+            "ziele": [
+                16
+            ],
+            "kompetenzfelder": [
+                6,
+                7
+            ],
+            "begruendung": "Rechtliche und ethische Verantwortung wird in den Qualifikationszielen ausdrücklich behandelt, ist aber in den Inhalten nicht verankert.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f0ff0b95b337",
+        "modulbezeichnung": "Fast Data: Verarbeitung von Ereignisströmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Patient Monitoring als Anwendungsbeispiel"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Patient Monitoring wird lediglich als Anwendungsbeispiel genannt; Gesundheit ist kein eigener Lerngegenstand und in den Qualifikationszielen nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9acd0b99aac9",
+        "modulbezeichnung": "Kompetitive Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmiermethoden, Algorithmen und Optimierungsverfahren werden ohne Bezug zu einem SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_cbcbfe2459f9",
+        "modulbezeichnung": "Kryptographie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kryptographische Schutzziele und Verfahren werden behandelt, ohne einen bestimmten SDG-Gegenstand wie Rechte oder Institutionen ausdrücklich zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

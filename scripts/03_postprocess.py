@@ -25,6 +25,17 @@ Gebrauch:
   python scripts/03_postprocess.py -i <Modullisten-Ordner> -d <LLM-Daten-Ordner> -o <Output-Ordner>
   python scripts/03_postprocess.py -i <Modullisten-Ordner> -d <LLM-Daten-Ordner1> <LLM-Daten-Ordner2> -o <Output-Ordner>
 
+Modulindex und Deduplizierung (siehe _modulindex.py):
+  Jedes Modul erhält `inhalt_id` (Inhaltskennung), `verwendungen` (alle Modulhandbücher mit
+  demselben Inhalt) und ggf. `variante`; der Index steht unter <Output>/_modulindex/.
+  Ohne --dedup werden die Ergebnisse wie bisher je Modulhandbuch zugeordnet (über die
+  Position, abgesichert durch `modul_id`). Mit --dedup (Chunks u_c<n>of<N>.json aus
+  01_preprocess.py --dedup; wird auch selbsttätig erkannt) gilt das Ergebnis einer
+  Bewertungseinheit für alle ihre Verwendungen; Dateien eines geteilten Modulhandbuchs
+  (Dokument-Alias) erhalten die Module der Quelldatei, vermerkt in `modulindex.dokument_quelle`.
+  Module ohne Inhalte und Qualifikationsziele werden dann nicht bewertet und tragen
+  `bewertbarkeit` "ohne_beschreibung".
+
 Für eine vollständige Liste der verfügbaren Optionen siehe die Hilfe:
   python scripts/03_postprocess.py -h
 """
@@ -33,10 +44,12 @@ import os
 import json
 import csv
 import re
+import copy
 import argparse
 
 from _common import (PERSONEN_FELDER, PROMPT_LOG_NAME, REPO_ROOT, collect_input_paths, load_prompt_log,
                      long_path)
+import _modulindex as mi
 
 # 29.09.26: (Matthias) v0.2 - Neuentwurf: Chunks werden über modules/*.json
 # wiedergefunden, mit den beim Preprocessing entfernten Metadaten
@@ -51,6 +64,9 @@ from _common import (PERSONEN_FELDER, PROMPT_LOG_NAME, REPO_ROOT, collect_input_
 # 19.11.26: (Claude) v0.8 - --ohne-personen; Prompts der Stufen (Datei, SHA-256, Text, Modell) nach <Output>/_prompts.json
 # 19.11.26: (Claude) v0.7 - Bewertete Chunks ohne Modell-Präfix ("<Name>_c<n>of<N>.json", je Prompt und Modell
 #           ein -d-Ordner): Zuordnung zum Modulhandbuch über exakte Gleichheit des Basisnamens
+# 19.11.26: (Claude) v0.9 - Modulindex: inhalt_id, verwendungen, variante je Modul, <Output>/_modulindex/;
+#           Modus --dedup (Ergebnis je Bewertungseinheit auf alle Verwendungen verteilen, Dokument-Aliase);
+#           Prüfung modul_id gegen inhalt_id; "modul_id" wird nicht in die Ergebnisse übernommen
 
 # ============================================================
 # EINSTELLUNGEN
@@ -64,6 +80,11 @@ DIR_MERGED_CHUNKS = "_merged_chunks"  # Unterordner von -o für --keep-merged-ch
 # Dateinamen der bewerteten Chunks, z.B. "cid_256_doc_d01_c01of11.json"
 # (Chunk-Nummer mit führenden Nullen, siehe chunk_suffix() in 01_preprocess.py)
 MUSTER_LLM_CHUNK = re.compile(r"^(.+)_c(\d+)of(\d+)\.json$")
+
+DEDUP_BASISNAME = "u"  # Chunks aus 01_preprocess.py --dedup: u_c<n>of<N>.json
+
+# Felder der Modellausgabe, die nicht ins Ergebnis übernommen werden (technische Kennung)
+NICHT_UEBERNEHMEN = {"modul_id"}
 
 # ============================================================
 # KOMMANDOZEILENARGUMENTE
@@ -98,6 +119,12 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Zusätzlich die wieder zusammengefügten (aber noch nicht angereicherten) Chunks "
              f"je Stufe unter <output>/{DIR_MERGED_CHUNKS}/<Stufe>/ speichern.",
+    )
+    parser.add_argument(
+        "--dedup",
+        action="store_true",
+        help="Ergebnisse je Bewertungseinheit (Chunks u_c<n>of<N>.json aus 01_preprocess.py --dedup) auf "
+             "alle Verwendungen verteilen; wird auch selbsttätig erkannt, wenn solche Chunks vorliegen.",
     )
     parser.add_argument(
         "--ohne-personen",
@@ -292,22 +319,6 @@ def erzeuge_code_spalten(feldname, code_dict, wert):
     spalten[f"{feldname}._unbekannt"] = "; ".join(unbekannte)
 
     return spalten
-
-
-# ============================================================
-# MODULHANDBÜCHER AUS modules/ ERMITTELN
-# ============================================================
-
-def finde_modulhandbuecher(module_files):
-    """
-    Nimmt eine bereits aufgelöste Liste von Modulliste-JSON-Dateien (siehe
-    collect_input_paths()) und liefert für jede Datei das Paar
-    (modulhandbuch_name, dateipfad). Der Modulhandbuchname ist der Dateiname
-    ohne ".json" (z.B. "cid_256_doc_d01"); das gilt für Modullisten aus
-    modules/selection/ ebenso wie für Ergebnisse eines früheren Laufs.
-    """
-
-    return [(os.path.splitext(os.path.basename(fp))[0], str(fp)) for fp in module_files]
 
 
 # ============================================================
@@ -545,11 +556,15 @@ def fuege_metadaten_hinzu(original_module, bewertete_module):
 
         neues_modul = dict(original) if isinstance(original, dict) else {}
 
-        if isinstance(bewertet, dict):
+        if bewertet is None:
+
+            pass  # keine Bewertung in dieser Stufe (fehlt, im Aufrufer gemeldet)
+
+        elif isinstance(bewertet, dict):
 
             for schluessel, wert in bewertet.items():
 
-                if schluessel not in neues_modul:
+                if schluessel not in neues_modul and schluessel not in NICHT_UEBERNEHMEN:
                     neues_modul[schluessel] = wert
 
         else:
@@ -681,6 +696,77 @@ def erstelle_csv(csv_datei, module_liste):
 
 
 # ============================================================
+# MODULINDEX UND DEDUPLIZIERTE ERGEBNISSE
+# ============================================================
+
+def lade_dedup_ergebnisse(dir_llm_data, alle_llm_chunks, index=None):
+    """
+    Liest die bewerteten Chunks u_c<n>of<N>.json eines -d-Ordners und liefert
+    ({inhalt_id: Ergebnis}, Kennzahlen). Ergebnisse ohne modul_id werden gemeldet und
+    übergangen (02 setzt die Kennung bei allen neuen Läufen). Mit index wird zusätzlich
+    geprüft, ob die Modulbezeichnung des Ergebnisses zur Bewertungseinheit passt.
+    """
+    ergebnisse, ohne_id, doppelt, gesamtzahlen, dateien = {}, 0, 0, set(), 0
+    titel_abweichend, unbekannt = [], 0
+    for basisname, _nr, gesamtzahl, dateiname in alle_llm_chunks:
+        if basisname != DEDUP_BASISNAME:
+            continue
+        dateien += 1
+        gesamtzahlen.add(gesamtzahl)
+        daten = lese_json_datei(os.path.join(dir_llm_data, dateiname))
+        if not isinstance(daten, list):
+            print(f"  WARNUNG: {dateiname} enthält keine Liste, wird ignoriert.")
+            continue
+        for eintrag in daten:
+            kennung = eintrag.get("modul_id") if isinstance(eintrag, dict) else None
+            if not kennung:
+                ohne_id += 1
+                continue
+            if kennung in ergebnisse:
+                doppelt += 1
+            ergebnisse[kennung] = eintrag
+            if index is not None:
+                einheit = index["module"].get(kennung)
+                if einheit is None:
+                    unbekannt += 1
+                elif mi.normalisiere(eintrag.get("modulbezeichnung")) != mi.normalisiere(einheit["modulbezeichnung"]):
+                    titel_abweichend.append(f"{dateiname}: {kennung} '{eintrag.get('modulbezeichnung')}' "
+                                            f"statt '{einheit['modulbezeichnung']}'")
+    if titel_abweichend:
+        print(f"  WARNUNG: [{dir_llm_data}] {len(titel_abweichend)} Ergebnis(se), deren Modulbezeichnung nicht zur "
+              "modul_id passt (Zuordnung prüfen), z.B.:")
+        for text in titel_abweichend[:5]:
+            print(f"    {text}")
+    if unbekannt:
+        print(f"  WARNUNG: [{dir_llm_data}] {unbekannt} Ergebnis(se) mit modul_id, die in der Modulauswahl nicht "
+              "vorkommt (Auswahl seit Schritt 1 geändert?)")
+    return ergebnisse, {"chunks": dateien, "gesamtzahlen": sorted(gesamtzahlen), "ohne_id": ohne_id, "doppelt": doppelt}
+
+
+def pruefe_modul_ids(bewertete_module, erwartete_ids):
+    """Legacy-Modus: meldet Ergebnisse, deren modul_id nicht zur inhalt_id an derselben Position passt."""
+    abweichend = 0
+    for bewertet, kennung in zip(bewertete_module, erwartete_ids):
+        mid = bewertet.get("modul_id") if isinstance(bewertet, dict) else None
+        if mid and kennung and mid != kennung:
+            abweichend += 1
+    if abweichend:
+        print(f"  WARNUNG: {abweichend} Ergebnis(se) mit abweichender modul_id (Modulliste seit Schritt 1 geändert?)")
+
+
+def ergaenze_index_felder(module, ids, index):
+    """Schreibt inhalt_id, verwendungen (alle Modulhandbücher mit demselben Inhalt) und variante je Modul."""
+    eintraege = index["module"]
+    for modul, kennung in zip(module, ids):
+        if not isinstance(modul, dict) or kennung is None:
+            continue
+        e = eintraege[kennung]
+        modul["inhalt_id"] = kennung
+        modul["verwendungen"] = list(e["mhb_dateien"])
+        modul["variante"] = e["variante"]
+
+
+# ============================================================
 # HAUPTPROGRAMM
 # ============================================================
 
@@ -750,65 +836,129 @@ def main():
     if args.ohne_personen:
         print(f"Personen:       entfernt ({', '.join(PERSONEN_FELDER)})")
 
-    handbuecher = finde_modulhandbuecher(module_files)
+    dateien, lese_meldungen = mi.lade_modullisten(module_files)
+    for text in lese_meldungen:
+        print(f"WARNUNG: {text}")
     chunks_je_stufe = [indiziere_llm_chunks(d) for d in args.data]
 
+    # Modus: --dedup oder selbsttätig, sobald deduplizierte Chunks vorliegen
+    hat_dedup = [any(c[0] == DEDUP_BASISNAME for c in chunks) for chunks in chunks_je_stufe]
+    dedup = args.dedup or any(hat_dedup)
+    if dedup and not args.dedup:
+        print("Hinweis:        deduplizierte Chunks gefunden, Modus --dedup")
+    for d, hd, chunks in zip(args.data, hat_dedup, chunks_je_stufe):
+        if dedup and not hd and chunks:
+            print(f"WARNUNG: {d} enthält nur Chunks je Modulhandbuch; im Modus --dedup wird diese Stufe übersprungen")
+        if hd and any(c[0] != DEDUP_BASISNAME for c in chunks):
+            print(f"WARNUNG: {d} enthält Chunks beider Modi; verwendet werden die deduplizierten")
+
+    aliase, alias_meldungen = mi.dokument_aliase(dateien) if dedup else ({}, [])
+    index = mi.baue_index(dateien, aliase)
+    nach_stamm = {d["stamm"]: d for d in dateien}
+
     print()
-    print(f"Gefundene Modulhandbücher: {len(handbuecher)}")
+    print(f"Modus:          {'--dedup (je Bewertungseinheit)' if dedup else 'je Modulhandbuch'}")
+    print(f"Gefundene Modulhandbücher: {len(dateien)}")
     for dir_llm_data, alle_llm_chunks in zip(args.data, chunks_je_stufe):
         print(f"Gefundene Chunk-Dateien in '{dir_llm_data}': {len(alle_llm_chunks)}")
+    for stamm, quelle in sorted(index["aliase"].items()):
+        print(f"Dokument-Alias: {stamm} -> Module aus {quelle}")
+    for text in alias_meldungen:
+        print(f"WARNUNG: {text}")
 
-    if len(handbuecher) == 0 or not any(chunks_je_stufe):
+    if len(dateien) == 0 or not any(chunks_je_stufe):
         print()
         print("Nichts zu tun.")
         return
 
-    for modulhandbuch_name, fp_modulliste in handbuecher:
+    dedup_je_stufe = [None] * len(args.data)
+    if dedup:
+        for nr, (dir_llm_data, alle_llm_chunks) in enumerate(zip(args.data, chunks_je_stufe)):
+            if not hat_dedup[nr]:
+                continue
+            ergebnisse, info = lade_dedup_ergebnisse(dir_llm_data, alle_llm_chunks, index)
+            dedup_je_stufe[nr] = ergebnisse
+            zu_bewerten = sum(1 for m in index["module"].values() if not m["ohne_beschreibung"])
+            print(f"  [{dir_llm_data}] {len(ergebnisse)} von {zu_bewerten} Einheiten bewertet "
+                  f"({info['chunks']} Chunk-Dateien"
+                  + (f", {info['ohne_id']} Ergebnisse ohne modul_id übergangen" if info["ohne_id"] else "")
+                  + (f", {info['doppelt']} doppelt" if info["doppelt"] else "") + ")")
+            if len(info["gesamtzahlen"]) > 1:
+                print(f"  WARNUNG: Chunks aus verschiedenen Zerlegungen (Gesamtzahlen {info['gesamtzahlen']})")
+
+    fehlend_gesamt = [0] * len(args.data)
+
+    for datei in dateien:
+
+        modulhandbuch_name = datei["stamm"]
+        modulliste_daten = datei["daten"]
 
         print()
         print("----------------------------------------------")
         print(f"Modulhandbuch: {modulhandbuch_name}")
         print("----------------------------------------------")
 
-        modulliste_daten = lese_json_datei(fp_modulliste)
-
-        if modulliste_daten is None:
-            continue
-
-        aktuelle_module = modulliste_daten.get("modules", [])
+        quelle = index["aliase"].get(modulhandbuch_name)
+        if quelle:
+            aktuelle_module = copy.deepcopy(nach_stamm[quelle]["daten"].get("modules", []))
+            print(f"  Dokument-Alias: Module aus {quelle}")
+        else:
+            aktuelle_module = modulliste_daten.get("modules", [])
+        ids = index["je_datei"][modulhandbuch_name]
 
         vereinheitliche_studiengang(modulliste_daten, aktuelle_module)
 
         mindestens_eine_stufe_erfolgreich = False
 
-        for dir_llm_data, alle_llm_chunks, stufe in zip(args.data, chunks_je_stufe, stufen_namen):
+        for nr, (dir_llm_data, alle_llm_chunks, stufe) in enumerate(zip(args.data, chunks_je_stufe, stufen_namen)):
 
-            gruppen = gruppiere_chunks_fuer_handbuch(modulhandbuch_name, alle_llm_chunks)
+            if dedup:
+                ergebnisse = dedup_je_stufe[nr]
+                if ergebnisse is None:
+                    continue
+                bewertete_module, fehlend = [], 0
+                for kennung in ids:
+                    eintrag = ergebnisse.get(kennung)
+                    if eintrag is None and kennung and index["module"][kennung]["ohne_beschreibung"]:
+                        eintrag = {"bewertbarkeit": "ohne_beschreibung"}
+                    if eintrag is None:
+                        fehlend += 1
+                    bewertete_module.append(eintrag)
+                fehlend_gesamt[nr] += fehlend
+                if fehlend == len(ids):
+                    print(f"  [{dir_llm_data}] Keine Ergebnisse für dieses Modulhandbuch. Stufe übersprungen.")
+                    continue
+                print(f"  [{dir_llm_data}] {len(ids) - fehlend} von {len(ids)} Modulen mit Ergebnis"
+                      + (f" (FEHLEND: {fehlend})" if fehlend else ""))
 
-            if not gruppen:
-                print(f"  [{dir_llm_data}] Noch keine prozessierten Chunks gefunden. Stufe übersprungen.")
-                continue
+            else:
+                gruppen = gruppiere_chunks_fuer_handbuch(modulhandbuch_name, alle_llm_chunks)
 
-            auswahl = waehle_vollstaendigen_lauf(gruppen)
+                if not gruppen:
+                    print(f"  [{dir_llm_data}] Noch keine prozessierten Chunks gefunden. Stufe übersprungen.")
+                    continue
 
-            if auswahl is None:
-                print(f"  [{dir_llm_data}] Kein vollständiger Lauf vorhanden. Stufe übersprungen.")
-                continue
+                auswahl = waehle_vollstaendigen_lauf(gruppen)
 
-            basisname, chunk_dateinamen = auswahl
-            print(f"  [{dir_llm_data}] Verwende Lauf: {basisname} ({len(chunk_dateinamen)} Chunks)")
+                if auswahl is None:
+                    print(f"  [{dir_llm_data}] Kein vollständiger Lauf vorhanden. Stufe übersprungen.")
+                    continue
 
-            bewertete_module = lese_und_fuege_chunks_zusammen(dir_llm_data, chunk_dateinamen)
+                basisname, chunk_dateinamen = auswahl
+                print(f"  [{dir_llm_data}] Verwende Lauf: {basisname} ({len(chunk_dateinamen)} Chunks)")
 
-            if len(aktuelle_module) != len(bewertete_module):
-                print(
-                    f"  [{dir_llm_data}] FEHLER: Modulanzahl stimmt nicht überein "
-                    f"(bisher: {len(aktuelle_module)}, bewertet: {len(bewertete_module)}). "
-                    "Stufe übersprungen."
-                )
-                continue
+                bewertete_module = lese_und_fuege_chunks_zusammen(dir_llm_data, chunk_dateinamen)
 
-            pruefe_reihenfolge(aktuelle_module, bewertete_module)
+                if len(aktuelle_module) != len(bewertete_module):
+                    print(
+                        f"  [{dir_llm_data}] FEHLER: Modulanzahl stimmt nicht überein "
+                        f"(bisher: {len(aktuelle_module)}, bewertet: {len(bewertete_module)}). "
+                        "Stufe übersprungen."
+                    )
+                    continue
+
+                pruefe_reihenfolge(aktuelle_module, bewertete_module)
+                pruefe_modul_ids(bewertete_module, ids)
 
             aktuelle_module = fuege_metadaten_hinzu(aktuelle_module, bewertete_module)
             mindestens_eine_stufe_erfolgreich = True
@@ -816,7 +966,7 @@ def main():
             if dir_merged_chunks:
                 dir_stufe = os.path.join(dir_merged_chunks, stufe)
                 os.makedirs(long_path(dir_stufe), exist_ok=True)
-                fp_tmp = os.path.join(dir_stufe, f"{basisname}.json")
+                fp_tmp = os.path.join(dir_stufe, f"{modulhandbuch_name}.json")
                 with open(long_path(fp_tmp), "w", encoding="utf-8") as f:
                     json.dump(bewertete_module, f, ensure_ascii=False, indent=2)
                 print(f"  [{dir_llm_data}] Zusammengefügt (--keep-merged-chunks): {fp_tmp}")
@@ -824,6 +974,8 @@ def main():
         if not mindestens_eine_stufe_erfolgreich:
             print("  Keine Stufe erfolgreich zusammengeführt. Übersprungen.")
             continue
+
+        ergaenze_index_felder(aktuelle_module, ids, index)
 
         # Struktur der Modulliste (-i) übernehmen (inkl. studiengang und
         # modules_not_found), nur "modules" durch die angereicherte Liste ersetzen.
@@ -833,6 +985,7 @@ def main():
 
         ergebnis = dict(modulliste_daten)
         ergebnis["modules"] = aktuelle_module
+        ergebnis["modulindex"] = {"dedup": dedup, "norm_version": mi.NORM_VERSION, "dokument_quelle": quelle}
 
         fp_json = os.path.join(args.output, f"{modulhandbuch_name}.json")
 
@@ -847,12 +1000,22 @@ def main():
 
         print(f"  CSV erstellt:  {fp_csv}")
 
+    dir_index = os.path.join(args.output, mi.INDEX_ORDNER)
+    mi.schreibe_index(index, dir_index, {"modus": "dedup" if dedup else "je_modulhandbuch"})
+
     print()
     print("==============================================")
     print("Postprocessing abgeschlossen")
     print("==============================================")
     print()
+    print(mi.kennzahlen_text(mi.kennzahlen(index)))
+    if dedup:
+        for d, n in zip(args.data, fehlend_gesamt):
+            if n:
+                print(f"WARNUNG: [{d}] {n} Verwendung(en) ohne Ergebnis (Chunks fehlen oder Auswahl seit Schritt 1 geändert)")
+    print()
     print(f"Die Ergebnisse befinden sich in: {args.output}")
+    print(f"Modulindex:                      {dir_index}")
     print()
 
 

@@ -1,0 +1,324 @@
+[
+    {
+        "modul_id": "m_39867584c163",
+        "modulbezeichnung": "Grundlagen der Medizin 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie; medizinische Grundlagen bilden den Modulinhalt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medizintechnik wird als vorteilhaft erwähnt, aber kein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a36fdb8512ef",
+        "modulbezeichnung": "Grundlagen der Medizin 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie; Krankheitsbilder und medizinische Diagnostik prägen das Modul.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Der Einsatz von Medizintechnik wird allgemein erwähnt; konkrete elektrotechnische oder elektronische Produkte und Prozesse fehlen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8e7a3ed89fa2",
+        "modulbezeichnung": "Lernstrategien und Einführung in die Medizintechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Aktuelle Herausforderungen der Medizintechnik werden genannt, aber keine CE-Strategie behandelt; Lernstrategien und Einführungsthemen prägen das Modul.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medizintechnik und ihre Berufsfelder werden allgemein behandelt, ohne konkrete elektrotechnische oder elektronische Produkte oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_06187fb6a1c2",
+        "modulbezeichnung": "Medizinische Diagnosesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Diagnosesysteme, aber keine CE-Strategie oder Kreislaufdimension.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Biosensoren und Laborautomatisierung",
+                "Monitoring-Systeme und Monitoring-Netzwerke",
+                "Elektronische Patientenakte und Kommunikationsstandards",
+                "Diagnose- und Überwachungssysteme klassifizieren und bewerten"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Elektronische und sensorische Diagnosesysteme werden in Inhalten und Zielen behandelt; sie prägen das Modul mit, neben weiteren Diagnoseverfahren.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d5c3e33b2358",
+        "modulbezeichnung": "Mikrocontroller",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wiederverwendbarkeit und Effizienz beziehen sich auf Software; Material-, Energie- oder Produktkreisläufe werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Programmierung von Mikrocontroller-Systemen",
+                "Hardwareaufbau von Mikrocontroller-Systemen",
+                "Hardwarenahe Programmierung in C",
+                "Steuerungsaufgaben eigenständig mittels Mikrocontroller realisieren"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller-Hardware und hardwarenahe Programmierung sind in Inhalten und Zielen verankert und bestimmen den fachspezifischen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4d572c7d8910",
+        "modulbezeichnung": "Modellbildung und Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kostendruck und virtuelle Tests werden erwähnt, aber keine CE-Strategie oder Material- beziehungsweise Energieeinsparung behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Modellbildung und Simulation werden allgemein für Produkt- und Systementwicklung behandelt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8598a884ffab",
+        "modulbezeichnung": "Physik 2 - Schwingungen und Wellen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mechanische Schwingungen und Wellen, ohne CE-Strategien oder Kreislaufaspekte.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Schwingungen und Wellen werden anhand mechanischer Systeme behandelt; elektrotechnische oder elektronische Anwendungen sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_11231464d47e",
+        "modulbezeichnung": "Physik 3 - Atom- und Kernphysik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Atom- und Kernphysik sowie Strahlungswechselwirkungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medizinische Bildgebung und instrumentelle Analytik werden als Anwendungen erwähnt; konkrete E&E-Produkte oder -Kompetenzen sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_04405c6ec5e5",
+        "modulbezeichnung": "Physiologische Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Messgrößen und Messsysteme werden behandelt, aber keine Kreislaufstrategie oder Ressourceneffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Bioelektrische Signale, EKG-Ableitungssysteme und EEG",
+                "Spezifikationen für Messgeräte zur Ableitung bioelektrischer Signale",
+                "Analoge Filterung und Instrumentenverstärker",
+                "Messsysteme und Verarbeitung realer Biosignale"
+            ],
+            "fachgebiete": [
+                1,
+                3,
+                8
+            ],
+            "begruendung": "Elektrische Messsysteme, Signalverarbeitung und Messgeräte sind in Inhalten und Zielen verankert und prägen den messtechnischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3245b9562ac5",
+        "modulbezeichnung": "Sicherheitsanforderungen in der Medizin",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Regulierung und Produktsicherheit beziehen sich auf medizinische Produkte, nicht auf CE-Strategien oder Kreislaufregulierung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gesetzliche Grundlagen und Normen für medizintechnische Produkte",
+                "Sicherheitsanforderungen und Gerätegruppen medizinischer Produkte",
+                "Sicherheit in der MRT und Hochfrequenzfelder",
+                "Laserstrahlung und deren physikalische und technologische Grundlagen"
+            ],
+            "fachgebiete": [
+                9,
+                10,
+                13
+            ],
+            "begruendung": "Sicherheit und Regulierung medizinischer Produkte sowie technische Grundlagen zu Laser und MRT sind in Inhalten und Zielen verankert; der Modulschwerpunkt ist fachspezifisch.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    }
+]

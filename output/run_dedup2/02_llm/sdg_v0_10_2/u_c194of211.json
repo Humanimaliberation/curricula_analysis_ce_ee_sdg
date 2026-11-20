@@ -1,0 +1,280 @@
+[
+    {
+        "modul_id": "m_a4616cd1b26f",
+        "modulbezeichnung": "Maschinenelemente 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln die Auslegung mechanischer Bauteile, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d664dafdc9e7",
+        "modulbezeichnung": "Mathematik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen und deren allgemeine ingenieurwissenschaftliche Anwendung, nicht den Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5a96edc6c894",
+        "modulbezeichnung": "Mathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Verfahren und allgemeine Anwendungen aus dem Ingenieurbereich, nicht den Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c3da44d332e9",
+        "modulbezeichnung": "Mechanische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Zuverlässigkeit, Fehlervermeidung und Kostenoptimierung beziehen sich auf technische Systeme, ohne einen SDG-Gegenstand ausdrücklich zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f3bb41f70f33",
+        "modulbezeichnung": "Mechatronikprojekt-Automation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "funktionale Sicherheit"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Funktionale Sicherheit ist als eigener Inhaltspunkt verankert; das Qualifikationsziel verweist allgemein auf Kenntnisse über die Modulinhalte. Der Aspekt ist nicht Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Konzeption, Programmierung mit Ablaufsimulation sowie Inbetriebnahme und Prozessoptimierung einer kompletten Shuttletransport- und Montageanlage"
+                ],
+                "andock_qualifikationsziele": [
+                    "durchgängigen und systematischen Entwicklung komplexer mechatronischer Automatisierungssysteme"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Anlagenentwicklung kann um die Bewertung von Sicherheitsfunktionen und Maßnahmen zur Verringerung von Gefährdungen ergänzt werden; andere Aspekte des Inhaltspunkts werden dafür umgewichtet. Das Qualifikationsziel wird um die Berücksichtigung dieser Sicherheitskriterien erweitert, die fachlich zur funktionalen Sicherheit in der Automatisierungstechnik gehören.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_4cec1de93a43",
+        "modulbezeichnung": "Mechatronikprojekt (Embedded Systems)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte behandeln die Entwicklung eingebetteter Systeme; Energieeffizienz, Sicherheit oder andere SDG-Gegenstände sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schwerpunkt ist die Entwicklung und Programmierung eines eingebetteten Mikrocontroller-Systems"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der Entwicklung eingebetteter Systeme kann der Energiebedarf als zusätzliches Entwurfskriterium berücksichtigt werden; andere Entwurfsaspekte werden dafür umgewichtet. Energieeffizienz ist ein fachüblicher Aspekt der Entwicklung eingebetteter Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c14d5bbd5f2d",
+        "modulbezeichnung": "Mikrocomputerprogrammierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energiespar-Modi"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energiespar-Modi sind als Inhalt genannt, aber nicht ausdrücklich in den Qualifikationszielen verankert; sie bilden nicht den Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bootloader, Energiespar-Modi, erweiterte Funktionen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhalt zu Energiespar-Modi kann um den Vergleich ihres Energiebedarfs ergänzt werden; andere Aspekte dieses Inhaltspunkts werden dafür umgewichtet. Energieverbrauch und Energiesparfunktionen gehören fachlich zur Mikrocomputerprogrammierung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_962cb9425d49",
+        "modulbezeichnung": "Mess-, Steuerungs- und Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "funktionale Sicherheit"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Funktionale Sicherheit ist als Inhalt genannt und durch das allgemeine Qualifikationsziel zu Kenntnissen über die Modulinhalte verankert. Sie ist ein Teilbereich, nicht der Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "funktionale Sicherheit"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Der Inhalt kann um die Betrachtung von Sicherheitsfunktionen und ihrer Risikominderung in Automatisierungssystemen ergänzt werden; andere Aspekte des Inhaltspunkts werden dafür umgewichtet. Funktionale Sicherheit und zugehörige Sicherheitsanforderungen sind fachübliche Themen der Automatisierungstechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c0ab2a3d252b",
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energie, Effizienz und Wirkungsgrad werden als physikalische Grundlagen behandelt, nicht als Gegenstand eines SDGs oder mit Nachhaltigkeitszweck.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2acd12cce9a2",
+        "modulbezeichnung": "PKW-Konzepte/Package/Entwicklungsprozesse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sicherheitsaspekte (aktiv, passiv)"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Aktive und passive Fahrzeugsicherheit ist ein eigener Inhaltspunkt, aber nicht ausdrücklich in den Qualifikationszielen verankert; der Modulschwerpunkt ist der Entwicklungsprozess.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Sicherheitsaspekte (aktiv, passiv)"
+                ],
+                "andock_qualifikationsziele": [
+                    "die ständige Verfeinerung des Grundkonzeptes unter Einbeziehung aller Baugruppen und Anforderungen beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Sicherheitsbetrachtung kann um die Vermeidung schwerer Verkehrsunfälle und den Schutz gefährdeter Verkehrsteilnehmender ergänzt werden; andere Sicherheitsaspekte werden dafür umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Bewertung von Fahrzeugkonzepten gehören.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

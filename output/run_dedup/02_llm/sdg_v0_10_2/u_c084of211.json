@@ -1,0 +1,291 @@
+[
+    {
+        "modul_id": "m_e72a215982f3",
+        "modulbezeichnung": "Machine Learning-Grundlagen für Agrarwirtschaft mit R Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Agrar-, Ernährungs- und Umweltwirtschaft sind Anwendungskontexte; ein SDG-Gegenstand wird nicht behandelt. Inhalte und Qualifikationsziele beschreiben Grundlagen und Anwendungen von Machine Learning ohne Nachhaltigkeitsbezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ec9a36aa2132",
+        "modulbezeichnung": "Material- und Bauteileigenschaften der additiven Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Materialien, Fertigungsverfahren und Bauteileigenschaften werden fachlich behandelt, aber ohne ausgewiesenen SDG-Gegenstand. Auch die Qualifikationsziele beziehen sich auf diese Werkstoff- und Verfahrenskompetenzen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_dc24aece1d26",
+        "modulbezeichnung": "Neuronale Netze und Deep Learning",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Grundlagen, Architekturen und Anwendungen neuronaler Netze, jedoch keinen Gegenstand eines SDGs. Anwendungsmöglichkeiten und Unternehmenspotenziale begründen für sich keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c2509fce29bd",
+        "modulbezeichnung": "Produkt- und Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Nachhaltigen Markterfolg über den Produktlebenszyklus sichern"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Der nachhaltige Markterfolg wird allgemein genannt, ohne einen bestimmten SDG-Gegenstand zu benennen. Die übrigen Inhalte und Qualifikationsziele behandeln Produkt- und Innovationsmanagement ohne näheren Nachhaltigkeitsbezug.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_29d7c443721b",
+        "modulbezeichnung": "Prognosemodelle Pflanzenschutz &Agrarmeteorologie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Klimaänderung, klimatische Wasserbilanz und Pflanzenproduktion",
+                "Kennzahlen zu Betriebsmitteleinsatz, Energiewirkungsgrad und Umweltbeanspruchung",
+                "Ökologische Begleitstrukturen in der Agrarlandschaft",
+                "Nachhaltige Pflanzenproduktion und umweltsensible Pflanzenschutzverfahren",
+                "Düngungsstrategien und Prognosemodelle im Pflanzenbau"
+            ],
+            "ziele": [
+                2,
+                12,
+                13,
+                15
+            ],
+            "kompetenzfelder": [
+                1,
+                3
+            ],
+            "begruendung": "Klima, Umweltbeanspruchung und ökologische Begleitstrukturen werden in Inhalten und Qualifikationszielen aufgegriffen; Daten und Prognosemodelle dienen der Bewertung pflanzenbaulicher Maßnahmen. Diese SDG-bezogenen Aspekte prägen das Modul mit, bilden aber nicht allein seinen Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verfahren des Pflanzenschutzes mit den entsprechenden Prognosemodellen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Beratungsempfehlungen abzuleiten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei Prognosemodellen die Berücksichtigung von Umweltwirkungen bei Pflanzenschutzempfehlungen; die bestehende Betrachtung wird entsprechend umgewichtet. Erweitere das Ableiten von Beratungsempfehlungen um dieses Bewertungskriterium, das fachlich zu Prognose und Pflanzenschutz gehört.",
+                "ziele": [
+                    12,
+                    15
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_15145d1c4974",
+        "modulbezeichnung": "Smart Livestock Farming",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Tierwohlindikatoren in der Nutztierhaltung"
+            ],
+            "ziele": [
+                2
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Tierwohlindikatoren sind ein eigener Inhaltspunkt mit Bezug zu nachhaltiger Nutztierhaltung. Die Qualifikationsziele verankern diesen Aspekt nicht ausdrücklich, sondern nennen allgemein Bestandsführung, -kontrolle und Smart-Farming-Anwendungen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b71ea87853df",
+        "modulbezeichnung": "Smarte Produktionsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Automatisierung, Digitalisierung, Datensicherheit und neue Wertschöpfungsformen werden behandelt, ohne einen bestimmten SDG-Gegenstand auszuweisen. Die genannte resiliente Produktion begründet ohne Nachhaltigkeits- oder Infrastrukturbezug keinen SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_caa23008d677",
+        "modulbezeichnung": "Strategie und Führung im Zeitalter künstlicher Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Governance, Ethik und Verantwortung im Kontext künstlicher Intelligenz"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Governance, Ethik und Verantwortung werden ausdrücklich behandelt, aber ohne Bezug zu einem bestimmten SDG-Gegenstand wie Gleichbehandlung oder Rechenschaftspflicht. Inhalte und Qualifikationsziele verankern diese allgemeinen Aspekte.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aspekte der Governance, Ethik und organisationalen Anpassungsfähigkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "strategische Handlungsempfehlungen für Unternehmen im Wandel entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei Governance und Ethik die Prüfung von Benachteiligungsrisiken KI-gestützter Entscheidungen. Erweitere die Entwicklung strategischer Handlungsempfehlungen um das Kriterium diskriminierungsarmer Anwendung; Fairness und verantwortliche KI-Governance sind fachlich einschlägige Themen.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_756039791520",
+        "modulbezeichnung": "Systems Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Umweltmanagement, Umweltschutz und Umweltpolitik",
+                "Umweltmanagementsysteme nach ISO 14000/14001"
+            ],
+            "ziele": [
+                12
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Umweltmanagement und Umweltmanagementsysteme sind ein eigener Inhaltspunkt, aber in den Qualifikationszielen nicht ausdrücklich verankert. Die Qualifikationsziele nennen allgemein Systeme Engineering und eine themengebundene Arbeit, ohne Umweltmanagement als verbindlichen Gegenstand festzulegen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Environmental Management: objectives and motivation of environmental protection"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Konkretisiere bei den Zielen und der Motivation des Umweltmanagements, wie Umweltmanagementsysteme Umweltaspekte in betrieblichen Verfahren berücksichtigen; der Inhaltspunkt wird entsprechend umgewichtet. Umweltmanagement und ISO 14001 sind die fachliche Grundlage.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_e32eb5a3f3d6",
+        "modulbezeichnung": "Usability Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ergonomie sowie Arbeits- und Kognitionswissenschaften",
+                "Evaluierungskriterien einschließlich Bildschirmarbeitsrichtlinie"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie und Kriterien zur Evaluierung der Gebrauchstauglichkeit berühren Gesundheit und Arbeitsbedingungen; die Qualifikationsziele verankern die praktische Anwendung der Kriterien und Methoden. Diese Aspekte sind Teil, aber nicht der alleinige Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vermittlung verhaltenstheoretischer Grundlagen (u.a. Psychologie sowie Arbeits- und Kognitionswissenschaften)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Kriterien und Methoden zur Beurteilung der Qualität und Gebrauchstauglichkeit"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze ergonomische Gesundheits- und Arbeitsschutzkriterien in den verhaltenstheoretischen Grundlagen. Erweitere die praktische Beurteilung von Qualität und Gebrauchstauglichkeit um diese Kriterien; Ergonomie und Bildschirmarbeitsstandards sind fachliche Grundlagen des Usability Engineering.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

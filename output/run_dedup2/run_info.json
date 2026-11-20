@@ -1,0 +1,28 @@
+{
+  "run_tag": "dedup2",
+  "created": "2026-11-20 12:02:59",
+  "steps": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "modules_input": [
+    "modules/selection"
+  ],
+  "prompts": [
+    {
+      "path": "prompts/prompt_ce_v0_10_2.md",
+      "tag": "ce_v0_10_2"
+    },
+    {
+      "path": "prompts/prompt_sdg_v0_10_2.md",
+      "tag": "sdg_v0_10_2"
+    }
+  ],
+  "model": "gpt-6-luna",
+  "chunksize": null,
+  "llm_mode": "sync",
+  "dedup": true,
+  "steps_deferred": []
+}

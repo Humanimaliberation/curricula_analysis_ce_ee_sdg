@@ -1,0 +1,352 @@
+[
+    {
+        "modul_id": "m_963078f29492",
+        "modulbezeichnung": "Bachelorarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Themenoffene Arbeiten; verbindliche Vorgaben zu CE-Gegenständen oder -Kriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Themenoffene Arbeiten; verbindliche Vorgaben zu E&E-Produkten oder -Prozessen fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f246d13e85ce",
+        "modulbezeichnung": "Digitale Messsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln digitale Messtechnik, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messverstärkerschaltungen und analoge Signalvorverarbeitung",
+                "AD- und DA-Wandler sowie Messsignalverarbeitung",
+                "Rechnergestützte Messwerterfassungssysteme aufbauen"
+            ],
+            "fachgebiete": [
+                3,
+                8
+            ],
+            "begruendung": "Messschaltungen, Wandler und Messtechnik sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a245435f249e",
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln digitale Schaltungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Synthese digitaler Schaltnetze",
+                "Entwicklung digitaler Schaltungen in VHDL",
+                "TTL-, CMOS-Bauelemente und Halbleiterspeicher"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Entwurf und Analyse digitaler Schaltungen sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ace5d9569dba",
+        "modulbezeichnung": "Einführung in die Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Messtechnik, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messung elektrischer Größen und ausgewählter Sensoren",
+                "Digitale Messwerterfassung und Messverstärker",
+                "Digitale Speicheroszilloskope einsetzen"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Elektrische Messverfahren, Sensoren und Messgeräte stehen in Inhalten und Zielen und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f4293fcf7c03",
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Maschinen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Transformatoren und elektrische Maschinen",
+                "Gleichstrom-, Asynchron- und Synchronmaschinen",
+                "Maschinenmessungen auswerten und Ersatzschaltbilder ableiten"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und ihre Wirkungsweise sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ce8ed8ae9be5",
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Bauelemente und Schaltungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterphysik, Dioden, Bipolartransistoren und MOS-FETs",
+                "Operationsverstärker und elektronische Grundschaltungen",
+                "Elektronische Schaltungen analysieren, simulieren und aufbauen"
+            ],
+            "fachgebiete": [
+                2,
+                3
+            ],
+            "begruendung": "Halbleiterbauelemente und elektronische Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_dca8bee880df",
+        "modulbezeichnung": "Elektronik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektronische Schaltungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Transistor- und Operationsverstärkerschaltungen",
+                "Lineare und nichtlineare Schaltungen analysieren und berechnen",
+                "Passive Bauelemente und Schaltungsstabilität"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Analyse und Berechnung elektronischer Schaltungen sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_874d7a83aaf1",
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad und Anpassung"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird in den Inhalten genannt, ist aber nicht in den Zielen verankert; eine CE-Kompetenz ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Stromkreise und Netzwerke berechnen",
+                "Elektrische Energie und elektrische Leistung",
+                "Elektrostatische Felder und Kondensatoren"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Grundlagen elektrischer Stromkreise und Felder sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2ea415fc3517",
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektromagnetische Felder und Wechselstromtechnik, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Magnetische Felder und Induktionsgesetz",
+                "Wechselstromnetzwerke und Wechselstromwiderstände",
+                "Gleich- und Wechselstromschaltungen praktisch aufbauen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Felder, Wechselstromnetzwerke und Schaltungen sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_59dffa170938",
+        "modulbezeichnung": "Elektrotechnik 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Wechselstromtechnik, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mehrphasensysteme und verkettete Dreiphasensysteme",
+                "Leistung im Dreiphasensystem",
+                "Wechselstromschaltungen praktisch aufbauen und messen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Dreiphasensysteme und Wechselstromschaltungen sind in Inhalten und Zielen verankert und prägen das Modul. Der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

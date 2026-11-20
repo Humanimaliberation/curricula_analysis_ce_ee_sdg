@@ -1,0 +1,1711 @@
+{
+  "studiengang": "Master International Management & Information Systems",
+  "studiengang_meta": {
+    "course_id": "1281",
+    "name": "International Management & Information Systems M.A.",
+    "fachbereich": "Elektrische Energietechnik",
+    "fachbereich_quelle": "url:modulhandbuch",
+    "standort": [
+      "Soest"
+    ],
+    "abschluss": "Master of Arts (M.A.)",
+    "abschluss_kurz": "M.A.",
+    "abschlussart": "Master",
+    "po_modulhandbuch": "PO 2019",
+    "po_modulhandbuch_jahr": 2019,
+    "po_modulhandbuch_quelle": "modulhandbuch.fpo_label",
+    "po_aktuell": "FPO 2019",
+    "po_aktuell_jahr": 2019,
+    "po_aktuell_bekanntmachung_nr": null,
+    "po_aktuell_datum": null,
+    "po_aktuell_letzte_aenderung_nr": "1371",
+    "po_aktuell_letzte_aenderung_datum": "2025-06-27",
+    "po_aktuell_url": "https://www.fh-swf.de/media/neu_np/hv_2/dateien_sg_2_4/verlaufsplaene_modulhandbuecher_1/soest_4/fb_eet_3/Lesefassung_IMIS-PO19_Aug25_V2.pdf",
+    "po_abweichung": false,
+    "stand": "2025-02",
+    "stand_iso": "2025-02-01",
+    "stand_genauigkeit": "monat",
+    "stand_roh": "Feb25",
+    "stand_quelle": "dateiname",
+    "modulhandbuch_quelle": "pdf",
+    "modulhandbuch_bezeichnung": "2019: Module Descriptions (english)",
+    "modulhandbuch_variante": null,
+    "modulhandbuch_url": "https://www.fh-swf.de/media/neu_np/hv_2/dateien_sg_2_4/verlaufsplaene_modulhandbuecher_1/soest_4/fb_eet_3/Module-Descriptions_IMIS_PO19_Feb25-2.pdf",
+    "his_id": null,
+    "json_datei": "cid_1281_doc_d14.json",
+    "json_datei_original": "cid_1281_doc_Module-Descriptions_IMIS_PO19_Feb25-2-modulliste.json",
+    "verbundstudium": false,
+    "international": true,
+    "geteiltes_modulhandbuch_mit": [],
+    "weitere_aktuelle_dokumente": [],
+    "meta_quelle": "studiengaenge.db",
+    "meta_erzeugt_am": "2026-11-19"
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Business Intelligence & Analytics (formerly: Business Intelligence)",
+      "seite": 3,
+      "modulverantwortung": {
+        "full_name": "Peter Weber",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Peter Weber",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Ahmad Abbadi",
+          "title": "M.Sc."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1st semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "summer semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Lecture / Seminar: 2 SWS / 30 h / 100 students; Exercise: 1 SWS / 15 h / 50 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "The students have specialised knowledge of the data warehouse concept and the application areas of business intelligence solutions. They understand and master the ETL process using the example of SAP BW4HANA. In addition, they have an overview of various data mining methods and can use them in a data mining tool in a targeted manner. The module enables students to assess the potential and requirements of using business intelligence in companies.",
+      "inhalte": "The first part of this module covers the fundamentals of business intelligence, such as data warehousing, the ETL process, OLAP, data mining, text mining, and web mining. The second part focuses on the ETL process using the example of BW4HANA case studies provided by the SAP University Alliance. Finally, the third part of the module covers data mining methods and tools in theory and practice. In this module, students are introduced to the fundamentals of business intelligence as well as new developments.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "None stated",
+      "pruefungsvoraussetzungen": "No preliminary examination performance indicated",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Sharda, R.; Dellen, D.; Turban, E.: Business Intelligence: A Managerial Approach, Global Edition, 4th edition, Pearson 2023.",
+        "Case studes provided by the SAP University Alliance, 2023."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Datenmanagement und -analyse, jedoch keinen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Business-Intelligence-Technologien sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Business Intelligence, Datenverarbeitung und Data Mining ohne Bezug zum Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_192d0c14c717",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Business Marketing Management",
+      "seite": 4,
+      "modulverantwortung": {
+        "full_name": "Valerie Wulfhorst",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Valerie Wulfhorst",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1st semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "summer semester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Lecture: 2 SWS / 30 h / 100 students; Exercise: 2 SWS / 30 h / 50 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "The known perspective of consumer goods markets has been (particularly with regard to the internationality) expanded onto the industrial goods. Students should independently and successfully analyse, critically evaluate, and finally solve the managerial responsibilities within an industrial goods company, especially in the IT sector. For this purpose, they should understand in detail the idiosyncrasies of industrial goods markets, interpret an international environment, and independently design solutions. This management task requires the interdisciplinary integration of (especially) marketing, financing, and international management as well as an analytical, problem-oriented thought structure. The aim of the exercise is to transfer the learnt contents into real company situations as well as to practice an interdisciplinary, international approach of working. At the same time, soft skills, such as group work in intercultural teams, presentation techniques, and a solution-oriented approach of working with extensive materials as a real-life situation in companies will be practiced simultaneously.",
+      "inhalte": "Introduction to Business Marketing Management (Definition and Characteristics, Rationality and Specific Investments in Business Markets); Understanding Business Customers: Organisational Buying Behavior (Org. Buying Process, Forces Shaping OBB, Buying Center); Selecting Customers and Creating Customer Value (Value of Customers, Value for Customers); Customer Relationship Management in Business Markets (Transaction vs. Relationship Customers, Managing Customers & Customer Relationships); Services and Flexible Market Offerings (Role & Characteristics of Services, Constructing Product-Service-Bundles); Pricing (Importance and Overview of Pricing Tools, Conjoint Measurement, Value-Based Pricing, Competitive Bidding); Business Channel Management (Creating Value Through Direct Channels, Strengthening Reseller Performance); Personal Selling (Organising Sales Force, Key Account Management). Each lecture is followed by a case study exercise in which current problems of business-to-business companies, especially IT-companies, will be discussed (Harvard Case Studies). Students will develop various approaches and solutions to such problems and present them in class.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "",
+      "pruefungsvoraussetzungen": "None",
+      "pruefungsformen": "Written exam",
+      "voraussetzungen_credits": "Successfully completed module examination: Written exam (90 minutes)",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Hutt, M.D.; Speh, T.W.: Business Market Management, 13th international edition, Canada: South-Western, Cengage Learning, 2023.",
+        "Anderson, J.C.; Narus, J.A.; Narayandas, D.: Business Market Management: Understanding, Creating, and Delivering Value, 3rd edition, Upper Saddle River: Pearson, 2009."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Produkt-Service-Bündel und Kundenbeziehungen werden behandelt, jedoch ohne ausgewiesenen CE-Aspekt in Inhalten oder Zielen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Der IT-Sektor wird als Schwerpunkt genannt, aber ein Bezug zur Elektro- und Elektronikindustrie ist nicht ausgewiesen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Marketing, Kundenbeziehungen, Preisgestaltung und Unternehmensführung behandeln keinen Gegenstand eines SDGs; Teamarbeit und Internationalität sind Arbeitsformen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_502458851ca1",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "E-Business & E-Commerce (formerly: E-Business)",
+      "seite": 6,
+      "modulverantwortung": {
+        "full_name": "Peter Weber",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Peter Weber",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1st semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "summer semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Lecture / Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students have a differentiated understanding of e-business with a particular focus on e-commerce. They are familiar with previous developments and current trends in e-commerce. They also understand the effects of technology-driven changes on industries and business models and the concepts of value chain integration. Students know and master the basics of web development (HTML, CSS, CMS) and have specific knowledge in the areas of search engine optimization (SEO) and search engine advertising (SEA).",
+      "inhalte": "The first part of the module deals with the fundamentals of e-commerce and e-business, the dynamic development of the technological infrastructure and the industry-specific dissemination of e-business and e-commerce concepts. The second part covers the fundamentals of web development, including HTML, CSS and CMS, before the last part of the module covers SEO and SEA as tools for increasing visibility on the web.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "None specified.",
+      "pruefungsvoraussetzungen": "No preliminary examination performance indicated.",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination.",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Laudon, Kenneth C. / Traver, Carol Guercia: E-Commerce 2032-2024, 18th Edition, Pearson 2024."
+      ],
+      "sonstige_informationen": "ID Number: E-Bus&Com; group size: 100 students.",
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln E-Commerce, Webentwicklung und Geschäftsmodelle, jedoch keinen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Technologische Infrastruktur und Webentwicklung sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "E-Commerce, digitale Infrastruktur, Webentwicklung sowie SEO und SEA werden ohne Bezug zu einem SDG-Gegenstand behandelt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_4a4a07bcdf7a",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Information Management",
+      "seite": 7,
+      "modulverantwortung": {
+        "full_name": "Kristina Kusanke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kristina Kusanke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1st semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Lecture / Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students understand the importance of structured information management and are aware of its complexity in the digital age. They recognise the necessity of aligning information management strategies with overarching organisational goals and objectives. Students gain insight into organisational structures, enabling efficient information management. They master strategic and operational approaches, particularly in portfolio, program, and project management, as well as in business process management and architecture management, allowing them to optimise information flow and operational efficiency. Students are also knowledgeable in data rights management, understanding the legal and ethical aspects of data ownership, privacy, and security.",
+      "inhalte": "The module begins with an introduction to the fundamental principles of information management, emphasising its growing relevance in the digital landscape. It then delves into core areas: Strategy and Alignment: Aligning information management strategies with the goals and objectives of the organisation. Organisation: Analysing organisational structures and processes for effective information management. Portfolio, Program, and Project Management: Exploring methodologies and best practices for managing information-related projects and programs. Business Process Management & Architecture Management: Focusing on optimising business processes and architectures to improve information flow and operational effectiveness. IT-Controlling: Examining strategies and frameworks for effectively overseeing and optimising IT projects and program investments. Data Rights Management: Investigating the legal, ethical, and security-related dimensions of data ownership and privacy.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "Not specified",
+      "pruefungsvoraussetzungen": "None",
+      "pruefungsformen": "Written exam",
+      "voraussetzungen_credits": "Successfully completed module examination: Written exam (90 minutes)",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Laudon, K.; Laudon, J. (2021) Management Information Systems: Managing the Digital Firm, Pearson, 17th edition.",
+        "Peppard, J.; Ward, J. (2016) The Strategic Management of Information Systems: Building a Digital Strategy, Wiley, 4th edition."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Informationsmanagement, Prozessoptimierung und Datenrechte werden behandelt, jedoch ohne ausgewiesenen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Informationsmanagement und IT-Projekte sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Datenrechte, Datenschutz und Datensicherheit",
+          "Rechtliche und ethische Aspekte der Datenverarbeitung"
+        ],
+        "ziele": [
+          16
+        ],
+        "kompetenzfelder": [
+          6
+        ],
+        "begruendung": "Datenrechte, Datenschutz und Datensicherheit werden als eigener Themenbereich behandelt und in Inhalten sowie Qualifikationszielen verankert. Sie sind Teil, aber nicht Kern des Informationsmanagements; eine fachübergreifende Anlage ist nicht ausgewiesen.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Data Rights Management: Investigating the legal, ethical, and security-related dimensions of data ownership and privacy."
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Der Inhalt zu Datenrechten kann um den Schutz grundlegender Rechte und verantwortliche Datenverwaltung vertieft werden; dafür wird der bestehende Themenpunkt umgewichtet. Datenschutz und Datenrechte gehören fachlich zum Informationsmanagement und zur Daten-Governance.",
+          "ziele": [
+            16
+          ],
+          "kompetenzfelder": [
+            6
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_b69b8d53e628",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Innovation Management (new module)",
+      "seite": 8,
+      "modulverantwortung": {
+        "full_name": "Tobias Weiß",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Tobias Weiß",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1st semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Lecture / Seminar: 3 SWS / 45 h / 100 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Upon successful completion of the module, students should be able to: evaluate the relevance of product and business model innovation; understand the importance of identifying and addressing customer needs; explain the role of uncertainty in new product projects; apply tools for strategic analyses; explain the multiple links product management has to other departments within a company; organize an idea-to-launch-process to manage new product projects; evaluate the role of thought-worlds in product decisions; conclude on recent research findings relevant for innovation management; assess various models of innovation; plan the creation of new product ideas based on various company external and company internal sources; understand the link between product management and business development; understand how important questioning a company's existing business is; understand how to generate and shape business ideas.",
+      "inhalte": "The role of product and innovation management in organizations; relevance, typology, and models of innovation; new product failure; product life-cycle implications on product strategy; strategic success factors for managing products; tools for strategic analyses relevant for innovation management; strategies for hypercompetitive industry settings; recent research findings; average new product portfolios; stage-gate process as tool for managing idea-to-launch-processes; the role of thought-worlds in product decisions; fundamentals of business development; elements of business models; challenges and myths of business model innovation; different kinds of business models; managing change.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "Prerequisites: none specified",
+      "pruefungsvoraussetzungen": "No preliminary examination performance specified",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Trott, Paul. Innovation management and new product development. Pearson education, 2017.",
+        "Homburg, Christian, Sabine Kuester, and Harley Krohmer. Marketing management: A contemporary perspective. McGraw-Hill Higher Education, 2013.",
+        "Gassmann, Oliver. et al. (2020) The business model navigator: the strategies behind the most successful companies. Second edition. Harlow, England: Pearson.",
+        "Sørensen, Hans Eibe. Business Development: a Market-Oriented Perspective. Wiley, 2012.",
+        "Further reading recommendations (mentioned in class)."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Produktlebenszyklus und Geschäftsmodellinnovation werden behandelt, aber keine Kreislaufstrategie oder Ressourcenaspekt ausgewiesen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Produkt- und Innovationsmanagement sind branchenübergreifend beschrieben und weisen keinen Bezug zur Elektro- und Elektronikindustrie aus.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Innovation, Produktlebenszyklen und Geschäftsmodelle werden ohne ausgewiesene Nachhaltigkeitsdimension oder Bezug zum Gegenstand eines SDGs behandelt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_86d471e0fa39",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Management Communication",
+      "seite": 10,
+      "modulverantwortung": {
+        "full_name": "David Stevenson",
+        "title": "M.A."
+      },
+      "lehrende": [
+        {
+          "full_name": "David Stevenson",
+          "title": "M.A."
+        },
+        {
+          "full_name": "Sabine Katterbach",
+          "title": "Dipl.-Kffr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "1st semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Lecture / Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Develop and strengthen soft skills enabling students to effectively manage, communicate and work together in multicultural project teams. Students are guided to put into practice the theoretical concepts learnt in the first two blocks within an Alumni project and related activities. Participation in a \"Design Thinking\" workshop to help foster a student-centered approach to innovation that draws from their personal experiences to help nurture our Alumni network. Develop written and verbal communication proficiency through the content creation and publishing of the annual Alumni newsletter. Identify and apply techniques to manage communication problems that limit growth and solutions.",
+      "inhalte": "The class is divided into five blocks held over five days throughout the semester. The first and second blocks are designed to introduce students to effective communication and event management skills through workshops and lectures whilst simultaneously developing a framework for the Alumni Project. The third and fourth classes are dedicated to the Alumni project, where the students organise various activites in support of the annual Alumni event. This practical approach helps students to bring all their event management, organisation and communication skills to use in a real-life project and helps foster a feeling of community and belonging within the wider IMIS community. Additionally, the annual Alumni newsletter is published by the students where they can reflect and report on the various activites they have been involved in. The fifth block is a final wrap-up of the module, where students reflect on the journey and provide feedback for future developments within the Alumni network. Additionally, this provides students with first hand experience in identifying communication problems encountered and how the application of various techniques can help overcome similar situations in the future.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "None stated",
+      "pruefungsvoraussetzungen": "None",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination: Alumni Project Documentation (40%), Theoretical Mid-Term (30%), Class Assignments (20%), Project Proposal (10%).",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Papa, M. et al. (2007): Organizational Communication: Perspectives and Trends. Sage: London, California, New Delhi, Singapore.",
+        "Eckhouse, B. (1999): Competitive Communication: A Rhetoric for Modern Business. Oxford University Press, Inc.",
+        "Anderson, P. (2016): Technical Communication: A Reader-Centered Approach. Cengage Learning, Boston, USA.",
+        "Meinel, C. et al. (2015): Design Thinking Live. Murmann Publishers GmbH, Hamburg."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Kommunikation, Veranstaltungsmanagement und Teamarbeit, jedoch keinen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele weisen keinen Bezug zur Elektro- und Elektronikindustrie aus.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Kommunikation, Veranstaltungsorganisation und Alumni-Arbeit sind Modulgegenstände; Gemeinschaft und Teamarbeit begründen keinen SDG-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_c4163569ceb7",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Business Informatics (new module)",
+      "seite": 12,
+      "modulverantwortung": {
+        "full_name": "Peter Weber",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Peter Weber",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "winter semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar (online): 3 SWS / 45 h / 100 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students acquire expertise in the essential areas of business informatics and are able to evaluate potentials and risks from a business perspective. They are familiar with the dynamic developments in IT and understand the importance and possibilities of proactive IT use. The knowledge imparted about hardware, software, networks and IT security enables students to develop a realistic, constructive and critical understanding of the design and use of operational information systems. In addition, students understand the scientific conceptualisation of digital transformation with a particular focus on dynamic capabilities and technology acceptance models as important concepts of digital change.",
+      "inhalte": "The module imparts skills and application-oriented knowledge from fundamental areas of business informatics, e.g. computer systems, computer networks, business applications, database systems, software development, data security and data protection. In addition, the topic of digital transformation is covered, discussing the concepts of digital dynamic capabilities of companies and technology acceptance models.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "None specified",
+      "pruefungsvoraussetzungen": "None specified",
+      "pruefungsformen": "Written exam",
+      "voraussetzungen_credits": "Successfully completed module examination: Written exam (90 minutes)",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Rondan-Cataluña, F. J., Arenas-Gaitán, J., & Ramírez-Correa, P. E. (2015). A comparison of the different versions of popular technology acceptance models: A nonlinear perspective. Kybernetes, 44(5), 788-805.",
+        "Verhoef, P. C., Broekhuizen, T., Bart, Y., Bhattacharya, A., Dong, J. Q., Fabian, N., & Haenlein, M. (2021). Digital transformation: A multidisciplinary reflection and research agenda. Journal of business research, 122, 889-901.",
+        "Warner, K. S., & Wäger, M. (2019). Building dynamic capabilities for digital transformation: An ongoing process of strategic renewal. Long range planning, 52(3), 326-349.",
+        "Weber, P.; Gabriel, R.; Lux, T.; Menke, K.: Basics in Business Informatics, Springer Vieweg, 2nd ed. 2022."
+      ],
+      "sonstige_informationen": "ID Number: BusInfIMIS",
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Digitale Transformation und IT-Systeme werden behandelt, jedoch ohne ausgewiesenen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Hardware, Netzwerke und IT-Sicherheit werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Datensicherheit und Datenschutz als Grundlagenbereiche"
+        ],
+        "ziele": [
+          16
+        ],
+        "kompetenzfelder": [],
+        "begruendung": "Datenschutz und Datensicherheit werden in den Inhalten genannt, aber nicht als SDG-bezogene Kompetenz in den Qualifikationszielen verankert; diese fokussieren IT-Sicherheit und Informationssysteme.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_60adfc18c6b5",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Enterprise Resource Planning",
+      "seite": 13,
+      "modulverantwortung": {
+        "full_name": "Peter Weber",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Peter Weber",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "winter semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar (online)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students understand the core idea of enterprise resource planning systems and are familiar with the market situation. They understand the potential and challenges of consistent process orientation and have an overview of central business processes, both theoretically and independently of the system, as well as practically with SAP S/4HANA. In addition, they understand the strategic value and impact of ERP systems, as well as the complexity and alternatives when implementing and configuring ERP systems.",
+      "inhalte": "After discussing the basic idea of ERP systems in comparison to alternative solutions (best-of-breed), the core business processes in SAP S/4HANA are covered and learned in the SAP S/4HANA system in the form of case studies. Subsequently, the module focuses on the strategic value of ERP systems using the live simulation ERPsim. Finally, current developments and the implementation and configuration of ERP systems are covered.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Combined form of examinations",
+      "voraussetzungen_credits": "Successfully completed module examination",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Case studies provided by the SAP University Alliance, 2023.",
+        "Gronwald, Klaus-Dieter. Integrated Business Information Systems: A Holistic View of the Linked Business Process Chain, Springer Berlin / Heidelberg, 2020.",
+        "Sunyaev, A., Dehling, T., Strahringer, S., Da Xu, L., Heinig, M., Perscheid, M., Alt, R. & Rossi, M. (2023). The Future of Enterprise Information Systems. Business & Information Systems Engineering, 65(6), 731-751."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "ERP-Systeme und betriebliche Prozesse werden behandelt, jedoch ohne ausgewiesenen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "ERP-Systeme und SAP-Geschäftsprozesse sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen beschrieben.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "ERP-Systeme, Geschäftsprozesse und deren Implementierung werden ohne ausdrücklichen Bezug zu einem SDG-Gegenstand behandelt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_53ba381b43f2",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Management Accounting & Finance",
+      "seite": 14,
+      "modulverantwortung": {
+        "full_name": "Valerie Wulfhorst",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Valerie Wulfhorst",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Sabine Katterbach",
+          "title": "Dipl.-Kffr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "winter semester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "120 h",
+      "lehrformen": "Lecture: 2 SWS / 30 h / 100 students (online); Exercise: 2 SWS / 30 h / 100 students (online)",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Based upon the known principles of (internal and external) accounting and finance, students should master advanced concepts of performance measurement, investment planning, and financial control as well as applying, critically reflecting and selecting, and integrating into the overall management of the company. For this purpose, both an explanation and interpretation of the theoretical foundations of the concepts is necessary and their practical application and integration into the management of the entire company, especially against the background of an internationally operating business. Integrated into the blended learning approach of this online semester, students will be electronically connected in international teams and thus practice various tools of electronic cooperation and team work (and future human resources management).",
+      "inhalte": "Part I: Management Accounting: Control Systems and Performance Measurement, Shareholder Value, Incentive Systems; Part II: Investment Decisions: Investment Criteria and their Critical Evaluation, Discounted Cash Flow Analysis, Project Analysis; Part III: Finance: a) Risk: Risk and Return, Diversification, Market vs. Unique Risk, Capital Asset Pricing Model, Weighted Average Cost of Capital und Company Valuation b) Financial Analysis and Planning: Long-Term and Short-Term Planning, Liquidity. Each chapter will be followed by case studies, which require the application of learnt contents to real-life company situations. The exercises and case studies will be solved with MS Excel. Solutions will be discussed in international teams via the e-learning platform Moodle by applying its various tools of electronic cooperation (wikis, tasks, video and electronic material uploads, video conferences, badges etc.). Optional Excel",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Written exam",
+      "voraussetzungen_credits": "Successfully completed module examination: Written exam (90 minutes)",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Kimmel, P.; Weygandt, J.; Mitchell, J.: Financial Accounting: Tools for Business Decision Making, 10th ed., Hoboken: Wiley, 2022.",
+        "Horngren, C.; Sundem, G.; Stratton, W.; Burgstahler, D.; Schatzberg, J.: Introduction to Management Accounting, 17th ed., Boston: Pearson, 2022.",
+        "Brealey, R.; Myers, S. & Marcus, A.: Fundamentals of Corporate Finance, 11th ed., McGraw-Hill, 2023."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Controlling, Investitionen und Finanzplanung werden behandelt, jedoch ohne ausgewiesenen CE-Aspekt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Finanz- und Managementthemen sind branchenübergreifend beschrieben und weisen keinen Bezug zur Elektro- und Elektronikindustrie aus.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Rechnungswesen, Investitionsentscheidungen, Finanzplanung und Unternehmenssteuerung werden ohne ausgewiesenen SDG-Gegenstand behandelt; internationale Teamarbeit ist eine Arbeitsform.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_9b1acde87f63",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": "v_21330e4f7e1a"
+    },
+    {
+      "modulbezeichnung": "Advanced International Economics",
+      "seite": 16,
+      "modulverantwortung": {
+        "full_name": "Dina Dreisbach",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Dina Dreisbach",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "winter semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar (online): 3 SWS / 45 h / 30 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "The overarching aim of this course is to empower students to independently analyse and interpret a broad spectrum of economic dynamics - ranging from historical macroeconomic trends to contemporary monetary policies and international trade frameworks - and to apply these insights directly to their strategic business decision-making. Building on a foundation of advanced economic concepts, the curriculum emphasises the special features of European integration, the functionalities and influence of central banks (particularly the European Central Bank), and the interplay between traditional and emerging financial instruments. Furthermore, through the examination of exchange rate determinants, policy impacts, and the changing global regulatory landscape, students will cultivate intertemporal, globally oriented thinking. This facilitates a more nuanced and holistic understanding of economic interrelationships and fosters the ability to develop critical evaluation skills and optimisation strategies. By the conclusion of the course, participants should be better equipped to make informed, autonomous decisions in a rapidly evolving international business environment.",
+      "inhalte": "This module is structured around three interconnected areas of focus: monetary policy in the context of the European Central Bank (ECB), European integration and its implications for regional and global economic relations, and the dynamics of foreign trade and exchange rates. The journey begins with a comprehensive overview of the German and European economies, establishing a foundation for understanding subsequent topics. The first core component delves into the ECB's critical role within the broader institutional framework governing monetary policy, examining in detail the refinancing mechanisms for commercial banks and the transmission channels through which monetary policy influences the real economy. Within this segment, students will also explore cutting-edge developments in financial innovation, with particular emphasis on blockchain-based cryptocurrencies, their evolving role in the financial system, and the potential impact on traditional monetary policy. The second area of focus examines the complexity of economic integration, using the European Union as a key reference point to illustrate how countries coalesce their policies, markets, and regulatory environments. This exploration extends to contemporary challenges, such as the economic repercussions of geopolitical tensions and disruptions in key trading relationships, thereby highlighting the delicate balance between integration and disintegration in shaping economic outcomes. Finally, the third area concentrates on foreign trade, emphasising the interplay between exchange rate regimes and the determination of exchange rates in open economies. Students will engage with fundamental theories of exchange rate determination, including Purchasing Power Parity (PPP) and Uncovered Interest Parity (UIP), gaining the analytical skills necessary to evaluate how cross-border transactions and currency movements influence global trade, investment, and economic stability.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory elective module",
+      "besondere_teilnahmevoraussetzungen": "",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Written exam",
+      "voraussetzungen_credits": "Successfully completed module examination: Written exam (90 minutes)",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Bofinger, P. (2001), Monetary Policy: Goals, Institutions, Strategies and Instruments, 1st edition, Oxford: Oxford University Press.",
+        "Gandolfo, G. (2014): International Trade Theory and Policy, 2nd edition, Berlin, Heidelberg: Springer.",
+        "Feenstra Robert C., Taylor Alan M. (2021): International Trade, 5th edition, New York, Worth Publishers.",
+        "Krugman, Paul R., Melitz, Marc J., Obstfeld, Maurice (2022): International Trade Theory & Policy, 12th Edition, London: Pearson."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Geldpolitik, Integration und Außenhandel, aber keine Kreislaufstrategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele behandeln Wirtschaft und Finanzsysteme, nicht elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Geldpolitik, Integration und Außenhandel, aber keinen SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_b7681519a1b2",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Data Analysis & Visualisation (formerly: IS Project)",
+      "seite": 18,
+      "modulverantwortung": {
+        "full_name": "Peter Weber",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "David Stevenson",
+          "title": "M.A."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "winter semester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "120 h",
+      "lehrformen": "Seminar (online): 4 SWS / 60 h / 30 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "In this module, students will develop the ability to retrieve, analyse and present data effectively. They should be able to explain and apply the principles of descriptive, predictive, and prescriptive analytics to solve real-world problems. Students' understanding and application of these theoretical aspects will be applied in a practical manner through a project aimed to reinforce these skills through the use of various tools.",
+      "inhalte": "During this course, students will come into contact with various tools to collect and analyse data from various sources, including online web scraping techniques using Python. Analysis will be conducted through building and applying various models to the above mentioned datasets, utilizing tools such as KNIME. Lastly, the results will be presented for final analysis and decision making through data visulation tools such as Tableau and Power BI.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory elective module",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Sommerville, I.: Software Engineering, 10th ed., Pearson, 2016.",
+        "Evans, J.: Business Analytics, 3rd ed., Pearson 2020.",
+        "Metthes, E.: Python Crash Course, 2nd ed., No Starch Press, 2019.",
+        "Wexler, S.; Shaffer, J.; Cotgreave, A.: The Big Book of Dashboards, Wiley, 2017."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Datenerhebung, Analyse und Visualisierung ohne Bezug zu Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele behandeln allgemeine Datenanalyse und Visualisierung ohne E&E-Produkte oder -Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Datenanalyse und Visualisierung ohne SDG-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_4e36b659fc78",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "International Studies I: Global Business",
+      "seite": 19,
+      "modulverantwortung": {
+        "full_name": "Henrik Janzen",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Henrik Janzen",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "upon announcement",
+      "kontaktzeit": "2 SWS / 30 h",
+      "selbststudium": "150 h",
+      "lehrformen": "Seminar (online): 2 SWS / 30 h / 30 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students acquire in-depth knowledge of a particular field of the global economy. They are able to understand international contexts, to differentiate and independently analyse aspects in this regard, and develop problem-solving solutions.",
+      "inhalte": "Topic selection takes place in dialogue between the teachers and students. The main focus of content can be economic as well as business administration developments, challenges, concepts, or questions. Additional information: As far as possible, the module \"International Studies I: Global Business\" can be taken at one of the foreign partner universities in form of appropriate courses that are completed with local examinations. This requires prior approval by the Examination Board.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory elective module",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Seminar paper",
+      "voraussetzungen_credits": "Successfully completed module examination",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "ID Number: IntStud1; Preliminary examination performance: none indicated (( )); Examination form marked: Seminar paper (X).",
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Themen werden individuell ausgewählt; verbindliche CE-bezogene Themen oder Bewertungskriterien sind nicht festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Themen werden individuell ausgewählt; verbindliche E&E-bezogene Themen oder Bewertungskriterien sind nicht festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Der verbindliche Themenrahmen bleibt bei globaler Wirtschaft und Unternehmensführung; ein SDG-Gegenstand ist nicht festgelegt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_7380fda65c0d",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "International Studies II: Information Systems",
+      "seite": 20,
+      "modulverantwortung": {
+        "full_name": "Peter Weber",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Peter Weber",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "winter semester",
+      "kontaktzeit": "2 SWS / 30 h",
+      "selbststudium": "150 h",
+      "lehrformen": "Seminar (online): 2 SWS / 30 h / 30 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students will acquire in-depth knowledge of the role and challenges of information systems in an international context. They are able to differentiate and independently analyse specific issues and to use appropriate methods to solve problems.",
+      "inhalte": "Topic selection takes place in dialogue between the lecturers and students. The content can be both the management of globally positioned information systems and the IT support of international management activities. Additional information: As far as possible, the module \"International Studies II: Information Systems\" can be taken at one of the foreign partner universities in form of appropriate courses that are completed with local examinations. This requires prior approval by the Examination Board.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory elective module",
+      "besondere_teilnahmevoraussetzungen": null,
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination.",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "ID Number: IntStud2",
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Themen werden individuell ausgewählt; verbindliche CE-bezogene Themen oder Bewertungskriterien sind nicht festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Themen werden individuell ausgewählt; verbindliche E&E-bezogene Themen oder Bewertungskriterien sind nicht festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Der verbindliche Themenrahmen betrifft internationale Informationssysteme; ein SDG-Gegenstand ist nicht festgelegt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_5d12b5df062b",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Practical Experience / Internship",
+      "seite": 21,
+      "modulverantwortung": {
+        "full_name": "Valerie Wulfhorst",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Valerie Wulfhorst",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 360,
+      "credits": 12,
+      "studiensemester": "2nd semester",
+      "dauer": "360 working hours (internship) plus report",
+      "haeufigkeit_angebot": "required",
+      "kontaktzeit": "0 SWS / 0 h",
+      "selbststudium": "360 h",
+      "lehrformen": "Internship",
+      "lehr_und_lernform": "Independent practical project work / internship at the interface of IT systems and management; team work; internship report",
+      "qualifikationsziele": "In this practice-based module, students should learn practical skills in business and IT, monitor (different cultural) work environments and real-life activities and relate their experiences with academics. The module gives the chance to build networks and job opportunities with companies and other institutions. The internship provides deeper experiences of corporate modes, of operations and processes applying the gained knowledge in their Master's course. Students work in a responsible way on practical-relevant projects, and learn how to participate actively in a project team. They experience the requirement of finishing projects timely and the relevance of a professional project management. They are able to apply their knowledge gained in the studies interdisciplinarily and application-oriented and to critically analyse situations as well as provide suggestions for solutions.",
+      "inhalte": "Students gain work experience through independent project work at the interface of IT systems and management. They actively work on project tasks in written and practical form and experience team work. If necessary, they prepare their Master's thesis through research and appropriate contacts. An internship report summarises their progress in the company and critically evaluates it with respect to research.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory elective module",
+      "besondere_teilnahmevoraussetzungen": "Admission to the internship requires that at least 24 credits have been obtained in the Master's course International Management & Information Systems.",
+      "pruefungsvoraussetzungen": "None indicated",
+      "pruefungsformen": "Project assignment (internship report)",
+      "voraussetzungen_credits": "Other: 1) Internship certificate issued by the employer, 2) successfully completed module examination (Internship report): The report indicates the tasks of the intern or the current status quo of the company, the company description, the process of solving the tasks or developing solutions and their (partial) results and a critical reflection respectively.",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": "Internship / independent project work",
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": "Additional information regarding the internship duration: If, according to the student's contract, the total duration of the internship exceeds the required 360 working hours, the additional time is considered a voluntary internship and does not credit towards the module.",
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Projektaufgaben und Praxisinhalte sind nicht fachlich festgelegt; verbindliche CE-bezogene Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Projektaufgaben und Praxisinhalte sind nicht fachlich festgelegt; verbindliche E&E-bezogene Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Verbindlich sind Praxisprojekte an der IT-Management-Schnittstelle; Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a4aa6f95d7f3",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Product & Process Management",
+      "seite": 22,
+      "modulverantwortung": {
+        "full_name": "Henrik Janzen",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Henrik Janzen",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 180,
+      "credits": 6,
+      "studiensemester": "2nd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "135 h",
+      "lehrformen": "Seminar (online): 3 SWS / 45 h / 30 students",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Production is one of the key areas in industrial enterprises. The process-oriented view together with the trend towards digitalisation opens new opportunities and challenges. Students acquire specialised knowledge about strategies and methods of production management with special focuses on process management and information systems. These three fields are integrated to explore and develop modern and innovative concepts for operations management around the ideas of \"Industry 4.0\".",
+      "inhalte": "The module contains six parts: As introduction, targets and strategies of operations management are critically discussed. In part two, the focus is put on the design of products and services (product design, criteria, specialties of service design). The third part is about design and management of business processes (business process design, business process management, value stream mapping). In part four, concepts and methods for managing the manufacturing efficiently are critically analysed (facility layout, capacity management, scheduling, enterprise resource planning (ERP), lean management and lean manufacturing). Part five shows the possibilities for continuous improvement (quality management, TQM, ISO, Six-Sigma, risk management). The last part paves the development path of product and process management towards \"Industry 4.0\" (Industry 4.0 as new development paradigm, implementation of Industry 4.0).",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory elective module",
+      "besondere_teilnahmevoraussetzungen": "",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination: The portfolio examination includes a seminar paper (10 pages per person) in groupwork plus an individual homework in form of an open book exam (two workdays).",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": false,
+      "vertiefungen": null,
+      "literatur": [
+        "Dumas, M. et al.. (2018): Business Process Management. 2nd Ed., Springer: Berlin, Heidelberg, New York.",
+        "Weske, M. (2024): Business Process Management - Concepts, Languages, Architectures, 4th Ed., Springer: Berlin, Heidelberg, New York.",
+        "Slack, N.; Brandon-Jones, A.; Johnston, R. (2016): Operations Management, 8. Ed., Pearson: Harlow.",
+        "Brocke, J; Rosemann, M. (Eds.)(2015): Handbook on Business Process Management I. Introduction, Methods and Information Systems. 2nd Ed., Springer: Berlin, Heidelberg, New York."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Produktdesign und Fertigung werden behandelt, aber ohne ausgewiesene Kreislaufstrategie; Lean und Effizienz begründen allein keinen CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "product design, criteria, specialties of service design"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Produktdesignkriterien um die Reparierbarkeit von Produkten ergänzen und dafür innerhalb des Inhaltspunkts umgewichten. Reparaturgerechte Auslegung gehört fachlich zu den Kriterien des Produktdesigns.",
+          "r_strategien": [
+            4
+          ],
+          "handlungsfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Inhalte und Ziele betreffen allgemeines Produkt- und Prozessmanagement, ohne E&E-Produkte, Komponenten oder Prozesse zu benennen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Effiziente Fertigung und Prozessmanagement sind fachliche Themen, behandeln aber nicht ausdrücklich einen SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "concepts and methods for managing the manufacturing efficiently"
+          ],
+          "andock_qualifikationsziele": [
+            "explore and develop modern and innovative concepts for operations management"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ressourcen- und Energieeffizienz werden als Kriterien des Fertigungsmanagements ergänzt; die Gewichtung innerhalb des Inhaltspunkts wird angepasst. Das Qualifikationsziel zum Entwickeln von Operations-Management-Konzepten wird um diese Kriterien erweitert, die zum fachlichen Kanon des Produktionsmanagements gehören.",
+          "ziele": [
+            7,
+            12
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a991bddc21cb",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Digital Transformation (new module)",
+      "seite": 23,
+      "modulverantwortung": {
+        "full_name": "Kristina Kusanke",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kristina Kusanke",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3rd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "semester",
+      "kontaktzeit": "3 SWS / 45 h",
+      "selbststudium": "105 h",
+      "lehrformen": "Lecture / Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students gain a strategic understanding of digital transformation, including its distinction from traditional IT-driven change, and explore essential readiness and leadership factors for navigating this shift. They examine transformation strategy, organisational adaptability, the evolving workforce, and the connection between digital innovation and sustainable growth. Case studies across several topics allow students to apply these concepts, fostering strategic thinking, problem-solving, and a holistic understanding of digital transformation's impacts on business and society.",
+      "inhalte": "This module offers an examination of digital transformation through multiple lenses, covering core principles and addressing practical challenges within organisations: Fundamental Concepts: Defining digital transformation in contrast to IT-enabled organisational transformation, introduction to key theories, exploration of how digital transformation enables new, disruptive business models and processes, as well as innovation diffusion. Formulating a Digital Transformation Strategy: Development of strategic frameworks for digital transformation, including leadership competencies and critical success factors. Evaluation of common reasons for digital transformation failure and strategies to mitigate these risks. Technological and Organisational Aspects: Study of AI's role in digital transformation, along with organisational AI readiness factors. Examination of new work dynamics between humans and machines, and the future of work, particularly in team transformation from conventional to virtual structures. The Relationship between Digital Transformation and Corporate Sustainability: Investigation of how digital transformation impacts corporate sustainability efforts. Societal Dimensions: Examination of digital literacy, the digital divide, and cultivating a digital mindset for long-term, inclusive transformation.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "",
+      "pruefungsvoraussetzungen": "",
+      "pruefungsformen": "Combined form of examinations",
+      "voraussetzungen_credits": "Successfully completed module examination",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Will be announced during class."
+      ],
+      "sonstige_informationen": "Course types and group size: Lecture / Seminar: 3 SWS / 45 h / 50 students (2 groups). ID Number: DigTrans.",
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Relationship between Digital Transformation and Corporate Sustainability",
+          "digital transformation impacts corporate sustainability efforts",
+          "connection between digital innovation and sustainable growth"
+        ],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele nennen Nachhaltigkeit, aber keine konkrete Kreislaufstrategie; der Aspekt ist allgemein und nicht als CE-Kompetenz ausgewiesen.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele behandeln digitale Transformation allgemein, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Auswirkungen digitaler Transformation auf Unternehmensnachhaltigkeit",
+          "Digitale Kompetenz, digitale Kluft und inklusive Transformation"
+        ],
+        "ziele": [
+          10
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "begruendung": "Digitale Kluft und inklusive Transformation sind eigene gesellschaftliche Inhalte; die Qualifikationsziele verankern diese Aspekte nicht ausdrücklich. Sie bilden nicht den Kern des Moduls.",
+        "bezug": 2,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_f92623f59556",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Research Methods",
+      "seite": 24,
+      "modulverantwortung": {
+        "full_name": "Valerie Wulfhorst",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Valerie Wulfhorst",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Till Haumann",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 150,
+      "credits": 5,
+      "studiensemester": "3rd semester",
+      "dauer": "1 semester",
+      "haeufigkeit_angebot": "semester",
+      "kontaktzeit": "4 SWS / 60 h",
+      "selbststudium": "90 h",
+      "lehrformen": "Lecture / Seminar",
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students will be able to independently structure and execute a research project (addressing a Master's thesis level) and to critically evaluate other research papers. This requires the independent identification of problems with practical relevance, the development of research questions, research design including its operationalisation and well-founded selection, and finally the systematic explanation of results as well as their critical interpretation. Students should be able to conduct a scientific literature research, found their own practical actions with theoretical and methodological knowledge, to integrate the gained results into business practice, and to realise their own practical projects independently. They should be able to use theoretically derived as well as empirically tested and induced research methods as part of their toolbox. The provided knowledge serves as a basis for a possible PhD or further qualification option.",
+      "inhalte": "Part I: Introduction to Scientific Work (Research Process, Literature Research, Finding and Structuring a Topic) Part II: Theoretical-Deductive Research: Introduction to Theory Grounded Research, selected Theories and theoretical Frameworks from Psychology, Economics, and MIS (e.g. Principal-Agent Theory, Prospect Theory, Canonical Action Research) Part III: Empirical Research: Introduction to Empirical Research; Measurement and Scaling; Research Design, Data Collection, and Sampling (Classification of Research Design; Primary vs. Secondary Data; Focus Groups, Depth Interviews, Survey, Observation); Causal Research, Design of Questionnaires; Overview of Multivariate Data Analyses Part IV: Software Application SPSS (Introduction to Psychometric Theory, Multiple Regression Analysis)",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "Prerequisites: none specified",
+      "pruefungsvoraussetzungen": "No preliminary examination performance indicated.",
+      "pruefungsformen": "Portfolio",
+      "voraussetzungen_credits": "Successfully completed module examination.",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": true,
+      "vertiefungen": null,
+      "literatur": [
+        "Boivie, S., Lange, D., McDonald, M. L., & Westphal, J. D. (2011). Me or we: The effects of CEO organizational identification on agency costs. Academy of Management Journal, 54(3), 551-576.",
+        "Bacharach, S. B. (1989). Organizational theories: Some criteria for evaluation. Academy of Management Review, 14(4), 496-515.",
+        "Bhattacherjee, A. (2012). Social Science Research: Principles, Methods, and Practices (2nd ed.). Tampa, FL, USA: Open Access Textbooks.",
+        "Colquitt, J. A., & Zapata-Phelan, C. P. (2007). Trends in theory building and theory testing: A five-decade study of the Academy of Management Journal, 50(6), 1281-1303.",
+        "Davison, R., Martinsons, M. G., & Kock, N. (2004). Principles of canonical action research. Information Systems Journal, 14(1), 65-86.",
+        "Davison, R. M., Martinsons, M. G., & Ou, C. X. (2012). The roles of theory in canonical action research. MIS Quarterly, 763-786.",
+        "Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ-Part 3: Setting the hook. Academy of Management Journal, 54(5), 873-879.",
+        "Mueller, B., & Urbach, N. (2017). Understanding the why, what, and how of theories in IS research. Communications of the Association for Information Systems, 41(1), 17.",
+        "Pindyck, R. S., & Rubinfeld, D. L. (2018). Microeconomics. Harlow: Pearson.",
+        "Ravitch, S. M., & Riggan, M. (2016). Reason & rigor: How conceptual frameworks guide research. Sage Publications.",
+        "Shapira, Z. (2011). 'I've got a theory paper-Do you?': Conceptual, empirical, and theoretical contributions to knowledge in the organizational sciences. Organization Science, 22(5), 1312-1321.",
+        "Sparrowe, R. T., & Mayer, K. J. (2011). Publishing in AMJ-part 4: grounding hypotheses. Academy of Management Journal, 54(6), 1098-1102.",
+        "Sutton, R. I., & Staw, B. M. (1995). What theory is not. Administrative Science Quarterly, 371-384.",
+        "Wagner, T., Hennig-Thurau, T., & Rudolph, T. (2009). Does customer demotion jeopardize loyalty?. Journal of Marketing, 73(3), 69-85.",
+        "Malhotra, N. K. (2019). Marketing Research. An Applied Orientation (7th ed.). Pearson.",
+        "Field, A. (2024). Discovering statistics using IBM SPSS statistics. Sage Publications.",
+        "Hair, J. F. et al. (2019). Multivariate data analysis. Eighth edition. Andover, Hampshire: Cengage."
+      ],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln wissenschaftliche und empirische Forschungsmethoden ohne Bezug zu Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele behandeln allgemeine Forschungsmethoden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln wissenschaftliche Methoden, aber keinen SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_519ccd45d8a0",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Master Project",
+      "seite": 26,
+      "modulverantwortung": {
+        "full_name": "Valerie Wulfhorst",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Valerie Wulfhorst",
+          "title": "Prof. Dr."
+        }
+      ],
+      "workload_stunden": 600,
+      "credits": 20,
+      "studiensemester": "3rd semester",
+      "dauer": "Master's thesis: 12 to 16 weeks, plus preparation time for the colloquium",
+      "haeufigkeit_angebot": "as required",
+      "kontaktzeit": "0 SWS / 0 h",
+      "selbststudium": "600 h",
+      "lehrformen": null,
+      "lehr_und_lernform": null,
+      "qualifikationsziele": "Students are able to identify, structure, and scientifically work on a research question or problem which is relevant in research and practice - they also interdisciplinarily cover the variety of business administration as well as business informatics-related topics. They are able to select and apply research methods from theoretical, empirical, or conceptual directions of research. Against the background of the learnt contents and methods, students are able to critically reflect existing research and connect it with their own research questions and to consistently document and present their research process.",
+      "inhalte": "The module contains a Master's thesis and colloquium. The thesis requires scientifically processing an independently identified problem/question relevant in research or practice in the fields of management or information systems and possible combinations. The Master's thesis requires a higher level of independence of the student regarding the selection of the research problem/questions, research methods and literature, a critical reflection and classification of existing research and regarding the student's own contribution in developing a solution. Subject of the colloquium is an oral presentation of the thesis as well as the methodology used, and a subsequent discussion.",
+      "fachbereich": null,
+      "verwendung_andere_studiengaenge": "IMIS: Compulsory module",
+      "besondere_teilnahmevoraussetzungen": "For the admission to the Master's thesis: minimum 48 credits from Compulsory and Compulsory Elective Modules. For the admission to the colloquium: 70 credits (Compulsory and Compulsory Elective Modules) and 16 credits (Master's thesis).",
+      "pruefungsvoraussetzungen": null,
+      "pruefungsformen": null,
+      "voraussetzungen_credits": "Successful completion of both Master's thesis and colloquium: The scope of the Master's thesis is approximately 50 pages. The colloquium is conducted as an oral examination lasting 30 to a maximum of 45 minutes.",
+      "stellenwert_note": "According to General examination regulations.",
+      "lehr_und_lernformen": null,
+      "ist_pflichtmodul": null,
+      "vertiefungen": null,
+      "literatur": [],
+      "sonstige_informationen": null,
+      "studiengang": "Master International Management & Information Systems",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Forschungsfragen werden individuell bestimmt; verbindliche CE-bezogene Themen oder Bewertungskriterien sind nicht festgelegt.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Forschungsfragen werden individuell bestimmt; verbindliche E&E-bezogene Themen oder Bewertungskriterien sind nicht festgelegt.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Verbindlicher Rahmen sind wissenschaftliche Arbeiten in Management oder Wirtschaftsinformatik; SDG-Themen oder Nachhaltigkeitskriterien sind nicht festgelegt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a752da7088b5",
+      "verwendungen": [
+        "cid_1281_doc_d14"
+      ],
+      "variante": null
+    }
+  ],
+  "modules_not_found": [],
+  "modulindex": {
+    "dedup": true,
+    "norm_version": 1,
+    "dokument_quelle": null
+  }
+}

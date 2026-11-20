@@ -1,0 +1,353 @@
+[
+    {
+        "modul_id": "m_022a87106f93",
+        "modulbezeichnung": "Programmieren 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Programmierkonzepte ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Programmierung wird allgemein für ingenieurwissenschaftliche Anwendungen beschrieben, ohne E&E-spezifischen Gegenstand.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4fd2288443fd",
+        "modulbezeichnung": "Programmieren 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln objektorientierte Programmierung ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Java und ingenieurwissenschaftliche Anwendungen werden allgemein genannt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_5ac16a8f49c3",
+        "modulbezeichnung": "Regelungstechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Systemmodellierung und Regelung werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Praktische Versuche an konkreten Anlagen u.a. an einem Gleichstrommotor"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Ein Gleichstrommotor wird nur als Beispiel eines Versuchs genannt; die Ziele behandeln Regelung allgemein.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_09ec1900e0ed",
+        "modulbezeichnung": "Regelungstechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Regelungsverfahren und Gütekriterien werden behandelt, ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Regelung und praktische Anlagenversuche sind nicht ausdrücklich elektrotechnischen oder elektronischen Produkten zugeordnet.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_38ebb256ea78",
+        "modulbezeichnung": "Technische Mechanik und Konstruktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffe, Konstruktion und Ausfallvermeidung werden behandelt, aber kein Kreislaufaspekt als solcher ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zusammenarbeit Elektrotechnik/Maschinenbau",
+                "einfache Maschinen und Anlagen des Maschinenbaus und der Elektrotechnik",
+                "deren Komponenten rechnerisch dimensionieren"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Elektrotechnische Anlagen und Komponenten werden in Inhalten und Zielen aufgegriffen; der Kern bleibt technische Mechanik und Konstruktion.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ae71fb897165",
+        "modulbezeichnung": "Elektrische Antriebe 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Thermisches Verhalten elektrischer Maschinen: Verluste, Wirkungsgrad, Verlustleistung und Temperatur, Kühlverfahren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verluste und Wirkungsgrad sind Inhalte des Moduls; die Ziele verankern Energieeffizienz nicht ausdrücklich als Kompetenz.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Dynamisches Verhalten der Gleichstrommaschine",
+                "Dynamisches Verhalten der Synchronmaschine",
+                "Dynamisches Verhalten der Asynchronmaschine",
+                "Leistungselektronische Stellglieder",
+                "Modulationsverfahren"
+            ],
+            "fachgebiete": [
+                4,
+                12
+            ],
+            "begruendung": "Elektrische Maschinen und leistungselektronische Stellglieder prägen Inhalte und Ziele; der Bezug ist fachspezifisch zentral.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e4d093ae7c89",
+        "modulbezeichnung": "Elektrische Antriebe 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Antriebsregelung und Energiebilanz werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienzmaßnahme.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Regelung der Gleichstrommaschine",
+                "Regelung der permanenterregten Synchronmaschine",
+                "Regelung der Asynchronmaschine",
+                "Komponenten zur Realisierung der Regelverfahren",
+                "Einspeiseumrichter"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                12
+            ],
+            "begruendung": "Geregelte elektrische Antriebe und zugehörige Leistungselektronik stehen in Inhalten und Zielen im Zentrum.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e8742278a362",
+        "modulbezeichnung": "Energiepolitik und -wirtschaft",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rahmenbedingungen und gesetzliche Auflagen, Wirkungsgrad, CO2-Problematik"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird in den Inhalten genannt, aber nicht als Kompetenz in den Zielen verankert; Kreislaufwirtschaft ist kein Kern.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Strommarktliberalisierung",
+                "Elektrizitätserzeugungsformen",
+                "Regenerative Energien, Einspeisecharakteristik",
+                "Vermarktung von EE und Marktmodelle",
+                "Handelsmärkte Energiebörsen und OTC"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Stromerzeugung und Strommärkte werden in Inhalten und Zielen behandelt; der Bezug ist wirtschaftlich und politisch, nicht technischer Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8f16343e6840",
+        "modulbezeichnung": "Energieversorgung 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Netzplanung, Netzbetrieb und Netzschutz werden behandelt, ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Die Technik der Stromnetze und die Aufgaben der Netzbetreiber",
+                "Lastflussrechnung",
+                "Kurzschlussrechnung",
+                "Netzschutz",
+                "Netzbetriebsführung"
+            ],
+            "fachgebiete": [
+                5,
+                6
+            ],
+            "begruendung": "Stromnetze, Netzplanung und Netzbetrieb sind in Inhalten und Zielen zentral verankert.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_22c78cf140be",
+        "modulbezeichnung": "Energieversorgung 3",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Netzregelung, Stabilität und Wechselrichter werden behandelt, ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "dynamisches Verhalten des Stromnetzes",
+                "Frequenzhaltung",
+                "Spannungshaltung",
+                "Wechselrichter-dominierte Netze",
+                "netzfolgende und netzbildende Regelung"
+            ],
+            "fachgebiete": [
+                5,
+                6
+            ],
+            "begruendung": "Dynamisches Netzverhalten, Netzregelung und Wechselrichter sind in Inhalten und Zielen zentral verankert.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

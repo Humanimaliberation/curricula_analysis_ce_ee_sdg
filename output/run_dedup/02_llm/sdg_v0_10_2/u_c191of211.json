@@ -1,0 +1,291 @@
+[
+    {
+        "modul_id": "m_c1d7bd6034e6",
+        "modulbezeichnung": "Elektrische Antriebe/Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dimensionierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "hinsichtlich ihrer Betriebseigenschaften und Einsatzmöglichkeiten in technischen Anlagen und Produkten zielgerichtet beurteilen, auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze Energieeffizienz als Kriterium bei Entwurf, Dimensionierung und Auswahl elektrischer Antriebe; andere Kriterien werden innerhalb des Inhaltspunkts umgewichtet. Erweitere das Qualifikationsziel um die Beurteilung und Auswahl nach Energieeffizienz, ein fachüblicher Aspekt der Antriebsauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5daf7ddb19fd",
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Rekuperation in Leistungselektronik und Praktikum",
+                "Solarzellen als optoelektronische Bauelemente"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Rekuperation und Solarzellen sind eigene Inhaltsthemen, aber in den Qualifikationszielen nicht spezifisch verankert; sie bilden nicht den Modulkern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungshalbleiter (DMOS/HEXFET/SIPMOS, Triac, IGBT)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können einfache Schaltungen analysieren, berechnen und dimensionieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bewertung von Schaltungen hinsichtlich Energieeffizienz bei der Dimensionierung von Leistungshalbleiterschaltungen. Erweitere das Qualifikationsziel um Energieeffizienz als Kriterium; Verlustbetrachtungen gehören zur fachlichen Auslegung von Leistungselektronik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0f6c62817974",
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektrotechnische Grundlagen, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrische Maschinen – Gleichstrom-, Synchron- und Asynchronmaschine"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei elektrischen Maschinen die Betrachtung ihrer Energieeffizienz und des Wirkungsgrads; der Inhaltspunkt wird entsprechend umgewichtet. Energieeffizienz ist ein fachüblicher Aspekt der Analyse elektrischer Maschinen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9556337c7587",
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Planungsaufgaben, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Materialflussplanung: Materialflussfunktionen, Materialflussketten, Materialflussgestaltung, Materialflussformen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Beziehe bei der Materialflussgestaltung den Ressourcen- und Energiebedarf der Materialbewegungen ein; der Inhaltspunkt wird dafür umgewichtet. Ressourcen- und energieeffiziente Materialflüsse sind fachliche Planungsaspekte der Fabrikplanung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_81ddc1431618",
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte behandeln Radwiderstände, stellen aber keinen Bezug zu Energieverbrauch oder einem anderen SDG-Gegenstand her; auch die Qualifikationsziele verankern keinen solchen Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Radwiderstände"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei den Radwiderständen deren Einfluss auf den Energieverbrauch des Fahrzeugs; der Inhaltspunkt wird dafür umgewichtet. Der Zusammenhang von Reifenrollwiderstand und Fahrzeugenergiebedarf ist fachlich in der Fahrwerktechnik verankert.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_4c7cf26df039",
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Federung, Dämpfung und Lenkung, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c5d2cf3b3cf6",
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieeffizienz und Schadstoffemissionsverhalten von Fahrzeugantrieben",
+                "Batterieelektrische, hybride und konventionelle Antriebssysteme",
+                "Kraftstoffe einschließlich Biokraftstoffe und Wasserstoff"
+            ],
+            "ziele": [
+                7,
+                13
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz und Schadstoffemissionen sind eigene Inhaltsthemen; die Qualifikationsziele verankern sie nicht als Bewertungskriterien. Sie bilden nicht den Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Betriebsverhalten von Fahrzeugantrieben: Energieeffizienz; Schadstoffemissionsverhalten"
+                ],
+                "andock_qualifikationsziele": [
+                    "in Hinsicht auf die Einsatzbereiche und den praktischen Entwicklungsaufwand bewerten und einordnen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze Energieeffizienz und Schadstoffemissionen als Bewertungskriterien für Antriebsstrategien. Erweitere das Qualifikationsziel entsprechend; beide Kriterien gehören fachlich zur Bewertung von Fahrzeugantrieben.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_42a27c350048",
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln FEM und Bauteilauslegung, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a48805c74532",
+        "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele nennen Fertigungsverfahren und Maschinen, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_81b9a5ea0790",
+        "modulbezeichnung": "Fertigungsverfahren Kunststoffe 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Entsorgung und Recycling von Kunststoffen"
+            ],
+            "ziele": [
+                12
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Recycling ist ein eigener Inhaltspunkt, aber in den Qualifikationszielen nicht spezifisch verankert; es bildet nicht den Modulkern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entsorgung in Recycling"
+                ],
+                "andock_qualifikationsziele": [
+                    "das Verarbeitungs- und Gebrauchsverhalten der verschiedenen Kunststoffe anwendungsbezogen zu beurteilen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Recyclingfähigkeit als Kriterium bei der anwendungsbezogenen Beurteilung von Kunststoffen und ihrer Verarbeitung. Erweitere das Qualifikationsziel entsprechend; Recyclingfähigkeit gehört fachlich zur Kunststoffverarbeitung und Kreislaufführung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,327 @@
+[
+    {
+        "modul_id": "m_ecc48f70b8d8",
+        "modulbezeichnung": "Sonderverfahren der Umformtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Ressourcenschonung und Energieeinsparung in der Fertigung",
+                "ressourcenschonende Fertigung und energieoptimierte Fertigungstechnik"
+            ],
+            "r_strategien": [
+                2,
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Ressourcenschonung und Energieeinsparung werden in Inhalten und Zielen behandelt. Sie ergänzen den Schwerpunkt Umformtechnik, statt den Modul-Kern zu bilden.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen zur prinzipiellen Auslegung der behandelten Prozesse"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei der Prozessauslegung Kriterien zur Senkung des Materialeinsatzes, etwa durch bessere Materialausnutzung und geringeren Ausschuss. Dafür wird der Inhaltspunkt umgewichtet; Ressourceneffizienz gehört fachlich zur Auslegung von Fertigungsprozessen.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Umformverfahren und Werkstoffe werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_32f2da8adafa",
+        "modulbezeichnung": "Spezialgebiete der Aktorik und Mechatronik",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die verbindlichen Themenbereiche nennen keine Kreislaufstrategie; wechselnde individuelle Themen begründen keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aktorik: elektromechanisch, hydraulisch und pneumatisch",
+                "Mechatronische Systeme",
+                "Mikromechanische Systeme und Integration mit mikroelektronischen Systemen",
+                "Fachkompetenz in Aktorik und Mechatronik"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektromechanische Aktorik ist in den Themenbereichen und die Fachkompetenz in Aktorik in den Zielen verankert. Sie ist Teil des breiteren, wechselnden Modulangebots.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_57d788b618f4",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte und Ziele behandeln technisches Englisch allgemein, ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Fachsprache und Industrieunternehmen werden allgemein genannt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2756df7aede1",
+        "modulbezeichnung": "Theoretische Grundlagen der Umformtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umformverhalten, Plastizitätstheorie und Lösungsverfahren werden behandelt, ohne Kreislaufstrategien oder deren Bewertung aufzugreifen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Umformtheorie wird werkstoff- und verfahrenstechnisch behandelt; elektrotechnische oder elektronische Produkte und Prozesse sind nicht genannt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_228bf5627a9c",
+        "modulbezeichnung": "Werkzeugtheorie der Blechumformung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Werkstoffausnutzung bei der Gestaltung des Stanzstreifens"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Die Werkstoffausnutzung ist als Inhalt zur Stanzstreifengestaltung genannt, aber nicht in den Qualifikationszielen verankert. Die Ziele fokussieren Werkzeugauslegung und Umformprozesse.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gestaltung des Stanzstreifens"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die Stanzstreifengestaltung um die Verringerung von Verschnitt und Materialeinsatz. Der Inhaltspunkt wird entsprechend umgewichtet; Materialausnutzung ist fachlich Teil der Gestaltung von Fertigungsprozessen.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Blechumformung und Werkzeuge werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e007e8172982",
+        "modulbezeichnung": "Werkzeugwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkzeugwerkstoffe werden nach Beanspruchung und Anwendungsgebiet ausgewählt; Materialkreisläufe oder Ressourceneinsatz werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die behandelten Werkstoffe dienen Werkzeugen für verschiedene Fertigungsverfahren; ein Bezug zur E&E-Industrie ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_bedb5cfe906f",
+        "modulbezeichnung": "Jahresabschlussanalyse",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Soziale und Umweltaspekte in neueren Perspektiven"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltaspekte werden in den Inhalten allgemein erwähnt, aber keiner Kreislaufstrategie zugeordnet; die Ziele verankern sie nicht.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Rechnungswesen und Jahresabschlussanalyse werden branchenübergreifend behandelt; ein E&E-Bezug ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a71da881c97d",
+        "modulbezeichnung": "Managementkompetenz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Führung, Kommunikation und Leitungsaufgaben werden allgemein behandelt, ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Management- und Führungskompetenzen werden allgemein für Unternehmen behandelt, ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b5e472670c81",
+        "modulbezeichnung": "Wirtschaftsrecht",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte und Ziele behandeln allgemeines Wirtschafts-, Vertrags- und Arbeitsrecht, nicht CE-bezogene Regulierung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Vertrags-, Handels- und Arbeitsrecht werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a0c21ef31970",
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Projektressourcen, Zeit, Kosten und Qualität werden allgemein behandelt; ein Bezug zu Material- oder Energieeinsatz in Produkt- oder Fertigungsprozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Projektmanagementmethoden und -instrumente werden branchenunabhängig behandelt; ein Bezug zur E&E-Industrie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

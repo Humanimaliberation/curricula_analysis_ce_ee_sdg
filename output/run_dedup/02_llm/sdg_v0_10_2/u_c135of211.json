@@ -1,0 +1,317 @@
+[
+    {
+        "modul_id": "m_3cd97dfc43f2",
+        "modulbezeichnung": "Digitaler Vertrieb",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Auswirkungen auf Vertriebsmitarbeiter und juristische Herausforderungen werden genannt, aber nicht konkret auf menschenwürdige Arbeit oder ein bestimmtes SDG bezogen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auswirkungen der Digitalisierung auf die Mitarbeiter im Vertrieb"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei den Auswirkungen der Digitalisierung die Betrachtung von Arbeitsbedingungen und Beschäftigtenschutz; dafür wird dieser Inhaltspunkt entsprechend umgewichtet. Arbeitsbedingungen gehören zum Fachgebiet digitaler Vertriebsarbeit und zu dessen betrieblicher Praxis.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_8e9fadeeec14",
+        "modulbezeichnung": "Elektronik und elektrische Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Halbleiterbauelemente, Schaltungen und Messverfahren werden ohne Bezug zu einem SDG behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c86b5246181f",
+        "modulbezeichnung": "e-Mobility 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energiemanagement, Wirkungsgrade, Verbrauch und Reichweite",
+                "Gesetzliche Verbrauchs- bzw. CO2-Vorgaben",
+                "Rohstoffe und Versorgungssicherheit"
+            ],
+            "ziele": [
+                7,
+                13
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz und CO2-Vorgaben sind eigene Themen in Inhalten und Qualifikationszielen; Rohstoffe werden ebenfalls behandelt. Diese Aspekte prägen Elektromobilität mit, bilden aber nicht allein den Modulgegenstand.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiemanagement (inkl. Wirkungsgraden, Reichweite, Verbrauch, Fahrwiderstände)"
+                ],
+                "andock_qualifikationsziele": [
+                    "hinsichtlich ihrer energetischen Eigenschaften bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Bewertung der energetischen Eigenschaften um die betriebsbedingten CO2-Emissionen unter Berücksichtigung des Strommixes. Die Bewertungskompetenz bleibt erhalten; Energieverbrauch und CO2-Betrachtung gehören zur fachlichen Beurteilung elektrifizierter Fahrzeuge.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2bd5fd96a33f",
+        "modulbezeichnung": "e-Mobility 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Netzintegration, Energiebedarf und Bidirektionalität",
+                "Recycling und Life-Cycle-Analysis",
+                "Lebenszyklus elektrifizierter Fahrzeuge einschließlich Recycling"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Netzintegration und Energiebedarf sowie Lebenszyklus und Recycling sind in Inhalten und Qualifikationszielen verankert. Sie prägen die Vertiefung mit, bilden aber nicht den gesamten Kern der Elektromobilität.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Recycling; Life-Cycle-Analysis"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei der Lebenszyklusanalyse die Rückgewinnung und Wiederverwendung von Batterierohstoffen; dafür wird der Inhaltspunkt entsprechend umgewichtet. Recycling und Materialkreisläufe gehören fachlich zur Lebenszyklusbetrachtung elektrifizierter Fahrzeuge.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_967a5cd4c130",
+        "modulbezeichnung": "Energiepolitik und -wirtschaft",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Herausforderungen der Energiewende",
+                "Erneuerbare-Energien-Gesetz und energierechtlicher Ordnungsrahmen",
+                "Regenerative Energien und Vermarktung",
+                "CO2-Problematik und gesetzliche Auflagen"
+            ],
+            "ziele": [
+                7,
+                13
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Energiewende, erneuerbare Energien und CO2-Problematik sind Inhaltspunkte; das Qualifikationsziel verankert die Analyse des EEG. Diese Themen prägen das Modul mit, ohne den gesamten energiepolitischen und -wirtschaftlichen Gegenstand auszuschöpfen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Vermarktung von EE und Marktmodelle"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei den Marktmodellen die Betrachtung, wie ihre Ausgestaltung den Ausbau erneuerbarer Energien beeinflusst; dafür wird der Inhaltspunkt umgewichtet. Marktgestaltung und Vermarktung erneuerbarer Energien sind fachliche Gegenstände der Energiewirtschaft.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_3694eaee68e1",
+        "modulbezeichnung": "Energietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Erzeugungs-, Speicher- und Netztechnologien werden behandelt; ein SDG-Gegenstand wie erneuerbare Energie, Energieeffizienz oder Emissionsminderung ist nicht konkret verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Konventionelle Kraftwerkstechnik: Grundprinzip der Energiewandlung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei konventioneller Kraftwerkstechnik die Betrachtung von Umwandlungswirkungsgraden und CO2-Emissionen; dafür wird der Inhaltspunkt umgewichtet. Wirkungsgrad und Emissionen sind fachübliche Kriterien der Kraftwerkstechnik.",
+                "ziele": [
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c605f9d031bb",
+        "modulbezeichnung": "Fertigungsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fertigungssysteme, Montageprozesse und Instandhaltung werden ohne konkrete Ressourcen-, Umwelt- oder Arbeitsbedingungen behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2a2edb85748a",
+        "modulbezeichnung": "Fertigungsverfahren 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energie als Aspekt zur Bewertung von Einsatzmöglichkeiten"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energie wird als eines von mehreren Bewertungskriterien in Inhalten und Qualifikationszielen genannt, aber nicht ausdrücklich als Energieeffizienz oder eigener Nachhaltigkeitslerngegenstand ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kosten, Qualität, Energie oder Zeit) Einsatzmöglichkeiten bewerten"
+                ],
+                "andock_qualifikationsziele": [
+                    "wie z.B. Kosten, Qualität, Energie oder Zeit) Einsatzmöglichkeiten bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Bewertung der Einsatzmöglichkeiten um den Energieverbrauch und die Energieeffizienz der Verfahren. Das Qualifikationsziel wird um dieses Kriterium ergänzt; Energiebedarf und Effizienz sind etablierte Kriterien bei der Bewertung von Fertigungsverfahren.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_36df1d690f82",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sicherheitsregeln und Schutztechnik in elektrischen Netzen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Elektrische Sicherheitsregeln und Schutztechnik werden als Inhalt behandelt; die allgemeinen Qualifikationsziele beziehen sich auf Anwendung und Entwicklung elektrischer Systeme, ohne Sicherheit eigens hervorzuheben.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Sicherheitsregeln, Schutztechnik in elektrischen Netzen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Anwendung und der Entwicklung elektrischer Systeme"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Anwendung und Entwicklung elektrischer Systeme um den Schutz vor elektrischen Gefährdungen als Kriterium. Die Kompetenz bleibt dieselbe; Schutztechnik und elektrische Sicherheitsregeln sind fachliche Bestandteile der Elektrotechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b76e200f97c3",
+        "modulbezeichnung": "Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Innovationsprozesse und ihre Branchen-, Markt- und Gesellschaftsfolgen werden allgemein behandelt, ohne einen konkreten Nachhaltigkeitsgegenstand zu benennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bewertungskriterien und Entscheidungsprozesse und -tools im Innovationsmanagement"
+                ],
+                "andock_qualifikationsziele": [
+                    "Innovationen von der ersten Idee bis zur Markteinführung zu analysieren, zu bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bewertung von Innovationen um den Ressourcenverbrauch ihrer Produkte oder Prozesse. Das bestehende Bewertungsziel wird um dieses Kriterium erweitert; Ressourceneinsatz ist ein fachlich relevantes Kriterium für Innovationsentscheidungen.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

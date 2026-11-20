@@ -1,0 +1,366 @@
+[
+    {
+        "modul_id": "m_8f275d1060a5",
+        "modulbezeichnung": "Nachhaltigkeit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Kreislaufwirtschaft",
+                "Energie- und Ressourceneffizienz",
+                "Ökobilanzierung",
+                "Analyse und Bewertung von Geschäftsmodellen und Unternehmensstrategien"
+            ],
+            "r_strategien": [
+                2,
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Kreislaufwirtschaft sowie Energie- und Ressourceneffizienz werden in den Inhalten genannt; spezifische CE-Kompetenzen sind in den Zielen nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Geschäftsmodelle und Unternehmensstrategien von Organisationen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Analyse und Bewertung von Geschäftsmodellen wird um Kriterien zirkulärer Geschäftsmodelle ergänzt; dafür erfolgt eine Umgewichtung innerhalb dieses Inhaltspunkts. Kreislaufwirtschaft ist ein etablierter Gegenstand des Nachhaltigkeitsmanagements.",
+                "r_strategien": [
+                    1
+                ],
+                "handlungsfelder": [
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Nachhaltigkeit allgemein, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_eed80c525d2f",
+        "modulbezeichnung": "Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und Softwareentwicklung ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Programmierung und Python werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_945cea128759",
+        "modulbezeichnung": "Algorithmen und Datenstrukturen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Datenstrukturen, Algorithmen und Laufzeitkomplexität ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Algorithmen und Datenstrukturen werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_42074e1de712",
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schaltungsoptimierung und digitale Hardware werden behandelt, aber kein CE-Aspekt wie Materialeinsatz, Lebensdauer oder Energiebedarf als Ziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Logische Verknüpfungen und Schaltungssynthese",
+                "VHDL und programmierbare Logikbausteine",
+                "Entwurf, Simulation und Implementierung auf Hardware",
+                "Systematische Verifikation digitaler Hardware"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Digitale Schaltungen und ihre Hardwareimplementierung prägen Inhalte und Ziele; sie sind prüfungsrelevanter Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_be079c761882",
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bauelemente, Grundschaltungen und Leistungselektronik werden behandelt; Kreislaufstrategien sind weder in den Inhalten noch Zielen ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Dioden und Transistoren: Aufbau, Funktionsweise und Kennlinien",
+                "Operationsverstärker und Grundschaltungen",
+                "Leistungselektronik, Gleichrichter und Schaltnetzteile",
+                "Schaltungsentwurf und Platinenfertigung"
+            ],
+            "fachgebiete": [
+                1,
+                3,
+                4,
+                11
+            ],
+            "begruendung": "Elektronische Bauelemente, Schaltungen, Leistungselektronik und Platinenfertigung sind in Inhalten und Zielen verankert und bilden den fachlichen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a43edff8fef7",
+        "modulbezeichnung": "Physik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Schwingungen, Wellen, Akustik und Optik werden ohne Bezug zu Kreislaufstrategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Lichtwellenleiter und optische Geräte",
+                "Optische Schalter und LCD",
+                "LASER: Funktionsweise, Typen und Anwendungen"
+            ],
+            "fachgebiete": [
+                9
+            ],
+            "begruendung": "Photonische und optische Anwendungen werden in den Inhalten behandelt; die Qualifikationsziele nennen Optik allgemein, nicht dieselben E&E-Anwendungen.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_560866dbab8b",
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Projektplanung und -steuerung werden allgemein behandelt, ohne Bezug zu Kreislaufstrategien oder zirkulären Projekten.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Projektmanagement wird branchenübergreifend behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1bd41996d50a",
+        "modulbezeichnung": "Digitale Signalverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Signalverarbeitung, Filterentwurf und hardwarenahe Umsetzung werden ohne Bezug zu Kreislaufstrategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Verarbeitung zeitdiskreter Signale",
+                "A/D- und D/A-Wandlung",
+                "Digitale Filtertechnik und Systemfunktionen",
+                "Hardwarenahe Umsetzung und hochfrequente Datenverarbeitung"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Digitale Signalverarbeitung bildet den Kern von Inhalten und Zielen; der Bezug zum E&E-Fachgebiet Signaltechnik ist durchgängig.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4df2d47930aa",
+        "modulbezeichnung": "Elektrotechnische Anwendungen",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [
+                "Fehleranalyse",
+                "Service- und Instandsetzungsvorgaben für elektrotechnische Systeme"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Instandsetzung ist in den Zielen verankert; die Inhalte nennen Fehleranalyse, führen Reparatur oder Instandsetzung aber nicht ausdrücklich aus.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fehleranalyse"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Service- und Instandsetzungsvorgaben für elektrotechnische Systeme zu entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Fehleranalyse wird um Kriterien zur Diagnose und Reparierbarkeit elektrotechnischer Systeme ergänzt. Das Ziel zur Entwicklung von Service- und Instandsetzungsvorgaben wird um diese Kriterien erweitert; Reparierbarkeit gehört fachlich zu Service und Instandsetzung elektrotechnischer Systeme.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Funktionsweise von elektronischen Systemen",
+                "Messung nichtelektrischer Größen und Sensoren",
+                "Fehleranalyse und messtechnische Verifikation",
+                "Service- und Instandsetzungsvorgaben für elektrotechnische Systeme"
+            ],
+            "fachgebiete": [
+                1,
+                8
+            ],
+            "begruendung": "Elektrotechnische Systeme, Sensoren, Messungen und Instandsetzung sind in Inhalten und Zielen verankert; die wechselnden Anwendungen begrenzen die Beschreibung.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_37342ad86272",
+        "modulbezeichnung": "Kommunikationstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kommunikationssysteme, Signale und Modulationsverfahren werden ohne Bezug zu Kreislaufstrategien behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analoge und digitale Modulationsverfahren",
+                "Zeit- und Frequenzbereichsanalyse von Systemen",
+                "Abtastung, Quantisierungsrauschen und Signalübertragung",
+                "Beispiele für Richtfunk-, Audio- oder Videosysteme"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalübertragung und Kommunikationssysteme prägen Inhalte und Qualifikationsziele; sie bilden den fachspezifischen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,350 @@
+[
+    {
+        "modul_id": "m_eeec1bbf92bd",
+        "modulbezeichnung": "Grundlagen der Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie; Programmierung und Informationsverarbeitung begründen für sich keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Informatik und Programmierung ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a0da218c25e8",
+        "modulbezeichnung": "Grundlagen des Innovationsmanagements",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Innovation, Produktentwicklung und Markteinführung werden allgemein behandelt; eine Kreislaufstrategie ist weder in den Inhalten noch in den Zielen benannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Innovationsmanagement, Märkte und Produkte sind branchenübergreifend beschrieben; ein Bezug zur Elektro- und Elektronikindustrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_52cf7855bf8f",
+        "modulbezeichnung": "Höhere Festigkeitslehre (Technische Mechanik 4)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Betriebsfestigkeit und beanspruchungsgerechte Bauteilauslegung behandeln keine Kreislaufstrategie; eine mögliche Wirkung auf die Lebensdauer wird nicht als Kreislaufaspekt ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele behandeln mechanische Beanspruchung und Bauteilauslegung allgemein, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_69c73a5737e6",
+        "modulbezeichnung": "Industriebetriebslehre/Kostenrechnung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Beschaffung, Kostenrechnung und Vertrieb werden allgemein behandelt; Rohstoff- oder Materialeinsatz sowie Kreislaufstrategien sind nicht Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Modul behandelt betriebswirtschaftliche Funktionen eines Industriebetriebs, ohne E&E-Produkte, -Prozesse oder deren Wertschöpfungskette zu benennen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b80474d663c4",
+        "modulbezeichnung": "Innovative Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz und Schadstoffemissionsverhalten",
+                "Batterieelektrische Fahrzeugsysteme"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energieeffizienz ist in den Inhalten ausdrücklich genannt, aber nicht als Kriterium in den Zielen verankert; die Bewertung von Antriebsstrategien bleibt allgemein.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Aufbau von Fahrzeugantriebssystemen: konventionelle, hybride und batterieelektrische Fahrzeugsysteme."
+                ],
+                "andock_qualifikationsziele": [
+                    "unterschiedliche Antriebsstrategien hinsichtlich Einsatzbereichen und praktischem Entwicklungsaufwand bewerten und einordnen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung batterieelektrischer Antriebe könnte zusätzlich die Recyclingfähigkeit der Traktionsbatterie berücksichtigen; die bisherigen Bewertungskriterien würden entsprechend ergänzt. Die fachliche Grundlage ist die Bewertung von Antriebsalternativen und Batteriesystemen in der Fahrzeugtechnik.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Batterieelektrische Fahrzeugsysteme und Elektromotor",
+                "Komponenten von Antriebssystemen und Antriebsalternativen"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Antriebe und batterieelektrische Systeme sind in den Inhalten verankert; die Ziele umfassen Komponentenkenntnis und die Bewertung von Antriebsalternativen, aber der E&E-Bezug bildet nicht den Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8e111aeaf5ff",
+        "modulbezeichnung": "Innovative Verfahren der Kunststofftechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Spritzgießverfahren und die Auswahl für technische und wirtschaftliche Anforderungen behandeln keine Kreislaufstrategie oder Rezyklatverarbeitung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "PET-Verarbeitung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sonderverfahren oder Kombinationen mehrerer Sonderverfahren auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auswahl von Verfahren könnte auch die Verarbeitbarkeit von Rezyklaten berücksichtigen; bestehende technische und wirtschaftliche Kriterien würden entsprechend ergänzt. Die fachliche Grundlage ist die Verarbeitung von Kunststoffen einschließlich Rezyklaten.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Verfahren der Kunststofftechnik werden ohne Bezug zu elektronischen Baugruppen, E&E-Produkten oder deren Fertigung behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_02c0ddfd9c61",
+        "modulbezeichnung": "Instandhaltung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wartung und Instandsetzung von Produktionsanlagen",
+                "Nutzungsdauern verlängerbar",
+                "Instandhaltung von Produktionsanlagen planen"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Instandsetzung und Verlängerung der Nutzungsdauer sind in Inhalten und Zielen verankert und bilden den Kern der Instandhaltung; weitere fachübergreifende CE-Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Reserveteilbewirtschaftung"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Instandhaltung von Produktionsanlagen planen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Planung könnte die Wiederverwendung und Aufbereitung geeigneter Ersatzteile berücksichtigen; die bestehenden Kriterien der Ersatzteilbewirtschaftung würden entsprechend ergänzt. Die fachliche Grundlage ist der Umgang mit Ersatzteilen in der Instandhaltung.",
+                "r_strategien": [
+                    3,
+                    5
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Instandhaltung und Produktionsanlagen werden allgemein beschrieben; ein Bezug zu E&E-Produkten, -Komponenten oder -Fertigungsprozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7374de3bf773",
+        "modulbezeichnung": "Kinetik/Kinematik (Technische Mechanik 3)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Bewegungen, Kräfte, Energie und Leistung werden als mechanische Grundlagen behandelt; eine Kreislaufstrategie ist nicht Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die mechanischen Grundlagen werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fa828a813efd",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Das Thema der Arbeit ist individuell; verbindliche thematische Vorgaben oder CE-bezogene Bewertungskriterien sind nicht genannt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Arbeitsthemen sind individuell; verbindliche Vorgaben zu E&E-Inhalten oder entsprechenden Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8d168643b8f2",
+        "modulbezeichnung": "Konstruieren mit Kunststoffen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "recyclinggerechtes Konstruieren"
+            ],
+            "r_strategien": [
+                8
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Recyclinggerechtes Konstruieren ist ein eigener Inhaltspunkt; die Qualifikationsziele beschreiben Konstruktion allgemein, ohne Recyclingfähigkeit ausdrücklich zu verankern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "recyclinggerechtes Konstruieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "material- und prozessgerechte Konstruktion"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Das Qualifikationsziel könnte um die recyclinggerechte Gestaltung von Kunststoffbauteilen erweitert werden; die bestehenden Konstruktionskriterien würden entsprechend ergänzt. Die fachliche Grundlage ist die kunststoffgerechte Produktentwicklung.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffbauteile und Konstruktionsverfahren werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder deren Fertigung.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

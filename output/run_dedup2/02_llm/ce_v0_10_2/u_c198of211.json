@@ -1,0 +1,348 @@
+[
+    {
+        "modul_id": "m_60ab22098b9c",
+        "modulbezeichnung": "Signal Processing",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Signalverarbeitung und Filterentwurf",
+                "DSP-basierte Software und FPGA-Lösungen",
+                "Kommunikationssysteme und Modulation/Demodulation",
+                "Messsysteme und Labortests",
+                "Hardware-Software-Systeme für Signalverarbeitungsaufgaben entwickeln"
+            ],
+            "fachgebiete": [
+                7,
+                8,
+                12
+            ],
+            "begruendung": "Signalverarbeitung, Kommunikationssysteme und Messsysteme sind Inhalte und Ziele; sie prägen das Modul als elektrotechnisches Fachgebiet.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_658c3a9d7ba8",
+        "modulbezeichnung": "Business in Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technologievermarktung und B2B-Marketing sind branchenübergreifend; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cfbe8099dedd",
+        "modulbezeichnung": "Intelligent Systems (formerly / in MPO 2016: Systems Engineering)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Datenanalyse und maschinelles Lernen werden auf technische Probleme bezogen, aber nicht auf E&E-Produkte, -Komponenten oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_201a29a9af1e",
+        "modulbezeichnung": "Advanced Production Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Technologische, wirtschaftliche und ökologische Aspekte der Fertigung"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Ökologische Aspekte werden in den Inhalten genannt, aber keine R-Strategie konkretisiert; Qualifikationsziele verankern keinen CE-Aspekt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "materials in manufacturing and bonding"
+                ],
+                "andock_qualifikationsziele": [
+                    "production system design and improvement"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze Materialeffizienz und den Umgang mit Produktionsresten um Verringerung des Materialeinsatzes und stoffliche Verwertung; dafür werden Aspekte des bestehenden Material- und Fertigungsinhalts umgewichtet. Erweitere die Kompetenz zur Gestaltung und Verbesserung von Produktionssystemen um diese Kriterien, die fachlich zur Produktions- und Fertigungstechnik gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigung und Produktion werden branchenübergreifend behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_512c05295569",
+        "modulbezeichnung": "Advanced Control Technology",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "control of physical systems"
+                ],
+                "andock_qualifikationsziele": [
+                    "analyse nonlinear systems and design controllers"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei der Auslegung von Reglern die Senkung des Energiebedarfs im Betrieb als Bewertungskriterium; andere Aspekte des bestehenden Regelungsinhalts werden dafür umgewichtet. Erweitere das Qualifikationsziel, nichtlineare Systeme zu analysieren und Regler zu entwerfen, um dieses Kriterium, das fachlich zur Regelungstechnik gehört.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Modellierung und Regelung physikalischer Systeme",
+                "Modellierung elektrischer und mechanischer Systeme",
+                "Reglerentwurf und Analyse nichtlinearer Systeme",
+                "Fuzzy-Systeme und Fuzzy-Regelung"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Modellierung und Regelung technischer Systeme stehen in Inhalten und Zielen; Regelungs- und Automatisierungstechnik prägt das Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f3a0077a42dd",
+        "modulbezeichnung": "International Project Management",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lebenszyklus, Gesamtbetriebskosten und Kundendienst werden genannt, aber keine Kreislaufstrategie behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Projektmanagement und technische Fallstudien werden ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ecd10e41afd9",
+        "modulbezeichnung": "Systems Engineering (formerly / in MPO 2016: Integrated Management Systems)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Umweltmanagement und Umweltschutz",
+                "Umweltmanagementsysteme und ISO 14000/14001"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltschutz und Umweltmanagement werden in den Inhalten behandelt, aber ohne Bezug zu einer R-Strategie; die Ziele verankern keinen CE-Aspekt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "system architecture design using 4+1 views, detailed design and development"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Systemarchitekturinhalt um Reparierbarkeit und demontagegerechte Gestaltung technischer Systeme; dafür werden andere Aspekte dieses Inhaltspunkts umgewichtet. Modulare und reparaturgerechte Systemgestaltung ist eine fachliche Dimension des Systementwurfs.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Systemdesign kombiniert mechanische, elektronische und Softwarekomponenten",
+                "Cyber-physisches System als durchgängiges Beispiel"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektronische Komponenten und ein cyber-physisches System werden erwähnt, aber das Modul baut keine Kompetenz in einem ausgewiesenen E&E-Fachgebiet auf.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4b7167523f0d",
+        "modulbezeichnung": "Microprocessor Based Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Embedded-System-Architekturen und Prozessorfunktionen",
+                "SoC-Architekturen, Speicher und Kommunikationsschnittstellen",
+                "Mikrocontroller-Systeme für IoT, Steuerung und intelligente Anwendungen",
+                "Embedded-Software entwickeln und Mikrocontrollersysteme testen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Entwurf und Implementierung mikroprozessorbasierter Embedded Systems stehen in Inhalten und Zielen; sie bilden den Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f4072b155903",
+        "modulbezeichnung": "Modelling and Simulation of Mechanical Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialverhalten, Ermüdung und Produktentwicklung werden behandelt, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele beziehen sich auf mechanische Systeme; der Automotive-Kontext belegt keinen Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_75aad403c9f2",
+        "modulbezeichnung": "Technical Publications and Presentations",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele legen keine Kreislaufstrategie oder ein CE-Thema fest.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Wissenschaftliches Schreiben und Präsentieren werden allgemein behandelt; ein Bezug zur E&E-Industrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,319 @@
+[
+    {
+        "modul_id": "m_5cc6bc00f01a",
+        "modulbezeichnung": "Design-Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Barrierefreiheit und adaptierbares Design betreffen digitale Mediengestaltung, nicht Kreislaufstrategien; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln die Gestaltung digitaler Medien, nicht elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3840692371c1",
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Digitale Schaltungen und Bauelemente werden fachlich behandelt, aber kein Kreislaufaspekt; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Synthese einfacher digitaler Schaltnetze",
+                "Entwicklung einfacher digitaler Schaltungen in VHDL",
+                "Grundlagen digitaler Bauelemente (TTL, CMOS)",
+                "Halbleiterspeicher und ihre Arbeitsweisen",
+                "digitale Schaltungen analysieren, entwerfen und simulieren"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3
+            ],
+            "begruendung": "Digitale Schaltungen, Bauelemente und Halbleiterspeicher sind eigene Lerngegenstände in Inhalten und Zielen. Sie prägen den fachlichen Kern; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c077752a2bc5",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Energie und Leistung werden behandelt, aber keine Energieeffizienz oder andere Kreislaufstrategie; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Der elektrische Grundstromkreis",
+                "Berechnung elektrischer Stromkreise und Wechselstromnetze",
+                "Elektrische Energie und elektrische Leistung",
+                "Einführung in Drehstromsysteme",
+                "Berechnungen und Messungen an elektrischen Netzwerken"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Grundgrößen, Stromkreise und Netzwerke sind eigene Lerngegenstände in Inhalten und Zielen. Sie bilden den fachlichen Kern; fachübergreifende Aspekte sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cc0c62bd9881",
+        "modulbezeichnung": "Grundlagen des Marketing 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktpolitik und Vertrieb werden allgemein behandelt, ohne Kreislaufstrategien als Gegenstand oder Kriterium; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen der Produktpolitik"
+                ],
+                "andock_qualifikationsziele": [
+                    "Vor- und Nachteile unterschiedlicher Vorgehensweisen unter Berücksichtigung marktseitiger und betrieblicher Gegebenheiten abwägen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Produktpolitik wird um die Vermarktung reparierbarer und aufbereiteter Angebote (R4/R5) ergänzt; bestehende Aspekte werden dafür umgewichtet. Die Abwägung von Vorgehensweisen berücksichtigt zusätzlich Reparierbarkeit und Aufbereitung, fachlich passende Kriterien der Produktpolitik und Vermarktung.",
+                "r_strategien": [
+                    4,
+                    5
+                ],
+                "handlungsfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Marketing, Produktpolitik und Vertrieb sind ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_41bb159ad458",
+        "modulbezeichnung": "IT-Sicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Sicherheitsmodelle, Verschlüsselung und sichere Softwaresysteme behandeln keinen Kreislaufaspekt; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "IT-Sicherheit und Softwaresysteme werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ad32ada189ea",
+        "modulbezeichnung": "Lernstrategien und Einführung in die Medieninformatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lernstrategien und Medieninformatik werden behandelt, ohne Kreislaufstrategien als Gegenstand oder Kriterium; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medieninformatik und ihre Anwendungsgebiete werden allgemein behandelt, ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_46a5fbd0b63d",
+        "modulbezeichnung": "Mathematische Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mathematische Grundlagen und Berechnungsmethoden behandeln keinen Kreislaufaspekt; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mathematische Methoden werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_11716171db25",
+        "modulbezeichnung": "Mediendidaktik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Digitale Lehr- und Lernumgebungen sowie deren Evaluation werden behandelt, ohne Kreislaufaspekte; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Digitale Lehr- und Lernumgebungen werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0270c8323c9f",
+        "modulbezeichnung": "Medienkonzeption und -gestaltung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mediengestaltung, Medienwirkung und Medienrezeption behandeln keinen Kreislaufaspekt; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medienkonzeption und -gestaltung werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1f164e550dc7",
+        "modulbezeichnung": "Medienproduktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Medienproduktion, Audio- und Filmbearbeitung werden behandelt, ohne Kreislaufstrategien; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Medienproduktion und deren Abläufe werden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,337 @@
+[
+    {
+        "modul_id": "m_1cd66d5139a3",
+        "modulbezeichnung": "CAD-3D",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln CAD-Modellierung und -Verarbeitung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "CAD wird allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f7d0cb50de33",
+        "modulbezeichnung": "Maschinenelemente Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Festigkeit und Lebensdauer werden als technische Eigenschaften behandelt, nicht als CE-Strategie oder Verlängerungsziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kupplungen – Bremsen – Getriebesysteme"
+                ],
+                "andock_qualifikationsziele": [
+                    "konstruktive Gestaltung von Baugruppen und deren Berechnung hinsichtlich der Festigkeit und Lebensdauer der enthaltenen Maschinenelemente"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung der Maschinenelemente um Lebensdauerverlängerung und Reparierbarkeit als Kriterien ergänzen; die übrigen Aspekte des Inhaltspunkts werden entsprechend umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, die zur fachlichen Praxis der Maschinenelementauslegung gehören.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte betreffen Maschinentechnik und mechanische Baugruppen, ohne einen Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0c89a392ae9e",
+        "modulbezeichnung": "Entwurf nachhaltiger Produkte",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [
+                "Entwurf nachhaltiger Produkte"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Der Titel nennt Nachhaltigkeit, aber Inhalte und Ziele weisen keine konkrete Kreislaufstrategie als Lerngegenstand aus.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktentwurf wird allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_908f6f1bc930",
+        "modulbezeichnung": "Fertigungssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungsmaschinen und -prozesse werden behandelt, aber weder Ressourceneinsatz noch Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fertigungssysteme und Bauteile sind allgemein maschinenbaulich beschrieben, ohne E&E-spezifische Produkte oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_52a9437b022c",
+        "modulbezeichnung": "Digitale Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Entwicklung zum Predictive Maintenance"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Predictive Maintenance wird als eigener Inhaltspunkt behandelt, ist aber nicht in den Qualifikationszielen verankert. Die Ziele beziehen sich allgemein auf Digitalisierung und Produktionsdaten.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwicklung zum Predictive Maintenance"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhaltspunkt um die Bewertung prädiktiver Wartung hinsichtlich vorbeugender Instandhaltung und verlängerter Nutzungsdauer von Produktionsanlagen ergänzen; die übrigen Aspekte werden im Punkt umgewichtet. Instandhaltung gehört zur fachlichen Praxis der Produktionsanlagen.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Digitalisierung, Automatisierung und Datenverarbeitung beziehen sich allgemein auf die Produktion, nicht spezifisch auf die E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f37171c02591",
+        "modulbezeichnung": "Fertigungsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungssysteme, Materialbereitstellung und Automatisierung werden behandelt, ohne einen Bezug zu CE-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Automatisierung und Robotik sind allgemein für Fertigungssysteme beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d42dae81331f",
+        "modulbezeichnung": "Fertigungsverfahren 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Einsatzmöglichkeiten mit Energie als Bewertungsaspekt"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energie wird in den Qualifikationszielen als Bewertungskriterium für Fertigungsverfahren genannt, aber nicht als eigener Inhaltspunkt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fertigung von Elektronikschaltungen und Löten"
+                ],
+                "andock_qualifikationsziele": [
+                    "können mit Hilfe weiterer Aspekte (wie z.B. Kosten, Qualität, Energie oder Zeit) Einsatzmöglichkeiten bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung von Fertigungsverfahren um Materialeinsatz und Ausschuss bei der Fertigung von Elektronikschaltungen ergänzen; die übrigen Bewertungskriterien werden umgewichtet. Das Qualifikationsziel wird um Materialeffizienz als Kriterium erweitert, das fachlich zur Bewertung von Fertigungsprozessen gehört.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Fertigung von Elektronikschaltungen und Löten"
+            ],
+            "fachgebiete": [
+                11
+            ],
+            "begruendung": "Die Fertigung elektronischer Schaltungen ist als eigener Inhaltspunkt genannt, aber in den Qualifikationszielen nicht E&E-spezifisch verankert.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3d6c375429d2",
+        "modulbezeichnung": "Wasserstoffenergietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wasserstofferzeugung und Kraft-Wärme-Kopplung werden behandelt, aber keine Senkung des Energiebedarfs oder andere CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Brennstoffzellen",
+                "Energieversorgungsanlagen bewerten und optimieren"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Brennstoffzellen und Energieversorgungsanlagen weisen einen Bezug zur elektrischen Energietechnik auf; dieser ist nicht der ausgewiesene Modulschwerpunkt.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_95d685457c9b",
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Dynamische Systeme und Regler werden abstrakt behandelt, ohne Bezug zu einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Regelungstechnik wird allgemein und ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_63a0f034a1bf",
+        "modulbezeichnung": "ERP-Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "ERP-Prozesse für Vertrieb, Materialwirtschaft und Produktion werden behandelt, aber nicht als CE-Strategien oder deren Umsetzung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "ERP-Systeme und Geschäftsprozesse werden branchenübergreifend behandelt, ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

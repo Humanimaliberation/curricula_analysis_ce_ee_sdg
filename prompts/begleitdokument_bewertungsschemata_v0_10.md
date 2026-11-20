@@ -624,6 +624,28 @@ Die großen Abweichungen sind nicht zufällig verteilt, sondern häufen sich an 
 | v0.8 | Voraussetzungen je Eingriffstiefe, Wahlregel „höchste erfüllte Tiefe, im Zweifel niedriger“, „kein Vorschlag“ als reguläres Ergebnis, fachlicher Grund im Vorschlag, Rolle und Zweck neutral, Voraussetzung für Tiefe 2/3 bei themenoffenen Modulen, zwei Ankerbeispiele je Prompt. Ausgabeformat unverändert |
 | v0.9 | Eignung statt Machbarkeit: Fachkanon-Test, Standardergebnis „kein Vorschlag“, wörtliche Andockpunkte (`andock_inhalte`, `andock_qualifikationsziele`) vor `eingriffstiefe` vor `vorschlag`. `ziel_bezug` und `anknuepfung.unsicher` entfallen (Ziel-Bezug wird im Skript berechnet), neues Feld `fachuebergreifend`. „Steigerung zuerst prüfen“ und Anknüpfungsanker entfernt. Themenoffene Module ohne verbindliche Vorgaben: `bezug` `null`; Regeln zentral bei `bewertbarkeit`. SDG: Suchanweisung über alle Dimensionen neutralisiert. Abgrenzungen nach dem Vergleich v0.7/v0.8: Erzeugung erneuerbarer Energie ist kein R10; natürliche Kreisläufe und Klimaanpassung begründen keinen CE-Bezug; E&E-Fachgebiet 12 auf hardwarenahe Software begrenzt, allgemeine Software ohne E&E-Bezug. Ausgabeformat geändert |
 | v0.10 | Belegter Gegenstand statt abgeleiteter Wirkung: CE mit allgemeiner Regel (das bloße Vorkommen einer Technologie, Bauweise oder Auslegungsgröße genügt nicht; Beispiele Leichtbau, Miniaturisierung, Strukturoptimierung, Lean), Zusatz „Nicht:“ bei R2, Grenzfallanker für Stufe 0; SDG mit Halbsatz gegen Schlüsse von Technologie auf Nachhaltigkeitswirkung. In beiden Prompts: erste Prüffrage in `begruendung` nach der Angabe, die den Aspekt selbst behandelt, Kriterien 2–4 am Aspekt; Stufe 3 setzt denselben Aspekt in Inhalten und Qualifikationszielen voraus. Handlungsfelder bleiben an den CE-Bezug gebunden. Ausgabeformat unverändert. Getrennte Aufrufe auf v0.11 verschoben |
+| v0.10.1 | Prüffragen in `begruendung` beziehen sich auf alle belegten Angaben; Stufe 4: maßgeblich sind die belegten Aspekte zusammen, der Kern muss nicht ausschließlich sein. CE: Die R-Strategie muss nicht beim Namen genannt sein (sparsamer Umgang mit Rohstoffen → R2); R2 schließt den effizienten Einsatz betrieblicher Ressourcen (Personal, Zeit, Kapital) aus. Ausgabeformat unverändert |
+| v0.10.2 / v0.9.1 | Technische Kennung `modul_id` in Eingabe und Ausgabe (Zuordnung der Ergebnisse, Grundlage der Deduplizierung, Abschnitt 10). Sonst unverändert gegenüber v0.10.1 bzw. v0.9 |
+
+## 10 Eingabe, Deduplizierung und `modul_id` (v0.10.2 / v0.9.1, November 2026)
+
+### 10.1 Eingabe als Whitelist
+
+Seit dem 19.11.2026 erhält das Modell je Modul nur `modul_id`, `modulbezeichnung`, `inhalte` und `qualifikationsziele` (`01_preprocess.py`). Vorher gingen über die Blacklist unbeabsichtigt weitere Felder der erweiterten Eingabedaten mit: `studiengaenge` (aus `studiengang` und `verwendung_andere_studiengaenge`), Semesterangaben, `modulgruppe`, `his_unit_id`, `modul_url`, `fachbereich` und die vorbefüllte SDG-Angabe `nachhaltigkeit` aus HISinOne (848 Module, 19 %; die Blacklist nannte das Feld `nachhaltigkeit_sdg`). Die Prompts stützen die Bewertung ausdrücklich nur auf Bezeichnung, Inhalte und Qualifikationsziele; die Whitelist setzt das in der Eingabe durch.
+
+Bei den SDG-Einstufungen der betroffenen Module ist gegenüber Läufen bis v0.10.1 mit Verschiebungen zu rechnen. Das ist erwünscht (kein Bias durch die Selbstauskunft), schränkt aber die Vergleichbarkeit ein. Die Selbstauskunft zeigt das Dashboard getrennt an; sie eignet sich für einen Abgleich mit der Bewertung des Modells.
+
+### 10.2 Kontextfreie Bewertung als Voraussetzung der Deduplizierung
+
+Weil das Modell nur den Modultext sieht, ergibt gleicher Text dieselbe Bewertung. `01_preprocess.py --dedup` bewertet jedes inhaltsgleiche Modul (`inhalt_id`) einmal, `03_postprocess.py` verteilt das Ergebnis auf alle Verwendungen. Das gilt nur, solange kein Prompt Angaben zum Studiengang heranzieht. Richtet ein künftiger Prompt Bewertung oder Anknüpfung am Studiengang aus (z. B. am Fachprofil), ist je Verwendung zu bewerten (Lauf ohne `--dedup`).
+
+### 10.3 `modul_id`
+
+`modul_id` ist die Inhaltskennung (`m_` und 12 Hex-Zeichen des SHA-256 über die normalisierten Felder, siehe `_modulindex.py`). Das Modell gibt sie unverändert zurück; `02_process.py` bzw. `02_batch.py` prüfen die Rückgabe, stellen die Reihenfolge der Eingabe her und fallen nur bei fehlender oder unbekannter Kennung auf die Position zurück. Fehlt die Kennung in der Eingabe (ältere Chunks), entfällt das Feld. Sie hat keine inhaltliche Bedeutung; ein Einfluss auf die Bewertung ist nicht zu erwarten, lässt sich aber im Vergleichslauf prüfen.
+
+### 10.4 Zusammensetzung der Chunks
+
+Mit `--dedup` mischen die Chunks Module verschiedener Studiengänge (Reihenfolge des ersten Vorkommens, daher meist noch nach Modulhandbuch gebündelt). Der Prompt verlangt ohnehin die unabhängige Bewertung jedes Moduls. Wie stark Kontext und Modellrauschen wirken, lässt sich mit `scripts/_reliabilitaet.py` an bestehenden Läufen ohne `--dedup` abschätzen: Dort wurden inhaltsgleiche Module in verschiedenen Chunks mehrfach bewertet.
 
 ---
 

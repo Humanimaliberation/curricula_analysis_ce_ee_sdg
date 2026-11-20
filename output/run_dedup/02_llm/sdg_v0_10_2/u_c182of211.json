@@ -1,0 +1,302 @@
+[
+    {
+        "modul_id": "m_1c3fb5851ac3",
+        "modulbezeichnung": "Marketing (Container Betriebswirtschaft)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Marketing und Absatz, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_25672bb24541",
+        "modulbezeichnung": "Membrantechnik (Container Naturwissenschaftliche Analytik und Technik)",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Klima- und energiepolitischer Diskurs",
+                "Umweltschonende Alternative zu energieintensiven Trennverfahren"
+            ],
+            "ziele": [
+                7,
+                13
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energieeffizienz und Klimapolitik werden in Qualifikationszielen genannt; eine Kompetenz zur nachhaltigen technischen Gestaltung ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Membranprozesse: Osmose, Mikrofiltration, Ultrafiltration"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um den Vergleich des Energiebedarfs ausgewählter Membranprozesse mit energieintensiven Trennverfahren. Das passt fachlich, weil Energiebedarf und Trennleistung zum Vergleich von Trennverfahren gehören.",
+                "ziele": [
+                    7,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f20028fff79b",
+        "modulbezeichnung": "Mikroskopische Methoden (Container Naturwissenschaftliche Analytik und Technik)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mikroskopische Verfahren und deren Anwendung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_dba58e9daec8",
+        "modulbezeichnung": "Molekulare Biotechnologie (Container Life Science)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Beiträge der Biotechnologie zu Klimaschutz und Nachhaltigkeit",
+                "Einführung zur nachhaltigen Bioökonomie",
+                "Beitrag biotechnologischer Verfahren zu einer nachhaltigen Bioökonomie"
+            ],
+            "ziele": [
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                4
+            ],
+            "begruendung": "Nachhaltige Bioökonomie und Klimaschutzbeiträge erscheinen in Inhalten und Qualifikationszielen; sie begleiten, aber bestimmen nicht den Kern der Biotechnologie.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf eines Prozesses zur biotechnischen Produktion eines immunaktiven Wirkstoffes."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Prozessentwurf um die Betrachtung von Energie- und Ressourcenbedarf sowie vermeidbaren Prozessabfällen. Das gehört zur fachlichen Bewertung und Optimierung industrieller Bioprozesse.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_4c5e2738c7fd",
+        "modulbezeichnung": "Nanomaterialien (Container Nanomaterialien und Nanotechnologie)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Risikobewertung und Toxikologie",
+                "Biologische Wechselwirkungen und medizinische Anwendungen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Gesundheitsbezogene Wechselwirkungen und Anwendungen sind in Inhalten und Qualifikationszielen verankert, bleiben aber ein Teilbereich der Nanomaterialien.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundzüge der Risikobewertung und Toxikologie"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um die gesundheitliche Bewertung beruflicher und verbrauchernaher Exposition gegenüber Nanomaterialien. Expositions- und Toxikologiebewertungen gehören fachlich zur Risikobewertung von Nanomaterialien.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2bc05da9ac5b",
+        "modulbezeichnung": "Naturstoffe der chemischen Industrie (Container Naturwissenschaftliche Analytik und Technik)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Pharmawirkstoffe, Hormone und Vitamine",
+                "Anwendungsfelder in Ernährung und Gesundheitsfürsorge",
+                "Pflanzenschutzwirkstoffe und Anwendungsmöglichkeiten"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Gesundheitsbezogene Stoffe und Anwendungen sind in Inhalten und Qualifikationszielen verankert, bilden aber neben weiteren Naturstoffgruppen nur einen Teil des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Pflanzenschutzwirkstoffe: Aminosäureherbizide (Basta, Roundup), Strobilurine, Pyrethroide und Pheromone"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die Behandlung der Pflanzenschutzwirkstoffe um ihre Auswirkungen auf Nichtzielorganismen und Ökosysteme. Umweltwirkungen und Selektivität gehören fachlich zur Bewertung von Pflanzenschutzwirkstoffen.",
+                "ziele": [
+                    15
+                ],
+                "kompetenzfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_deb21b2c2224",
+        "modulbezeichnung": "Qualitätsmanagement / Good Manufacturing Practice (GMP) (Container Life Science)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Qualitätssicherung bei der Herstellung von Medizinprodukten und Arzneimitteln",
+                "Lebensmittelrecht, GMP und behördliche Vorgaben"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "Qualität und Regulierung der Herstellung von Medizinprodukten und Arzneimitteln sind in Inhalten und Qualifikationszielen verankert, aber nicht der alleinige Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a08326c3fb99",
+        "modulbezeichnung": "Sozio-Molekularbiologie (Container Außerfachliche Qualifikationen / Soft Skills)",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [
+                "Stress als biologisches Phänomen und Immunmodulation",
+                "Psychoneuroimmunologie und körperliche Erkrankungen",
+                "Arbeitsprozesse und Gesundheitsmanagement"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Gesundheitliche Auswirkungen sozialer und psychologischer Faktoren sind in Inhalten und Qualifikationszielen zentral; Arbeitsprozesse werden im Qualifikationsziel auf Gesundheitsmanagement bezogen.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_6b725c3f0ce1",
+        "modulbezeichnung": "Spektroskopische Verfahren und Anwendungen (Container Life Science)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Krebsdiagnostik und klinisch-chemische Analytik",
+                "Strahlungsbedingte Schädigung von Biomolekülen und UV-Schutz",
+                "Auswirkungen von Strahlungsarten auf Körper- und Biomaterialien"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinische Diagnostik und gesundheitliche Strahlungswirkungen sind in Inhalten und Qualifikationszielen verankert, bilden aber einen Teilbereich der spektroskopischen Verfahren.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_e3251b74fac0",
+        "modulbezeichnung": "Systemische Beratung (Container Außerfachliche Qualifikationen / Soft Skills)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln systemisches Denken, Kommunikation und Beratung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

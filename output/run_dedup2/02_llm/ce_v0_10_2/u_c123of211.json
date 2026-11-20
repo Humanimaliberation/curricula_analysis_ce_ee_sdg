@@ -1,0 +1,318 @@
+[
+    {
+        "modul_id": "m_bebd07ead036",
+        "modulbezeichnung": "Mathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie oder deren Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mathematische Methoden werden allgemein für technische Fächer genannt; ein E&E-Gegenstand wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b77d8a66c943",
+        "modulbezeichnung": "Technische Mechanik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Beanspruchungen elastischer Körper, jedoch keine CE-Strategie oder deren Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Behandelt werden allgemeine mechanische Beanspruchungen; ein Bezug zu elektrotechnischen oder elektronischen Produkten fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c77cefb2a6b5",
+        "modulbezeichnung": "Externes Rechnungswesen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Rechnungslegung und Jahresabschluss werden behandelt, ohne Bezug zu CE-Strategien oder deren Umsetzung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Rechnungslegung und Bilanzanalyse sind branchenunabhängig beschrieben; ein E&E-Bezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e67ed4ee8286",
+        "modulbezeichnung": "Konstruktionslehre 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Gestaltung und Dauerhaltbarkeit sind allgemeine Konstruktionsgegenstände; eine CE-Strategie wird nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkstoffgerechte Gestaltung, Dauerhaltbarkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie sind in der Lage Grundkonstruktionen in CAD selbst anzufertigen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze den Inhaltspunkt um reparaturgerechte Gestaltung. Die CAD-Konstruktionskompetenz wird um Reparierbarkeit als Kriterium erweitert; reparaturgerechte Konstruktion gehört zum Fachkanon der Konstruktionslehre.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Schaltpläne (Hydraulik, Elektrik, Pneumatik)",
+                "Symbolik und Aufbau elektrischer Anlagen und Schaltbilder"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Schaltpläne und ihre Symbolik stehen in Inhalten und Zielen; sie sind Teil eines breiter angelegten Konstruktionsmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0a65163435f1",
+        "modulbezeichnung": "Naturwissenschaftliche Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Praxisbezug verbindet aktuelle Themen aus Nachhaltigkeit"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird als Praxisbezug genannt, aber keiner R-Strategie zugeordnet; der Bezug steht nur in den Zielen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektro-/Wasserstoff-Mobilität als durchgängiger Praxisbezug",
+                "Anwendungen im Labor, z. B. Wasserstoff-Technologien"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektro-/Wasserstoff-Mobilität und Wasserstoff-Technologien erscheinen als Praxisbezug; E&E-Fachkompetenzen werden nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c2df6deec830",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fachtexte und Werkstoffauswahl werden sprachlich bearbeitet, ohne CE-Strategien oder deren Gegenstände zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Automobiltechnik und weitere Fachgebiete sind Themen von Texten; ein spezifischer E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cb9026dfad51",
+        "modulbezeichnung": "Internes Rechnungswesen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kosten, Verbräuche und Mengen dienen der allgemeinen Wirtschaftlichkeitsbeurteilung; CE-Strategien werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kostenrechnung, Investition und Prozesskennzahlen sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_594b78c1a076",
+        "modulbezeichnung": "Konstruktionslehre 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Dauerhaltbarkeit und Lebensdauer sind allgemeine Konstruktionsgegenstände; eine CE-Strategie wird nicht ausdrücklich behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkstoffgerechte Gestaltung, Dauerhaltbarkeit"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie sind in der Lage Grundkonstruktionen im 3D-CAD selbst anzufertigen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze den Inhaltspunkt um reparaturgerechte Gestaltung. Die 3D-CAD-Konstruktionskompetenz wird um Reparierbarkeit als Kriterium erweitert; reparaturgerechte Konstruktion gehört zum Fachkanon der Konstruktionslehre.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Maschinenelemente und deren Auslegung sind allgemein beschrieben; ein Bezug zu elektrotechnischen oder elektronischen Produkten fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_897145be94b6",
+        "modulbezeichnung": "Wirtschaftsmathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Finanz- und wirtschaftsmathematische Methoden behandeln keine CE-Strategien oder deren Umsetzung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Ökonomische und finanztechnische Fragestellungen werden allgemein behandelt; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_5adaa078387e",
+        "modulbezeichnung": "Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Informatik und Softwareentwicklung ohne Bezug zu CE-Strategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Softwareentwicklung und Digitalisierung werden allgemein beschrieben, ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

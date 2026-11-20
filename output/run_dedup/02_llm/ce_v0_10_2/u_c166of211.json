@@ -1,0 +1,358 @@
+[
+    {
+        "modul_id": "m_1e764a7ab1e0",
+        "modulbezeichnung": "Programmieren mit C",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln C-Programmierung ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_98463e2cb7d4",
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeines Projektmanagement ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeines Projektmanagement ohne Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9f55c4ad4832",
+        "modulbezeichnung": "Qualitätsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Umweltmanagement-Systeme",
+                "Einführung eines UM-Systems"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltmanagement wird in den Inhalten und Zielen genannt, aber keine R-Strategie behandelt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Qualitätsmanagement und Umweltmanagement werden ohne Bezug zu E&E-Produkten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e69cf8af851d",
+        "modulbezeichnung": "Rechnerarchitektur",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Rechner- und Prozessorarchitektur ohne CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Rechneraufbau mit Hauptplatine, Prozessor und Chipsatz",
+                "Assembler-Programmierung für x86",
+                "Befehlssatzarchitektur und Speicherzugriff",
+                "Verarbeitung von Maschinencodes durch Prozessoren"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Prozessorarchitektur und hardwarenahe Programmierung sind in Inhalten und Zielen verankert und prägen das Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d34b61b072e8",
+        "modulbezeichnung": "Rechnergestützte Messdatenverarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Messtechnik und Datenverarbeitung ohne CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Digitalisierung und Analog-Digital-Umsetzer",
+                "Anti-Aliasing-Filter und Sample & Hold Schaltung",
+                "Messwerterfassungskarten und Bussysteme",
+                "Messaufgaben mit Data Acquisition Boards"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Elektronische Messwerterfassung wird in den Inhalten konkret behandelt; die Ziele verankern Messtechnik allgemein, nicht dieselben Hardwareaspekte.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b104536bb2c6",
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Regelkreise und Antriebsregelung werden behandelt, aber keine CE-Strategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Positions- und Drehzahlregelung eines Antriebssystems."
+                ],
+                "andock_qualifikationsziele": [
+                    "beherrschen die Methoden zum Entwurf einschleifiger linearer Regelkreise"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Regelung eines Antriebssystems kann um den Energiebedarf als Entwurfskriterium erweitert werden; innerhalb des Andockpunkts erfolgt eine entsprechende Umgewichtung. Das Qualifikationsziel wird um den energieeffizienten Entwurf ergänzt, wie es zur fachlichen Praxis der Antriebsregelung gehört.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Positions- und Drehzahlregelung eines Antriebssystems",
+                "Auslegung verschiedener Regler",
+                "Frequenzgänge und Stabilitätsanalyse linearer Regelkreise"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Antriebsregelung ist in den Inhalten genannt; die Ziele verankern Regelkreisentwurf allgemein, nicht spezifisch elektrische Antriebe.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4c536a29dc55",
+        "modulbezeichnung": "Robotertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Roboterantriebe und Sensorik werden behandelt, aber keine CE-Strategie oder Kreislaufdimension.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensorik im Roboter und Greifersystem",
+                "Antriebssysteme: elektrisch, hydraulisch, pneumatisch",
+                "Motorentypen, Getriebetypen",
+                "Roboterregelung und Positionsmessung"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                8
+            ],
+            "begruendung": "Elektrische Antriebe, Sensorik und Regelung sind Inhalte; die Qualifikationsziele beziehen sich allgemein auf Robotertechnik.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d8cf277d1011",
+        "modulbezeichnung": "Schadensanalyse Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffschäden und Abbaumechanismen werden analysiert, ohne Reparatur, Lebensdauerverlängerung oder eine andere CE-Strategie zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoff-Schadensanalyse wird ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ad6263a8079a",
+        "modulbezeichnung": "Sensorik / Bussysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Sensoren und Bussysteme werden behandelt, aber keine CE-Strategie oder Kreislaufdimension.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau, Kenngrößen und Verhalten von Sensoren",
+                "Intelligente Sensorik",
+                "Feldbussysteme und lokale Netzwerke",
+                "SPS und Busanbindung",
+                "Praxisorientierte Anwendung verschiedener Sensoren"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Sensorik und industrielle Kommunikationssysteme prägen Inhalte und Qualifikationsziele des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d98f77044751",
+        "modulbezeichnung": "Simulation mechatronischer Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Systemoptimierung wird behandelt, jedoch ohne Bezug zu Materialeinsatz, Kreislaufführung oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Modellierung, Simulation und Optimierung strom-, geschwindigkeits- und lagegeregelter elektrischer Linearpositioniersysteme."
+                ],
+                "andock_qualifikationsziele": [
+                    "diese für die Auslegung und Optimierung mechatronischer Baugruppen anzuwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Simulation elektrischer Linearpositioniersysteme kann den Energiebedarf als Optimierungskriterium einbeziehen; der Andockpunkt wird entsprechend umgewichtet. Das Qualifikationsziel wird um die energieeffiziente Auslegung erweitert, ein anerkanntes Kriterium der Antriebssystementwicklung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Betriebsverhalten handelsüblicher Gleichstrom- und Asynchronmotoren",
+                "Simulation geregelter elektrischer Linearpositioniersysteme",
+                "Analyse elektromechanischer und antriebstechnischer Strukturen"
+            ],
+            "fachgebiete": [
+                4,
+                6
+            ],
+            "begruendung": "Elektrische Motoren und Antriebssysteme sind in Inhalten und Zielen verankert, bleiben jedoch Beispiele im breiteren mechatronischen Modul.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    }
+]

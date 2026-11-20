@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_022a87106f93",
+    "modulbezeichnung": "Programmieren 1",
+    "inhalte": "Fortgeschrittene Konzepte der Programmiersprache C: Schleifen und Felder (mehrdimensional), Funktionen, Zeiger, Bitoperationen, Bitmasken, Datenstrukturen, geschachtelte Strukturen, Unions, Enumerations, Verkettete Listen.",
+    "qualifikationsziele": "Die Studierenden kennen die grundlegenden Themen, die für einen praxisorientierten Einstieg in die Programmierung am Beispiel der Programmiersprache C für die Anwendung im ingenieurwissenschaftlichen Bereich notwendig sind."
+  },
+  {
+    "modul_id": "m_4fd2288443fd",
+    "modulbezeichnung": "Programmieren 2",
+    "inhalte": "objektorientierte Konzepte (Einführung am Bsp. der Programmiersprache Java); Klassen und Objekte; Methoden (klassen- / objektgebundene); Methoden Overloading; Pakete; Beziehungen zwischen Klassen, insb. Vererbungsbeziehung; Standardklassen in Java: z.B. Daten-Container, Math. Funktionen",
+    "qualifikationsziele": "Die Studierenden vertiefen ihre Kenntnisse der prozeduralen Programmierung und beherrschen zusätzlich die grundlegenden Themen der objektorientierten Programmierung, die in vielen ingenieurwissenschaftlichen Anwendungen Einsatz finden."
+  },
+  {
+    "modul_id": "m_5ac16a8f49c3",
+    "modulbezeichnung": "Regelungstechnik 1",
+    "inhalte": "Grundbegriffe und -prinzipien der Regelungstechnik; Grundlagen zur Beschreibung und Lösung von linearen zeitinvarianten Systemen im Zeitbereich und im Bildbereich; Modellbildung von Systemen; Strukturbilder von Systemen und technischen Anlagen; Linearisierung von Systemen, stationärer Zustand, Arbeitspunkt; Stabilitätsuntersuchungen an Regelungssystemen; Entwurf (Synthese) von Regelkreisen; Arbeiten mit der Simulationssoftware Matlab/Simulink; Praktische Versuche an konkreten Anlagen u.a. an einem Gleichstrommotor",
+    "qualifikationsziele": "Die Studierenden verstehen die Grundbegriffe und Wirkungsweise von technischen und nichttechnischen Systemen und Regelkreisen. Sie beherrschen die Analyse- und Modellbildung von linearen zeitinvarianten Systemen im Zeit- und Bildbereich und können nichtlineare Systeme um einen Arbeitspunkt linearisieren. Sie können Systeme in Strukturbildern darstellen, einfache Regler dafür auslegen und simulieren und deren Eigenschaften u. a. die Stabilität bei Regelkreisen beurteilen. Sie können technische Anlagen schrittweise modellieren und Hardware und Simulationsmodell vergleichen."
+  },
+  {
+    "modul_id": "m_09ec1900e0ed",
+    "modulbezeichnung": "Regelungstechnik 2",
+    "inhalte": "Entwurf (Synthese) von Regelkreisen; Kaskadenregelung; Störgrößenaufschaltung; Faustformelverfahren zur Auslegung von Reglern im Zeitbereich; Entwurf von Regelkreisen mit Frequenzkennlinienverfahren; Beurteilung von Regelungen auch mit DIN IEC-Qualitätsbegriffen; Digitale Realisierung; Simulation mit Matlab/Simulink; Regelung und Modellierung nichtlinearer Systeme; Praktische Versuche an konkreten Anlagen; Englischsprachige Fachtermini und Literatur",
+    "qualifikationsziele": "Die Studierenden können Regler mit unterschiedlichen Verfahren auslegen (sowohl im Zeit- als auch im Frequenzbereich) und die Regelkreise auch in der Form entsprechend optimieren (Kaskadenregelungen, Störgrößenaufschaltung). Sie können lineare und nichtlineare Systeme und Regelkreise simulieren, deren Eigenschaften durch Gütekriterien beurteilen und digital realisieren. Sie können eigene Regelungsvorschläge in Vorträgen für Kunden präsentieren und an Anlagen selbständig unterschiedliche Lösungen bewerten. Sie beherrschen englische Fachtermini der Regelungstechnik und können englische Fachliteratur verstehen."
+  },
+  {
+    "modul_id": "m_38ebb256ea78",
+    "modulbezeichnung": "Technische Mechanik und Konstruktion",
+    "inhalte": "Technische Mechanik: Einleitung: Wesen und Bedeutung der Mechanik; Statik: Kräfte, Auflager, Lösungsverfahren für Kraftsysteme, Schnittreaktionen, Reibung; Festigkeitslehre: Spannungen, Dehnungen, Hookesches Gesetz, Biegung des Balkens, Torsion, Flächenträgheits- und Widerstandsmomente, Knickung; Konstruktion: Zusammenarbeit Elektrotechnik/Maschinenbau; Vorgehensweise bei der Konstruktion; Technisches Zeichnen, Toleranzen, Passungen; Werkstoffe im Maschinenbau; Stoffschlüssige Verbindungen: Kleben, Löten, Schweißen; Formschlüssige Verbindungen: Nieten, Stifte, Schrauben, Passfedern; Federn; Lager und Lagerungen: Gleitlager, Wälzlager; Übertragungselemente: Riemen, Ketten, Kupplungen; Zusammenspiel von verschiedenen Elementen, Baugruppen, Maschinen",
+    "qualifikationsziele": "Die Studierenden sind in der Lage die Grundlagen der Technischen Mechanik zu verstehen und in der Praxis anzuwenden. Sie können einfache Maschinen und Anlagen des Maschinenbaus und der Elektrotechnik sowie deren Komponenten verstehen und rechnerisch dimensionieren. Sie können die Ursachen für Ausfälle von Komponenten eingrenzen und Maßnahmen zu deren Vermeidung vorschlagen. Sie verstehen die Denkweise von Ingenieuren des Maschinenbaus und können mit ihnen zusammenarbeiten."
+  },
+  {
+    "modul_id": "m_ae71fb897165",
+    "modulbezeichnung": "Elektrische Antriebe 1",
+    "inhalte": "Ergänzungen zur Drehfeldtheorie: Wechsel- und Drehdurchflutung, Oberwellen, Wicklungsfaktoren, Zonenwicklung, gesehnte Wicklung. Thermisches Verhalten elektrischer Maschinen: Verluste, Wirkungsgrad, Verlustleistung und Temperatur, Kühlverfahren. Dynamisches Verhalten der Gleichstrommaschine: Ersatzschaltbild und dynamische Gleichungen, fremderregte Gleichstrommaschine. Zweiachsentheorie für Drehfeldmaschinen. Dynamisches Verhalten der Synchronmaschine: Zweiachsentheorie der Synchronmaschine, Gleichungssystem, Stoßkurzschluss der symmetrischen Vollpolmaschine, Zweiachsentheorie der Schenkelpol-Synchronmaschine, stationärer Betrieb der Schenkelpol-Synchronmaschine, Stoßkurzschluss der Schenkelpol-Synchronmaschine, transienter Betrieb der Schenkelpol-Synchronmaschine. Dynamisches Verhalten der Asynchronmaschine: Zweiachsentheorie der Asynchronmaschine, Gleichungssystem, schneller Hochlauf, Laststoß, Betrieb am Frequenzumrichter. Leistungselektronische Stellglieder: Umrichtertopologien für Antriebsanwendungen, Treiberbausteine, Schutz- und Überwachungsfunktionen, Schnittstelle zur Steuerung, Spannungs- und Stromerfassung, Erwärmung und Kühlung. Modulationsverfahren: Generierung von PWM-Signalen, Sinus-Dreieck-Modulation, Raumzeigermodulation, praktische Realisierung mit Mikrorechnern und integrierten Schaltungen.",
+    "qualifikationsziele": "Die Studierenden sind in der Lage, thermische, elektrische und mechanische Ausgleichsvorgänge zu behandeln sowie Aufbau und Funktion leistungselektronischer Stellglieder sowie Ansteuerverfahren für Antriebsaufgaben zu verstehen."
+  },
+  {
+    "modul_id": "m_e4d093ae7c89",
+    "modulbezeichnung": "Elektrische Antriebe 2",
+    "inhalte": "Regelung der Gleichstrommaschine: Ersatzschaltbild und dynamische Gleichungen; fremderregte Gleichstrommaschine; Struktur einer Drehzahlregelung; Umrichter für Gleichstrommaschinen; 4-Quadrantenbetrieb. Regelung der permanenterregten Synchronmaschine: Gleichungssystem; stationärer Betrieb; feldorientierte Regelung mit eingeprägten Statorströmen; Sensorik zur Erfassung der Rotorlage. Regelung der Asynchronmaschine: Gleichungssystem; die Asynchronmaschine im feldorientierten Koordinatensystem; feldorientierte Regelung der Asynchronmaschine mit eingeprägten Statorströmen; Unterschied Frequenzumrichterbetrieb - feldorientierter Betrieb. Komponenten zur Realisierung der Regelverfahren: Mikrocontroller, DSP, Motion-Controller-ICs; Gebersysteme und Geberauswertung; Stromerfassung; Software. Einspeiseumrichter: Power Factor Correction; 4-Quadrantenbetrieb, Energiebilanz; Regelungsstruktur, Koordinatentransformation.",
+    "qualifikationsziele": "Nach dem Studium von 'Elektrische Antriebe 2' sind die Studierenden in der Lage, die Strukturen geregelter Gleichstrom- und Drehstromantriebe mit der zugehörigen Leistungselektronik zu verstehen und anzuwenden."
+  },
+  {
+    "modul_id": "m_e8742278a362",
+    "modulbezeichnung": "Energiepolitik und -wirtschaft",
+    "inhalte": "• Herausforderungen der Energiewende und der Strommarktliberalisierung\n• Politische Willensbildung und Gesetzgebung\n• Energierechtlicher Ordnungsrahmen: Erneuerbare-Energien-Gesetz, Energiewirtschaftsgesetz (EnWG)\n• Primär- und Endenergieverbrauch D/Welt, Reichweite der Weltvorräte\n• Fossile Energieträger, Kernenergie, zugehörige Elektrizitätserzeugungsformen, Kraft-Wärme-Kopplung, Stromerzeugungskostenvergleich\n• Regenerative Energien, Einspeisecharakteristik\n• Belastungscharakteristik, Grund-, Mittel- und Spitzenleistung, Reserve\n• Rahmenbedingungen und gesetzliche Auflagen, Wirkungsgrad, CO2-Problematik,\n• Vermarktung von EE und Marktmodelle\n• Handelsmärkte Energiebörsen und OTC, Spotmarkt, Terminmarkt, Produkte & Preisbildung",
+    "qualifikationsziele": "Am Ende der Vorlesung kennen die Studierenden wesentliche Elemente des Erneuerbare-Energien-Gesetzes sowie die aktuelle Situation in der Energiewirtschaft und können sie analysieren."
+  },
+  {
+    "modul_id": "m_8f16343e6840",
+    "modulbezeichnung": "Energieversorgung 2",
+    "inhalte": "Die Technik der Stromnetze und die Aufgaben der Netzbetreiber; Lastflussrechnung: Wie kann man das Netz modellieren und Betriebszustände berechnen?; Symmetrische Komponenten: Wie kann man nicht-symmetrische Belastung berücksichtigen, verstehen und effizient damit rechnen?; Kurzschlussrechnung: Wie entstehen Kurzschlüsse und was passiert dabei?; Netzschutz: Wie macht man ein Netz widerstandsfähig gegen Fehler?; Netzbetriebsführung: Wie überwacht und steuert man ein Netz im laufenden Betrieb?",
+    "qualifikationsziele": "Die Studierenden können erklären, wie Stromnetze aufgebaut sind und warum sie so aufgebaut sind. Sie kennen und verstehen die wichtigsten Aspekte der Netzplanung und Netzbetriebsführung. Sie können Lastfluss- und Kurzschlussrechnung anwenden, dazu mit symmetrischen Komponenten rechnen und den Netzschutz auslegen."
+  },
+  {
+    "modul_id": "m_22c78cf140be",
+    "modulbezeichnung": "Energieversorgung 3",
+    "inhalte": "Einführung: dynamisches Verhalten des Stromnetzes; Ziele, Störeinflüsse, Regelungsmechanismen; Bedeutung für die Energiewende. Netzregelung: Frequenzhaltung, Momentanreserve, Leistungsregelung in Kraftwerken, Regelleistung; Spannungshaltung, Blindleistung, Optimal Power Flow. Stabilität: statische und transiente Stabilität; Bewegungsgleichung und Schwingungen; dynamische Entstehung der Netzsynchronität; Stabilitätsbedingungen; stabilitätserhöhende Maßnahmen. Wechselrichter-dominierte Netze: netzfolgende und netzbildende Regelung, Auswirkungen auf das Stromnetz.",
+    "qualifikationsziele": "Die Studierenden können das dynamische Verhalten des Stromnetzes beschreiben. Sie können erklären, wie Frequenz- und Spannungsregelung funktionieren, wie statische und transiente Stabilität entstehen und wodurch sie gefährdet werden können. Sie können darlegen, wie Wechselrichter geregelt werden müssen, damit auch ein Stromnetz aus Wechselrichtern stabil ist."
+  }
+]

@@ -1,0 +1,232 @@
+[
+    {
+        "modul_id": "m_8684b875df66",
+        "modulbezeichnung": "Maschinelles Lernen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die dokumentierten Inhalte und Qualifikationsziele behandeln ML-Verfahren und deren Anwendung, aber keinen konkreten SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1bbf22f2a640",
+        "modulbezeichnung": "Optimierung und Algorithmen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Optimierungsverfahren, Laufzeit und Mehrzieloptimierung sind fachliche Themen, behandeln aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_3b06019c2825",
+        "modulbezeichnung": "Datensicherheit",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Kryptografie, Schutz von IT-Systemen und Informationssicherheitsmanagement sind behandelt; ein SDG-Gegenstand wird nicht ausdrücklich ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_eb3a0b52b14f",
+        "modulbezeichnung": "Grundlagen der Künstlichen Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Inhalte und Qualifikationsziele behandeln mathematische Grundlagen und ML-Konzepte, aber keinen SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_bab70d6d418c",
+        "modulbezeichnung": "Systemsoftware",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Linux-Administration und Betriebssystemkonzepte sind Gegenstand des Moduls; ein SDG-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_00a58f3c653a",
+        "modulbezeichnung": "Programmierung für KI",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Programmiersprachen, Bibliotheken und Programmiertechniken werden behandelt, ohne einen SDG-Gegenstand zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_877c8df561d6",
+        "modulbezeichnung": "Machine Learning",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ethische Aspekte datengetriebener Verfahren und Explainable AI"
+            ],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Ethische Aspekte und Explainable AI werden im Fallkontext genannt, aber keinem konkreten SDG-Gegenstand zugeordnet; die übrigen Themen sind technische ML-Verfahren.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bewertung binärer Klassifikatoren (Konfusionsmatrix, Precision/Recall, Accuracy, ROC-Kurve)"
+                ],
+                "andock_qualifikationsziele": [
+                    "qualitative Bewertung der Ergebnisse"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung binärer Klassifikatoren wird um den Vergleich von Fehlerraten zwischen relevanten Gruppen ergänzt; andere Bewertungskriterien werden innerhalb dieses Inhaltspunkts umgewichtet. Das Qualifikationsziel zur qualitativen Ergebnisbewertung wird um die Prüfung möglicher diskriminierender Verzerrungen erweitert, ein fachüblicher Aspekt verantwortungsvoller ML-Evaluation.",
+                "ziele": [
+                    10
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_651c39ff88cc",
+        "modulbezeichnung": "Datenanalyse und Visualisierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Statistische Methoden und Datenvisualisierung sind fachliche Gegenstände, ohne dass ein SDG-Gegenstand ausgewiesen wird.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_30b9f678e760",
+        "modulbezeichnung": "Datenbankprogrammierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Entwurf, Implementierung und Nutzung relationaler Datenbanken werden behandelt; ein SDG-Gegenstand ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_28a7c3068daa",
+        "modulbezeichnung": "Softwaretechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Softwareentwicklung, agile Vorgehensmodelle und KI-Systementwicklung sind beschrieben, aber kein SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

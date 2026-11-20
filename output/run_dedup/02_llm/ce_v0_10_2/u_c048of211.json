@@ -1,0 +1,382 @@
+[
+    {
+        "modul_id": "m_45000368adb6",
+        "modulbezeichnung": "Signale und Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1a9031cb04fc",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Ziele nennen technische Produkte und Produktionsprozesse allgemein, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "technische Produkte und Produktionsprozesse beschreiben",
+                "Informationen aus technischen Texten extrahieren"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Technische Produkte und Prozesse werden nur allgemein genannt; ein Bezug zur E&E-Industrie ist nicht verankert.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ab62385910e0",
+        "modulbezeichnung": "Advanced Control Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Regelungsverfahren, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Regelungsverfahren und Beispielsysteme werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a094b4fe1d76",
+        "modulbezeichnung": "Elektrische Antriebe 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Drehzahlregelung und Antriebsberechnung werden behandelt, aber keine Kreislaufstrategie als Ziel oder Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anwendung numerischer Berechnungsverfahren bei Design und Berechnung elektrischer Antriebssysteme"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die numerische Auslegung und Berechnung elektrischer Antriebssysteme um den Vergleich ihres Energiebedarfs und ihrer Wirkungsgrade ergänzen; dafür den bestehenden Inhaltspunkt umgewichten. Energieeffizienz ist ein fachüblicher Auslegungsaspekt elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "elektrische Maschinen",
+                "Drehzahlregelung elektrischer Antriebssysteme",
+                "Dynamisches Verhalten von Antrieben mit Drehstrom-Asynchronmaschinen",
+                "Design und Berechnung elektrischer Antriebssysteme"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebssysteme sind in Inhalten und Zielen verankert und bilden den fachlichen Kern; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d598b5e7742b",
+        "modulbezeichnung": "Elektronische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "RoHS wird erwähnt, aber keine Kreislaufstrategie als Gegenstand oder Ziel behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leiterplattentechnologien"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt zu Leiterplattentechnologien um recyclinggerechte Gestaltung und die Vermeidung schwer trennbarer Materialverbunde ergänzen; dafür den bestehenden Inhaltspunkt umgewichten. Recyclinggerechte Gestaltung gehört fachlich zum Entwurf elektronischer Systeme und Leiterplatten.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Systems Engineering am Beispiel elektronischer Geräte",
+                "Produktion elektronischer Systeme",
+                "Leiterplattentechnologien",
+                "Design Rules für gutes Leiterplattendesign",
+                "Entwurfs- und Entstehungsprozess elektronischer Systeme"
+            ],
+            "fachgebiete": [
+                3,
+                11
+            ],
+            "begruendung": "Elektronische Systeme, Leiterplatten und ihre Produktion werden in Inhalten und Zielen behandelt und prägen den Modulgegenstand; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f0c34461068d",
+        "modulbezeichnung": "LED in Connected Lighting Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lebensdauer wird als Eigenschaft genannt, aber eine Strategie zur Lebensdauerverlängerung oder Kreislaufführung nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "LED-Module: Leiterplattentechnologien, Zhaga"
+                ],
+                "andock_qualifikationsziele": [
+                    "So können sie auch LED-Leuchten bzgl. ihres Aufbaus bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Beurteilung von LED-Modulen um Austauschbarkeit und Reparierbarkeit ergänzen und diese Kriterien in die Bewertung des Leuchtenaufbaus aufnehmen. Dafür den bestehenden Inhaltspunkt umgewichten und das Qualifikationsziel um die Bewertung der Reparierbarkeit erweitern; modulare Austauschbarkeit ist fachlich Teil des LED-Leuchtenbaus.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "LED: Halbleiterphysik",
+                "LED-Module: Leiterplattentechnologien, Zhaga",
+                "LED-Ansteuerung: Leistungselektronikkonzepte",
+                "Bussysteme in der Lichttechnik",
+                "Aufbau von LED-Leuchten und ihrer Komponenten"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4,
+                6,
+                7
+            ],
+            "begruendung": "LEDs, Module, Leistungselektronik und Lichtsteuerung werden in Inhalten und Zielen behandelt und prägen das Modul; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a61cbda402c1",
+        "modulbezeichnung": "Regenerative Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Nutzung regenerativer Energiequellen wird behandelt; der Wechsel des Energieträgers begründet für sich keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Nutzung regenerativer Energiequellen",
+                "technische Umsetzung in Energieversorgungssystemen",
+                "Sonnenstrahlung, Windströmung",
+                "Verfahren zur Nutzung dieser Energien"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Energieversorgungssysteme und ihre technische Umsetzung sind in Inhalten und Zielen verankert; regenerative Energien bilden den Kern, der E&E-Bezug ist ein fachlicher Teilaspekt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0609d4a5bb2a",
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Planung und Prüfung elektrischer Anlagen werden behandelt, aber keine Kreislaufstrategie als Lerngegenstand oder Ziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Netze für Hoch- und Niederspannung in Gebäuden",
+                "Planung und Berechnung von Niederspanungselektroanlagen",
+                "Schutzkonzepte und Schutzeinrichtungen",
+                "Aufbau von Schaltanlagen und Verteilern",
+                "Computergestützte Projektierung elektrotechnischer Anlagen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Netze, Anlagen und Komponenten sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_75842eda1799",
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "energieeffizient zu steuern und zu regeln",
+                "Energieeffizienz eines Gebäudes optimieren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Gebäudesteuerung ist in den Zielen ausdrücklich verankert, in den Inhalten aber nicht als eigener Aspekt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Speicherprogrammierbare Steuerungen (SPS)",
+                "Aktor-Sensor-Netzwerke",
+                "Geräte und Verfahren der Automations- und Feldebene",
+                "BACnet, KNX, DALI und DMX",
+                "Sensoren, Aktoren und zugehörige Regler"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Automationssysteme, Sensoren, Aktoren und Regler werden in Inhalten und Zielen behandelt und bilden den fachlichen Kern; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1e5f4002bfce",
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kommunikationssysteme und ihre Inbetriebnahme werden behandelt, aber keine Kreislaufstrategie als Lerngegenstand oder Ziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationssysteme in Gebäuden",
+                "Netzwerktopologien, Codierungsverfahren und Übertragungsprotokolle",
+                "Bussysteme für Heizungs- und Klimatechnik",
+                "KNX, Ethernet, ZigBee, EnOcean und KNX-RF",
+                "Aufbau und Funktionsweise der Komponenten"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationssysteme und ihre Komponenten werden in Inhalten und Zielen behandelt und prägen das Modul; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

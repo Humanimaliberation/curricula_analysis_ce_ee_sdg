@@ -1,0 +1,437 @@
+{
+  "kennzahlen": {
+    "norm_version": 1,
+    "modulhandbuecher": 65,
+    "dokument_aliase": 3,
+    "verwendungen": 4397,
+    "einheiten": 2230,
+    "einheiten_ohne_beschreibung": 123,
+    "einheiten_zu_bewerten": 2107,
+    "einsparung_einheiten": 0.4928,
+    "einsparung_zeichen": 0.5337,
+    "einheiten_nach_zahl_der_modulhandbuecher": {
+      "1": 1592,
+      "2": 221,
+      "3": 136,
+      "4": 110,
+      "5": 6,
+      "6": 1,
+      "7": 2,
+      "8": 3,
+      "9": 159
+    },
+    "einheiten_nach_zahl_der_verwendungen": {
+      "1": 1591,
+      "2": 222,
+      "3": 136,
+      "4": 110,
+      "5": 6,
+      "6": 1,
+      "7": 2,
+      "8": 3,
+      "9": 150,
+      "10": 9
+    },
+    "variantengruppen": 149,
+    "einheiten_in_variantengruppen": 337
+  },
+  "dateien": {
+    "cid_1024_his_15033": {
+      "cid": "1024",
+      "mhb_id": "his_15033",
+      "dokument_quelle": null,
+      "anzahl_module": 76
+    },
+    "cid_1026_doc_d06": {
+      "cid": "1026",
+      "mhb_id": "doc_d06",
+      "dokument_quelle": null,
+      "anzahl_module": 78
+    },
+    "cid_1028_his_2452": {
+      "cid": "1028",
+      "mhb_id": "his_2452",
+      "dokument_quelle": null,
+      "anzahl_module": 75
+    },
+    "cid_1029_his_13678": {
+      "cid": "1029",
+      "mhb_id": "his_13678",
+      "dokument_quelle": null,
+      "anzahl_module": 173
+    },
+    "cid_1030_doc_d07": {
+      "cid": "1030",
+      "mhb_id": "doc_d07",
+      "dokument_quelle": null,
+      "anzahl_module": 45
+    },
+    "cid_1031_doc_d08": {
+      "cid": "1031",
+      "mhb_id": "doc_d08",
+      "dokument_quelle": null,
+      "anzahl_module": 69
+    },
+    "cid_1032_doc_d09": {
+      "cid": "1032",
+      "mhb_id": "doc_d09",
+      "dokument_quelle": null,
+      "anzahl_module": 42
+    },
+    "cid_1088_doc_d10": {
+      "cid": "1088",
+      "mhb_id": "doc_d10",
+      "dokument_quelle": null,
+      "anzahl_module": 47
+    },
+    "cid_1089_doc_d11": {
+      "cid": "1089",
+      "mhb_id": "doc_d11",
+      "dokument_quelle": null,
+      "anzahl_module": 44
+    },
+    "cid_1090_doc_d12": {
+      "cid": "1090",
+      "mhb_id": "doc_d12",
+      "dokument_quelle": null,
+      "anzahl_module": 52
+    },
+    "cid_1091_his_11651": {
+      "cid": "1091",
+      "mhb_id": "his_11651",
+      "dokument_quelle": null,
+      "anzahl_module": 23
+    },
+    "cid_1153_his_16324": {
+      "cid": "1153",
+      "mhb_id": "his_16324",
+      "dokument_quelle": null,
+      "anzahl_module": 195
+    },
+    "cid_1280_doc_d13": {
+      "cid": "1280",
+      "mhb_id": "doc_d13",
+      "dokument_quelle": null,
+      "anzahl_module": 35
+    },
+    "cid_1281_doc_d14": {
+      "cid": "1281",
+      "mhb_id": "doc_d14",
+      "dokument_quelle": null,
+      "anzahl_module": 18
+    },
+    "cid_1282_doc_d15": {
+      "cid": "1282",
+      "mhb_id": "doc_d15",
+      "dokument_quelle": null,
+      "anzahl_module": 14
+    },
+    "cid_1285_doc_d16": {
+      "cid": "1285",
+      "mhb_id": "doc_d16",
+      "dokument_quelle": null,
+      "anzahl_module": 32
+    },
+    "cid_1286_doc_d17": {
+      "cid": "1286",
+      "mhb_id": "doc_d17",
+      "dokument_quelle": null,
+      "anzahl_module": 25
+    },
+    "cid_1344_doc_d18": {
+      "cid": "1344",
+      "mhb_id": "doc_d18",
+      "dokument_quelle": null,
+      "anzahl_module": 29
+    },
+    "cid_1345_doc_d19": {
+      "cid": "1345",
+      "mhb_id": "doc_d19",
+      "dokument_quelle": null,
+      "anzahl_module": 64
+    },
+    "cid_1346_doc_d20": {
+      "cid": "1346",
+      "mhb_id": "doc_d20",
+      "dokument_quelle": null,
+      "anzahl_module": 18
+    },
+    "cid_1347_doc_d21": {
+      "cid": "1347",
+      "mhb_id": "doc_d21",
+      "dokument_quelle": null,
+      "anzahl_module": 20
+    },
+    "cid_1348_doc_d22": {
+      "cid": "1348",
+      "mhb_id": "doc_d22",
+      "dokument_quelle": null,
+      "anzahl_module": 27
+    },
+    "cid_1349_doc_d23": {
+      "cid": "1349",
+      "mhb_id": "doc_d23",
+      "dokument_quelle": null,
+      "anzahl_module": 24
+    },
+    "cid_1350_doc_d24": {
+      "cid": "1350",
+      "mhb_id": "doc_d24",
+      "dokument_quelle": null,
+      "anzahl_module": 30
+    },
+    "cid_1351_doc_d25": {
+      "cid": "1351",
+      "mhb_id": "doc_d25",
+      "dokument_quelle": null,
+      "anzahl_module": 20
+    },
+    "cid_1352_his_14409": {
+      "cid": "1352",
+      "mhb_id": "his_14409",
+      "dokument_quelle": null,
+      "anzahl_module": 74
+    },
+    "cid_1353_his_16596": {
+      "cid": "1353",
+      "mhb_id": "his_16596",
+      "dokument_quelle": null,
+      "anzahl_module": 75
+    },
+    "cid_1354_doc_d26": {
+      "cid": "1354",
+      "mhb_id": "doc_d26",
+      "dokument_quelle": null,
+      "anzahl_module": 37
+    },
+    "cid_1355_doc_d27": {
+      "cid": "1355",
+      "mhb_id": "doc_d27",
+      "dokument_quelle": null,
+      "anzahl_module": 32
+    },
+    "cid_1356_his_10822": {
+      "cid": "1356",
+      "mhb_id": "his_10822",
+      "dokument_quelle": null,
+      "anzahl_module": 29
+    },
+    "cid_1357_his_15379": {
+      "cid": "1357",
+      "mhb_id": "his_15379",
+      "dokument_quelle": null,
+      "anzahl_module": 179
+    },
+    "cid_1409_his_2096": {
+      "cid": "1409",
+      "mhb_id": "his_2096",
+      "dokument_quelle": null,
+      "anzahl_module": 65
+    },
+    "cid_1410_doc_d28": {
+      "cid": "1410",
+      "mhb_id": "doc_d28",
+      "dokument_quelle": null,
+      "anzahl_module": 44
+    },
+    "cid_1412_his_15138": {
+      "cid": "1412",
+      "mhb_id": "his_15138",
+      "dokument_quelle": null,
+      "anzahl_module": 187
+    },
+    "cid_1413_doc_d29": {
+      "cid": "1413",
+      "mhb_id": "doc_d29",
+      "dokument_quelle": null,
+      "anzahl_module": 60
+    },
+    "cid_1414_his_11173": {
+      "cid": "1414",
+      "mhb_id": "his_11173",
+      "dokument_quelle": null,
+      "anzahl_module": 23
+    },
+    "cid_1415_his_16089": {
+      "cid": "1415",
+      "mhb_id": "his_16089",
+      "dokument_quelle": null,
+      "anzahl_module": 177
+    },
+    "cid_1416_his_11733": {
+      "cid": "1416",
+      "mhb_id": "his_11733",
+      "dokument_quelle": null,
+      "anzahl_module": 23
+    },
+    "cid_1417_his_15851": {
+      "cid": "1417",
+      "mhb_id": "his_15851",
+      "dokument_quelle": null,
+      "anzahl_module": 178
+    },
+    "cid_1419_doc_d30": {
+      "cid": "1419",
+      "mhb_id": "doc_d30",
+      "dokument_quelle": null,
+      "anzahl_module": 74
+    },
+    "cid_1420_doc_d05": {
+      "cid": "1420",
+      "mhb_id": "doc_d05",
+      "dokument_quelle": null,
+      "anzahl_module": 81
+    },
+    "cid_1421_doc_d31": {
+      "cid": "1421",
+      "mhb_id": "doc_d31",
+      "dokument_quelle": null,
+      "anzahl_module": 74
+    },
+    "cid_1422_his_14697": {
+      "cid": "1422",
+      "mhb_id": "his_14697",
+      "dokument_quelle": null,
+      "anzahl_module": 171
+    },
+    "cid_1423_his_10298": {
+      "cid": "1423",
+      "mhb_id": "his_10298",
+      "dokument_quelle": null,
+      "anzahl_module": 90
+    },
+    "cid_1424_doc_d32": {
+      "cid": "1424",
+      "mhb_id": "doc_d32",
+      "dokument_quelle": null,
+      "anzahl_module": 74
+    },
+    "cid_1427_doc_d05": {
+      "cid": "1427",
+      "mhb_id": "doc_d05",
+      "dokument_quelle": "cid_1420_doc_d05",
+      "anzahl_module": 81
+    },
+    "cid_1428_doc_d32": {
+      "cid": "1428",
+      "mhb_id": "doc_d32",
+      "dokument_quelle": "cid_1424_doc_d32",
+      "anzahl_module": 74
+    },
+    "cid_18240_his_18479": {
+      "cid": "18240",
+      "mhb_id": "his_18479",
+      "dokument_quelle": null,
+      "anzahl_module": 55
+    },
+    "cid_19328_doc_d33": {
+      "cid": "19328",
+      "mhb_id": "doc_d33",
+      "dokument_quelle": null,
+      "anzahl_module": 59
+    },
+    "cid_19712_doc_d34": {
+      "cid": "19712",
+      "mhb_id": "doc_d34",
+      "dokument_quelle": null,
+      "anzahl_module": 65
+    },
+    "cid_19776_doc_d35": {
+      "cid": "19776",
+      "mhb_id": "doc_d35",
+      "dokument_quelle": null,
+      "anzahl_module": 53
+    },
+    "cid_20096_his_17252": {
+      "cid": "20096",
+      "mhb_id": "his_17252",
+      "dokument_quelle": null,
+      "anzahl_module": 176
+    },
+    "cid_20672_his_14091": {
+      "cid": "20672",
+      "mhb_id": "his_14091",
+      "dokument_quelle": null,
+      "anzahl_module": 76
+    },
+    "cid_256_doc_d01": {
+      "cid": "256",
+      "mhb_id": "doc_d01",
+      "dokument_quelle": null,
+      "anzahl_module": 104
+    },
+    "cid_29696_doc_d36": {
+      "cid": "29696",
+      "mhb_id": "doc_d36",
+      "dokument_quelle": null,
+      "anzahl_module": 101
+    },
+    "cid_32704_doc_d37": {
+      "cid": "32704",
+      "mhb_id": "doc_d37",
+      "dokument_quelle": null,
+      "anzahl_module": 85
+    },
+    "cid_44672_doc_d38": {
+      "cid": "44672",
+      "mhb_id": "doc_d38",
+      "dokument_quelle": null,
+      "anzahl_module": 11
+    },
+    "cid_448_doc_d02": {
+      "cid": "448",
+      "mhb_id": "doc_d02",
+      "dokument_quelle": null,
+      "anzahl_module": 67
+    },
+    "cid_62720_his_15615": {
+      "cid": "62720",
+      "mhb_id": "his_15615",
+      "dokument_quelle": null,
+      "anzahl_module": 172
+    },
+    "cid_704_doc_d03": {
+      "cid": "704",
+      "mhb_id": "doc_d03",
+      "dokument_quelle": null,
+      "anzahl_module": 26
+    },
+    "cid_705_doc_d04": {
+      "cid": "705",
+      "mhb_id": "doc_d04",
+      "dokument_quelle": null,
+      "anzahl_module": 20
+    },
+    "cid_835_his_8016": {
+      "cid": "835",
+      "mhb_id": "his_8016",
+      "dokument_quelle": null,
+      "anzahl_module": 17
+    },
+    "cid_896_doc_d05": {
+      "cid": "896",
+      "mhb_id": "doc_d05",
+      "dokument_quelle": "cid_1420_doc_d05",
+      "anzahl_module": 81
+    },
+    "cid_897_his_11423": {
+      "cid": "897",
+      "mhb_id": "his_11423",
+      "dokument_quelle": null,
+      "anzahl_module": 23
+    },
+    "cid_898_his_10937": {
+      "cid": "898",
+      "mhb_id": "his_10937",
+      "dokument_quelle": null,
+      "anzahl_module": 29
+    }
+  },
+  "aliase": {
+    "cid_1427_doc_d05": "cid_1420_doc_d05",
+    "cid_896_doc_d05": "cid_1420_doc_d05",
+    "cid_1428_doc_d32": "cid_1424_doc_d32"
+  },
+  "modus": "dedup",
+  "chunksize": 10
+}

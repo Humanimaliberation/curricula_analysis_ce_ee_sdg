@@ -1,0 +1,331 @@
+[
+    {
+        "modul_id": "m_540468d2bce5",
+        "modulbezeichnung": "Technische Mechanik 4",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine CE-Strategie; kein CE-Aspekt ist als Lerngegenstand verankert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b39cf46add93",
+        "modulbezeichnung": "Technische Schwingungslehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Schwingungen und Geräuschoptimierung, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mechanische Schwingungen und Akustik ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d3ad12a5b10c",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Diskussionen über umweltrelevante Themen führen"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltrelevante Themen werden nur allgemein in den Zielen genannt; ein Bezug zu einer R-Strategie ist nicht erkennbar.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Problemstellungen und Texte werden allgemein behandelt; ein Bezug zu E&E-Produkten, Komponenten oder Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_150d837b2133",
+        "modulbezeichnung": "Thermodynamik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "thermischer Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Der thermische Wirkungsgrad ist als Inhalt genannt; die Ziele verankern Energieeffizienz nicht ausdrücklich, und ein Umsetzungsfeld ist nicht belegt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thermodynamische Grundlagen und Anlagen werden behandelt, aber kein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d6f5de8d125e",
+        "modulbezeichnung": "Tribologie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Reibung, Verschleiß und Dichtungsgestaltung sind Gegenstände des Moduls; eine CE-Strategie wie Reparatur oder Wartung wird nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Möglichkeiten zur konstruktiven Optimierung tribologisch beanspruchter Systeme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Dichtungssysteme anforderungsgerecht zu gestalten und zu konstruieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die konstruktive Optimierung um reparaturgerechte Dichtungssysteme, etwa durch austauschbare Verschleißteile. Das Gestaltungsziel wird um Reparierbarkeit erweitert; Wartungs- und Reparaturfähigkeit gehören fachlich zur Auslegung tribologischer Systeme.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Tribologische Systeme und Dichtungen werden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d8c338c83b4d",
+        "modulbezeichnung": "Verbrennungskraftmaschinen/Antriebssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Verbrennungskraftmaschinen, Pkw und Abgaszusammensetzung werden behandelt; eine CE-Strategie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Modul behandelt Verbrennungskraftmaschinen in Pkw; ein Bezug zu elektrotechnischen oder elektronischen Komponenten ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b5fa15836fe9",
+        "modulbezeichnung": "Vortragstechnik (Rhetorik und Präsentation)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kommunikation, Vortragsaufbau und Präsentation werden behandelt; ein CE-Aspekt ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kommunikations- und Präsentationskompetenzen werden allgemein behandelt; E&E-Produkte oder -Prozesse kommen nicht vor.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1a274fb2ed88",
+        "modulbezeichnung": "Werkstoffkunde 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Stahlherstellung, Werkstoffeigenschaften und Werkstoffauswahl werden behandelt; Sekundärrohstoffe oder andere CE-Strategien sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Ingenieursmäßige Werkstoffauswahl"
+                ],
+                "andock_qualifikationsziele": [
+                    "grundlegenden Auswahl von Werkstoffen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitere die Werkstoffauswahl um Sekundärstahl und Recyclingfähigkeit als Kriterien; dafür wird der bestehende Inhalt umgewichtet. Das Auswahlziel wird entsprechend ergänzt, da Sekundärwerkstoffe und ihre Eigenschaften zum fachlichen Gegenstand der Werkstoffkunde gehören.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Stähle und ihre Auswahl werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Werkstoffen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a3bdb5a89e2c",
+        "modulbezeichnung": "Werkstoffkunde 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Kunststoffe und Umwelt"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "„Kunststoffe und Umwelt“ klingt in den Inhalten allgemein an; eine R-Strategie ist weder dort noch in den Zielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kunststoffe und Umwelt"
+                ],
+                "andock_qualifikationsziele": [
+                    "den geeigneten Werkstoff für die jeweilige Anwendung auszuwählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Kunststoffauswahl um Rezyklatanteil und Recyclingfähigkeit; dafür wird der bestehende Inhalt umgewichtet. Das Auswahlziel wird um diese Kriterien erweitert, da sie zur Werkstoffauswahl und Anwendung von Kunststoffen gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "NE-Metalle und Kunststoffe werden allgemein behandelt; ein ausdrücklicher Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f6e35af00809",
+        "modulbezeichnung": "Werkzeuge der Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkzeuge und deren Auslegung für Kunststoffverarbeitungsverfahren werden behandelt; eine CE-Strategie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Rheologische Werkzeugauslegung (CAE)"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die rheologische Werkzeugauslegung um die Verarbeitung von Kunststoffrezyklaten und deren Materialeigenschaften. Dafür wird der bestehende Inhalt umgewichtet; die Auslegung für Rezyklate ist Teil der Kunststoffverarbeitung.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffverarbeitungswerkzeuge werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

@@ -1,0 +1,268 @@
+[
+    {
+        "modul_id": "m_62d9b579497b",
+        "modulbezeichnung": "Biosignale und ihre Verarbeitung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "EKG als semesterbegleitendes Anwendungsbeispiel",
+                "Algorithmuswahl anhand medizinischer Fragestellung"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "EKG und medizinische Fragestellungen klingen als Anwendungskontext an; die Lernziele betreffen Signalverarbeitung, nicht Gesundheit als eigenen Lerngegenstand.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_e1baf70afbed",
+        "modulbezeichnung": "Elektronische Prothesen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wirkung der Prothesen und Implantation",
+                "Therapeutischer Nutzen und Patientennutzen",
+                "Sicherheit der versorgten Patientin"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Therapeutischer Nutzen und Patientensicherheit werden in Inhalten und Qualifikationszielen behandelt; der Schwerpunkt liegt auf technischen Prothesen und ihrer Anwendung.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anforderungen an intelligente Prothesen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze bei den Anforderungen Aspekte der Patientensicherheit und der langfristigen gesundheitlichen Wirkung; dafür wird der Inhaltspunkt entsprechend umgewichtet. Sicherheitsanforderungen sind fachlich in der Prothesenentwicklung verankert.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_8c25d2e7e9d5",
+        "modulbezeichnung": "Medizinische Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Messungen von Biosignalen",
+                "Blutdruck-, EKG- und Pulsoximetrie-Schaltungen",
+                "Stimulation biologischen Gewebes und Implantate",
+                "Entwicklung einer elektrischen Schaltung"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinische Mess- und Therapiegeräte sind in Inhalten und Qualifikationszielen verankert; sie prägen das Modul, dessen Schwerpunkt elektronische Schaltungen für die Medizintechnik sind.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schaltungen zur Blutdruckmessung, EKG-Messung, Pulsoximetrie"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie entwickeln im Team unter Anleitung eine elektrische Schaltung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Messschaltungen um Anforderungen an die Patientensicherheit und erweitere das Entwicklungsziel um deren Berücksichtigung. Patientensicherheit und elektrische Sicherheit sind fachliche Anforderungen medizinischer Elektronik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2,
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b9b085b478bd",
+        "modulbezeichnung": "Neuronale Netze",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln neuronale Netze und deren allgemeine Leistungsfähigkeit, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_26b206a46a52",
+        "modulbezeichnung": "Auslegung mechatronischer Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Materialeigenschaften und Systemauslegung werden ohne dokumentierten Nachhaltigkeits- oder SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Materialeigenschaften"
+                ],
+                "andock_qualifikationsziele": [
+                    "diese Fertigkeiten gezielt auf die typischen Frage- und Aufgabenstellungen rund um die Auslegung mechatronischer Systeme anwenden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Materialauslegung um Ressourceneinsatz und Recyclingfähigkeit und erweitere das Qualifikationsziel um diese Kriterien. Ressourcenschonende Materialwahl gehört zur fachlichen Auslegung mechatronischer Systeme.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f8141b3ce41a",
+        "modulbezeichnung": "Ausfallsichere Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fehlertoleranz, Systembewertung und Verlässlichkeit sind als allgemeine technische Themen beschrieben; ein SDG-Gegenstand ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a5ad16d61b21",
+        "modulbezeichnung": "Betriebssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Betriebssysteme und deren technische Anwendung, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_22fffe42162b",
+        "modulbezeichnung": "Echtzeitsysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Echtzeitprogrammierung, Scheduling und Kommunikation werden als technische Grundlagen behandelt; ein SDG-Gegenstand ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_e6ec9e1fdd54",
+        "modulbezeichnung": "Hardwarebeschreibungssprachen und rekonfigurierbare Logik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Hardwareentwurf und rekonfigurierbare Logik werden ohne ausgewiesenen Nachhaltigkeits- oder SDG-Gegenstand behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_90b51ea1579b",
+        "modulbezeichnung": "Verteilte Systeme und Internet of Things (IoT)",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "IoT-Anwendungen und vernetzte Systeme werden allgemein aufgeführt; konkrete SDG-Gegenstände oder Nachhaltigkeitswirkungen sind nicht festgelegt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

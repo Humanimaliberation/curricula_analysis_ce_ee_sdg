@@ -1,0 +1,325 @@
+[
+    {
+        "modul_id": "m_807ef1990964",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Themenwahl ist offen; verbindliche Vorgaben zu CE-Inhalten oder -Bewertungskriterien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Themenwahl ist offen; verbindliche Vorgaben mit E&E-Bezug fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_76cd8d6ba61f",
+        "modulbezeichnung": "Business Intelligence (Container Datenanalyse)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Datenanalyse und Unternehmensentscheidungen, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die BI-Themen sind branchenübergreifend; elektrotechnische oder elektronische Produkte und Prozesse werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_5df4ef238258",
+        "modulbezeichnung": "Cloud Computing (Container Verteilte Systeme und Betriebssysteme)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Cloud-Technologien und -Lösungen, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Cloud-Architekturen und -Dienste werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_decb6cd3a6c6",
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme für das IoT",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln IoT, Sensor-Aktuator-Systeme und Machine Learning, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Intelligente Sensor-Aktuator-Systeme für das IoT",
+                "Kommunikationstechnologien und IoT-Protokolle",
+                "Datenerfassung bis zur Systemreaktion",
+                "Machine Learning an Edge und Cloud"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensor-Aktuator-Systeme und der Zyklus von Datenerfassung bis Systemreaktion sind in Inhalten und Zielen verankert. Sie sind ein Teil des IoT-Moduls, aber nicht dessen alleiniger Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_eee0ed915c83",
+        "modulbezeichnung": "Intelligente Sensor-Aktuator-Systeme (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln IoT, Sensor-Aktuator-Systeme und Machine Learning, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "IoT-Systeme und Edge-/Cloud-Intelligenz",
+                "Kommunikationstechnologien und IoT-Protokolle",
+                "Machine Learning/Computing an Edge/Cloud",
+                "Datenerfassung bis zur Systemreaktion"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Sensor-Aktuator-Systeme und der Zyklus von Datenerfassung bis Systemreaktion sind in Inhalten und Zielen verankert. Sie sind ein Teil des IoT-Moduls, aber nicht dessen alleiniger Kern.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_53312c5a3416",
+        "modulbezeichnung": "Intelligente Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Optimierungskriterien für cyber-physische Systeme: Energieeffizienz"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energieeffizienz wird als Optimierungskriterium in den Inhalten genannt, aber nicht in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Sensor/Aktor-Systeme",
+                "Programmiermethoden für eingebettete intelligente Systeme",
+                "KI-Methoden für cyber-physische Systeme",
+                "Einsatz in eingebetteten Systemen und vernetzten Gegenständen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete intelligente Systeme und ihr Einsatz sind in Inhalten und Zielen verankert. Sie bilden einen fachlichen Teil des Moduls, dessen Schwerpunkt auf KI-Methoden liegt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_6b48fd964e2d",
+        "modulbezeichnung": "Patentrecht (Container IT-Recht und Datenschutz)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Patentierung und Schutz technischer Erfindungen, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Patentrecht und technische Vorrichtungen werden allgemein behandelt; ein spezifischer Bezug zur E&E-Industrie fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_df3f4f322ea5",
+        "modulbezeichnung": "Smart City (Container Internet der Dinge)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Smart-City-Systeme, Lichttechnik und digitale Services, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Die Rolle der Lichttechnik in Smart-City-Anwendungen",
+                "Sensornetzwerke",
+                "Datenübertragung",
+                "Systeme zur Datenübertragung"
+            ],
+            "fachgebiete": [
+                7,
+                8
+            ],
+            "begruendung": "Lichttechnik, Sensornetzwerke und Datenübertragung werden in den Inhalten genannt; Ziele verankern den Aufbau des Systems und Kenntnisse zu Datenübertragungssystemen. Diese Aspekte sind Teil, nicht Kern des Smart-City-Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_38d909ac2891",
+        "modulbezeichnung": "Wissensbasierte Systeme (Container Künstliche Intelligenz)",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine KI-Methoden und Anwendungsbeispiele, aber keinen CE-Aspekt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die KI-Methoden und Beispiele wie Spiele, Routenplanung und E-Commerce behandeln keine E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cacaafb4e3be",
+        "modulbezeichnung": "Algorithmen (Container)",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Platzhalterangaben legen keine verbindlichen fachlichen Themen oder CE-Bewertungskriterien fest.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Platzhalterangaben legen keine verbindlichen fachlichen Themen mit E&E-Bezug fest.",
+            "bezug": null,
+            "unsicher": false
+        }
+    }
+]

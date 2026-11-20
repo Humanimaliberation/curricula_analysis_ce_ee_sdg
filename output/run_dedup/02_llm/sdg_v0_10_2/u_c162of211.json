@@ -1,0 +1,260 @@
+[
+    {
+        "modul_id": "m_16554b01d08f",
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Gegenstände eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_4d9b85c98b0e",
+        "modulbezeichnung": "Digitale Transformation in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Digitalisierung, Industrie 4.0 und veränderte Geschäftsmodelle behandeln für sich keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0a7154c34582",
+        "modulbezeichnung": "Einführung Machine Learning",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Methoden und Anwendungen des Machine Learnings, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0a16cf40a415",
+        "modulbezeichnung": "Elektrische Antriebe/ Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Antriebe, Aktorik und technische Betriebseigenschaften werden behandelt, ohne Energieeffizienz oder einen anderen SDG-Gegenstand ausdrücklich zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b7f7efd91bb5",
+        "modulbezeichnung": "Elektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Rekuperation im Elektronikpraktikum"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Rekuperation wird im Praktikum knapp genannt, aber nicht in den Qualifikationszielen verankert; der Modulschwerpunkt bleibt Elektronik.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "4-Quadrantensteller, Rekuperation"
+                ],
+                "andock_qualifikationsziele": [
+                    "einfache Schaltungen selbst dimensionieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Dimensionierung einfacher Schaltungen wird um die Auslegung einer Rekuperationsschaltung ergänzt; andere Aspekte des Praktikums werden entsprechend umgewichtet. Das Qualifikationsziel wird um die Berücksichtigung der Energierückgewinnung erweitert, fachlich gestützt durch Rekuperation in der Leistungselektronik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a9a0b12c5b69",
+        "modulbezeichnung": "Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Elektrophysikalische Grundlagen und elektrische Schaltungen werden behandelt, ohne einen Gegenstand eines SDGs ausdrücklich zu thematisieren.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_41825f201722",
+        "modulbezeichnung": "Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Verlustleistungen und Wirkungsgrad von Gleichstrommaschinen",
+                "Transformatorverluste und Wirkungsgrad"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Verluste und Wirkungsgrad werden in den Inhalten behandelt; die Qualifikationsziele verankern Energieeffizienz nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gleichstrommaschinen: Aufbau, Funktion, Betriebsverhalten, Verlustleistungen und Wirkungsgrad"
+                ],
+                "andock_qualifikationsziele": [
+                    "das stationäre und quasistationäre Betriebsverhalten rotierender elektrischen Maschinen zu berechnen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Berechnung von Verlusten und Wirkungsgrad wird beim Betriebsverhalten ergänzt; weitere Aspekte dieses Inhaltspunkts werden entsprechend umgewichtet. Das Qualifikationsziel wird um die Berechnung und Einordnung des Wirkungsgrads erweitert, fachlich gestützt durch die Effizienzbewertung elektrischer Maschinen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0d4f762bd7f1",
+        "modulbezeichnung": "Energie- und ressourceneffiziente Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Ressourceneffiziente Zerspanung",
+                "Ressourceneffiziente Umformung",
+                "Prozessketten ressourceneffizient gestalten",
+                "Fertigungsprozesse hinsichtlich Ressourcen- und Energieeinsatz optimieren",
+                "Fertigungsfolgen ressourceneffizient gestalten"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Ressourcen- und Energieeffizienz prägen Inhalte und Qualifikationsziele und bilden den fachlichen Kern des Moduls; der Bezug ist auf Fertigungsprozesse ausgerichtet.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d51477d0a87f",
+        "modulbezeichnung": "Fertigungsplanung und -steuerung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Produktionsplanung, Materialwirtschaft und Fertigungssteuerung werden behandelt, aber kein Gegenstand eines SDGs ausdrücklich thematisiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_10c94b3afc90",
+        "modulbezeichnung": "Fertigungstechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fertigungsverfahren werden nach technischen Eigenschaften und Kosten behandelt; ein SDG-Gegenstand wie Ressourceneffizienz oder Arbeitsschutz ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

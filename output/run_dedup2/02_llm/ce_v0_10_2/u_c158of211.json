@@ -1,0 +1,354 @@
+[
+    {
+        "modul_id": "m_94f0041ef676",
+        "modulbezeichnung": "Technisches Projektmanagement aus der Maschinenbaupraxis",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Projektmanagement, Ressourcen- und Kostenplanung behandeln keine CE-Strategie; Inhalte und Ziele enthalten keinen entsprechenden Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Projektleitung und Arbeitsplatz-Hardware werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_311a75d17954",
+        "modulbezeichnung": "FinishING",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktentwicklung und Prototypenbau behandeln keine Kreislaufstrategie; Nachhaltigkeits- oder Kreislaufkriterien sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Konstruktion und Gestaltung: Technische Umsetzung, Design und Funktionalität"
+                ],
+                "andock_qualifikationsziele": [
+                    "von der ersten Idee bis zum Prototypen, konzipieren und präsentieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei Konstruktion und Gestaltung Kriterien für Langlebigkeit, Reparierbarkeit und Recyclingfähigkeit; die bestehende Umgewichtung erhält den Produktentwicklungsfokus. Erweitere das Konzipieren eines Produkts um diese Kriterien, die zum fachlichen Kanon der Produktentwicklung gehören.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Entwicklung eines realen Produkts und die Vernetzung von Komponenten werden allgemein beschrieben, ohne spezifischen E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_be5f395e383f",
+        "modulbezeichnung": "Ingenieurinformatik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Eingebettete Systeme und ihre Programmierung behandeln keine Kreislaufstrategie; Inhalte und Ziele enthalten keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Eingebettete Systeme: Aufbau und Entwurfsziele",
+                "Programmierung eingebetteter Systeme mit C/C++",
+                "Entwicklung einfacher Software-Lösungen für eingebettete Systeme"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Eingebettete Systeme und ihre Software werden in Inhalten und Zielen behandelt und prägen das Modul; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_cb7cc4588cb2",
+        "modulbezeichnung": "Energiepolitik und -wirtschaft",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energiewende, Klimawandel und CO2-Reduktion nennen keine R-Strategie; erneuerbare Energie und Klimaschutz begründen hier keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Regenerative Stromerzeugung",
+                "Stromnetze, Netzausbau",
+                "Sektorkopplung, Speicher, Flexibilitäten"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Stromerzeugung, Netze und Speicher sind Inhalte zur elektrischen Energietechnik; die Ziele verankern Optionen zur Umsetzung der Energiewende, die übrige Ausrichtung ist energiepolitisch.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a0ed75f4520b",
+        "modulbezeichnung": "Grundlagen der Anlagen- und Verfahrenstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Anlagen, Stoffströme und Bilanzierung werden allgemein behandelt; eine Kreislaufstrategie oder Ressourceneinsparung ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Verfahrenstechnische Anlagen und Fördertechnik werden ohne Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a7b923d7ccd5",
+        "modulbezeichnung": "Energietechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kraftwerkstechnik und Prozessoptimierung nennen keine Senkung des Energiebedarfs oder andere R-Strategie als Ziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Dampfkraftwerke"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können Energieversorgungsanlagen unter technischen und wirtschaftlichen Gesichtspunkten bewerten und optimieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Betrachtung von Dampfkraftwerken um Energieeffizienz und Wirkungsgrad. Erweitere die bestehende Bewertung und Optimierung von Energieversorgungsanlagen um diese Kriterien; Effizienzbewertung gehört zum fachlichen Kanon der Energietechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gasturbinen",
+                "Dampfkraftwerke",
+                "Kombinierte Gas- und Dampfkraftwerke",
+                "Konventionelle Kraftwerkstechnik",
+                "Bewertung und Optimierung von Energieversorgungsanlagen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Kraftwerkstechnik und Energieversorgungsanlagen werden in Inhalten und Zielen behandelt; sie sind ein Teil der elektrischen Energietechnik, aber nicht die gesamte Modulausrichtung.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4ee6807c97dc",
+        "modulbezeichnung": "Mechanische Verfahrenstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Sortieren und Stofftrennung werden als allgemeine Verfahren behandelt, ohne Bezug zu Abfällen, Recycling oder einer anderen R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mechanische Trenn- und Sortierverfahren werden allgemein behandelt und nicht mit E&E-Produkten, -Komponenten oder -Prozessen verknüpft.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ab2ac962df62",
+        "modulbezeichnung": "Apparate- und Anlagebau",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Sortiertechnik, Kosteneinsparpotenziale und Anlagenplanung werden ohne Bezug zu Kreislaufstrategien oder Ressourceneinsatz behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Anlagen und ihre Komponenten werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9f7ba482dfab",
+        "modulbezeichnung": "Energietechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Erneuerbare Energien, Speicher und CO2-Vermeidung werden genannt, aber keine Senkung des Energiebedarfs oder andere R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energi<PRIVATE_PERSON>espeicher (Strom, Wärme, Brennstoffe)"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können Energieversorgungsanlagen unter technischen und wirtschaftlichen Gesichtspunkten bewerten und optimieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Betrachtung von Energiespeichern um Energieeffizienz und Wirkungsgrad. Erweitere die bestehende Bewertung und Optimierung von Energieversorgungsanlagen um diese Kriterien; Effizienzbewertung gehört zum fachlichen Kanon der Energietechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Brennstoffzellen",
+                "Wasserstofferzeugung und -speicherung",
+                "Stromerzeugung aus Windenergie und Wasserkraft",
+                "Solarenergie für Wärme- und Stromerzeugung",
+                "Strom- und Wärmespeicher"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Stromerzeugung und Stromspeicher werden in Inhalten und Zielen behandelt; sie gehören zur elektrischen Energietechnik, sind aber Teil eines breiteren Energietechnikmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ef1d903ca27e",
+        "modulbezeichnung": "Konstruktionssystematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Konstruktionsmethodik, Gestaltungsrichtlinien und Verbesserungen behandeln keine Kreislaufstrategie; CE-Kriterien sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gestaltungsprinzipien und Gestaltungsrichtlinien"
+                ],
+                "andock_qualifikationsziele": [
+                    "Konstruktionen modifizieren und Verbesserungen entwickeln."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Gestaltungsrichtlinien um Langlebigkeit, Reparierbarkeit und Recyclingfähigkeit; andere Aspekte des Inhaltspunkts werden umgewichtet. Erweitere das Modifizieren und Verbessern von Konstruktionen um diese Kriterien, die zum fachlichen Kanon der Konstruktionsmethodik gehören.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Konstruktionen und Produktentwicklung werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

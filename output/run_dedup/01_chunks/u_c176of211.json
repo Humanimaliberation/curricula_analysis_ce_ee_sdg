@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_87cfde502a20",
+    "modulbezeichnung": "Stochastik",
+    "inhalte": "Wahrscheinlichkeitsrechnung (Kombinatorische Grundlagen, Unabhängigkeit von Ereignissen, Zufallsvariablen, Wahrscheinlichkeitsverteilungen, Erwartungswert, Varianz); Beschreibende Statistik (Häufigkeitsverteilungen, Lageparameter, Streuungsparameter, Korrelationsrechnung, Regressionsrechnung); Schließende Statistik",
+    "qualifikationsziele": "Die Studierenden kennen grundlegende Konzepte der Wahrscheinlichkeitstheorie und Statistik. Sie sind in der Lage, einfachere Szenarien zu modellieren und anschließend die erlernten wahrscheinlichkeitstheoretischen Methoden anzuwenden, um beispielsweise Ausfallwahrscheinlichkeiten zu ermitteln. Größere Datenmengen können sie anhand der erlernten Begrifflichkeiten beschreiben und analysieren. Weiter sind sie in der Lage, mit Hilfe von Stichproben und Tests unbekannte statistische Parameter abzuschätzen, die den Daten zugrunde liegen."
+  },
+  {
+    "modul_id": "m_df1cbe9b71e9",
+    "modulbezeichnung": "Ethisches Hacking",
+    "inhalte": "Software-Sicherheit (z.B. Buffer-Overflows); Netzwerk-Sicherheit (z.B. Paket-Sniffing, Spoofing und DoS-Angriffe); Web-Sicherheit (z.B. SQL-Injection und Cross-Site-Scripting); System-Sicherheit (z.B. Seitenkanalangriffe); Mobile-Sicherheit (z.B. Android-Rooting, Repackaging)",
+    "qualifikationsziele": "Die Studierenden kennen wichtige Angriffsvektoren in unterschiedlichen Anwendungsdomänen."
+  },
+  {
+    "modul_id": "m_0d2b0897a996",
+    "modulbezeichnung": "Fast Data: Verarbeitung von Ereignisströmen",
+    "inhalte": "Grundlagen und Anwendungsbereiche; Übergang von Big Data zu Fast Data; Lambda- vs. Kappa-Architektur; Batch- und Stream Processing; Methoden der Echtzeitanalyse von Ereignisströmen; Betrachtung von Entwicklungswerkzeugen; Beispielanwendungen, z.B. Remote Monitoring, Smart Home, Floating Car Data",
+    "qualifikationsziele": "Nach dem erfolgreichen Abschluss der Lehrveranstaltungen kennen die Studierenden Big Data und Fast Data Konzepte und die entsprechenden Systemarchitekturen. Die Studierenden verstehen die eingesetzten Methoden aus dem Bereich Batch- sowie Stream Processing und können diese beschreiben. Sie sind in der Lage entsprechende Analysemethoden anzuwenden, um aus Ereignisströmen Erkenntnisse zu generieren."
+  },
+  {
+    "modul_id": "m_8de978145dca",
+    "modulbezeichnung": "Gamification",
+    "inhalte": "Psychologische Grundlagen; Technische Grundlagen (Frameworks); Spielmuster; Gamification in verschiedenen Anwendungsbereichen; Grundlagen des Spieldesigns; Entwicklung von spielbasierten Anwendungs- und Informationssystemen",
+    "qualifikationsziele": "Die Studierenden sind in der Lage, motivierende Spielmechanismen zu identifizieren und zu beschreiben. Sie können diese Mechanismen bezüglich ihrer Wirkung und Eignung kritisch bewerten und die für eine gegebene Anwendung geeigneten Mechanismen auswählen. Sie beherrschen die Erstellung motivierender Anwendungs- und Informationssysteme."
+  },
+  {
+    "modul_id": "m_8ac275340b47",
+    "modulbezeichnung": "Kryptographie",
+    "inhalte": "Grundlagen: Schutzziele der IT-Sicherheit; Kryptographische Primitiven: Symmetrische Verfahren (Stromchiffren, Blockchiffren und ihre Modi, AES, Lightweight-Chiffren), Asymmetrische Verfahren (RSA, Elliptic Curve Cryptography), Hash-Funktionen (SHA-Familie); Kryptographische Protokolle: Diffie-Hellman-Schlüsselvereinbarung, Hybride Verschlüsselungsverfahren, Digitale Unterschriften, Zertifikate; Praktische Angriffe auf kryptographische Verfahren und Protokolle sowie jeweils Gegenmaßnahmen: Seitenkanalangriffe, Wörterbuchangriffe, Angriffe auf Grundlage geringer Entropie",
+    "qualifikationsziele": "Die Studierenden kennen die Bedeutung der Schutzziele Datenintegrität, Vertraulichkeit, Authentizität und Verbindlichkeit sowie Methoden und kryptographische Primitiven, die zur Erreichung dieser Schutzziele eingesetzt werden. Sie verstehen die grundlegenden Sicherheitsbegriffe der Kryptographie und wissen, welche kryptographischen Verfahren nach aktuellem Stand der Technik als hinreichend sicher gelten. In einfachen Kontexten können sie geeignete Verfahren zur Erreichung der Schutzziele auswählen und implementieren, auch mit Hilfe von Open Source-Kryptobibliotheken. Weiterhin kennen die Studierenden praktisch relevante Angriffe auf die behandelten Schutzmaßnahmen, insbesondere auch solche, die erst durch eine ungeeignete Implementierung möglich werden, und können die entsprechenden Gegenmaßnahmen anwenden."
+  },
+  {
+    "modul_id": "m_fa5cd2bfb492",
+    "modulbezeichnung": "Künstliche Intelligenz",
+    "inhalte": "Agenten, Schwarmintelligenz, kooperative Problemlösung; Suchen, Spielen, Problemlösen; Repräsentation von Wissen und Problemen, Einsatz von Ontologien; Umgang mit unvollständigem und unsicherem Wissen: Unsicheres Schließen; Planung und Constraint Solving; Grundlegender Überblick zu ausgewählten KI-Lernverfahren",
+    "qualifikationsziele": "Die Studierenden kennen wichtige Methoden der künstlichen Intelligenz zur Wissensrepräsentation und Problemlösung. Sie sind dazu befähigt, für eine konkrete Fragestellung eine passende Methode auszuwählen und diese ggf. zu adaptieren. Mit Hilfe geeigneter Softwarebibliotheken und Frameworks können sie die Lösungen für Probleme der künstlichen Intelligenz auch praktisch in Code umsetzen."
+  },
+  {
+    "modul_id": "m_5f52e207e447",
+    "modulbezeichnung": "Lichtplanung und Design",
+    "inhalte": "Wahrnehmungsprozesse bei natürlichem und künstlichen Licht. Licht und Mensch, Licht und Raum, Licht und Farbe, Elemente der Lichtgestaltung in der Anwendung als integraler Bestandteil der Architektur und Innenarchitektur. Simulation im „Weißen Labor“, um bei der Planung von Beleuchtungsanlagen sichere Aussagen gegenüber einem Auftraggeber machen zu können. CAD-Darstellung, Visualisierung von Licht, Produktdesign im Bereich von Leuchten sowie Lichttopologie, Anwendung in der Medientechnik.",
+    "qualifikationsziele": "Nach erfolgreicher Teilnahme an der Veranstaltung kann die*der Studierende die visuelle Umwelt mithilfe der lichttechnischen Kenngrößen erklären. Sie*Er kann sich die Lichtverteilung im Raum vorstellen und gezielt einsetzen und ist in der Lage, natürliches und künstliches Licht in der Beleuchtungsplanung - auch rechnergestützt - gezielt einzulenken und anwendungsbezogen zu verbreitern. Die notwendige Zusammenarbeit mit anderen Fachdisziplinen und das ganzheitliche Denken werden an praktischen Beispielen erfahrbar."
+  },
+  {
+    "modul_id": "m_b5f95cfb068a",
+    "modulbezeichnung": "Medienpädagogik",
+    "inhalte": "Theorien, Konzepte und Modelle zur Entwicklung des Menschen; Aktuelle gesellschaftlich relevante Forschungsfelder der Medienpädagogik; Erziehungs- und Bildungsaufgaben in einer mediatisierten Gesellschaft; Ausgewählte empirische Datenerhebungs- und Auswertungsmethoden der medienpädagogischen Forschung",
+    "qualifikationsziele": "Die Studierenden kennen Theorien, Modelle und Befunde zu Lern- und Entwicklungsprozessen des Menschen und können den Einfluss medienbezogener Erfahrungen auf Wissen, Wertvorstellungen, Emotionen und Bedürfnisse einordnen. Sie sind mit aktuellen Forschungsfeldern der Medienpädagogik und insbesondere mit gesellschaftlichen und pädagogischen Problemstellungen der Medienpädagogik vertraut. Sie kennen den Einfluss von Medientechnologien auf Erziehungs- und Bildungsprozesse und können daraus Konsequenzen für die Vermittlung von Medienkompetenz in pädagogischen Kontexten ableiten. Sie sind in der Lage, Prozesse der Mediensozialisation hinsichtlich möglicher Potenziale und Risiken mit besonderem Fokus auf die Lebensphase Kindheit und Jugend einzuschätzen und auf dieser Basis medienpädagogische Zielsetzungen und Konsequenzen zu formulieren."
+  },
+  {
+    "modul_id": "m_070cb405671e",
+    "modulbezeichnung": "Neuronale Netze",
+    "inhalte": "1. Grundlagen künstlicher neuronaler Netze: McCulloch-Pitts-Netze, Perzeptron, Hebbsche Synapsen, Hoppfield-Netze, Boltzmann-Maschinen, Backpropagation. 2. Das Neuron als informationsverarbeitende Einheit. 3. Wirkliche Gehirne und künstliche Intelligenz. 4. Die Neurobiologie des Gehirns: Rezeptive Felder. 5. Neuronale Mechanismen des Sehens. 6. Selbstorganisation in Netzwerken. 7. Lernen und Gedächtnis. 8. Anwendungen in der Medizin: Maschinelles Lernen, Expertensysteme, Simulation von biomedizinischen Systemen, Medizininformatik.",
+    "qualifikationsziele": "Während der Veranstaltungen präsentieren die Studierenden zu ausgewählten Themen ihre Ausarbeitungen und diskutieren die Vortragsinhalte in der Gruppe. Hierbei unterziehen die Studierenden die präsentierten Ergebnisse einer kritischen Bewertung. Sie geben den Kommiliton*innen wertschätzendes Feedback zu deren Vorträgen. Am Ende der Lehrveranstaltung beschreiben die Studierenden Aufbau und Funktion von neuronalen Netzen und listen verschiedene Anwendungsfelder hierfür auf. Sie erläutern wesentliche Charakteristika von neuronalen Netzen, wie Generalisierungs- und Klassifikationsfähigkeit. Sie entwerfen und implementieren unter Anleitung einfache neuronale Netze und testen und bewerten ihre Leistungsfähigkeit durch Beispielanwendungen. Sie stellen Konzepte zur Simulation von biomedizinischen Systemen dar und betonen ihre Beschränkungen."
+  },
+  {
+    "modul_id": "m_8737120f1241",
+    "modulbezeichnung": "Parallele und Verteilte Programmierung",
+    "inhalte": "Motivation für parallele und verteilte Verarbeitung; Parallele Rechnerarchitekturen; Grundlagen paralleler Programmierung; Parallele und verteilte Algorithmen; Implementierung von parallelen und verteilten Algorithmen; Werkzeuge und Bibliotheken (MPI, OpenMP); Leistungsbewertung paralleler und verteilter Anwendungen.",
+    "qualifikationsziele": "Die Studierenden haben die allgemeinen Grundlagen paralleler und verteilter Programmierung verstanden. Sie kennen die Unterschiede und Konsequenzen der beiden grundlegenden Rechnermodelle \"shared memory\" und \"message passing\" und können sie effizient programmieren. Sie kennen verteilte und parallele Algorithmen und sind in der Lage, diese umzusetzen. Ausgewählte Programmierumgebungen für parallele und verteilte Systeme sind ihnen bekannt. Sie sind mit den Besonderheiten der parallelen und verteilten Programmierung vertraut und können eigenständig entsprechende Programme entwerfen."
+  }
+]

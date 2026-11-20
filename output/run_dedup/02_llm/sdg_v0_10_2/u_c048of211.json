@@ -1,0 +1,295 @@
+[
+    {
+        "modul_id": "m_45000368adb6",
+        "modulbezeichnung": "Signale und Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Signal- und Systemtheorie ohne SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1a9031cb04fc",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Die Qualifikationsziele betreffen Sprachkompetenzen und technische Kommunikation, nicht SDG-Gegenstände; Inhalte sind nicht angegeben.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_ab62385910e0",
+        "modulbezeichnung": "Advanced Control Systems",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Regelungsverfahren und Systemanalyse, ohne einen SDG-Gegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a094b4fe1d76",
+        "modulbezeichnung": "Elektrische Antriebe 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Drehzahlregelung und Antriebsdesign sind technische Fachgegenstände; Energieeffizienz oder andere SDG-Aspekte sind nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anwendung numerischer Berechnungsverfahren bei Design und Berechnung elektrischer Antriebssysteme"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Auslegung und Berechnung elektrischer Antriebe kann um den Energiebedarf und die Effizienz im Betrieb ergänzt werden; der Inhaltspunkt wird entsprechend umgewichtet. Energieeffizienz ist ein etablierter technischer Aspekt der Auslegung elektrischer Antriebssysteme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d598b5e7742b",
+        "modulbezeichnung": "Elektronische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "ROHs und dessen Einfluss auf elektronische Systeme und Produktion"
+            ],
+            "ziele": [
+                3,
+                12
+            ],
+            "kompetenzfelder": [
+                6
+            ],
+            "begruendung": "ROHs wird in Inhalten und Qualifikationszielen als eigener Einflussfaktor auf elektronische Systeme und Produktion behandelt; es bildet nicht den Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "ROHs"
+                ],
+                "andock_qualifikationsziele": [
+                    "Umsetzung von Anforderungen (=requirements) in Produkte"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Umsetzung von Anforderungen in Produkte wird um die Berücksichtigung von Stoffbeschränkungen wie ROHs als Produktanforderung erweitert. Das Qualifikationsziel bleibt die Umsetzung von Anforderungen; Stoffbeschränkungen gehören zu den regulatorischen Anforderungen an elektronische Produkte.",
+                "ziele": [
+                    3,
+                    12
+                ],
+                "kompetenzfelder": [
+                    2,
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_f0c34461068d",
+        "modulbezeichnung": "LED in Connected Lighting Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Die Lichtausbeute ist als eigener Inhaltspunkt enthalten; die Qualifikationsziele verankern sie nicht ausdrücklich als Bewertungskriterium.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer"
+                ],
+                "andock_qualifikationsziele": [
+                    "LED-Leuchten bzgl. ihres Aufbaus bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung von LED-Leuchten wird um die Lichtausbeute im Verhältnis zum Energiebedarf als Kriterium erweitert. Das bestehende Qualifikationsziel bleibt die Bewertung der Leuchten; Energieeffizienz ist ein fachüblicher Maßstab der Lichttechnik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a61cbda402c1",
+        "modulbezeichnung": "Regenerative Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Regenerative Energiequellen und technische Nutzung in Energieversorgungssystemen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Erneuerbare Energiequellen und ihre technische Nutzung sind in Inhalten und Qualifikationszielen verankert und prägen den fachlichen Kern; der Bezug bleibt energietechnisch.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0609d4a5bb2a",
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Schutzziele und Schutzkonzepte elektrischer Anlagen",
+                "Gefahren des elektrischen Stroms und Schutzmaßnahmen gegen elektrischen Schlag"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5,
+                6
+            ],
+            "begruendung": "Schutz vor elektrischem Schlag und die Einordnung entsprechender Gefahren sind in Inhalten und Qualifikationszielen verankert, aber nicht Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_75842eda1799",
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieeffizienz und bedarfsgerechte Steuerung von Gebäudeanlagen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente und bedarfsgerechte Steuerung ist in den Qualifikationszielen ausdrücklich verankert; die Inhalte benennen Energieeffizienz nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Einsatzgebiete, Aufgaben und Ziele der Gebäudeautomation"
+                ],
+                "andock_qualifikationsziele": [
+                    "um die Anlage bedarfsgerecht und energieeffizient zu steuern und zu regeln."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Inhaltspunkt wird um Energieverbrauch als Kriterium der Gebäudeautomation ergänzt. Das Qualifikationsziel wird so erweitert, dass die bedarfsgerechte und energieeffiziente Steuerung auch anhand des Energieverbrauchs beurteilt wird; Energieeffizienz gehört zur fachlichen Auslegung und Regelung von Gebäudeanlagen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1e5f4002bfce",
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Energieautarke Systeme sind genannt, aber Inhalte und Qualifikationsziele belegen keine Behandlung von Energieversorgung oder Energieeffizienz als SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "energieautarke Systeme und deren Besonderheiten"
+                ],
+                "andock_qualifikationsziele": [
+                    "die Eignung der Systeme für unterschiedliche Anwendungen bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung der Eignung von Gebäudesystemen wird um deren Energiebedarf und Energieeffizienz ergänzt. Das Qualifikationsziel bleibt die anwendungsbezogene Systembewertung; der Energiebedarf ist ein fachüblicher Auslegungsaspekt energieautarker Systeme.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

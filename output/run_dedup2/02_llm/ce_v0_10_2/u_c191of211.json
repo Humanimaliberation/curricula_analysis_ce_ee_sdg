@@ -1,0 +1,366 @@
+[
+    {
+        "modul_id": "m_c1d7bd6034e6",
+        "modulbezeichnung": "Elektrische Antriebe/Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Antriebe, aber keine Kreislaufstrategie oder Energieeffizienz als Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dimensionierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "beurteilen, auswählen und in Betrieb nehmen zu können"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze bei der Auslegung und Auswahl elektrischer Antriebe die Energieeffizienz als Kriterium und gewichte dafür die Inhalte innerhalb des Andockpunkts um. Erweitere das Qualifikationsziel um die Beurteilung und Auswahl auch nach Energieeffizienz; diese ist ein fachüblicher Auslegungsaspekt elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Antriebe und neue Aktoren mit zugehörigen Steuerungen",
+                "Wirkprinzipien, Bauformen und Betriebseigenschaften elektrischer Antriebe",
+                "Ansteuerungen und Drehzahlstellmöglichkeiten",
+                "Sensorik und Aktorik als Bindeglied zwischen Informationsverarbeitung und Prozess"
+            ],
+            "fachgebiete": [
+                4,
+                6,
+                8
+            ],
+            "begruendung": "Antriebe, Aktorik und zugehörige Steuerungen sind in Inhalten und Zielen verankert. Sie prägen den fachlichen Kern des Moduls; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_5daf7ddb19fd",
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rekuperation bei Brückenschaltungen und Pulsweitenmodulation"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Rekuperation ist als Inhalt genannt, aber nicht in den Qualifikationszielen verankert. Eine Kompetenz zur Energieeffizienz wird nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Halb-/Vollbrücke, Pulsweitenmodulation, Phasenanschnitt/-abschnitt, Rekuperation"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können einfache Schaltungen analysieren, berechnen und dimensionieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Behandlung von Brückenschaltungen und Rekuperation um die Analyse der zurückgewonnenen Energie. Erweitere das Qualifikationsziel um die Analyse und Dimensionierung solcher Schaltungen auch hinsichtlich der Energieeffizienz; das gehört fachlich zur Leistungselektronik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterphysik und diskrete Halbleiterbauelemente",
+                "Leistungshalbleiter und Schaltungen mit Halb- und Vollbrücken",
+                "Optoelektronik: LEDs, Fotodioden, Fototransistoren und Optokoppler"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                9
+            ],
+            "begruendung": "Halbleiterbauelemente, Schaltungen und Optoelektronik sind in Inhalten und Zielen verankert. Elektronik bildet den fachlichen Kern; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0f6c62817974",
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrotechnische Grundlagen und elektrische Maschinen, aber keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Wechselstromgrößen und Drehstromsysteme",
+                "Gleichstrom-, Synchron- und Asynchronmaschinen"
+            ],
+            "fachgebiete": [
+                1,
+                4
+            ],
+            "begruendung": "Elektrotechnische Grundlagen und elektrische Maschinen sind in Inhalten und Zielen verankert. Sie prägen die fachliche Ausrichtung des Moduls; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9556337c7587",
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialfluss, Lagerung und Transport werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Ressourceneffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fabrikplanung ist allgemein beschrieben; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_81ddc1431618",
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fahrwerk, Reifen und Bremsen werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Behandelt werden Fahrwerks- und Bremskomponenten, jedoch ohne ausgewiesenen Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4c7cf26df039",
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Federungs-, Dämpfungs- und Lenksysteme werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Geregelte Fahrwerks- und Lenksysteme werden genannt, aber nicht mit elektrotechnischen oder elektronischen Produkten oder Prozessen verknüpft.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c5d2cf3b3cf6",
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz im Betriebsverhalten von Fahrzeugantrieben"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energieeffizienz ist in den Inhalten genannt, aber nicht als Kriterium in den Qualifikationszielen verankert. Eine entsprechende Kompetenz ist nicht ausdrücklich ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Betriebsverhalten von Fahrzeugantrieben: Energieeffizienz"
+                ],
+                "andock_qualifikationsziele": [
+                    "Antriebsstrategien in Hinsicht auf die Einsatzbereiche und den praktischen Entwicklungsaufwand bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Bewertung von Antriebsstrategien um Energieeffizienz als Kriterium und gewichte die Inhalte innerhalb des Andockpunkts entsprechend. Erweitere das Qualifikationsziel um die Bewertung auch hinsichtlich der Energieeffizienz; dieser Aspekt gehört fachlich zur Auslegung und Bewertung von Fahrzeugantrieben.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Batterieelektrische Fahrzeugsysteme und Elektromotoren",
+                "Brennstoffzellen und elektrische Energiespeicher"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrische Antriebe und batterieelektrische Systeme sind in Inhalten und Zielen als Antriebsalternativen verankert. Sie sind Teil, aber nicht der Kern des breiter ausgerichteten Moduls; ein fachübergreifender Bezug ist nicht ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_42a27c350048",
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "FEM-Modellbildung und Bauteilauslegung werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die FEM-Anwendung ist allgemein auf Bauteile bezogen; ein spezifischer Bezug zur Elektro- und Elektronikindustrie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a48805c74532",
+        "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Fertigungsverfahren für Metalle und Kunststoffe werden behandelt, aber ohne Bezug zu Kreislaufstrategien oder Ressourceneffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Fertigungsverfahren sind allgemein für Metalle und Kunststoffe beschrieben; ein spezifischer E&E-Bezug fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_81b9a5ea0790",
+        "modulbezeichnung": "Fertigungsverfahren Kunststoffe 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Entsorgung in Recycling"
+            ],
+            "r_strategien": [
+                8
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Recycling ist in den Inhalten genannt, aber nicht in den Qualifikationszielen verankert. Eine Kompetenz zur Umsetzung oder Bewertung von Recycling wird nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entsorgung in Recycling"
+                ],
+                "andock_qualifikationsziele": [
+                    "das Verarbeitungs- und Gebrauchsverhalten der verschiedenen Kunststoffe anwendungsbezogen zu beurteilen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Beurteilung des Kunststoffverhaltens um die Recyclingfähigkeit und gewichte dafür die Inhalte innerhalb des Andockpunkts um. Erweitere das Qualifikationsziel um die Beurteilung auch hinsichtlich der Recyclingfähigkeit; diese gehört fachlich zur Werkstoff- und Kunststoffverarbeitung.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffverarbeitung und Kunststoffrecycling sind allgemein beschrieben; ein Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

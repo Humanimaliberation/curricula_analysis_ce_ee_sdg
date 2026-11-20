@@ -1,0 +1,330 @@
+[
+    {
+        "modul_id": "m_85b77357c197",
+        "modulbezeichnung": "Kommunikationsnetze 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Kommunikationsnetze und deren technische Eigenschaften, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_7a90fc11c127",
+        "modulbezeichnung": "Sensorik und Automatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Systeme energieeffizienter und nachhaltiger gestalten"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Systemgestaltung steht in den Qualifikationszielen, aber nicht als eigener Inhaltspunkt; die übrigen Automatisierungsinhalte begründen keinen SDG-Bezug.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Konzeption und Realisierung moderner Sensorsysteme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Systeme autonomer, energieeffizienter und nachhaltiger zu gestalten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Konzeption von Sensorsystemen den Energieverbrauch als konkretes Gestaltungskriterium aufnehmen und das Qualifikationsziel um dessen Berücksichtigung erweitern. Energieeffizienz von Sensorik und vernetzten Systemen ist fachlich in der Automatisierung verankert.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_26f876b0d4cd",
+        "modulbezeichnung": "Aluminiumwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Bewertung nach Energie-, Stoff- und CO₂-Fußabdruck"
+            ],
+            "ziele": [
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                3
+            ],
+            "begruendung": "Die Nachhaltigkeitsbewertung nach Energie-, Stoff- und CO₂-Fußabdruck steht in den Qualifikationszielen, wird aber in den Inhalten nicht ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Herstellung von Aluminium"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für eine zu realisierende Komponente"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Aluminiumherstellung Primär- und Sekundäraluminium hinsichtlich Energie- und Materialbedarf sowie CO₂-Fußabdruck vergleichen. Das Qualifikationsziel zur Werkstoffauswahl um diese Kriterien erweitern; Herstellungswege und Werkstoffbewertung gehören zum Fachgebiet.",
+                "ziele": [
+                    12,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_2113887ea0b3",
+        "modulbezeichnung": "Angewandte Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Windkraftanlagen: Leistung, Leistungsfaktor und Wirkungsgrad",
+                "Grundlagen und Auslegung von Windkraftanlagen"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Windkraftanlagen und ihre Leistungsmerkmale sind in Inhalten und Qualifikationszielen verankert; sie sind ein ergänzender Teil der Strömungsmechanik, nicht der Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_dc7d770fcfdd",
+        "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Wirkungsgrade und der Vergleich verschiedener Antriebe werden technisch behandelt, aber nicht ausdrücklich als Energieeffizienz oder SDG-Gegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Wirkungsgrade"
+                ],
+                "andock_qualifikationsziele": [
+                    "zu entscheiden, ob eine hydraulische Lösung zum Ziel führt oder alternativ eine pneumatische, mechanische oder elektrische Lösung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Den Vergleich der Antriebslösungen um ihren Energiebedarf im Betrieb ergänzen und das Qualifikationsziel zur Auswahl um Energieeffizienz als Kriterium erweitern. Wirkungsgrad und Energiebedarf sind fachliche Kriterien der Antriebsauslegung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d3b9fc1ceb7c",
+        "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Arbeitsschutz, Gefährdungsbeurteilung und sichere Arbeitsbedingungen",
+                "Gefahrstoffe und chemische sowie biologische Gefährdungen",
+                "Immissionsschutz und Abluftreinigung",
+                "Klimaerwärmung, Feinstaub und thermische Abfallverwertung"
+            ],
+            "ziele": [
+                3,
+                8,
+                12,
+                13
+            ],
+            "kompetenzfelder": [
+                2,
+                5,
+                6
+            ],
+            "begruendung": "Arbeits- und Gesundheitsschutz, Umweltschutz und rechtliche Grundlagen sind in Inhalten und Qualifikationszielen verankert und prägen den Modulschwerpunkt; ökologische, soziale und rechtliche Aspekte sind verbunden.",
+            "bezug": 5,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1c5ce5d19f02",
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Soziale Gründe für Automatisierungsvorhaben",
+                "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+            ],
+            "ziele": [
+                3,
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Ergonomie und soziale Aspekte der Automatisierung stehen in den Inhalten, aber nicht als entsprechende Kompetenz in den Qualifikationszielen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Grundlagen der ergonomischen Arbeitsplatzgestaltung"
+                ],
+                "andock_qualifikationsziele": [
+                    "den Ablauf einer Produktion mit der erlangten Kompetenz wirtschaftlich zu gestalten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Produktionsgestaltung um ergonomische Kriterien wie körperliche Belastung ergänzen und das Qualifikationsziel zur wirtschaftlichen Gestaltung um deren Berücksichtigung erweitern. Ergonomie ist ein fachlicher Bestandteil der Gestaltung von Fertigungsarbeitsplätzen.",
+                "ziele": [
+                    3,
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0e7a10652bb2",
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Automatisierung, Digitalisierung und Vernetzung, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c0cd4e9822c8",
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energiemanagementsysteme und Analyse von Energieverbrauchsstrukturen",
+                "Wärmerückgewinnung und Kraft-Wärme-Kälte-Kopplung",
+                "Energieeffiziente Komponenten und optimierte Druckluftsysteme"
+            ],
+            "ziele": [
+                7,
+                12
+            ],
+            "kompetenzfelder": [
+                2,
+                3
+            ],
+            "begruendung": "Energieeffizienz und Energieverbrauchsanalyse sind in Inhalten und Qualifikationszielen verankert und bestimmen den fachlichen Schwerpunkt; der Bezug bleibt auf Energieeffizienz fokussiert.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energiemanagementsysteme"
+                ],
+                "andock_qualifikationsziele": [
+                    "Energieverbrauchsstrukturen zu analysieren und in ein Energiemanagementsystem zu integrieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Analyse der Energieverbrauchsstrukturen um die damit verbundenen Treibhausgasemissionen ergänzen und das Qualifikationsziel um deren Berücksichtigung erweitern. Die Erfassung energiebezogener Emissionen ist ein fachlicher Bezug des Energiemanagements.",
+                "ziele": [
+                    7,
+                    13
+                ],
+                "kompetenzfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9764fb54268a",
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Unfälle durch Fehleinschätzung von Technik und Fahrphysik",
+                "Fahrphysik von Zweirädern"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Unfallrisiken und Verkehrssicherheit werden in den Qualifikationszielen ausdrücklich genannt; die Inhalte führen Fahrphysik auf, behandeln Sicherheit aber nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fahrphysik von 2 Rädern"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Fahrphysik um sicherheitsrelevante Aspekte wie Bremsweg und Fahrstabilität im Zusammenhang mit Unfallvermeidung ergänzen. Fahrdynamik und Fahrzeugsicherheit sind fachliche Gegenstände der Fahrzeugtechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

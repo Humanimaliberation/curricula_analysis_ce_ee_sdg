@@ -1,0 +1,395 @@
+[
+    {
+        "modul_id": "m_85b77357c197",
+        "modulbezeichnung": "Kommunikationsnetze 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Kommunikationsnetze, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationsnetze und Netzwerktechnologien",
+                "Industriekommunikation und Feldbus-Systeme",
+                "Vernetzung technischer Systeme"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationsnetze und Vernetzung technischer Systeme stehen in Inhalten und Zielen; sie bilden den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7a90fc11c127",
+        "modulbezeichnung": "Sensorik und Automatisierung",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [
+                "Systeme energieeffizienter gestalten"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz ist als Gestaltungskompetenz in den Zielen genannt, aber nicht als Inhalt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Konzeption und Realisierung moderner Sensorsysteme",
+                "Erfassung elektrischer und nicht-elektrischer Größen",
+                "Vernetzung von Sensoren und Steuerungen",
+                "Industrielle Automatisierung und IoT"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Sensorik und Automatisierung werden in Inhalten und Zielen behandelt und prägen den fachlichen Kern; weitere Perspektiven bilden keinen ausdrücklichen interdisziplinären Schwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_26f876b0d4cd",
+        "modulbezeichnung": "Aluminiumwerkstoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Werkstoffauswahl unter Nachhaltigkeitsaspekten",
+                "Energetische und stoffliche Nachhaltigkeitsbewertung",
+                "Bewertung des CO2-Fußabdrucks"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Nachhaltigkeit wird in den Zielen mit energetischen, stofflichen und CO2-Aspekten genannt; eine konkrete Kreislaufstrategie ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Herstellung von Aluminium, Eigenschaften von Reinaluminium"
+                ],
+                "andock_qualifikationsziele": [
+                    "eine Werkstoffauswahl für eine zu realisierende Komponente"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Werkstoffauswahl um Sekundäraluminium, Rezyklateinsatz und Recyclingfähigkeit; gewichte dafür bestehende Aspekte des Inhaltspunkts um. Erweitere das Auswahlziel um diese Kriterien, die fachlich zur Werkstoffkunde und Aluminiumverarbeitung gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Aluminiumwerkstoffe allgemein, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2113887ea0b3",
+        "modulbezeichnung": "Angewandte Strömungsmechanik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad von Windkraftanlagen",
+                "Leistung und Leistungsfaktor von Windkraftanlagen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird bei Windkraftanlagen in den Inhalten behandelt; die Ziele nennen dazu nur deren Grundlagen, nicht Effizienz als Kompetenz.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Zusammenwirken von Pumpe und Verbraucher: Kennlinien, Arbeitspunkte, Druckverlust in Einbauten"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie wählen Komponenten entsprechend gegebener Anforderungen praxisgerecht aus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Auswahl und Auslegung von Pumpen um Energieeffizienz und verlustarme Arbeitspunkte; gewichte dafür den Inhaltspunkt um. Erweitere das Auswahlziel um diese Kriterien, die fachlich zur Pumpen- und Anlagenoptimierung gehören.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen der Windkraftanlagen",
+                "Leistung und Wirkungsgrad von Windkraftanlagen"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Windkraftanlagen werden in Inhalten und Zielen als eigener technischer Gegenstand behandelt, bleiben aber ergänzend zum Strömungsmechanik-Schwerpunkt.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_dc7d770fcfdd",
+        "modulbezeichnung": "Antriebstechnik in der Fertigungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrade",
+                "Hydraulische Leistungsermittlung an Prüfständen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade und hydraulische Leistung werden in den Inhalten behandelt; die Ziele verankern Energieeffizienz nicht ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auslegung u. Berechnung aller Komponenten"
+                ],
+                "andock_qualifikationsziele": [
+                    "zu entscheiden, ob eine hydraulische Lösung zum Ziel führt"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Auslegung und den Vergleich von Antriebslösungen um Energieeffizienz und Verlustminimierung; gewichte den Inhaltspunkt entsprechend um. Erweitere das Auswahlziel um Effizienzkriterien, die fachlich zur Auslegung von Fertigungsantrieben gehören.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Pressen und Servoantriebe",
+                "Vergleich elektrischer und hydraulischer Lösungen",
+                "Auswahl elektrischer oder hydraulischer Antriebslösungen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Antriebe und ihre Auswahl gegenüber anderen Lösungen stehen in Inhalten und Zielen; sie sind Teil des Fertigungsantrieb-Schwerpunkts.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d3b9fc1ceb7c",
+        "modulbezeichnung": "Arbeitsschutz, Umweltschutz, Sicherheitstechnik",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [
+                "Thermische Abfallverwertung als Sonderthema"
+            ],
+            "r_strategien": [
+                9
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Thermische Abfallverwertung klingt als Beispiel eines aktuellen Sonderthemas an; Ziele verankern keine Abfallverwertungs-Kompetenz.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Arbeitsschutz, Umweltschutz und Sicherheit allgemein, ohne spezifischen Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1c5ce5d19f02",
+        "modulbezeichnung": "Automatisierung in der Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lean-Management, Just-in-Time und Kanban werden genannt, aber keine Kreislaufstrategie; Prozessverschwendung im Lean-Sinn begründet keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Industrieroboter und deren Steuerungen",
+                "Sensoren und Antriebstechnik für Automatisierungssysteme",
+                "Gestaltung automatisierter technischer Abläufe"
+            ],
+            "fachgebiete": [
+                6,
+                8
+            ],
+            "begruendung": "Automatisierung, Sensoren und Steuerungen werden in Inhalten und Zielen behandelt; sie bilden den Kern, sind aber nicht ausdrücklich branchenübergreifend verknüpft.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0e7a10652bb2",
+        "modulbezeichnung": "Automatisierung und IOT 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Automatisierung, Vernetzung und Digitalisierung werden behandelt, aber keine Kreislaufstrategie oder CE-Anwendung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hardware-Aufbau speicherprogrammierbarer Steuerungen",
+                "Industriesteuerungen und Automatisierungstechnik",
+                "Vernetzung mit IoT-Infrastrukturen",
+                "Projektierung von Netzwerken und Kommunikationskonzepten"
+            ],
+            "fachgebiete": [
+                6,
+                12
+            ],
+            "begruendung": "Steuerungen und industrielle Automatisierung sind in Inhalten und Zielen zentral; Netzwerke und IoT ergänzen den technischen Schwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c0cd4e9822c8",
+        "modulbezeichnung": "Energieeffizienz in der Produktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiemanagementsysteme",
+                "Prozesswärme und Wärmerückgewinnung",
+                "Abwärmenutzung und Koppelprozesse",
+                "Energieeffiziente Komponenten und Druckluftsysteme"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3,
+                9
+            ],
+            "begruendung": "Energieeffizienz, Abwärmenutzung und Energiemanagement sind in Inhalten und Zielen verankert und prägen die Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Energieeffizienz in der Produktion wird allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9764fb54268a",
+        "modulbezeichnung": "Fahrzeugtechnisches Seminar",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Zweiräder und deren Technik, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hybride Systeme mit Elektroantrieb"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektroantriebe werden in den Inhalten genannt, aber nicht in den Qualifikationszielen ausgeführt; der Bezug bleibt ergänzend.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    }
+]

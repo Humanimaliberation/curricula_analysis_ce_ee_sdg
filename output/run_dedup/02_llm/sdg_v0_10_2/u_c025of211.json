@@ -1,0 +1,258 @@
+[
+    {
+        "modul_id": "m_8caf797b66a5",
+        "modulbezeichnung": "Mikrocomputertechnik und Signalprozessoren",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energiespar-Modi bei ARM-Prozessoren"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energiespar-Modi klingen als einzelner Punkt an; eine entsprechende Kompetenz ist in den Qualifikationszielen nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bootloader, Energiespar-Modi, erweiterte Funktionen, weitere typische Einsatzgebiete von ARM-Prozessoren"
+                ],
+                "andock_qualifikationsziele": [
+                    "Hardware-Features, insbesondere GPIO und Timer/Counter zur Lösung von hardwarenahen Problemstellungen einsetzen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Nutzung von Hardware-Features wird um Energieverbrauch und stromsparende Betriebsmodi als Auswahlkriterien ergänzt. Das Qualifikationsziel wird um die energieeffiziente Umsetzung hardwarenaher Aufgaben erweitert; Low-Power-Betrieb gehört fachlich zur Mikrocontrollerentwicklung.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_1336a52e98c0",
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Umweltfreundliche Energieerzeugung und verlustarme Energieumformung",
+                "Windkraftanlagen als Beispiel ökologischer Stromerzeugung",
+                "Energiebeziehungen und Generatorbetrieb"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [
+                2
+            ],
+            "begruendung": "Umweltfreundliche Energieerzeugung und verlustarme Umformung werden in den Qualifikationszielen genannt; Inhalte behandeln Energiebeziehungen und Generatorbetrieb, aber nicht ausdrücklich Effizienz.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Leistungs- und Energiebeziehungen vermittelt."
+                ],
+                "andock_qualifikationsziele": [
+                    "Auslegung der drei grundlegenden Motorprinzipien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Leistungs- und Energiebeziehungen werden um Wirkungsgrad und Verluste im jeweiligen Betriebspunkt ergänzt. Das Qualifikationsziel zur Auslegung wird um die Bewertung der Energieeffizienz erweitert; Wirkungsgradbetrachtungen gehören zum fachlichen Standard elektrischer Antriebe.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_8a5b6fad2838",
+        "modulbezeichnung": "Informationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Signal- und Informationsverarbeitung ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_24c4633dd2f7",
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln technische Regelkreise und deren Analyse ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c45e4a9c0fc8",
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Individuelle Forschungsfragen; verbindliche Nachhaltigkeitsvorgaben oder -bewertungskriterien sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_55d1cf9d6e00",
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektronische Schaltungen und deren Analyse ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_fda4797f287e",
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Methoden und ihre Anwendungen ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0a21a1844041",
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Anwendungsgebiete und Antennenanforderungen werden behandelt, jedoch ohne ausdrücklich gesundheitliche oder andere SDG-bezogene Aspekte.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "unterschiedliche Antennentypen behandelt und anhand verschiedener Anwendungsgebiete in den Bereichen Mobilfunk, Fahrerassistenzsysteme oder Radartechnik diskutiert"
+                ],
+                "andock_qualifikationsziele": [
+                    "geeignete Antennen auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Bei der Auswahl von Antennen werden gesundheitliche Expositionsgrenzwerte als zusätzliches Kriterium berücksichtigt. Das Qualifikationsziel wird entsprechend erweitert; Expositionsschutz und einschlägige Grenzwerte gehören zur fachlichen Praxis der Antennentechnik.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_8afa03af9a0c",
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Themen wechseln semesterweise; verbindliche Nachhaltigkeitsvorgaben oder -bewertungskriterien sind nicht festgelegt.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_98a0a514f271",
+        "modulbezeichnung": "Hochfrequenztechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln hochfrequente elektronische Schaltungen ohne SDG-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

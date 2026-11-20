@@ -1,0 +1,391 @@
+[
+    {
+        "modul_id": "m_3cd97dfc43f2",
+        "modulbezeichnung": "Digitaler Vertrieb",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln digitalen Vertrieb, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Vertrieb allgemein, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8e9fadeeec14",
+        "modulbezeichnung": "Elektronik und elektrische Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Halbleitermaterialien und Bauelemente sind fachliche Gegenstände, behandeln aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleitermaterialien, Dioden und Transistoren",
+                "Schaltungsanalyse und elektrische Messgeräte",
+                "Messungen von Strom, Spannung und Leistung"
+            ],
+            "fachgebiete": [
+                1,
+                2,
+                3,
+                8
+            ],
+            "begruendung": "Elektronikbauelemente, Schaltungsanalyse und elektrische Messtechnik stehen in Inhalten und Zielen. Sie bilden gemeinsam den fachlichen Kern; weitere Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c86b5246181f",
+        "modulbezeichnung": "e-Mobility 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiemanagement, Wirkungsgrade und Verbrauchsoptimierung",
+                "Energetische Bewertung von Fahrzeugkonzepten und Optimierungspotentiale"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz und Optimierung werden in Inhalten und Zielen behandelt, sind aber Teil der breiteren Elektromobilitätsgrundlagen. Rohstoffe und Versorgungssicherheit werden genannt, ohne eine Kreislaufstrategie auszuweisen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrifizierte Triebstrangkomponenten (HV-Batterien, Getriebe, E-Maschinen"
+                ],
+                "andock_qualifikationsziele": [
+                    "die technischen Lösungen auf Basis ihrer Einzelkomponenten vergleichend gegenüberstellen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Komponentenvergleiche um Lebensdauer und Reparierbarkeit von HV-Batterien ergänzen; die bestehenden Inhalte werden entsprechend umgewichtet. Das Qualifikationsziel wird um Reparierbarkeit als Vergleichskriterium erweitert, ein fachüblicher Aspekt der Batterie- und Fahrzeugtechnik.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "HV-Batterien, E-Maschinen, Pulswechselrichter und Ladegeräte",
+                "Fahrzeugbordnetz und Spannungslevel",
+                "Rohstoffe der Hauptkomponenten und Versorgungssicherheit"
+            ],
+            "fachgebiete": [
+                4,
+                5
+            ],
+            "begruendung": "Elektrifizierte Antriebs- und Energietechnik wird in Inhalten und Zielen ausführlich behandelt und prägt das Modul. Technische, politische und ökonomische Perspektiven sind ausdrücklich verbunden.",
+            "bezug": 5,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2bd5fd96a33f",
+        "modulbezeichnung": "e-Mobility 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Recycling",
+                "Life-Cycle-Analysis",
+                "Nutzung elektrifizierter Fahrzeuge über den Lebenszyklus inklusive Recycling"
+            ],
+            "r_strategien": [
+                8
+            ],
+            "handlungsfelder": [
+                8
+            ],
+            "begruendung": "Recycling und Lebenszyklusanalyse erscheinen in Inhalten und Zielen, bleiben aber Teil der breiteren Vertiefung der Elektromobilität. Die Lebenszyklusanalyse ist als Bewertungsgegenstand ausgewiesen.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Life-Cycle-Analysis"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Die Lebenszyklusanalyse um die Bewertung der Recyclingfähigkeit und der Rückgewinnung von Batteriematerialien ergänzen; dafür wird der bestehende Analyseinhalt umgewichtet. Die Bewertung von Recyclingpotenzialen gehört fachlich zur Lebenszyklusanalyse elektrifizierter Fahrzeuge.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Laden, Ladearten und -stecker",
+                "Netzintegration, Energiebedarf und Bidirektionalität",
+                "Elektrifizierte Fahrzeuge und deren Lebenszyklus"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Ladeinfrastruktur und Netzintegration werden in Inhalten und Zielen behandelt. Sie sind neben weiteren fahrzeugtechnischen und wirtschaftlichen Aspekten ein wesentlicher, aber nicht alleiniger Bestandteil.",
+            "bezug": 5,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_967a5cd4c130",
+        "modulbezeichnung": "Energiepolitik und -wirtschaft",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad und CO2-Problematik"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrad wird in den Inhalten knapp genannt, aber nicht in den Qualifikationszielen verankert. Eine Kompetenz zur Energieeffizienz ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Behandelt werden Energiepolitik und Strommärkte, jedoch keine E&E-Produkte, -Komponenten oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3694eaee68e1",
+        "modulbezeichnung": "Energietechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energiewandlung, Speicher und Netze werden behandelt, aber keine CE-Strategie oder Energieeffizienzmaßnahme.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kraftwerkstechnik und Formen der Energiewandlung",
+                "Speicher für elektrische Energie",
+                "Transport und Verteilung elektrischer Energie, Netze"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Energieerzeugung, Speicher und Netze sind in Inhalten und Zielen zentrale Lerngegenstände. Eine fachübergreifende Ausrichtung ist nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c605f9d031bb",
+        "modulbezeichnung": "Fertigungsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Konzepte zur industriellen Instandhaltung"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Instandhaltung ist als eigener Inhaltspunkt genannt, aber in den Qualifikationszielen nicht verankert. Sie bildet nicht den Kern des Moduls.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Konzepte zur industriellen Instandhaltung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt um vorbeugende Instandhaltung und Lebensdauerverlängerung von Fertigungssystemen ergänzen; dafür wird der bestehende Instandhaltungsinhalt umgewichtet. Wartung und Instandhaltung sind etablierte Gegenstände der Fertigungsautomatisierung.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fertigungssysteme und Montageprozesse werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2a2edb85748a",
+        "modulbezeichnung": "Fertigungsverfahren 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energie als Kriterium zur Bewertung der Einsatzmöglichkeiten von Fertigungsverfahren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                3
+            ],
+            "begruendung": "Energie wird in den Qualifikationszielen als Bewertungskriterium für Fertigungsverfahren genannt, aber nicht als Inhalt ausgeführt. Weitere CE-Aspekte sind nicht ausgewiesen.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Fertigung von Elektronikschaltungen und Löten"
+                ],
+                "andock_qualifikationsziele": [
+                    "Einsatzmöglichkeiten bewerten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Fertigung von Elektronikschaltungen um Materialeffizienz, etwa den Einsatz und die Verluste von Lötmaterial, ergänzen. Das Qualifikationsziel wird um Materialeffizienz als Bewertungskriterium erweitert; sie gehört fachlich zur Bewertung von Fertigungsverfahren.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    3
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Fertigung von Elektronikschaltungen und Löten"
+            ],
+            "fachgebiete": [
+                11
+            ],
+            "begruendung": "Die Fertigung von Elektronikschaltungen ist als Inhalt genannt, aber in den Qualifikationszielen nicht spezifisch verankert. Die übrigen Fertigungsverfahren sind nicht E&E-spezifisch.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_36df1d690f82",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Netze, Maschinen und Leistungsbeziehungen werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Wechselstrom- und Drehstromnetze",
+                "Transformatoren und elektrische Maschinen",
+                "Elektrische Systeme in Ingenieurtätigkeitsfeldern"
+            ],
+            "fachgebiete": [
+                1,
+                4,
+                5
+            ],
+            "begruendung": "Elektrotechnische Grundlagen, Netze und Maschinen prägen Inhalte und Ziele und bilden den fachlichen Kern. Weitere Perspektiven sind nicht ausgewiesen.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b76e200f97c3",
+        "modulbezeichnung": "Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Innovationen und deren Verwertung werden behandelt, ohne eine Kreislaufstrategie oder Nachhaltigkeitsdimension auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Innovationsmanagement wird branchenübergreifend behandelt; ein Bezug zu E&E-Produkten, -Komponenten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

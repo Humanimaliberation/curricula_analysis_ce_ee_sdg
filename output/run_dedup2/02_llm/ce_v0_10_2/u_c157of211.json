@@ -1,0 +1,328 @@
+[
+    {
+        "modul_id": "m_f2fdead18fdc",
+        "modulbezeichnung": "Mathematik 3 / Numerik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln numerische Mathematik allgemein, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a34196acc4b1",
+        "modulbezeichnung": "Strömungslehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Druckverluste und hydraulische Leistung werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz als Ziel.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Windkraftanlagen erscheinen als Anwendungskontext; elektrische Produkte, Komponenten oder Prozesse werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a2cd6289f935",
+        "modulbezeichnung": "Technische Mechanik - Dynamik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Bewegungen, Kräfte, Arbeit und Energie ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Mechanik und Dynamik werden allgemein behandelt; ein Bezug zu E&E-Produkten oder -Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2400699e01b0",
+        "modulbezeichnung": "Thermodynamik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Isentropengleichung, isentroper Wirkungsgrad",
+                "Polytropengleichung, polytroper Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Wirkungsgrade sind in den Inhalten benannt, aber nicht in den Qualifikationszielen verankert; eine Anwendungskompetenz dazu ist nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thermodynamische Grundlagen und Prozesse werden ohne Bezug zu E&E-Produkten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_864fef65de85",
+        "modulbezeichnung": "Ingenieurinformatik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Programmierung und eingebettete Systeme werden behandelt, jedoch ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundlagen der Programmierung eingebetteter Systeme",
+                "eingebettete Systeme mit State-Machines steuern"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Programmierung eingebetteter Systeme ist in Inhalten und Zielen verankert; sie ist Teil, aber nicht Kern des breiter angelegten Informatikmoduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_171c4cec3886",
+        "modulbezeichnung": "Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Messunsicherheit und Messverfahren werden behandelt, ohne dass eine Kreislaufstrategie Gegenstand ist.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messung elektrischer Größen",
+                "Verwendung von elektrischen Messgeräten",
+                "Messverfahren zur Messung elektrischer und mechanischer Größen"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Elektrische Messungen und Messgeräte sind in Inhalten und Zielen verankert; sie bilden neben mechanischer Messtechnik einen Teil des Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c7027fa05850",
+        "modulbezeichnung": "Steuerungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Steuerungen, Sensoren und Aktoren werden behandelt, ohne Bezug zu einer Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "SPS-Programmierung mit CodeSys V3",
+                "SPS-Aufbau im WAGO-System",
+                "Implementierung von Sensoren und Aktoren in die SPS"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "SPS, Sensoren und Aktoren sind in Inhalten und Zielen verankert und prägen die Ausrichtung auf Steuerungstechnik.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_10e561511dd6",
+        "modulbezeichnung": "Thermodynamik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Wärmeübertragung, Kreisprozesse und Verbrennung werden behandelt, ohne eine Kreislaufstrategie als Lerngegenstand auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thermodynamische Prozesse und Wärmeübertrager werden ohne Bezug zu E&E-Produkten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_866f8ae26949",
+        "modulbezeichnung": "Pneumatik und Hydraulik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+            ],
+            "r_strategien": [
+                2
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Fluidmanagement und Verbrauchsreduzierung sind als Inhalt ausgewiesen; die Ziele verankern die Auswahl und Planung von Fluidsystemen, nicht aber ausdrücklich die Reduktion.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Nachhaltigkeit durch Fluidmanagement und Verbrauchsreduzierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "die entsprechenden Medien im Hinblick auf Einsatzmöglichkeiten zu bewerten und können diese für definierte Anwendungen auswählen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Medienauswahl wird um die Reduktion des Fluidverbrauchs als Kriterium erweitert. Das Auswahlziel wird entsprechend ergänzt; Ressourcenschonung durch Fluidmanagement gehört fachlich zur Auslegung hydraulischer und pneumatischer Systeme.",
+                "r_strategien": [
+                    2
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Pneumatische und hydraulische Systeme werden behandelt, aber ein Bezug zu elektrotechnischen oder elektronischen Produkten und Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2bf098274f8e",
+        "modulbezeichnung": "Projektmodul",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Projektaufgaben sind individuell; verbindliche Vorgaben betreffen allgemeine Vorgehensweisen ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Projektaufgaben sind individuell; verbindliche Vorgaben legen keinen E&E-Bezug fest.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

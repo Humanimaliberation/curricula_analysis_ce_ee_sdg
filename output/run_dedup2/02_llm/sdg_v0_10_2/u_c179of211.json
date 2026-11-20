@@ -1,0 +1,268 @@
+[
+    {
+        "modul_id": "m_17e2b2ebeb68",
+        "modulbezeichnung": "Biochemie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln biochemische Grundlagen und Stoffwechsel, aber keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b291439fe3ca",
+        "modulbezeichnung": "Organische Chemie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Organische Stoffklassen, Reaktionen und Synthesen werden behandelt, aber keine Nachhaltigkeitsdimension oder ein SDG-Gegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Praktikum: grundlegende Arbeitstechniken wie Destillation, Extraktion und Umkristallisieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können einfache Synthesestrategien für organische Verbindungen entwickeln"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze das Praktikum um Lösungsmittelwahl und Abfallvermeidung und gewichte andere Aspekte des Inhaltspunkts entsprechend um. Das Qualifikationsziel zur Entwicklung einfacher Synthesestrategien wird um Ressourcenschonung und Abfallvermeidung erweitert; dies gehört zur grünen Synthesechemie.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_99d96bdf71d5",
+        "modulbezeichnung": "Statistik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Statistische Methoden werden auf biologische Prüfungen und technische Prozesse bezogen, ohne einen SDG-Gegenstand zu behandeln.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_024e3a12f287",
+        "modulbezeichnung": "Immunologie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Immunologische Methoden für medizinische Diagnostik und Nachweisprozesse",
+                "Konzeption diagnostischer Verfahren und Immunosensoren"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Medizinische Diagnostik ist in Inhalten und Qualifikationszielen verankert; sie ist ein relevanter Anwendungsbereich, aber nicht der gesamte Modulkern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_66df531bde12",
+        "modulbezeichnung": "Zellbiologie",
+        "bewertbarkeit": "eingeschraenkt",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Zellkultivierung und Zellfunktionen sind beschrieben; die fragmentarischen Qualifikationsziele belegen keinen Gegenstand eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_20e7588e3db0",
+        "modulbezeichnung": "Molekularbiologie",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Anwendungsgebiete in Diagnostik, Forschung und Therapie",
+                "Bedeutung für Medizin"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Medizinische Diagnostik und Therapie werden als Anwendungsgebiete genannt; konkrete Gesundheitsziele oder entsprechende Kompetenzen sind nicht verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0b16afae48f1",
+        "modulbezeichnung": "Umweltanalytik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Analytik von Umweltproben und Bewertung von Schadstoffbelastungen",
+                "Summenparameter für organische und anorganische Belastungen"
+            ],
+            "ziele": [
+                6,
+                12
+            ],
+            "kompetenzfelder": [
+                3
+            ],
+            "begruendung": "Umweltproben und Schadstoffbelastungen prägen Inhalte und Qualifikationsziele; die analytische Bewertung von Umweltbelastungen bildet den fachlichen Kern.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_b842b4de2f3b",
+        "modulbezeichnung": "Messdatenerfassung / Messwertanalyse",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Messgrößen, Sensoren und Messunsicherheiten werden allgemein behandelt; ein SDG-Gegenstand ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0ae340e96759",
+        "modulbezeichnung": "Prüfung von Medizinprodukten",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Biokompatibilitätsprüfung und Prüfverfahren für Medizinprodukte",
+                "Medizinprodukte in direktem Blutkontakt",
+                "Gesetzliche Grundlagen der Zulassung und einschlägige Prüfnormen"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                5,
+                6
+            ],
+            "begruendung": "Biokompatibilität und gesundheitliche Produktsicherheit sind in Inhalten und Qualifikationszielen zentral; Prüfung und Zulassung prägen den Modulkern.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5d46ef2510c2",
+        "modulbezeichnung": "Einführung in die Medizintechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Wechselwirkungen von Medizinprodukten mit biologischen Systemen",
+                "Biokompatibilität, Implantate und medizinische Anwendungen",
+                "Krankheitsbilder und operative Techniken"
+            ],
+            "ziele": [
+                3
+            ],
+            "kompetenzfelder": [
+                2,
+                5
+            ],
+            "begruendung": "Medizinprodukte, biologische Wechselwirkungen und Anwendungen sind in Inhalten und Qualifikationszielen verankert und bestimmen den fachlichen Kern.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,282 @@
+[
+    {
+        "modul_id": "m_c1d7bd6034e6",
+        "modulbezeichnung": "Elektrische Antriebe/Aktorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektrische Antriebe, ohne Energieeffizienz oder einen anderen SDG-Gegenstand zu benennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entwurf und Dimensionierung"
+                ],
+                "andock_qualifikationsziele": [
+                    "beurteilen, auswählen und in Betrieb nehmen zu können."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Dimensionierung elektrischer Antriebe wird um den Vergleich ihres Energiebedarfs ergänzt. Das Qualifikationsziel wird um die Auswahl nach Energieeffizienz erweitert; Wirkungsgrad und Energieverbrauch sind fachübliche Auslegungskriterien elektrischer Antriebe.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_5daf7ddb19fd",
+        "modulbezeichnung": "Elektronik 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Solarzellen und Rekuperation"
+            ],
+            "ziele": [
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Solarzellen und Rekuperation werden in den Inhalten genannt, aber nicht als spezifische Kompetenz in den Qualifikationszielen verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Halb-/Vollbrücke, Pulsweitenmodulation, Phasenanschnitt/-abschnitt, Rekuperation"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie können einfache Schaltungen analysieren, berechnen und dimensionieren."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Dimensionierung von Schaltungen wird am Beispiel der Rekuperation um die Betrachtung rückgewonnener Energie und von Umwandlungsverlusten ergänzt. Das Qualifikationsziel wird um diese Kriterien erweitert; Energieumwandlung und Rückspeisung gehören zum Fachgebiet der Leistungselektronik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0f6c62817974",
+        "modulbezeichnung": "Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektrotechnische Grundlagen und Maschinen, ohne einen SDG-Gegenstand wie Energieeffizienz zu benennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Elektrische Maschinen – Gleichstrom-, Synchron- und Asynchronmaschine"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Das Betriebsverhalten elektrischer Maschinen wird um Wirkungsgrad und Verluste ergänzt; bestehende Beispiele zum Betriebsverhalten werden dafür umgewichtet. Energieeffizienz gehört zur fachüblichen Betrachtung elektrischer Maschinen.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9556337c7587",
+        "modulbezeichnung": "Fabrikplanung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Standort-, Materialfluss-, Lager-, Transport- und Personalplanung werden behandelt, jedoch ohne benannte SDG-Gegenstände wie Umweltwirkungen oder Arbeitsbedingungen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_81ddc1431618",
+        "modulbezeichnung": "Fahrwerk 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fahrwerk, Reifen und Bremsanlagen werden fachlich behandelt, aber Verkehrssicherheit oder ein anderer SDG-Gegenstand ist nicht ausdrücklich benannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Bremskraftverteilung und Auslegung von Bremsanlagen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Bremsenkomponenten sowie die Bremskraftverteilung rechnerisch auslegen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung von Bremsanlagen wird um Kriterien der Verkehrssicherheit, etwa die Sicherstellung wirksamer Bremsleistung, ergänzt. Das Qualifikationsziel wird um diese Kriterien erweitert; sicheres Bremsverhalten ist ein fachüblicher Maßstab der Bremsenauslegung.",
+                "ziele": [
+                    3
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_4c7cf26df039",
+        "modulbezeichnung": "Fahrwerk 2",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Federungs-, Dämpfungs- und Lenksysteme werden behandelt, ohne dass ihre Wirkungen auf Gesundheit, Sicherheit oder andere SDG-Gegenstände ausdrücklich thematisiert werden.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_c5d2cf3b3cf6",
+        "modulbezeichnung": "Fahrzeugantriebe",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Energieeffizienz und Schadstoffemissionsverhalten von Fahrzeugantrieben"
+            ],
+            "ziele": [
+                3,
+                7
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Energieeffizienz und Schadstoffemissionen sind als Inhaltspunkte genannt, aber in den Qualifikationszielen nicht spezifisch verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Betriebsverhalten von Fahrzeugantrieben: Energieeffizienz; Schadstoffemissionsverhalten"
+                ],
+                "andock_qualifikationsziele": [
+                    "die unterschiedlichen Antriebsstrategien"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung der Antriebsstrategien wird anhand der bereits behandelten Energieeffizienz und Schadstoffemissionen ergänzt; Inhalte zu Antriebsalternativen werden dafür umgewichtet. Das Qualifikationsziel wird um diese Bewertungskriterien erweitert, die zu den fachüblichen Vergleichsgrößen von Fahrzeugantrieben gehören.",
+                "ziele": [
+                    3,
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_42a27c350048",
+        "modulbezeichnung": "FEM Anwendung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "FEM-Modellierung, Festigkeitsnachweise und Bauteilauslegung werden behandelt, ohne Ressourcen- oder Nachhaltigkeitskriterien zu benennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a48805c74532",
+        "modulbezeichnung": "Fertigungsverfahren Grundlagen",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Fertigungsverfahren und Maschinen werden behandelt, ohne Ressourcen-, Umwelt- oder Arbeitsbedingungen als SDG-Gegenstände zu benennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_81b9a5ea0790",
+        "modulbezeichnung": "Fertigungsverfahren Kunststoffe 1",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Entsorgung und Recycling von Kunststoffen"
+            ],
+            "ziele": [
+                12
+            ],
+            "kompetenzfelder": [],
+            "begruendung": "Entsorgung und Recycling werden in den Inhalten genannt, sind aber in den Qualifikationszielen nicht als spezifische Kompetenz verankert.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Entsorgung in Recycling"
+                ],
+                "andock_qualifikationsziele": [
+                    "die wesentlichen Verfahren in der Praxis zu beurteilen und anwendungsbezogen einzusetzen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Der Inhalt zu Entsorgung und Recycling wird auf Recyclingfähigkeit und recyclinggerechte Prozessführung ausgerichtet. Das Qualifikationsziel wird um Recyclingfähigkeit als Auswahlkriterium erweitert; die Berücksichtigung der Kreislaufführung gehört fachlich zur Kunststoffverarbeitung.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

@@ -1,0 +1,340 @@
+[
+    {
+        "modul_id": "m_fd7d16da1dbb",
+        "modulbezeichnung": "Bachelorarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Thema und Fragestellung sind individuell; verbindliche CE-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Thema und Fragestellung sind individuell; verbindliche E&E-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a4a0db2674eb",
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Branche und Tätigkeit variieren; verbindliche CE-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Branche und Tätigkeit variieren; verbindliche E&E-Vorgaben fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8f92c4067a08",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Energie und Leistung sind Grundbegriffe, nicht Energieeffizienz; CE wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "elektrische Energie/Leistung"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein Rechenbeispiel zur elektrischen Energieeffizienz kann die Grundbegriffe veranschaulichen, ohne Inhalte oder Ziele zu ändern; Energieeffizienz ist ein fachüblicher Aspekt elektrotechnischer Leistungsbetrachtungen.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Grundgesetzmäßigkeiten der Elektrizitätslehre",
+                "Analyse elektrischer Gleich- und Wechselstromschaltungen",
+                "Elektrische Energie und Leistung",
+                "Berechnung elektrischer und magnetischer Felder",
+                "Bewertung der thermischen Belastbarkeit von Bauteilen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Grundgrößen und Schaltungsanalyse sind in Inhalten und Zielen verankert und bilden den Kern; der Bezug ist elektrotechnisch fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d623ccd0896f",
+        "modulbezeichnung": "Informatik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Informatik, ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Datenbanken, Internet und Programmierung sind ohne Bezug zu E&E-Produkten oder -Prozessen beschrieben.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d4b2f6347313",
+        "modulbezeichnung": "Ingenieurmathematik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln mathematische Verfahren ohne CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Komplexe Zahlen als Basis der komplexen Wechselstromrechnung",
+                "Gleichungssysteme aus Kirchhoffschen Gesetzen",
+                "Anwendungen in Elektrotechnik 1"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnische Beispiele und Anwendungen klingen in den Zielen an; fachliche Kompetenzen der E&E-Technik werden nicht aufgebaut.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_eed1b568116e",
+        "modulbezeichnung": "Physik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energie, Materie und physikalische Eigenschaften werden behandelt, aber keine R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Energie und magnetische Kräfte",
+                "Leitfähigkeit und Eigenschaften von Substanzen",
+                "Energiebänder in Festkörpern",
+                "Atomarer Aufbau der Materie"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrische und materialbezogene Grundlagen klingen in den Inhalten an; die Ziele bleiben allgemeine Physik und bauen keine E&E-Fachkompetenz auf.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_abb63e77600c",
+        "modulbezeichnung": "Technical English",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Allgemeine technische und berufliche Themen ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Fachspezifische Texte und technische Kommunikation sind allgemein gehalten, ohne E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fac38d6f5e64",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Elektrische Leistung und Systeme sind Gegenstände, aber Energieeffizienz oder andere R-Strategien fehlen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Symmetrische- und unsymmetrische Drehstromsysteme"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein Beispiel kann Verluste und Energieeffizienz in einem Drehstromsystem betrachten, ohne Inhalte oder Ziele zu ändern; Verlust- und Leistungsbetrachtungen gehören fachlich zur Elektrotechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse von Wechselstrom- und Drehstromschaltungen",
+                "Komplexe Leistungsanpassung und Resonanzkreise",
+                "Ausgleichsvorgänge in Gleich- und Wechselstromschaltungen",
+                "Leitungstheorie und Wellenausbreitung",
+                "Berechnung von Strom- und Spannungsverteilungen"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Wechselstrom-, Drehstrom- und Leitungstheorie sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_14fb7ae1dcbe",
+        "modulbezeichnung": "Ingenieurmathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Mathematische Verfahren und allgemeine Anwendungen ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Anwendungen aus Physik und Technik bleiben allgemein; ein spezifischer E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_720a8235f306",
+        "modulbezeichnung": "Messtechnik und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Messverfahren und Messsysteme werden behandelt, jedoch keine Kreislaufstrategie oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Allgemeine Messprinzipien und deren Anwendung: U.a. Aufbau von Messgeräten"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 1,
+                "vorschlag": "Ein Anwendungsbeispiel kann den Energieverbrauch elektronischer Geräte erfassen und ihre Energieeffizienz vergleichen, ohne Inhalte oder Ziele zu ändern; solche Messungen gehören zur elektrotechnischen Messtechnik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Messprinzipien und Messgeräte",
+                "Dehnungsmessstreifen und Messung nicht-elektrischer Größen",
+                "Messung nachrichtentechnischer Größen",
+                "Elektromagnetische Verträglichkeit und Messsonden",
+                "Operationsverstärker und A/D-Umsetzer"
+            ],
+            "fachgebiete": [
+                1,
+                7,
+                8,
+                10
+            ],
+            "begruendung": "Elektrische Messverfahren, nachrichtentechnische Größen und EMV sind in Inhalten und Zielen verankert und prägen das Modul; der Bezug bleibt fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

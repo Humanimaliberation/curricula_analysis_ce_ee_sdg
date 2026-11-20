@@ -52,6 +52,12 @@ Examples:
   python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md
   python run.py --run-tag full --batch --steps 2,3,4 --prompt ...   # later: collect, then steps 3/4
 
+Deduplication (--dedup, experimental): step 1 chunks every content-identical module only once
+across all module handbooks (01_chunks/u_c<n>of<N>.json; shared handbooks are evaluated once),
+step 3 distributes each result to all its uses. Roughly halves the API calls for the full
+selection. Use a new --run-tag: a chunk folder holds only one mode. See
+scripts/_modulindex.py and the companion document (section 10).
+
 Step 2 spends real API budget, so it asks for confirmation first (showing how many chunks
 are about to be sent) unless -y/--yes is given - handy for unattended/scripted runs.
 """
@@ -140,6 +146,11 @@ def parse_args() -> argparse.Namespace:
         "--base-url", metavar="URL",
         help="Step 2 only: forwarded to scripts/02_process.py's --base-url, overriding the "
              "OPENAI_API_BASE_URL environment variable (falls back to 02_process.py's own default).",
+    )
+    parser.add_argument(
+        "--dedup", action="store_true",
+        help="Steps 1 and 3 (experimental): evaluate every content-identical module only once and "
+             "distribute the result to all module handbooks using it (forwarded as --dedup).",
     )
     parser.add_argument(
         "--chunksize", type=_positive_int, metavar="N",
@@ -372,6 +383,8 @@ def main():
             cmd += ["-i", *args.modules]
         if args.chunksize:
             cmd += ["-c", str(args.chunksize)]
+        if args.dedup:
+            cmd += ["--dedup"]
         _run(cmd, args.dry_run)
         print()
 
@@ -470,6 +483,8 @@ def main():
             cmd += ["--keep-merged-chunks"]
         if args.remove_names:
             cmd += ["--ohne-personen"]
+        if args.dedup:
+            cmd += ["--dedup"]
         _run(cmd, args.dry_run)
         print()
 
@@ -502,6 +517,7 @@ def main():
             "model": args.model,
             "chunksize": args.chunksize,
             "llm_mode": "batch" if args.batch else "sync",
+            "dedup": bool(args.dedup),
             "steps_deferred": deferred,
         })
         print(f"run_info.json geschrieben nach: {output_root / 'run_info.json'}")

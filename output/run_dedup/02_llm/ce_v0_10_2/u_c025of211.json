@@ -1,0 +1,349 @@
+[
+    {
+        "modul_id": "m_8caf797b66a5",
+        "modulbezeichnung": "Mikrocomputertechnik und Signalprozessoren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energiespar-Modi von ARM-Prozessoren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Energiespar-Modi werden in den Inhalten genannt, aber in den Qualifikationszielen nicht als Kompetenz verankert; sie prägen den Modulschwerpunkt nicht.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Mikrocomputer und Mikrocontroller",
+                "ARM-Cortex-M und STM32",
+                "GPIO, Timer und hardwarenahe Problemstellungen"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller und hardwarenahe Aufgaben sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1336a52e98c0",
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verlustarme Umformung von Leistung und Energie",
+                "Leistungs- und Energiebeziehungen elektrischer Maschinen"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Verlustarme Energieumformung wird in den Qualifikationszielen angesprochen, aber nicht als eigener Inhalt und Kompetenz ausgeführt; sie bildet nicht den Modulschwerpunkt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gleichstrom-, Synchron- und Asynchronmaschinen",
+                "Motor- und Generatorbetrieb",
+                "Auslegung elektrischer Antriebe"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen, deren Betrieb und Auslegung sind in Inhalten und Qualifikationszielen verankert und prägen den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8a5b6fad2838",
+        "modulbezeichnung": "Informationssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Signalverarbeitung und digitale Filter ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Signal- und Informationsverarbeitung",
+                "Digitale Filter und Modulationsverfahren",
+                "Frequenzbereichsanalyse diskreter Signale"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung, digitale Filter und Modulation sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_24c4633dd2f7",
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Regelkreise, Modellbildung und Reglerauslegung ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Modellbildung technischer Regelstrecken",
+                "Reglerentwurf und -realisierung",
+                "Messungen an ausgeführten Regelungen"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Analyse, Entwurf und Messung technischer Regelkreise sind in Inhalten und Qualifikationszielen verankert und prägen den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c45e4a9c0fc8",
+        "modulbezeichnung": "Projektarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Forschungsfrage und das Themenfeld sind individuell; verbindliche Vorgaben zu Kreislaufstrategien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Themen sind individuell wählbar; verbindliche Vorgaben zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_55d1cf9d6e00",
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektronische Schaltungen und deren Analyse ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Operationsverstärker-Schaltungen",
+                "Filter, Oszillatoren, Phasenregelkreise und Mischer",
+                "Berechnung und Simulation elektronischer Schaltungen"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Analoge elektronische Schaltungen und ihre Berechnung und Simulation sind in Inhalten und Qualifikationszielen verankert und prägen den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fda4797f287e",
+        "modulbezeichnung": "Angewandte Mathematik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Methoden und Anwendungen ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Fourier- und Laplacetransformation mit Anwendungen in der Elektrotechnik",
+                "Mathematische Methoden für Informations- und Kommunikationstechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnik und Informations- und Kommunikationstechnik werden als Anwendungskontexte genannt, aber nicht als eigene technische Lerngegenstände behandelt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0a21a1844041",
+        "modulbezeichnung": "Antennendesign und EM-Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Antennenentwicklung und Simulation ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwurf und Optimierung von Antennenstrukturen",
+                "3D-elektromagnetische Feldsimulation",
+                "Antennentypen und Messverfahren"
+            ],
+            "fachgebiete": [
+                10
+            ],
+            "begruendung": "Antennenentwicklung, elektromagnetische Simulation und Messungen sind in Inhalten und Qualifikationszielen verankert und bilden den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8afa03af9a0c",
+        "modulbezeichnung": "Elektrotechnisches Seminar",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Themen wechseln und werden individuell ausgewählt; verbindliche Vorgaben zu Kreislaufstrategien fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aktuelles Gebiet der Elektrotechnik als Seminarthema"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Die verbindliche Themenvorgabe beschränkt sich auf ein aktuelles Gebiet der Elektrotechnik; ein konkretes technisches Fachgebiet ist nicht festgelegt.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_98a0a514f271",
+        "modulbezeichnung": "Hochfrequenztechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln elektronische Schaltungen und Hochfrequenzeigenschaften ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Hochfrequente Eigenschaften von Transistoren",
+                "Filter, Oszillatoren, Phasenregelkreise und Mischer",
+                "Analyse und Simulation elektronischer Schaltungen"
+            ],
+            "fachgebiete": [
+                3,
+                10
+            ],
+            "begruendung": "Hochfrequenzeigenschaften und elektronische Schaltungen sind in Inhalten und Qualifikationszielen verankert und prägen den Modulschwerpunkt; der Bezug ist fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

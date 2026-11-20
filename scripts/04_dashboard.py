@@ -47,6 +47,17 @@ die vorkommenden Fachbereiche im Schlagwortfilter an; eine feste Liste der
 Fachbereiche gibt es nicht. Abweichende Schreibweisen lassen sich über
 FACHBEREICH_ALIASE vereinheitlichen; die Konsole listet dazu alle Fachbereiche.
 
+Eindeutige Module und Verwendungen:
+
+Jedes Modul trägt die Inhaltskennung `inhalt_id` (aus 03_postprocess.py, sonst hier aus
+Titel, Inhalten und Qualifikationszielen berechnet, siehe _modulindex.py). Module mit
+derselben Kennung sind ein Modul mit mehreren Verwendungen (Studiengänge). Die Ansichten je
+Studiengang zeigen alle Verwendungen; für "Alle Studiengänge" wählt das Dashboard die
+Zählweise "je Modul" (Standard, jedes Modul einmal) oder "je Verwendung". Bewertungen und
+Texte stehen je Inhalt nur einmal im HTML (DATEN.inhalte). Weichen die Bewertungen derselben
+Kennung voneinander ab (Lauf ohne --dedup), bleiben sie je Verwendung erhalten und sind im
+Modulblatt gekennzeichnet; die Konsole nennt ihre Zahl.
+
 Visualisierungen im Dashboard:
 
 A) Module (einzelner Studiengang oder alle Studiengänge):
@@ -153,6 +164,14 @@ Benötigt nur die Python-Standardbibliothek.
 # (--mit-personen nimmt sie auf, --ohne-personen bleibt als Standard gültig). Prompts im Fuß des
 # Dashboards (Datei, SHA-256, Modell, Markdown-Text) aus _prompts.json der Eingabeordner bzw.
 # --prompt-dateien; --ohne-prompts lässt sie weg.
+#
+# 19.11.26: (Claude) v0.12 - Eindeutige Module: Schlüssel `mid` (inhalt_id) und `var` (Variante) je Modul,
+# Bewertungen und Texte je Inhalt einmal in DATEN.inhalte, Kennzeichen `abw` bei abweichenden Bewertungen
+# derselben Kennung; Meldungen je Inhalt nur einmal. Andock-Zitate werden exportiert (ce_ai/ce_aq/ce_fu,
+# sdg_ai/sdg_aq/sdg_fu mit Treffer-Kennzeichen; offener Punkt 0). SDG-Angabe aus dem Modulhandbuch
+# (`nachhaltigkeit`, nur Anzeige) als mhb_sdg, darin genannte SDGs als mhb_sdg_g. Name des Studiengangs aus
+# studiengang_meta.name (Rückfall: Feld `studiengang`). Bewertbarkeit "ohne_beschreibung" aus
+# 03_postprocess.py --dedup wird ohne Meldung übernommen.
 
 
 import os
@@ -167,6 +186,7 @@ import argparse
 import statistics
 
 import anknuepfung_v0_9            # Ziel-Bezug und Konsistenzprüfungen der Anknüpfung ab Schema v0.9
+import _modulindex                 # Inhaltskennung (inhalt_id) für Module ohne Kennung aus 03_postprocess.py
 from _common import (REPO_ROOT, collect_input_paths, derive_prompt_id, load_prompt_log, prompt_sha256,
                      read_prompt_file)
 
@@ -189,6 +209,15 @@ PLATZHALTER_TITEL = "__TITEL__"            # Stelle in der Vorlage für den Seit
 # Metadaten des Studiengangs (Feld `studiengang_meta` auf Dateiebene)
 EXA_ID_FELDER = ("exa_id", "his_id")       # Schlüssel der EXA-ID (HISinOne-Exa); der erste belegte gilt
 FACHBEREICH_ALIASE = {}                    # Schreibweisen vereinheitlichen, z. B. {"E&I": "Elektrotechnik und Informationstechnik"}
+
+# Schlüssel eines Dashboard-Eintrags, die zur Verwendung (Modul in einem Studiengang) gehören; alle
+# übrigen gehören zum Inhalt und stehen bei gleicher inhalt_id nur einmal in DATEN.inhalte.
+VERWENDUNG_SCHLUESSEL = ("sg", "name", "credits", "semester", "pflicht", "vertiefungen", "verantwortung",
+                         "lehrende", "mid")
+# Inhaltsschlüssel ohne Bewertung (Texte und Angaben aus dem Modulhandbuch): zählen nicht für `abw`
+TEXT_SCHLUESSEL = ("ziele", "inhalte", "mhb_sdg", "mhb_sdg_g", "var")
+# SDG-Nennungen im Freitext `nachhaltigkeit` (HISinOne), z.B. "SDG 9", "SDG9, SDG12", "SDGs 3, 6 und 12"
+SDG_NENNUNG = re.compile(r"\bSDGs?\s*(\d{1,2}(?:\s*(?:,|/|&|und|sowie|bzw\.?|oder)\s*(?:SDG\s*)?\d{1,2}\b)*)", re.I)
 
 # Erlaubte Werte und Codebereiche laut prompt_ce_v0_8.md / prompt_sdg_v0_8.md
 BEWERTBARKEITEN = ["vollstaendig", "eingeschraenkt", "themenoffen"]
@@ -513,6 +542,34 @@ def _anknuepfung_v09(obj, a, bezug, bewertbarkeit, eingabe, name, bereich, codef
     return {"tiefe": tiefe, "ziel": ziel, "ziel_unsicher": False, "vorschlag": vorschlag, "codes": codes}
 
 
+def _zitate(liste, quelle):
+    """
+    Andock-Zitate für das Modulblatt: [{"t": Text, "ok": gefunden}], "ok" nach
+    anknuepfung_v0_9.zitat_aehnlichkeit (Schwelle ZITAT_SCHWELLE) gegen die Quelle.
+    """
+    return [{"t": t, "ok": anknuepfung_v0_9.zitat_aehnlichkeit(t, quelle) >= anknuepfung_v0_9.ZITAT_SCHWELLE}
+            for t in _texte(liste)]
+
+
+def _andock(obj, eingabe, themenoffen):
+    """Andockpunkte (Inhalte, Qualifikationsziele) und fachuebergreifend eines ce- oder sdg-Objekts ab v0.9."""
+    a = obj.get("anknuepfung") if isinstance(obj.get("anknuepfung"), dict) else {}
+    quelle_inhalte = eingabe.get("inhalte")
+    if themenoffen:  # verbindliche Vorgaben können auch in den Qualifikationszielen stehen
+        quelle_inhalte = [_modulindex.als_text(eingabe.get("inhalte")), _modulindex.als_text(eingabe.get("qualifikationsziele"))]
+    return (_zitate(a.get("andock_inhalte"), quelle_inhalte),
+            _zitate(a.get("andock_qualifikationsziele"), eingabe.get("qualifikationsziele")),
+            bool(a.get("fachuebergreifend")))
+
+
+def sdg_nennungen(text):
+    """SDG-Nummern (1-17), die ein Freitext ausdrücklich nennt, aufsteigend und eindeutig."""
+    codes = set()
+    for treffer in SDG_NENNUNG.finditer(_modulindex.als_text(text)):
+        codes.update(int(z) for z in re.findall(r"\d{1,2}", treffer.group(1)) if 1 <= int(z) <= 17)
+    return sorted(codes)
+
+
 # ============================================================
 # MODUL REDUZIEREN
 # ============================================================
@@ -540,15 +597,19 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
     ee = m.get("ee_industrie") if isinstance(m.get("ee_industrie"), dict) else {}
     sdg = m.get("sdg") if isinstance(m.get("sdg"), dict) else {}
 
-    if bereiche["ce"] and (not ce or not ee):
+    bewertbarkeit = m.get("bewertbarkeit")
+    # 03_postprocess.py --dedup sendet Module ohne Inhalte und Qualifikationsziele nicht ans LLM
+    nicht_gesendet = bewertbarkeit == "ohne_beschreibung" and not _text(m.get("inhalte")) and not _text(m.get("qualifikationsziele"))
+
+    if bereiche["ce"] and (not ce or not ee) and not nicht_gesendet:
         _melde(meldungen, fp, f"{name}: Feld 'ce' oder 'ee_industrie' fehlt")
 
-    if bereiche["sdg"] and not sdg:
+    if bereiche["sdg"] and not sdg and not nicht_gesendet:
         _melde(meldungen, fp, f"{name}: Feld 'sdg' fehlt")
 
-    bewertbarkeit = m.get("bewertbarkeit")
-
-    if bewertbarkeit not in BEWERTBARKEITEN:
+    if nicht_gesendet:
+        bewertbarkeit = "eingeschraenkt"   # wird unten als "ohne_beschreibung" gesetzt
+    elif bewertbarkeit not in BEWERTBARKEITEN:
         _melde(meldungen, fp, f"{name}: unbekannte Bewertbarkeit {bewertbarkeit!r}, als 'eingeschraenkt' behandelt")
         bewertbarkeit = "eingeschraenkt"
 
@@ -563,7 +624,8 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
     ohne_beschreibung = not ziele and not inhalte and not themenoffen and not leere_module_behalten
 
     if ohne_beschreibung:
-        _melde(meldungen, fp, f"{name}: weder Qualifikationsziele noch Inhalte vorhanden, gilt als nicht bewertbar")
+        if not nicht_gesendet:
+            _melde(meldungen, fp, f"{name}: weder Qualifikationsziele noch Inhalte vorhanden, gilt als nicht bewertbar")
         bewertbarkeit = "ohne_beschreibung"
 
     pflicht = m.get("ist_pflichtmodul")
@@ -576,18 +638,23 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
         "pflicht": pflicht if isinstance(pflicht, bool) else None,
         "vertiefungen": _texte(m.get("vertiefungen")),
         "bewertbarkeit": bewertbarkeit,
+        "mid": _text(m.get("inhalt_id")) or _modulindex.inhalt_id(m),
+        "var": _text(m.get("variante")),
     }
 
     if bereiche["ce"]:
         if ohne_beschreibung:
             eintrag.update({"ce": None, "ce_u": None, "ce_r": [], "ce_hf": [], "ce_inh": [], "ce_beg": None,
                             "ce_t": None, "ce_z": None, "ce_zu": None, "ce_v": None, "ce_ar": [], "ce_ahf": [],
+                            "ce_ai": [], "ce_aq": [], "ce_fu": False,
                             "ee": None, "ee_u": None, "ee_fg": [], "ee_inh": [], "ee_beg": None})
         else:
             bez, uns, codes, inh, beg = _bestand(ce, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
             ank = _anknuepfung(ce, bez, themenoffen, bewertbarkeit, eingabe, name, "ce", ["r_strategien", "handlungsfelder"], fp, meldungen)
             ebez, euns, ecodes, einh, ebeg = _bestand(ee, name, "ee_industrie", ["fachgebiete"], fp, meldungen)
+            ai, aq, fu = _andock(ce, eingabe, themenoffen)
             eintrag.update({
+                "ce_ai": ai, "ce_aq": aq, "ce_fu": fu,
                 "ce": bez, "ce_u": uns, "ce_r": codes["r_strategien"], "ce_hf": codes["handlungsfelder"],
                 "ce_inh": inh, "ce_beg": beg,
                 "ce_t": ank["tiefe"], "ce_z": ank["ziel"], "ce_zu": ank["ziel_unsicher"], "ce_v": ank["vorschlag"],
@@ -598,11 +665,14 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
     if bereiche["sdg"]:
         if ohne_beschreibung:
             eintrag.update({"sdg": None, "sdg_u": None, "sdg_g": [], "sdg_kf": [], "sdg_inh": [], "sdg_beg": None,
-                            "sdg_t": None, "sdg_z": None, "sdg_zu": None, "sdg_v": None, "sdg_ag": [], "sdg_akf": []})
+                            "sdg_t": None, "sdg_z": None, "sdg_zu": None, "sdg_v": None, "sdg_ag": [], "sdg_akf": [],
+                            "sdg_ai": [], "sdg_aq": [], "sdg_fu": False})
         else:
             bez, uns, codes, inh, beg = _bestand(sdg, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
             ank = _anknuepfung(sdg, bez, themenoffen, bewertbarkeit, eingabe, name, "sdg", ["ziele", "kompetenzfelder"], fp, meldungen)
+            ai, aq, fu = _andock(sdg, eingabe, themenoffen)
             eintrag.update({
+                "sdg_ai": ai, "sdg_aq": aq, "sdg_fu": fu,
                 "sdg": bez, "sdg_u": uns, "sdg_g": codes["ziele"], "sdg_kf": codes["kompetenzfelder"],
                 "sdg_inh": inh, "sdg_beg": beg,
                 "sdg_t": ank["tiefe"], "sdg_z": ank["ziel"], "sdg_zu": ank["ziel_unsicher"], "sdg_v": ank["vorschlag"],
@@ -616,6 +686,9 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
     if not ohne_texte:
         eintrag["ziele"] = ziele
         eintrag["inhalte"] = inhalte
+        # SDG-Angabe aus dem Modulhandbuch (HISinOne-Feld `nachhaltigkeit`): nur Anzeige, geht nicht ans LLM
+        eintrag["mhb_sdg"] = _text(m.get("nachhaltigkeit"))
+    eintrag["mhb_sdg_g"] = sdg_nennungen(m.get("nachhaltigkeit"))
 
     return eintrag
 
@@ -791,7 +864,17 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
             _melde(meldungen, fp, f"Feld 'studiengang' weicht bei {sum(abweichend.values())} von {len(module)} Modulen "
                                   f"vom Namen des Modulhandbuchs ab (z.B. '{beispiel}'); alle Module zählen zu '{studiengang}'")
 
-        roh.append((fp, studiengang, module, daten.get("modules_not_found") or [], daten.get("studiengang_meta")))
+        # Angezeigter Name: studiengang_meta.name (eindeutig je CID, aus studiengaenge.db), sonst
+        # die Bezeichnung im Modulhandbuch. Geteilte Modulhandbücher tragen dort denselben Text.
+        meta = daten.get("studiengang_meta") if isinstance(daten.get("studiengang_meta"), dict) else {}
+        anzeigename = _text(meta.get("name")) or studiengang
+        if anzeigename != studiengang:
+            meta = dict(meta, _bezeichnung_mhb=studiengang)
+        index_info = daten.get("modulindex") if isinstance(daten.get("modulindex"), dict) else {}
+        if index_info.get("dokument_quelle"):
+            meta = dict(meta, _dokument_quelle=index_info["dokument_quelle"])
+
+        roh.append((fp, anzeigename, module, daten.get("modules_not_found") or [], meta))
 
     bereiche = _erkenne_bereiche(roh)
 
@@ -804,6 +887,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
     vergeben = set()
     studiengaenge = []
     alle_module = []
+    geprueft = set()   # Inhalte samt Bewertung, deren Meldungen schon gesammelt sind (je Inhalt nur einmal)
 
     for sg_index, (fp, studiengang, module, nicht_gefunden, meta) in enumerate(roh):
 
@@ -818,18 +902,26 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
             n for n in (_text(x.get("modulbezeichnung")) if isinstance(x, dict) else _text(x) for x in nicht_gefunden) if n
         ]
 
+        geteilt = (meta or {}).get("geteiltes_modulhandbuch_mit") or []
         studiengaenge.append({
             "id": kennung,
             "name": f"{studiengang} ({kennung})" if haeufigkeit[studiengang] > 1 else studiengang,
             "datei": os.path.basename(fp),
             **_studiengang_metadaten(meta, module, fp, meldungen),   # fachbereich, standort, cid, exa_id
+            "bezeichnung_mhb": (meta or {}).get("_bezeichnung_mhb"),
+            "geteilt_mit": [str(c) for c in geteilt] if isinstance(geteilt, list) else [],
+            "dokument_quelle": (meta or {}).get("_dokument_quelle"),
             "nicht_erfasst": nicht_erfasst,
         })
 
-        alle_module.extend(
-            _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte, ohne_personen, leere_module_behalten)
-            for m in module
-        )
+        for m in module:
+            signatur = json.dumps([m.get(k) for k in ("modulbezeichnung", "inhalte", "qualifikationsziele", "bewertbarkeit",
+                                                      "ce", "ee_industrie", "sdg")],
+                                  ensure_ascii=False, sort_keys=True, default=str)
+            ziel = meldungen if signatur not in geprueft else []
+            geprueft.add(signatur)
+            alle_module.append(
+                _modul_eintrag(m, sg_index, fp, ziel, bereiche, ohne_texte, ohne_personen, leere_module_behalten))
 
     return studiengaenge, alle_module, meldungen, uebersprungen, bereiche
 
@@ -964,6 +1056,56 @@ def _fachbereiche(studiengaenge):
 
 
 # ============================================================
+# EINDEUTIGE MODULE
+# ============================================================
+
+def verdichte(module):
+    """
+    Fasst die Einträge je Inhaltskennung (`mid`) zusammen: Bewertungen und Texte stehen je
+    Inhalt einmal in `inhalte`, die Einträge der Verwendungen behalten nur VERWENDUNG_SCHLUESSEL.
+    Weichen die Inhaltsteile derselben Kennung ab, bleiben sie je Verwendung erhalten; weichen
+    dabei die Bewertungen ab (Lauf ohne --dedup), erhalten die Einträge "abw": true.
+
+    Rückgabe: (verwendungen, inhalte, kennzahlen)
+    """
+    gruppen = {}
+    for e in module:
+        gruppen.setdefault(e["mid"], []).append(e)
+
+    inhalte, kompakt, abweichend = {}, {}, set()
+    for mid, liste in gruppen.items():
+        teile = [{k: v for k, v in e.items() if k not in VERWENDUNG_SCHLUESSEL} for e in liste]
+        if all(t == teile[0] for t in teile[1:]):
+            inhalte[mid] = teile[0]
+            kompakt[mid] = True
+            continue
+        kompakt[mid] = False
+        # Bewertung ohne Texte; bei Andock-Zitaten zählt der Text, nicht das Treffer-Kennzeichen
+        # (es hängt von der Formatierung des jeweiligen Modultexts ab)
+        bewertungen = [{k: ([z.get("t") for z in v] if k.endswith(("_ai", "_aq")) else v)
+                        for k, v in t.items() if k not in TEXT_SCHLUESSEL} for t in teile]
+        if any(b != bewertungen[0] for b in bewertungen[1:]):
+            abweichend.add(mid)
+
+    verwendungen = []
+    for e in module:
+        if kompakt[e["mid"]]:
+            verwendungen.append({k: e[k] for k in VERWENDUNG_SCHLUESSEL if k in e})
+        else:
+            verwendungen.append(dict(e, abw=True) if e["mid"] in abweichend else dict(e))
+
+    mehrfach = {mid: liste for mid, liste in gruppen.items() if len({e["sg"] for e in liste}) > 1}
+    kennzahlen = {
+        "verwendungen": len(module),
+        "module": len(gruppen),
+        "mehrfach": len(mehrfach),
+        "verwendungen_mehrfach": sum(len(l) for l in mehrfach.values()),
+        "abweichend": len(abweichend),
+    }
+    return verwendungen, inhalte, kennzahlen
+
+
+# ============================================================
 # HTML-EXPORT
 # ============================================================
 
@@ -987,7 +1129,7 @@ def _einbetten(vorlage, daten, titel):
 
 
 def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=DATEI_VORLAGE,
-                    titel=TITEL, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False):
+                    titel=TITEL, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False, inhalte=None):
     """
     Exportiert das Dashboard als eine einzelne, eigenständige HTML-Datei
     nach dir_output, die direkt im Browser lauffähig ist.
@@ -1006,6 +1148,7 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=D
                  "bereiche": bereiche, "schema": "v0.7", "prompts": prompts or [], "mit_personen": mit_personen},
         "studiengaenge": studiengaenge,
         "module": module,
+        "inhalte": inhalte or {},
     }
 
     dashboard_html = _einbetten(vorlage, daten, titel)
@@ -1022,7 +1165,8 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=D
 
     bereiche_text = "+".join(k.upper() for k in ("ce", "sdg") if bereiche.get(k)) or "ohne Bewertungsfelder"
     print(f"Dashboard exportiert: {fp} ({os.path.getsize(fp) / 1024:.0f} KB, "
-          f"Themenbereiche: {bereiche_text}, Studiengänge: {len(studiengaenge)}, Module: {len(module)})")
+          f"Themenbereiche: {bereiche_text}, Studiengänge: {len(studiengaenge)}, Verwendungen: {len(module)}, "
+          f"eindeutige Module: {len({m['mid'] for m in module})})")
 
     return fp
 
@@ -1111,11 +1255,19 @@ if __name__ == "__main__":
         for text in prompt_meldungen:
             print(f"WARNUNG: {text}")
 
+    verwendungen, inhalte, kz = verdichte(module)
+    print(f"\nEindeutige Module: {kz['module']} bei {kz['verwendungen']} Verwendungen; "
+          f"{kz['mehrfach']} Module in mehreren Studiengängen ({kz['verwendungen_mehrfach']} Verwendungen)")
+    if kz["abweichend"]:
+        print(f"WARNUNG: {kz['abweichend']} Module mit gleichem Inhalt sind je Studiengang unterschiedlich bewertet "
+              "(Lauf ohne --dedup?); im Dashboard gekennzeichnet, 'je Modul' zeigt die erste Verwendung. "
+              "Auswertung: scripts/_reliabilitaet.py")
+
     print()
 
     fp = exportiere_html(
         studiengaenge,
-        module,
+        verwendungen,
         bereiche,
         dir_output=args.dir_output,
         datei_vorlage=args.vorlage,
@@ -1123,6 +1275,7 @@ if __name__ == "__main__":
         prompt_version=" / ".join(args.prompt_version),
         prompts=prompts,
         mit_personen=not args.ohne_personen,
+        inhalte=inhalte,
     )
 
     if fp is None:

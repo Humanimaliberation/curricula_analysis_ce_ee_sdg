@@ -356,6 +356,14 @@ table { border-collapse: collapse; width: 100%; }
 .steckbrief dt { color: var(--ink-2); }
 .steckbrief .abstand { margin-top: 8px; }
 .steckbrief dd.fehlt { color: var(--ink-3); }
+.sg-wahl .zaehlweise { margin-top: 10px; }
+.verwendungen { list-style: none; margin: 6px 0 0; padding: 0; font-size: 13px; }
+.verwendungen li { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; border-top: 1px solid var(--border); }
+.verwendungen li:first-child { border-top: 0; }
+.verwendungen .textknopf { text-align: left; }
+.verwendungen .aktuell { font-weight: 600; }
+.verwendungen .neben { color: var(--ink-2); font-size: 12px; margin-left: auto; white-space: nowrap; }
+.blatt .hinweis-abw { margin-top: 12px; padding: 8px 10px; border-left: 3px solid var(--p3, #c80); background: var(--surface-2); font-size: 13px; }
 .einstufung { display: flex; align-items: center; gap: 10px; font-weight: 550; }
 .blatt p { margin-top: 8px; max-width: 62ch; }
 .blatt .klein { font-size: 13px; color: var(--ink-2); }
@@ -550,6 +558,13 @@ table { border-collapse: collapse; width: 100%; }
             <ul role="listbox" id="sg-liste" aria-label="Studiengänge"></ul>
           </div>
         </div>
+        <div class="filter-gruppe zaehlweise" id="zaehlung-gruppe" hidden>
+          <span class="feldname" id="zaehlung-name">Zählweise</span>
+          <div class="segment" role="radiogroup" aria-labelledby="zaehlung-name">
+            <label title="Jedes Modul zählt einmal, auch wenn es in mehreren Studiengängen vorkommt"><input type="radio" name="zaehlung" value="modul" checked><span>je Modul</span></label>
+            <label title="Jede Verwendung eines Moduls in einem Studiengang zählt"><input type="radio" name="zaehlung" value="verwendung"><span>je Verwendung</span></label>
+          </div>
+        </div>
       </div>
       <dl class="kennzahlen" id="kennzahlen"></dl>
     </div>
@@ -722,6 +737,13 @@ table { border-collapse: collapse; width: 100%; }
 
   var SG = DATEN.studiengaenge;
   var MODULE = DATEN.module;
+  // Bewertungen und Texte stehen je Inhalt einmal in DATEN.inhalte (Build-Skript: verdichte());
+  // jeder Eintrag in DATEN.module ist eine Verwendung (Modul in einem Studiengang) mit Schlüssel mid.
+  var INHALTE = DATEN.inhalte || {};
+  MODULE.forEach(function (m) {
+    var c = m.mid && INHALTE[m.mid];
+    if (c) Object.keys(c).forEach(function (k) { if (!(k in m)) m[k] = c[k]; });
+  });
   // Welche Themenbereiche vorliegen, erkennt das Build-Skript (_erkenne_bereiche()).
   var BEREICHE = (DATEN.meta && DATEN.meta.bereiche) || { ce: true, sdg: false };
 
@@ -957,6 +979,42 @@ table { border-collapse: collapse; width: 100%; }
       (m.ce_inh || []).join(' '), (m.ee_inh || []).join(' '), (m.sdg_inh || []).join(' '),
       m.ce_beg, m.ee_beg, m.sdg_beg, m.ce_v, m.sdg_v, m.ziele, m.inhalte].join(' '));
   });
+  // Eindeutige Module: Verwendungen mit gleicher Inhaltskennung (mid) bilden ein Modul. Für die
+  // Zählweise "je Modul" unter "Alle Studiengänge" erhält jedes Modul ein eigenes Objekt (EINDEUTIG);
+  // die Verwendungen bleiben in SG[...].module. ALLE enthält beide, Index = m.i.
+  // Merkmale der Verwendung werden für das Modul zusammengefasst: Pflichtmodul, wenn in mindestens
+  // einem Studiengang Pflicht; Semester nur, wenn überall gleich; ECTS der ersten Verwendung mit Angabe.
+  var GRUPPEN = {}, EINDEUTIG = [], ALLE = MODULE.slice(), VARIANTEN = {};
+  MODULE.forEach(function (m) { var k = m.mid || ('#' + m.i); (GRUPPEN[k] || (GRUPPEN[k] = [])).push(m); });
+  Object.keys(GRUPPEN).forEach(function (k) {
+    var v = GRUPPEN[k], e = {};
+    Object.keys(v[0]).forEach(function (f) { e[f] = v[0][f]; });
+    var sgs = [], fbs = [], sem = v[0].semester;
+    v.forEach(function (m) {
+      if (sgs.indexOf(m.sg) < 0) sgs.push(m.sg);
+      if (fbs.indexOf(SG[m.sg].fb) < 0) fbs.push(SG[m.sg].fb);
+      if (m.semester !== sem) sem = null;
+      if (e.credits == null && m.credits != null) e.credits = m.credits;
+    });
+    e.i = ALLE.length; e.eindeutig = true; e.verw = v; e.sgs = sgs; e.sg_fb = fbs.sort(function (a, b) { return a - b; });
+    e.pflicht = v.some(function (m) { return m.pflicht === true; }) ? true : v.some(function (m) { return m.pflicht === false; }) ? false : null;
+    e.pflichtTeil = e.pflicht === true && v.some(function (m) { return m.pflicht !== true; });
+    e.semester = sem;
+    e.abw = v.some(function (m) { return m.abw; });
+    e.such = klein([v[0].such].concat(sgs.map(function (i) { return SG[i].name; })).join(' '));
+    e.rw = sgs.length; e.rw_c = [e.rw];
+    v.forEach(function (m) { m.modul = e; m.rw = e.rw; m.rw_c = e.rw_c; });
+    if (e.var) (VARIANTEN[e.var] || (VARIANTEN[e.var] = [])).push(e);
+    EINDEUTIG.push(e); ALLE.push(e);
+  });
+  var HAT_MEHRFACH = EINDEUTIG.some(function (e) { return e.rw > 1; });
+  var MEHRFACH_ZAHL = EINDEUTIG.filter(function (e) { return e.rw > 1; }).length;
+  var RW_MAX = Math.max.apply(null, EINDEUTIG.map(function (e) { return e.rw; }).concat([1]));
+  var RW_NAMEN = [null]; for (var rwi = 1; rwi <= RW_MAX; rwi++) RW_NAMEN.push(rwi + (rwi === 1 ? ' Studiengang' : ' Studiengänge'));
+  // Reichweite als Schlagwortgruppe (Zahl der Studiengänge, in denen das Modul vorkommt)
+  var RW_LISTE = { id: 'rw', label: 'Reichweite', dativ: 'Reichweiten', ist: 'rw_c', ank: null,
+    min: 1, max: RW_MAX, namen: RW_NAMEN, mitCode: false, bereich: null };
+  function sgText(m) { return m.eindeutig && m.sgs.length > 1 ? anzahl(m.sgs.length, 'Studiengang', 'Studiengänge') : SG[m.sg].name; }
   var OFFEN_GESAMT = MODULE.filter(function (m) { return m.bewertbarkeit === 'themenoffen'; }).length;
 
   // ================================================================
@@ -966,6 +1024,7 @@ table { border-collapse: collapse; width: 100%; }
     reiter: 'module',                      // module | anknuepfung | vergleich
     bereich: BEREICHE.ce ? 'ce' : 'sdg',   // ce | sdg
     sg: SG.length ? 0 : -1,                // Index des Studiengangs, -1 = alle
+    zaehlung: 'modul',                     // bei "Alle Studiengänge": modul (jedes Modul einmal) | verwendung
     art: 'alle', offen: 'aus', einstufung: 'alle',
     suche: '', tags: {},                   // Suche; Schlagworte je Feld, z. B. { ce_r: [1, 2], ce_hf: [6] }
     zellen: [],                            // Auswahl im Raster: "x|y", "x|*" (Spalte), "*|y" (Zeile), "P" (Prüfbereich)
@@ -1018,7 +1077,8 @@ table { border-collapse: collapse; width: 100%; }
     return true;
   }
   function trifft(m) { return trifftTags(m) && trifftSuche(m); }
-  function sgModule() { return Z.sg < 0 ? MODULE : SG[Z.sg].module; }
+  function zaehlbasis() { return Z.zaehlung === 'modul' ? EINDEUTIG : MODULE; }
+  function sgModule() { return Z.sg < 0 ? zaehlbasis() : SG[Z.sg].module; }
   function modus() { return Z.reiter === 'anknuepfung' ? 'ank' : 'bezug'; }
 
   // ================================================================
@@ -1114,7 +1174,7 @@ table { border-collapse: collapse; width: 100%; }
       m.credits != null ? ects(m.credits) + ' ECTS' : null, BEWERTBARKEIT[m.bewertbarkeit]].filter(Boolean).join(', ');
     var unsicher = s && s.unsicher ? s.unsicher(m) : (m[F.u] || (modus() === 'ank' && m[F.zu]));
     var pruef = s && s.pruef && s.opt && m[xF] != null && m[s.opt.feld] != null && s.pruef(m[xF], m[s.opt.feld]);
-    return [el('b', { text: m.name }), Z.sg < 0 ? el('div', { class: 'fuss', text: SG[m.sg].name, style: 'margin:0 0 4px' }) : null, t,
+    return [el('b', { text: m.name }), Z.sg < 0 ? el('div', { class: 'fuss', text: sgText(m), style: 'margin:0 0 4px' }) : null, t,
       unsicher ? el('div', { class: 'fuss', text: 'Einstufung als Grenzfall markiert' }) : null,
       pruef ? el('div', { class: 'fuss', text: 'Prüfbereich: CE-Bezug höher als SDG-Bezug' }) : null,
       el('div', { class: 'fuss', text: neben })];
@@ -1416,7 +1476,7 @@ table { border-collapse: collapse; width: 100%; }
       } else if (z && z.zelle && !gesperrt(z.zelle)) {
         // Auch leere Zellen sind wählbar (z. B. um beim Wechsel des Studiengangs dieselbe Eingrenzung zu behalten)
         var zz = zellen[z.zelle], tz = z.zelle.split('|'), gewaehlt = zelleGewaehlt(tz[0], tz[1], s);
-        var mitModul = Z.modul != null && zz && zz.mods.indexOf(MODULE[Z.modul]) >= 0;
+        var mitModul = Z.modul != null && zz && zz.mods.indexOf(ALLE[Z.modul]) >= 0;
         var inPruef = md.rechtecke[z.zelle].classList.contains('pruef');
         ringAuf(null); ueberZelle(z.zelle); svg.style.cursor = 'pointer';
         zeigeTipp([el('b', { text: zellName(z.zelle, s) }),
@@ -1713,6 +1773,8 @@ table { border-collapse: collapse; width: 100%; }
     var alle = sgModule(), mods = alle.filter(inAuswahl), k = kennzahlen(mods, F);
     $('#ansicht-module').setAttribute('aria-labelledby', mod === 'ank' ? 'reiter-anknuepfung' : 'reiter-module');
     $('#sg-knopf-text').textContent = Z.sg < 0 ? 'Alle Studiengänge' : SG[Z.sg].name;
+    $('#zaehlung-gruppe').hidden = !(Z.sg < 0 && HAT_MEHRFACH);
+    var zr = $('input[name="zaehlung"][value="' + Z.zaehlung + '"]'); if (zr) zr.checked = true;
 
     // --- Achsen- bzw. Darstellungswahl ---
     var auswahl = $('#y-achse'), xAuswahl = $('#x-achse');
@@ -1780,6 +1842,9 @@ table { border-collapse: collapse; width: 100%; }
       }
     }
     if (mod === 'ank') hin.append('Ein Ziel-Bezug gilt für die Umsetzung des einen Vorschlags dieses Moduls; Anteile über alle Module unterstellen, dass alle Vorschläge umgesetzt werden. ');
+    if (Z.sg < 0 && HAT_MEHRFACH) hin.append(Z.zaehlung === 'modul'
+      ? 'Jedes Modul zählt einmal, auch wenn es in mehreren Studiengängen vorkommt (' + anzahl(MEHRFACH_ZAHL, 'Modul', 'Module') + '); „Pflicht“ heißt hier: in mindestens einem Studiengang Pflichtmodul. '
+      : 'Jede Verwendung zählt: Module aus mehreren Studiengängen gehen mehrfach in die Kennzahlen ein. ');
     var fehlend = Z.sg < 0 ? [] : (SG[Z.sg].nicht_erfasst || []);
     var fehlZahl = Z.sg < 0 ? summe(SG.map(function (x) { return (x.nicht_erfasst || []).length; })) : fehlend.length;
     if (fehlZahl) {
@@ -1819,7 +1884,8 @@ table { border-collapse: collapse; width: 100%; }
     return el('span', { class: 'stufe ' + farbe + wert + (unsicher ? ' unsicher' : ''), title: titel || null, text: String(wert) });
   }
   function nebenzeile(m, ohneEcts) {
-    return [Z.sg < 0 ? SG[m.sg].name : null, m.pflicht === true ? 'Pflicht' : m.pflicht === false ? 'Wahl' : null, m.semester || null,
+    return [Z.sg < 0 ? sgText(m) : (m.rw > 1 ? 'in ' + anzahl(m.rw, 'Studiengang', 'Studiengängen') : null),
+      m.pflicht === true ? (m.pflichtTeil ? 'teils Pflicht' : 'Pflicht') : m.pflicht === false ? 'Wahl' : null, m.semester || null,
       m.credits != null && !ohneEcts ? ects(m.credits) + ' ECTS' : null,
       m.bewertbarkeit !== 'vollstaendig' ? BEWERTBARKEIT[m.bewertbarkeit] : null].filter(Boolean).join(', ');
   }
@@ -1918,7 +1984,7 @@ table { border-collapse: collapse; width: 100%; }
     var xO = s.xOpt, yOpt = s.opt;
     // Der Ziel-Bezug gehört zum Ist-Bezug auf der X-Achse; für E&E gibt es keine Anknüpfung.
     var mitZiel = !!xO.z;
-    var keys = ['name', xO.feld, 'credits'].concat(yOpt.mehrwertig ? [] : [yOpt.feld]).concat(mitZiel ? [F.z] : []);
+    var keys = ['name', xO.feld, 'credits'].concat(yOpt.mehrwertig ? [] : [yOpt.feld]).concat(mitZiel ? [F.z] : []).concat(HAT_MEHRFACH ? ['rw'] : []);
     if (keys.indexOf(Z.sortierung.key) < 0) Z.sortierung = { key: xO.feld, dir: -1 };
     var so = Z.sortierung;
     gefunden.sort(function (a, b) {
@@ -1929,6 +1995,7 @@ table { border-collapse: collapse; width: 100%; }
       { key: yOpt.feld, label: SPALTE_KURZ[yOpt.id] || yOpt.kurz, cls: 'zahl', sortierbar: !yOpt.mehrwertig, titel: yOpt.mehrwertig ? 'Zahl der ' + yOpt.label : yOpt.label }];
     if (mitZiel) spalten.push({ key: F.z, label: 'Ziel', cls: 'zahl', sortierbar: true, titel: 'Ziel-Bezug nach Umsetzung des Vorschlags' });
     spalten.push({ key: 'credits', label: 'ECTS', cls: 'zahl', sortierbar: true, titel: 'ECTS' });
+    if (HAT_MEHRFACH) spalten.push({ key: 'rw', label: 'SG', cls: 'zahl', sortierbar: true, titel: 'Reichweite: Zahl der Studiengänge mit diesem Modul' });
     var kopf = el('tr');
     spalten.forEach(function (sp) {
       var aktiv = so.key === sp.key;
@@ -1953,6 +2020,7 @@ table { border-collapse: collapse; width: 100%; }
       }
       if (mitZiel) zellen.push(el('td', { class: 'zahl' }, stufe(m[F.z], 'b', m[F.zu], zielTitel(m, F))));
       zellen.push(el('td', { class: 'zahl', text: m.credits == null ? '–' : ects(m.credits) }));
+      if (HAT_MEHRFACH) zellen.push(el('td', { class: 'zahl', title: m.rw > 1 ? 'in ' + anzahl(m.rw, 'Studiengang', 'Studiengängen') : null, text: String(m.rw || 1) }));
       tb.append(el('tr', { 'data-i': m.i,
         onclick: function () { oeffneModul(m.i); },
         onpointerenter: function () { ringAuf(m.i); }, onpointerleave: function () { ringAuf(null); } }, zellen));
@@ -2021,14 +2089,18 @@ table { border-collapse: collapse; width: 100%; }
     return el('ul', { class: 'punkte' }, texte.map(function (t) { return el('li', { text: t }); }));
   }
   function oeffneModul(i) {
-    var m = MODULE[i];
+    var m = ALLE[i];
     if (blatt.hidden) blattHerkunft = document.activeElement;
     Z.modul = i;
     leeren(blatt);
     var sg = SG[m.sg];
+    // m ist eine Verwendung (Modul in einem Studiengang) oder, unter "Alle Studiengänge" mit der
+    // Zählweise "je Modul", das Modul selbst (m.eindeutig) mit allen Verwendungen in m.verw.
+    var gruppe = m.eindeutig ? m.verw : (m.modul ? m.modul.verw : [m]);
+    var mehrere = m.eindeutig && m.sgs.length > 1;
     var titel = el('h2', { id: 'blatt-titel', tabindex: '-1', text: m.name });
     blatt.append(el('div', { class: 'blatt-kopf' },
-      el('div', null, titel, el('p', { class: 'herkunft', text: sg.name })),
+      el('div', null, titel, el('p', { class: 'herkunft', text: mehrere ? 'in ' + anzahl(m.sgs.length, 'Studiengang', 'Studiengängen') : sg.name })),
       el('button', { type: 'button', class: 'knopf zu', text: 'Schließen', onclick: schliesseModul })));
     // Steckbrief: zuerst die Angaben zum Studiengang (studiengang_meta, siehe Build-Skript), dann zum Modul.
     // Leere Modulangaben entfallen; leere Studiengangsangaben stehen als "nicht hinterlegt" da,
@@ -2042,17 +2114,59 @@ table { border-collapse: collapse; width: 100%; }
       st.append(el('dt', { class: abstand, text: n }),
         el('dd', { class: [abstand, leer ? 'fehlt' : null].filter(Boolean).join(' ') || null, text: leer ? 'nicht hinterlegt' : w }));
     }
-    zeile('sg', 'Fachbereich', sg.fachbereich);
-    zeile('sg', 'Standort', (sg.standort || []).join(', '));
-    zeile('sg', 'CID', sg.cid);
-    zeile('sg', 'EXA-ID', sg.exa_id);
-    zeile('modul', 'Modulart', m.pflicht === true ? 'Pflichtmodul' : m.pflicht === false ? 'Wahl- oder Wahlpflichtmodul' : null);
-    zeile('modul', 'Umfang', m.credits != null ? ects(m.credits) + ' ECTS' : null);
+    function vereint(feld) {
+      var w = [];
+      m.sgs.forEach(function (k) { [].concat(SG[k][feld] || []).forEach(function (x) { if (x && w.indexOf(x) < 0) w.push(x); }); });
+      return w.join(', ');
+    }
+    if (mehrere) {
+      zeile('sg', 'Fachbereich', vereint('fachbereich'));
+      zeile('sg', 'Standort', vereint('standort'));
+      zeile('sg', 'CID', vereint('cid'));
+    } else {
+      zeile('sg', 'Fachbereich', sg.fachbereich);
+      zeile('sg', 'Standort', (sg.standort || []).join(', '));
+      zeile('sg', 'CID', sg.cid);
+      zeile('sg', 'EXA-ID', sg.exa_id);
+      if (sg.bezeichnung_mhb) zeile('sg', 'Bezeichnung im Modulhandbuch', sg.bezeichnung_mhb);
+      if ((sg.geteilt_mit || []).length) {
+        zeile('sg', 'Gemeinsames Modulhandbuch mit', sg.geteilt_mit.map(function (c) {
+          var g = SG.filter(function (x) { return x.cid === c; })[0]; return g ? g.name : 'CID ' + c;
+        }).join('; '));
+      }
+    }
+    var ectsWerte = [];
+    gruppe.forEach(function (v) { if (v.credits != null && ectsWerte.indexOf(v.credits) < 0) ectsWerte.push(v.credits); });
+    zeile('modul', 'Modulart', m.pflicht === true ? (m.pflichtTeil ? 'in einem Teil der Studiengänge Pflichtmodul' : 'Pflichtmodul')
+      : m.pflicht === false ? 'Wahl- oder Wahlpflichtmodul' : null);
+    zeile('modul', 'Umfang', m.credits != null ? ects(m.credits) + ' ECTS' + (m.eindeutig && ectsWerte.length > 1 ? ' (je Studiengang verschieden: ' + ectsWerte.map(ects).join(', ') + ')' : '') : null);
     zeile('modul', 'Semester', m.semester);
     zeile('modul', 'Vertiefungen', (m.vertiefungen || []).join(', '));
     zeile('modul', 'Verantwortlich', m.verantwortung);
     zeile('modul', 'Bewertbarkeit', BEWERTBARKEIT[m.bewertbarkeit]);
     blatt.append(st);
+
+    // Gleicher Inhalt, je Studiengang verschieden bewertet: nur in Läufen ohne Deduplizierung möglich
+    var FB = domainFelder(Z.bereich);
+    if (m.abw) blatt.append(el('p', { class: 'hinweis-abw', text: 'Dieses Modul hat in allen Studiengängen denselben Text, wurde aber je Studiengang getrennt und dabei unterschiedlich bewertet (Lauf ohne Deduplizierung). ' + (m.eindeutig ? 'Angezeigt ist die Bewertung der ersten Verwendung; die Stufen je Studiengang stehen unten.' : 'Die Stufen der übrigen Verwendungen stehen unten.') }));
+    // Verwendungen: alle Studiengänge mit diesem Modul; ein Klick öffnet es dort
+    if (gruppe.length > 1) {
+      var verwListe = el('ul', { class: 'verwendungen' });
+      gruppe.forEach(function (v) {
+        var aktuell = !m.eindeutig && v === m;
+        verwListe.append(el('li', { class: aktuell ? 'aktuell' : null },
+          aktuell ? el('span', { text: SG[v.sg].name }) : el('button', { type: 'button', class: 'textknopf', text: SG[v.sg].name,
+            title: 'Modul im Studiengang öffnen', onclick: function () { waehleSg(v.sg); oeffneModul(v.i); } }),
+          m.abw ? stufe(v[FB.bezug], 'b', v[FB.u], FB.bezugName) : null,
+          el('span', { class: 'neben', text: [v.pflicht === true ? 'Pflicht' : v.pflicht === false ? 'Wahl' : null, v.semester,
+            v.credits != null ? ects(v.credits) + ' ECTS' : null].filter(Boolean).join(', ') })));
+      });
+      var nSg = []; gruppe.forEach(function (v) { if (nSg.indexOf(v.sg) < 0) nSg.push(v.sg); });
+      var verwBlock = el('details', { class: 'bereich' }, el('summary', null, el('span', { class: 'bereich-titel',
+        text: 'Verwendet in ' + anzahl(nSg.length, 'Studiengang', 'Studiengängen') })), verwListe);
+      verwBlock.open = gruppe.length <= 12;
+      blatt.append(verwBlock);
+    }
 
     // Ein Bereich (CE, E&E, SDG) als einklappbarer Abschnitt; die Kopfzeile zeigt die Stufen auch zugeklappt
     function bereich(key, titelText, werte) {
@@ -2115,14 +2229,34 @@ table { border-collapse: collapse; width: 100%; }
       var S = domainFelder('sdg');
       var dSdg = bereich('sdg', 'UN-Nachhaltigkeitsziele (SDG)', kopfwerte(S));
       istZustand(dSdg, m.sdg, m.sdg_u, m.sdg_beg, m.sdg_inh, S.listen.map(function (l) { return marken(l.label, m[l.ist], l); }));
+      // Selbstauskunft im Modulhandbuch (HISinOne): nicht Grundlage der Bewertung, zum Abgleich
+      anhaengen(dSdg, marken('SDGs laut Modulhandbuch (Selbstauskunft, nicht Grundlage der Bewertung)', m.mhb_sdg_g, LISTEN.g));
       anknuepfung(dSdg, S);
     }
-    if (m.ziele || m.inhalte) {
-      blatt.append(el('details', null, el('summary', { text: 'Qualifikationsziele und Inhalte laut Modulhandbuch' }),
+    if (m.ziele || m.inhalte || m.mhb_sdg) {
+      var textTeile = [m.ziele ? 'Qualifikationsziele' : null, m.inhalte ? 'Inhalte' : null, m.mhb_sdg ? 'SDG' : null].filter(Boolean);
+      var textTitel = textTeile.length > 1 ? textTeile.slice(0, -1).join(', ') + ' und ' + textTeile[textTeile.length - 1] : textTeile[0];
+      blatt.append(el('details', null, el('summary', { text: textTitel + ' laut Modulhandbuch' }),
         m.ziele ? [el('h4', { text: 'Qualifikationsziele' }), el('p', { class: 'klein', text: m.ziele })] : null,
-        m.inhalte ? [el('h4', { text: 'Inhalte' }), el('p', { class: 'klein', text: m.inhalte })] : null));
+        m.inhalte ? [el('h4', { text: 'Inhalte' }), el('p', { class: 'klein', text: m.inhalte })] : null,
+        m.mhb_sdg ? [el('h4', { text: 'Nachhaltigkeit (SDG)' }),
+          el('p', { class: 'klein', text: 'Selbstauskunft im Modulhandbuch; sie geht nicht in die Bewertung ein.' }),
+          el('p', { class: 'klein', text: m.mhb_sdg })] : null));
+      if (!m.ziele && !m.inhalte && m.bewertbarkeit === 'ohne_beschreibung') blatt.append(el('p', { class: 'klein', text: 'Im Modulhandbuch stehen zu diesem Modul weder Qualifikationsziele noch Inhalte. Es gilt deshalb als nicht einstufbar.' }));
     } else if (m.bewertbarkeit === 'ohne_beschreibung') {
       blatt.append(el('p', { class: 'klein', style: 'margin-top:22px', text: 'Im Modulhandbuch stehen zu diesem Modul weder Qualifikationsziele noch Inhalte. Es gilt deshalb als nicht einstufbar.' }));
+    }
+    // Ähnliche Fassungen (Varianten): gleiche Modulnummer oder gleicher Titel mit ähnlichem Text,
+    // aber abweichende Beschreibung; getrennt bewertet, nur zur Orientierung
+    var andere = (m.var ? (VARIANTEN[m.var] || []) : []).filter(function (e) { return e.mid !== m.mid; });
+    if (andere.length) {
+      blatt.append(el('details', null, el('summary', { text: 'Ähnliche Fassungen in anderen Modulhandbüchern (' + andere.length + ')' }),
+        el('p', { class: 'klein', text: 'Gleiche Modulnummer oder gleicher Titel und ähnlicher Text, aber abweichende Beschreibung. Diese Fassungen sind getrennt bewertet; ein Klick öffnet sie.' }),
+        el('ul', { class: 'verwendungen' }, andere.map(function (e) {
+          return el('li', null, el('button', { type: 'button', class: 'textknopf', text: e.name, onclick: function () { oeffneModul(e.i); } }),
+            stufe(e[FB.bezug], 'b', e[FB.u], FB.bezugName),
+            el('span', { class: 'neben', text: e.sgs.map(function (k) { return SG[k].name; }).join('; ') }));
+        }))));
     }
     blatt.hidden = false; blatt.scrollTop = 0;
     titel.focus({ preventScroll: true });
@@ -2141,7 +2275,7 @@ table { border-collapse: collapse; width: 100%; }
   function fuelleSgListe() {
     var q = klein(sgSuche.value).trim();
     sgEintraege = [];
-    if (SG.length > 1 && (!q || 'alle studiengänge'.indexOf(q) >= 0)) sgEintraege.push({ i: -1, name: 'Alle Studiengänge', n: MODULE.length });
+    if (SG.length > 1 && (!q || 'alle studiengänge'.indexOf(q) >= 0)) sgEintraege.push({ i: -1, name: 'Alle Studiengänge', n: zaehlbasis().length });
     SG.forEach(function (s) { if (!q || klein(s.name).indexOf(q) >= 0) sgEintraege.push({ i: s.i, name: s.name, n: s.module.length }); });
     leeren(sgListe);
     if (!sgEintraege.length) { sgListe.append(el('li', { class: 'leer', text: 'Kein Studiengang passt zur Suche.' })); return; }
@@ -2481,10 +2615,12 @@ table { border-collapse: collapse; width: 100%; }
     if (a === 'module' || a === 'anknuepfung' || a === 'vergleich') Z.reiter = a;
     if (s === 'alle' && SG.length > 1) Z.sg = -1;
     else if (s) SG.forEach(function (g) { if (g.id === s) Z.sg = g.i; });
+    Z.zaehlung = h.get('zaehlung') === 'verwendung' ? 'verwendung' : 'modul';
   }
   function schreibeAdresse() {
     if (!adresseSchreiben) return;
-    var anker = '#ansicht=' + Z.reiter + (Z.reiter === 'vergleich' ? '' : '&sg=' + (Z.sg < 0 ? 'alle' : encodeURIComponent(SG[Z.sg].id)));
+    var anker = '#ansicht=' + Z.reiter + (Z.reiter === 'vergleich' ? '' : '&sg=' + (Z.sg < 0 ? 'alle' : encodeURIComponent(SG[Z.sg].id)))
+      + (Z.reiter !== 'vergleich' && Z.sg < 0 && Z.zaehlung === 'verwendung' ? '&zaehlung=verwendung' : '');
     try { if (location.hash !== anker) history.replaceState(null, '', anker); } catch (e) { /* in manchen eingebetteten Vorschauen nicht erlaubt */ }
   }
 
@@ -2492,12 +2628,13 @@ table { border-collapse: collapse; width: 100%; }
     schreibeAdresse();
     var gefiltert = Z.art !== 'alle' || Z.einstufung !== 'alle' || Z.offen !== 'aus';
     $('#filter-zurueck').hidden = !gefiltert;
-    var n = MODULE.filter(inAuswahl).length;
-    $('#filter-status').textContent = n < MODULE.length ? ganz(n) + ' von ' + ganz(MODULE.length) + ' Modulen in der Auswahl' : '';
+    var basis = zaehlbasis(), n = basis.filter(inAuswahl).length;
+    $('#filter-status').textContent = n < basis.length ? ganz(n) + ' von ' + ganz(basis.length) + (Z.zaehlung === 'modul' ? ' Modulen' : ' Verwendungen') + ' in der Auswahl' : '';
     if (Z.reiter === 'vergleich') zeichneVergleich(); else zeichneModulansicht();
   }
   document.querySelectorAll('input[name="art"]').forEach(function (r) { r.addEventListener('change', function () { Z.art = r.value; Z.grenze = 150; zeichne(); }); });
   document.querySelectorAll('input[name="offen"]').forEach(function (r) { r.addEventListener('change', function () { setzeOffen(r.value); }); });
+  document.querySelectorAll('input[name="zaehlung"]').forEach(function (r) { r.addEventListener('change', function () { Z.zaehlung = r.value; Z.grenze = 150; zeichne(); }); });
   $('#einstufung').addEventListener('change', function (ev) { Z.einstufung = ev.target.value; Z.grenze = 150; zeichne(); });
   $('#filter-zurueck').addEventListener('click', function () {
     Z.art = 'alle'; Z.einstufung = 'alle'; Z.offen = 'aus';
@@ -2547,6 +2684,7 @@ table { border-collapse: collapse; width: 100%; }
   // d. h. unter den Schlagworten der anderen Gruppen (Facettenzählung).
   function alleListen() {
     var out = FACHBEREICHE.length > 1 ? [FB_LISTE] : [];
+    if (HAT_MEHRFACH) out.push(RW_LISTE);
     (Z.bereich === 'sdg' ? ['sdg', 'ce'] : ['ce', 'sdg']).forEach(function (b) {
       if (BEREICHE[b]) LISTEN_JE_BEREICH[b].forEach(function (k) { out.push(LISTEN[k]); });
     });
@@ -2626,7 +2764,8 @@ table { border-collapse: collapse; width: 100%; }
     var meta = DATEN.meta || {};
     if (meta.titel) { $('#titel').textContent = meta.titel; document.title = meta.titel; }
     var datum = /^(\d{4})-(\d{2})-(\d{2})/.exec(meta.erstellt || '');
-    $('#stand').textContent = anzahl(SG.length, 'Studiengang', 'Studiengänge') + ', ' + anzahl(MODULE.length, 'Modul', 'Module') + (datum ? ', Stand ' + datum[3] + '.' + datum[2] + '.' + datum[1] : '');
+    $('#stand').textContent = anzahl(SG.length, 'Studiengang', 'Studiengänge') + ', ' + anzahl(EINDEUTIG.length, 'Modul', 'Module')
+      + (HAT_MEHRFACH ? ' (' + anzahl(MODULE.length, 'Verwendung', 'Verwendungen') + ')' : '') + (datum ? ', Stand ' + datum[3] + '.' + datum[2] + '.' + datum[1] : '');
     $('#fuss-text').textContent = 'Die Einstufungen und Anknüpfungsvorschläge wurden mit einem Sprachmodell aus den Texten der Modulhandbücher abgeleitet' + (meta.prompt_version ? ' (Prompt ' + meta.prompt_version + ')' : '') + '. Sie beschreiben, was in den Modulbeschreibungen dokumentiert ist, nicht die tatsächliche Lehre; die Vorschläge sind Anregungen für das Gespräch mit den Lehrenden.';
     $('.kopf-unter').textContent = BEREICHE.ce && BEREICHE.sdg
       ? 'Bezug der Module zu Kreislaufwirtschaft (CE), zur Elektro- und Elektronikindustrie (E&E) und zu den UN-Nachhaltigkeitszielen (SDGs) sowie Vorschläge zur Anknüpfung, abgeleitet aus den Modulhandbüchern'

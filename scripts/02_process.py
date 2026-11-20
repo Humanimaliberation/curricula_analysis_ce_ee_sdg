@@ -24,7 +24,7 @@ from openai import OpenAI
 from pathlib import Path
 
 from _common import (
-    build_llm_request, collect_input_paths, derive_prompt_id, llm_output_exists, llm_output_paths,
+    build_llm_request, chunk_keys, collect_input_paths, derive_prompt_id, llm_output_exists, llm_output_paths,
     long_path, pending_batch_files, read_prompt_file, register_prompt, save_llm_result,
 )
 
@@ -211,7 +211,8 @@ def process_input_file(fp_in: Path, output_dir, model, api_key, base_url,
     messages, expected_count = build_llm_request(fp_in, systemprompt)
 
     raw, usage_line, call_cost = api_call(model, api_key, base_url, messages)
-    parsed_modules = save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out)
+    parsed_modules = save_llm_result(raw, expected_count, filename, fp_out, fp_raw_out,
+                                     expected_keys=chunk_keys(fp_in))
 
     print(f"OK ({len(parsed_modules)} Module analysiert): {filename}")
     print(f"Output saved to: {fp_out}")

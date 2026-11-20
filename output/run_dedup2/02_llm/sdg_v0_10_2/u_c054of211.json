@@ -1,0 +1,256 @@
+[
+    {
+        "modul_id": "m_98a82fe7169c",
+        "modulbezeichnung": "Automatisierungssysteme",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Automatisierung, aber keine Gegenstände eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_893e469492c0",
+        "modulbezeichnung": "Messsysteme und Sensorik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Messsysteme und Sensorik, aber keine Gegenstände eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_fce49462b96f",
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Stromrichterschaltungen und elektrische Energieumwandlung, aber keine SDG-spezifische Energieeffizienz oder Energieversorgung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schaltverhalten von Leistungshalbleitern."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze den Inhaltspunkt um die Betrachtung von Schaltverlusten und Wirkungsgrad bei Leistungshalbleitern; die bestehende Schwerpunktsetzung wird dafür umgewichtet. Energieeffizienz gehört fachlich zur Analyse des Schaltverhaltens in der Leistungselektronik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_60971b7d8e2e",
+        "modulbezeichnung": "Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Projektplanung, Kostenkalkulation und Projektüberwachung werden ohne SDG-spezifische Nachhaltigkeitsaspekte behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_d1ddabe2d746",
+        "modulbezeichnung": "Industriebetriebslehre",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Unternehmensführung, Produktions- und Materialwirtschaft werden behandelt, aber ohne SDG-spezifische Nachhaltigkeitsaspekte.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Produktionswirtschaft, Materialwirtschaft, Absatzwirtschaft."
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Ergänze die Materialwirtschaft um ressourcenschonende Beschaffung und Kreislaufaspekte; die bestehende Schwerpunktsetzung wird dafür umgewichtet. Nachhaltige Beschaffung ist fachlich in der Materialwirtschaft verankert.",
+                "ziele": [
+                    12
+                ],
+                "kompetenzfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_a4a62adffd01",
+        "modulbezeichnung": "Robotik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [
+                "Sicherheit von Robotersystemen"
+            ],
+            "ziele": [
+                8
+            ],
+            "kompetenzfelder": [
+                5
+            ],
+            "begruendung": "Die Sicherheit von Robotersystemen ist eigener Inhaltspunkt, aber in den Qualifikationszielen nicht ausdrücklich verankert; sie bildet nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Sicherheit von Robotersystemen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Kompetenz, den Einsatz von Robotern in der Praxis vorzubereiten und durchzuführen."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Inhalte um Anforderungen an sichere Mensch-Roboter-Arbeitsplätze und erweitere das Qualifikationsziel um die Vorbereitung und Durchführung unter Berücksichtigung des Arbeitsschutzes. Arbeitsschutz ist ein fachlicher Bestandteil der Sicherheit von Robotersystemen.",
+                "ziele": [
+                    8
+                ],
+                "kompetenzfelder": [
+                    5
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_9947c8bf502b",
+        "modulbezeichnung": "Einführung in die Lichttechnik",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Lampen, Leuchten und Wirkungsgrade werden behandelt, aber ein Bezug zu Energieeffizienz oder einem anderen SDG-Gegenstand ist nicht ausdrücklich ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "einfache lichttechnische Planung für den Innenraum und Außenbeleuchtung."
+                ],
+                "andock_qualifikationsziele": [
+                    "Kompetenz, einfache Beleuchtungssysteme mit ganzheitlichem Verständnis des Lichts zu planen, zu messen und zu bewerten."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Planung um Energieeffizienz als Bewertungskriterium und erweitere das Qualifikationsziel um die Planung und Bewertung energieeffizienter Beleuchtungssysteme. Energieeffizienz ist ein fachlicher Planungsmaßstab der Lichttechnik.",
+                "ziele": [
+                    7
+                ],
+                "kompetenzfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_7ef106325c74",
+        "modulbezeichnung": "GUI-Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und grafische Benutzeroberflächen, aber keine Gegenstände eines SDGs.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_184d208d2db8",
+        "modulbezeichnung": "Industrielle Kommunikation",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Industrielle Kommunikation, Netzwerke und Bussysteme werden ohne SDG-spezifische Nachhaltigkeitsaspekte behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    },
+    {
+        "modul_id": "m_0e09959e62b6",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "vollstaendig",
+        "sdg": {
+            "relevante_inhalte": [],
+            "ziele": [],
+            "kompetenzfelder": [],
+            "begruendung": "Das Modul behandelt Fachsprache und Kommunikation; Bildung ist nicht selbst Gegenstand, und SDG-spezifische Themen sind nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "ziele": [],
+                "kompetenzfelder": [],
+                "fachuebergreifend": false
+            }
+        }
+    }
+]

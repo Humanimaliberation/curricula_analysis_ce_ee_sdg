@@ -1,0 +1,355 @@
+[
+    {
+        "modul_id": "m_b3eafa47ce28",
+        "modulbezeichnung": "Industriebetriebslehre/Kostenrechnung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln weder Kreislaufstrategien noch deren Umsetzung; allgemeine Beschaffung und Kostenrechnung begründen keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Betriebswirtschaft, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_782cc64ca30c",
+        "modulbezeichnung": "Instandhaltung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wartung, Instandsetzung und Instandhaltungsstrategien",
+                "Verlängerung der Nutzungsdauer von Produktionsanlagen"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Wartung, Instandsetzung und Nutzungsdauerverlängerung sind in Inhalten und Zielen verankert und bilden den Kern der fachspezifischen Instandhaltung.",
+            "bezug": 4,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Reserveteilbewirtschaftung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Planung von Instandhaltung für Produktionsanlagen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Planung kann um den Einsatz aufgearbeiteter Ersatzteile ergänzt werden; das Qualifikationsziel wird um deren Berücksichtigung erweitert. Ersatzteilbewirtschaftung und Instandhaltungsplanung gehören zum Fachgebiet.",
+                "r_strategien": [
+                    5
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele beziehen sich auf Produktionsanlagen allgemein, nicht spezifisch auf elektrotechnische oder elektronische Produkte oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_dfe49aff1724",
+        "modulbezeichnung": "Konstruieren mit Kunststoffen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Recyclinggerechtes Konstruieren von Kunststoffformteilen"
+            ],
+            "r_strategien": [
+                8
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Recyclinggerechtes Konstruieren ist als Inhalt ausgewiesen, aber nicht als entsprechendes Qualifikationsziel verankert; es bildet nicht den Kern.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "recyclinggerechtes Konstruieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "material- und prozessgerechte Konstruktion abzubilden"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Konstruktion kann zusätzlich auf Recyclingfähigkeit und den Einsatz von Rezyklaten ausgerichtet werden; das Qualifikationsziel wird um diese Kriterien erweitert. Recyclinggerechte Werkstoff- und Bauteilauslegung ist fachlich Teil des Konstruierens mit Kunststoffen.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1,
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kunststoffe und ihre Verarbeitung werden behandelt, jedoch ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_8dc2ffd10000",
+        "modulbezeichnung": "Konstruktionssystematik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktlebenszyklus und Konstruktionsmethoden werden genannt, aber ohne Behandlung einer Kreislaufstrategie in Inhalten oder Zielen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Auswahl- und Bewertungsmethoden"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der Konzeptbewertung können Reparierbarkeit und Recyclingfähigkeit als zusätzliche Kriterien berücksichtigt werden. Diese Kriterien ergänzen die bestehenden Bewertungsmethoden; kreislaufgerechte Produktgestaltung ist Teil der Konstruktionsmethodik.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Konstruktionsmethoden und Produktentwicklung werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a604233e73f8",
+        "modulbezeichnung": "Konstruktionssystematik 2 (Projekt)",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Das konkrete Entwicklungsprojekt ist aufgabenspezifisch; verbindliche CE-Vorgaben für alle Projekte oder Teilnehmenden fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Das Projekt ist aufgabenspezifisch; verbindliche Vorgaben zu E&E-Produkten oder -Prozessen für alle Projekte fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_925794fcd201",
+        "modulbezeichnung": "Konstruktives Gestalten",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Gestaltungsrichtlinien und Konstruktion werden behandelt, aber Reparierbarkeit, Wiederverwendung oder Recycling nicht als Lerngegenstand ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Gestaltungsrichtlinien (anforderungsgerechtes Gestalten): beanspruchungsgerecht, funktionsgerecht, fertigungsgerecht, montagegerecht"
+                ],
+                "andock_qualifikationsziele": [
+                    "einen Entwurf grundsätzlich unter Beachtung von Grundregeln der Konstruktion"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Gestaltungsrichtlinien können um demontage- und reparaturgerechte Gestaltung ergänzt werden; das Qualifikationsziel wird um diese Kriterien erweitert. Reparatur- und demontagegerechte Auslegung gehören fachlich zur Produktgestaltung.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine Gestaltungs- und Konstruktionskompetenzen werden behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_aaabc31bd095",
+        "modulbezeichnung": "Kostenmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Kostenrechnung, Wirtschaftlichkeitskontrollen und Unternehmensentscheidungen werden behandelt, aber ohne Bezug zu Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Kostenmanagement wird branchenübergreifend behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fe1b3e78fc80",
+        "modulbezeichnung": "Lean und Change Management",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lean-Methoden und Optimierungspotenziale werden behandelt, aber ohne Bezug zu einer R-Strategie; Lean-Prozessoptimierung allein begründet keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Lean- und Change-Management werden allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f1481c469dd3",
+        "modulbezeichnung": "Marketing",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Marketingpolitiken und -strategien sind branchenübergreifend beschrieben; zirkuläre Angebote oder Geschäftsmodelle werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Marketingpolitiken"
+                ],
+                "andock_qualifikationsziele": [
+                    "welche Möglichkeiten (Absatzpolitiken) ein Unternehmen hat"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Marketingpolitiken können um die Vermarktung von Reparatur- und Aufbereitungsangeboten ergänzt werden; das Qualifikationsziel wird um deren Absatzpotenzial erweitert. Die Vermarktung solcher Angebote ist Bestandteil des Marketings.",
+                "r_strategien": [
+                    4,
+                    5
+                ],
+                "handlungsfelder": [
+                    4
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Industriegütermarketing wird allgemein behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten oder Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_de1b530b71c3",
+        "modulbezeichnung": "Maschinenelemente 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Gestaltung und Berechnung von Maschinenelementen werden behandelt, aber ohne ausgewiesene Kreislaufstrategie oder Kreislaufkriterium.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Schraubenverbindungen: Gestaltung und Berechnung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Schraubenverbindungen grafisch oder nach DIN auszulegen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Auslegung von Schraubenverbindungen kann zusätzlich die Demontage zur Reparatur berücksichtigen; das Qualifikationsziel wird um dieses Kriterium erweitert. Demontierbare Verbindungen sind ein fachlicher Aspekt der Konstruktion.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Allgemeine Maschinenelemente und Verbindungsauslegungen werden behandelt, ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

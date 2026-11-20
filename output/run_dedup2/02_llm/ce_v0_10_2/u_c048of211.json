@@ -1,0 +1,388 @@
+[
+    {
+        "modul_id": "m_45000368adb6",
+        "modulbezeichnung": "Signale und Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln weder Kreislaufstrategien noch Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine Signale und Systeme, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1a9031cb04fc",
+        "modulbezeichnung": "Technisches Englisch",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Ziele nennen technische Produkte und Produktionsprozesse allgemein; ein Bezug zu Kreislaufstrategien fehlt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Ziele beziehen sich allgemein auf technische Produkte und Prozesse, nicht ausdrücklich auf die E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ab62385910e0",
+        "modulbezeichnung": "Advanced Control Systems",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Regelungsverfahren, ohne Kreislaufstrategien oder Energieeffizienz zu nennen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Regelungssysteme werden allgemein behandelt; ein Bezug zu E&E-Produkten, Komponenten oder Prozessen ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a094b4fe1d76",
+        "modulbezeichnung": "Elektrische Antriebe 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Antriebsregelung und Auslegung sind behandelt, aber Materialeinsatz, Lebensdauer und Energieeffizienz nicht ausdrücklich.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Anwendung numerischer Berechnungsverfahren bei Design und Berechnung elektrischer Antriebssysteme"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der numerischen Auslegung elektrischer Antriebssysteme Energiebedarf und Wirkungsgrad als Auslegungskriterien einbeziehen. Das gehört fachlich zur Antriebsauslegung und ergänzt den bestehenden Inhalt.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Maschinen und Antriebssysteme",
+                "Drehzahlregelung elektrischer Antriebe",
+                "Design und Berechnung elektrischer Antriebssysteme"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebssysteme sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d598b5e7742b",
+        "modulbezeichnung": "Elektronische Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "ROHs wird erwähnt, aber Materialkreisläufe oder eine andere Kreislaufstrategie werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Systems Engineering am Beispiel elektronischer Geräte",
+                "Produktion elektronischer Systeme",
+                "Leiterplattentechnologien und Leiterplattendesign",
+                "elektronische Komponenten und Grundschaltungen"
+            ],
+            "fachgebiete": [
+                3,
+                11
+            ],
+            "begruendung": "Entwurf, Leiterplattentechnologien und Produktion elektronischer Systeme stehen in Inhalten und Zielen und prägen das Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f0c34461068d",
+        "modulbezeichnung": "LED in Connected Lighting Anwendungen",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "LED-Leuchten: Lichtausbeute",
+                "LED-Leuchten: Lebensdauer"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Lichtausbeute ist als Inhalt genannt; die Ziele verankern eine allgemeine Systembewertung, aber keine Bewertung der Energieeffizienz ausdrücklich.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "LED-Leuchten: Lichtausbeute, Farbqualität, Lebensdauer"
+                ],
+                "andock_qualifikationsziele": [
+                    "verschiedene Systeme vergleichen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Bewertung und den Vergleich von LED-Leuchten ausdrücklich um Lichtausbeute als Energieeffizienzkriterium erweitern. Das ist ein fachüblicher Maßstab der LED-Leuchtenauslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "LED-Halbleiter und elektrische Eigenschaften",
+                "LED-Module und Leiterplattentechnologien",
+                "Leistungselektronikkonzepte und LED-Ansteuerung",
+                "Bussysteme und Vernetzung von Leuchten"
+            ],
+            "fachgebiete": [
+                2,
+                3,
+                4,
+                7,
+                9,
+                11
+            ],
+            "begruendung": "LED-Halbleiter, Module, Ansteuerung und Lichttechnik sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a61cbda402c1",
+        "modulbezeichnung": "Regenerative Energiesysteme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Nutzung erneuerbarer Energiequellen ist behandelt; eine Senkung des Energiebedarfs oder eine Kreislaufstrategie nicht.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Regenerative Energiequellen und ihre technische Nutzung",
+                "Energieversorgungssysteme und deren technische Umsetzung"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Erneuerbare Energien und ihre technische Nutzung in Energieversorgungssystemen sind Inhalt und Ziel des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0609d4a5bb2a",
+        "modulbezeichnung": "Elektrische Gebäudeausrüstung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Planung und Berechnung elektrischer Gebäudeanlagen sind beschrieben, aber Energieeffizienz als Ziel oder Kriterium nicht.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Planung und Berechnung von Niederspanungselektroanlagen im Gebäude"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Bei der Planung und Berechnung elektrischer Gebäudeanlagen Energieverluste als Auslegungskriterium einbeziehen. Die energieeffiziente Auslegung elektrischer Netze gehört fachlich zur Anlagenplanung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Netze und Anlagen in Gebäuden",
+                "Dimensionierung von Leitern und Schutzeinrichtungen",
+                "Aufbau von Schaltanlagen und Verteilern",
+                "Planung elektrotechnischer Anlagen mit BIM"
+            ],
+            "fachgebiete": [
+                1,
+                5,
+                8
+            ],
+            "begruendung": "Elektrische Gebäudeanlagen, Netze, Schutztechnik und Prüfungen sind in Inhalten und Zielen verankert und prägen das Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_75842eda1799",
+        "modulbezeichnung": "Gebäudeautomation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz eines Gebäudes optimieren",
+                "Anlage bedarfsgerecht und energieeffizient steuern"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffiziente Gebäudeautomation ist in den Zielen verankert, aber in den Inhalten nicht ausdrücklich als eigener Aspekt ausgeführt.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Metering"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den Inhalt „Metering“ um die Nutzung von Verbrauchsdaten zur Optimierung des Energiebedarfs ergänzen. Energieeffiziente Regelung und Messung sind fachlich Teil der Gebäudeautomation.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gebäudeautomatisierungssysteme und Automationspyramide",
+                "Sensoren, Aktoren und Regler",
+                "SPS und Kommunikationssysteme",
+                "BACnet, KNX, DALI und DMX"
+            ],
+            "fachgebiete": [
+                6,
+                7,
+                8
+            ],
+            "begruendung": "Automatisierung, Sensorik, Aktorik und Kommunikationssysteme sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1e5f4002bfce",
+        "modulbezeichnung": "Gebäudesystemtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Energieautarke Systeme werden genannt, aber keine Senkung des Energiebedarfs oder andere Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kommunikationssysteme und Bussysteme im Gebäude",
+                "Drahtgebundene und drahtlose Kommunikation",
+                "Aufbau von Busteilnehmern und Funkknoten",
+                "Systeme planen, in Betrieb nehmen und Fehler beheben"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Kommunikationssysteme und ihre Komponenten werden in Inhalten und Zielen behandelt und bestimmen die Ausrichtung des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

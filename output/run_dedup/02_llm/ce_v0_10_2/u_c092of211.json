@@ -1,0 +1,369 @@
+[
+    {
+        "modul_id": "m_0fb538934899",
+        "modulbezeichnung": "Kunststofftechnologie 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Kunststoffverarbeitung und Eigenschaften, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Kunststoffe und deren Verarbeitung ohne Bezug zu elektrotechnischen oder elektronischen Produkten.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ab09f3ee263d",
+        "modulbezeichnung": "Kunststofftechnologie 2",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [
+                "Recycling von Duroplasten: direktes Recycling, chemische Aufbereitung, Mahlen",
+                "Entwicklungsbeispiele und Anwendungen aus Elektrotechnik"
+            ],
+            "r_strategien": [
+                8
+            ],
+            "handlungsfelder": [
+                7
+            ],
+            "begruendung": "Duroplast-Recycling ist ein eigener Inhaltspunkt, aber nicht ausdrücklich in den Qualifikationszielen verankert. Die Qualifikationszielbeschreibung ist teilweise unklar.",
+            "bezug": 2,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Recycling von Duroplasten: direktes Recycling, chemische Aufbereitung, Mahlen"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Den bestehenden Recyclinginhalt um Kriterien für die Auswahl zwischen direktem und chemischem Recycling sowie die Qualität der zurückgewonnenen Formmassen ergänzen; andere Aspekte des Inhaltspunkts werden dafür umgewichtet. Recycling und Aufbereitung gehören fachlich zum Kanon der Duroplasttechnologie.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    7
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Entwicklungsbeispiele und Anwendungen aus Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Elektrotechnik wird als eines von mehreren Anwendungsbeispielen genannt; eigene E&E-Kompetenzen sind nicht ausgewiesen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_305cd0349011",
+        "modulbezeichnung": "Rheologie der Kunststoffe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Fließverhalten und rechnerische Auslegung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele beziehen sich auf Kunststoffschmelzen und deren Verarbeitung, nicht auf E&E-Produkte oder -Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ab4389db707b",
+        "modulbezeichnung": "Technologie der Werkzeuge",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wartungspläne",
+                "Kompetenzen für führende Aufgaben in der Werkzeugwartung"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6
+            ],
+            "begruendung": "Wartung ist in den Inhalten und als angestrebte Kompetenz verankert. Sie ist ein Teilbereich eines Moduls mit breiterem Werkzeugtechnik-Schwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Absicherung der Produktion: Überwachungsmechanismen, Sensorik, Werkzeugbegleitheft, Wartungspläne"
+                ],
+                "andock_qualifikationsziele": [
+                    "Kompetenzen für führende Aufgaben in der Werkzeugkonstruktion, Werkzeugerstellung und Werkzeugwartung"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Wartungsplanung um vorbeugende Instandhaltung zur Verlängerung der Werkzeuglebensdauer ergänzen. Das Qualifikationsziel wird um die Berücksichtigung dieses Kriteriums erweitert; dafür werden Aspekte des Inhaltspunkts umgewichtet. Werkzeugwartung und vorbeugende Instandhaltung gehören fachlich zur Werkzeugtechnik.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    6
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Werkzeuge für Kunststoffverarbeitungsverfahren, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_952b4e023fd3",
+        "modulbezeichnung": "Verarbeitung von Elastomeren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Elastomere, Werkstoffauswahl und Verarbeitung, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Elastomerbauteile und hybride Werkstoffe ohne spezifischen E&E-Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_809606a2bff9",
+        "modulbezeichnung": "Betriebsfestigkeit",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Lebensdauerberechnung ist Gegenstand, aber eine Verlängerung der Produktlebensdauer als Kreislaufstrategie wird nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Betriebsfestigkeit von Maschinenbauteilen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_bcdf68e16a8f",
+        "modulbezeichnung": "FEM",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln die FEM-Methode und Analyse von Bauteilen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Der industrielle Einsatz der FEM wird allgemein genannt, aber nicht auf E&E-Produkte, Komponenten oder Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e4b7fc1a8743",
+        "modulbezeichnung": "Getriebelehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgradbestimmung",
+                "Getriebe bezüglich Übersetzung und Wirkungsgrad analysieren und konzipieren"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Wirkungsgradbestimmung ist Inhalt und Teil der Analyse- und Konzeptionskompetenz. Energieeffizienz ist ein Teilaspekt, nicht der Kern des Getriebelehre-Moduls.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Übersetzung, Drehmoment, Leistungsfluss; Wirkungsgradbestimmung"
+                ],
+                "andock_qualifikationsziele": [
+                    "bezüglich Übersetzung und Wirkungsgrad analysieren und konzipieren"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Getriebekonzeption um die Bewertung von Verlusten und energieeffizienten Auslegungsentscheidungen ergänzen. Das Qualifikationsziel wird um dieses Kriterium erweitert; dafür werden Aspekte des Inhaltspunkts umgewichtet. Wirkungsgrad und Verluste gehören fachlich zur Getriebeauslegung.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Getriebe und Stufenautomaten werden behandelt, ohne einen Bezug zu elektrotechnischen oder elektronischen Produkten herzustellen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_800cfe3a4872",
+        "modulbezeichnung": "Konstruktionsmethodik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "instandhaltungsgerechtes Konstruieren",
+                "Leitregeln zum methodischen Entwickeln anwenden"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Instandhaltungsgerechtes Konstruieren ist als Entwicklungsleitregel aufgeführt und durch das Anwendungsziel verankert. Es ist Teil einer breiteren Konstruktionsmethodik.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "instandhaltungsgerechtes Konstruieren"
+                ],
+                "andock_qualifikationsziele": [
+                    "wenden Leitregeln zum methodischen Entwickeln an"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Leitregel um die Berücksichtigung von Wartungs- und Reparaturzugänglichkeit ergänzen. Das Qualifikationsziel wird um dieses Gestaltungskriterium erweitert; dafür werden Aspekte des Inhaltspunkts umgewichtet. Instandhaltungsgerechte Konstruktion gehört fachlich zur Produktentwicklung.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Produktentwicklung und Konstruktionsmethoden werden allgemein behandelt, ohne E&E-spezifischen Bezug.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_2ad125fde85a",
+        "modulbezeichnung": "Leichtbaukonstruktion",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "instandhaltungsgerechtes Gestalten",
+                "recyclinggerechtes Gestalten",
+                "Gestaltungsregeln an konkreten Fallbeispielen anwenden"
+            ],
+            "r_strategien": [
+                4,
+                8
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Instandhaltungs- und recyclinggerechtes Gestalten sind Inhalte und durch das Anwendungsziel verankert. Sie sind Gestaltungsregeln innerhalb eines breiteren Moduls zur Leichtbaukonstruktion.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "recyclinggerechtes Gestalten"
+                ],
+                "andock_qualifikationsziele": [
+                    "diese an verschiedenen konkreten Fallbeispielen anwenden gelernt"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Anwendung der Gestaltungsregel um die Bewertung der Recyclingfähigkeit ergänzen. Das Qualifikationsziel wird um dieses Kriterium erweitert; dafür werden Aspekte des Inhaltspunkts umgewichtet. Recyclinggerechte Gestaltung ist ein fachlicher Bestandteil der Produktkonstruktion.",
+                "r_strategien": [
+                    8
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln Gestaltungsregeln für Maschinenbauprodukte ohne spezifischen Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

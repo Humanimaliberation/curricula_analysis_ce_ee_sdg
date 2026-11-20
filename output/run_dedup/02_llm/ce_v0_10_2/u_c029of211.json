@@ -1,0 +1,315 @@
+[
+    {
+        "modul_id": "m_1742d478cdf0",
+        "modulbezeichnung": "Werkstoffkunde",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verwendung unterschiedlicher Werkstoffe unter Nachhaltigkeitsaspekten (energetisch, stofflich, CO2-Fußabdruck)"
+            ],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Nachhaltigkeitsbewertung der Werkstoffverwendung ist in den Qualifikationszielen genannt, aber keiner R-Strategie eindeutig zugeordnet; in den Inhalten fehlt dieser Bezug.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kunststoffe: Aufbau, Eigenschaften, Formgebungsverfahren, Sorten und Anwendungen, Faserverbundwerkstoffe"
+                ],
+                "andock_qualifikationsziele": [
+                    "Die Studierenden können die Verwendung unterschiedlicher Werkstoffe unter Nachhaltigkeitsaspekten"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Die Werkstoffbetrachtung um Sekundärrohstoffanteil und Recyclingfähigkeit ergänzen und dafür andere Aspekte des Inhaltspunkts umgewichten. Das Qualifikationsziel wird um diese Kriterien erweitert; Werkstoffzusammensetzung, Eigenschaften und Verwertung sind fachliche Auswahlkriterien der Werkstoffkunde.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Werkstoffe werden allgemein behandelt; ein Bezug zu elektrotechnischen oder elektronischen Produkten, Komponenten oder Prozessen ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_1071520f4f76",
+        "modulbezeichnung": "Werkzeugmaschinen der spanenden Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkzeugmaschinenaufbau, Belastungen und Steuerung werden behandelt, aber keine Kreislaufstrategie oder Energieeffizienz als Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Steuerung von Werkzeugmaschinen"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Die Steuerung von Werkzeugmaschinen ist als Inhaltspunkt ausgewiesen, in den Qualifikationszielen aber nicht ausdrücklich verankert; weitere E&E-Aspekte sind nicht zentral.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_750374ff6ca7",
+        "modulbezeichnung": "Werkzeugmaschinen der spanlosen Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Aufbau und Auslegung von Umformmaschinen werden behandelt, jedoch keine Kreislaufstrategie oder Energieeffizienz als Lerngegenstand.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Antriebe (Motoren u. Getriebe)"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Motoren werden als Teil der Antriebe in den Inhalten genannt, aber nicht als eigener Kompetenzbereich in den Qualifikationszielen verankert.",
+            "bezug": 2,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f873f1a2e87b",
+        "modulbezeichnung": "Agiles Projektmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Agiles Projektmanagement, SCRUM und Total Cost of Ownership werden behandelt, ohne Bezug zu Kreislaufstrategien oder Ressourceneinsatz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Projektmanagement und SCRUM sind branchenübergreifend beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_17968570c2d8",
+        "modulbezeichnung": "Angewandte IT im Tourismus",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "IT-Anwendungen und Technologien im Tourismus werden behandelt, aber nicht im Zusammenhang mit Kreislaufstrategien oder Energieeffizienz.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die IT-Systeme und Anwendungen beziehen sich auf den Tourismus, nicht auf elektrotechnische oder elektronische Produkte, Komponenten oder Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b9ebc55e48cb",
+        "modulbezeichnung": "Arbeitsrecht",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte und Ziele behandeln Arbeitsrecht und betriebliche Fragestellungen ohne Bezug zu Kreislaufstrategien oder deren Regulierung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Arbeitsrechtliche Themen werden allgemein behandelt; ein Bezug zur Elektro- und Elektronikindustrie ist nicht ausgewiesen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9e1567baffec",
+        "modulbezeichnung": "Beschaffungsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Beschaffungsziele, Lieferantenmanagement und internationale Beschaffung sind behandelt, ohne zirkuläre Beschaffung oder Ressourcenkriterien auszuweisen.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Im produzierenden Gewerbe haben extern bezogene Güter und Dienstleistungen einen Anteil am Bruttoproduktionswert"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Beschaffung im produzierenden Gewerbe und Lieferantenmanagement werden angesprochen, jedoch ohne spezifischen Bezug zur E&E-Industrie oder deren Produkten und Prozessen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fc46ecf53ed2",
+        "modulbezeichnung": "Betriebliche Steuerlehre",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Steuerarten und ihr Einfluss auf unternehmerische Entscheidungen werden behandelt, ohne Bezug zu Kreislaufstrategien oder deren Regulierung.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Steuerliche Gestaltung und betriebliche Entscheidungen sind branchenübergreifend beschrieben; ein E&E-Bezug ist nicht dokumentiert.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_bb916e913113",
+        "modulbezeichnung": "Business Simulation",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Simulationsmethoden und Unternehmensprobleme werden allgemein behandelt; Kreislaufstrategien oder deren Bewertung sind nicht genannt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Simulationsmethoden und Problemstellungen sind branchenübergreifend beschrieben; ein Bezug zu E&E-Produkten oder -Prozessen fehlt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fa4b8d3b4245",
+        "modulbezeichnung": "Business Skills - mit Schlüsselqualifikationen erfolgreich im Studium und Beruf",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die verbindlichen Schlüsselkompetenzthemen und Qualifikationsziele nennen keine Kreislaufstrategie; wechselnde Sondergebiete bleiben unberücksichtigt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die verbindlichen Schlüsselkompetenzthemen und Qualifikationsziele weisen keinen E&E-Bezug auf; wechselnde Sondergebiete bleiben unberücksichtigt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]

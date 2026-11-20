@@ -1,0 +1,320 @@
+[
+    {
+        "modul_id": "m_e72a215982f3",
+        "modulbezeichnung": "Machine Learning-Grundlagen für Agrarwirtschaft mit R Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Machine Learning und Anwendungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Inhalte und Ziele behandeln allgemeine KI-Anwendungen ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ec9a36aa2132",
+        "modulbezeichnung": "Material- und Bauteileigenschaften der additiven Fertigung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Materialien und additive Fertigung werden behandelt, aber weder Materialkreisläufe noch eine andere CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die beschriebenen Werkstoffe und Fertigungsverfahren sind nicht spezifisch auf E&E-Produkte oder -Prozesse bezogen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_dc24aece1d26",
+        "modulbezeichnung": "Neuronale Netze und Deep Learning",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln neuronale Netze und ihre Anwendungen, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Neuronale Netze und Frameworks werden allgemein behandelt, ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c2509fce29bd",
+        "modulbezeichnung": "Produkt- und Innovationsmanagement",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Produktstrategien und Produktlebenszyklus werden genannt, aber nicht mit einer CE-Strategie verknüpft.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Produktstrategien"
+                ],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": 2,
+                "vorschlag": "Produktstrategien um Kriterien wie Langlebigkeit und Reparierbarkeit ergänzen; dafür den bestehenden Inhaltspunkt umgewichten. Solche Kriterien gehören zur fachlichen Praxis der Produktstrategie und Produktlebenszyklusverantwortung.",
+                "r_strategien": [
+                    4
+                ],
+                "handlungsfelder": [
+                    2,
+                    9
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Produktmanagement und Innovation werden ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_29d7c443721b",
+        "modulbezeichnung": "Prognosemodelle Pflanzenschutz &Agrarmeteorologie",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Kennzahlen für den Betriebsmitteleinsatz, Ertrag, Qualität, Energiewirkungsgrad und Umweltbeanspruchung",
+                "Kenntnisse über agrarmeteorologische Grunddaten der nachhaltigen Pflanzenproduktion"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Der Energiewirkungsgrad und nachhaltige Pflanzenproduktion klingen in den Inhalten bzw. Zielen an; eine CE-Strategie wird nicht als Kompetenz ausgeführt.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Sensorik und Managementsoftware beziehen sich auf Pflanzenproduktion, nicht auf E&E-Produkte oder deren industrielle Prozesse.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_15145d1c4974",
+        "modulbezeichnung": "Smart Livestock Farming",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Smart Farming und Tierwohl werden behandelt, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Möglichkeiten und Smart-Farming-Anwendungen werden allgemein genannt, ohne E&E-Fachkompetenzen zu verankern.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_b71ea87853df",
+        "modulbezeichnung": "Smarte Produktionsautomatisierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Automatisierung und Produktionsoptimierung werden behandelt, aber keine CE-Strategie oder Senkung des Materialeinsatzes.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Autonome Produktionssteuerung durch Kameraeinsatz",
+                "Funktion und Auswertungsmöglichkeiten von Industriekameras",
+                "Vernetzung von Produktionseinheiten und Einsatz selbstregelnder cyber-physischer Systeme",
+                "Kollaborierende Roboter im Umfeld einer intelligenten Produktionsautomatisierung",
+                "Steuerung und Optimierung von intelligenten Automatisierungssystemen"
+            ],
+            "fachgebiete": [
+                6,
+                8,
+                12
+            ],
+            "begruendung": "Kameras, vernetzte Systeme und Automatisierung werden in Inhalten und Zielen behandelt und prägen das Modul; der Bezug ist technisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_caa23008d677",
+        "modulbezeichnung": "Strategie und Führung im Zeitalter künstlicher Intelligenz",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Effizienz, Verantwortung und digitale Geschäftsmodelle werden behandelt, aber nicht im Sinne einer CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "KI, Geschäftsmodelle und Organisationen werden ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen behandelt.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_756039791520",
+        "modulbezeichnung": "Systems Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Umweltmanagement und Umweltschutz werden allgemein genannt, ohne Bezug zu einer R-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "integriertes Systemdesign mechanischer, elektronischer und Software-Systeme",
+                "Modellierung komplexer Systeme mit SysML",
+                "Ein Cyber-Physical-System wird als Beispiel verwendet"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Elektronische Systeme und ein Cyber-Physical-System sind in Inhalten und Zielen verankert; sie sind Teil, nicht Kern, des fachübergreifenden Systems Engineering.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e32eb5a3f3d6",
+        "modulbezeichnung": "Usability Engineering",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Gebrauchstauglichkeit und Nachbesserungen werden behandelt, aber nicht als Reparatur oder andere CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Usability von Systemen wird allgemein behandelt, ohne Bezug zu E&E-Produkten, -Komponenten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    }
+]
