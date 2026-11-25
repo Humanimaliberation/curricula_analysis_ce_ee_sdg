@@ -198,6 +198,12 @@ def parse_args() -> argparse.Namespace:
              "(forwarded as --mit-personen; default: omitted).",
     )
     parser.add_argument(
+        "--dashboard-merge-variants", action="store_true",
+        help="Step 4 only: start the dashboard with variants merged (similar versions of a module count as "
+             "one module, shown with the most frequent version; switchable in the dashboard; forwarded as "
+             "--varianten-zusammen; default: separate).",
+    )
+    parser.add_argument(
         "--dashboard-without-prompts", action="store_true",
         help="Step 4 only: don't embed the prompts (file name, SHA-256, text) in the dashboard "
              "footer (forwarded as --ohne-prompts; default: embedded).",
@@ -503,6 +509,8 @@ def main():
             cmd += ["--mit-personen"]
         if args.dashboard_without_prompts:
             cmd += ["--ohne-prompts"]
+        if args.dashboard_merge_variants:
+            cmd += ["--varianten-zusammen"]
         _run(cmd, args.dry_run)
         print()
 

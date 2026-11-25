@@ -177,6 +177,22 @@ beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Adm
   `dashboard.html#ansicht=module&sg=cid_1029&sg=cid_1031` (außerdem `sg=alle`, `sg=keine`); ältere Links
   mit einem `sg` gelten weiter. Der Studiengangsvergleich zeigt unverändert alle Studiengänge.
 
+**Varianten im Dashboard (Umschalter „Varianten: getrennt | zusammen“)**:
+
+- Varianten sind ähnliche, nicht gleiche Fassungen eines Moduls in verschiedenen Modulhandbüchern (gleiche
+  HIS-Modulnummer oder gleicher Titel mit ähnlichem Text; Feld `variante` aus Schritt 3). Sie sind getrennt
+  bewertet. Keine Änderung an den Schritten 1–3 nötig.
+- „getrennt“ (Standard): jede Fassung ist ein eigenes Modul, im Modulblatt unter „Ähnliche Fassungen“.
+- „zusammen“: unter „je Modul“ zählt jede Variantengruppe als ein Modul. Text und Bewertung stammen von der
+  häufigsten Fassung in den gewählten Studiengängen (Zahl der Verwendungen); bei Gleichstand alphanumerisch
+  nach Modulname, dann nach dem ersten Studiengang der Fassung, zuletzt nach `inhalt_id`. Reichweite und
+  „Verwendet in …“ umfassen alle Fassungen; abweichende Fassungen sind dort mit `*` und ihrer eigenen Stufe
+  gekennzeichnet. „je Verwendung“ und die Ansicht eines einzelnen Studiengangs behalten die Bewertung jeder
+  Verwendung.
+- Startzustand: `04_dashboard.py --varianten-zusammen` bzw. `run.py --dashboard-merge-variants`; in der
+  Adresse `&varianten=zusammen|getrennt` (nur wenn vom Startzustand abweichend). Die Konsole nennt die Zahl
+  der Gruppen (Auswahl 19.11.2026 mit `--dedup`: 149 Gruppen mit 337 Einheiten, 2.042 statt 2.230 Module).
+
 # Sonstiges
 
 ##########
@@ -353,6 +369,12 @@ Parameter:
 # Changelog
 
 ###########
+
+[25.11.26] Dashboard: Varianten (ähnliche Fassungen eines Moduls) lassen sich zusammenfassen: Umschalter
+„Varianten: getrennt | zusammen“, je Variantengruppe ein Modul mit Text und Bewertung der häufigsten Fassung
+(Gleichstand: alphanumerisch), im Modulblatt alle Fassungen unter „Verwendet in …“ mit `*`. Startzustand mit
+`04_dashboard.py --varianten-zusammen` bzw. `run.py --dashboard-merge-variants`. `04_dashboard.py` v0.14.
+Siehe „Varianten im Dashboard“ unter Workflow.
 
 [25.11.26] Dashboard: Studiengänge lassen sich einzeln an- und abwählen (Mehrfachauswahl mit Kästchen,
 Strg/⌘+Klick, Trefferzeile für alle Suchtreffer, Merkzettel unter dem Auswahlknopf), statt nur einer oder

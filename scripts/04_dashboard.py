@@ -63,6 +63,18 @@ Bewertungen und Texte stehen je Inhalt nur einmal im HTML (DATEN.inhalte). Weich
 Bewertungen derselben Kennung voneinander ab (Lauf ohne --dedup), bleiben sie je Verwendung
 erhalten und sind im Modulblatt gekennzeichnet; die Konsole nennt ihre Zahl.
 
+Varianten:
+
+Varianten sind ähnliche, nicht gleiche Fassungen eines Moduls (gleiche HIS-Modulnummer oder
+gleicher Titel mit ähnlichem Text; Gruppe `variante` aus dem Modulindex von 03_postprocess.py,
+im Dashboard `var`). Sie sind getrennt bewertet. Der Umschalter "Varianten: getrennt |
+zusammen" im Dashboard zählt sie unter "je Modul" als ein Modul: Text und Bewertung stammen
+von der häufigsten Fassung der betrachteten Studiengänge (Zahl der Verwendungen; bei
+Gleichstand alphanumerisch nach Modulname, dann nach dem ersten Studiengang der Fassung, dann
+nach Kennung), Reichweite und Modulblatt umfassen alle Fassungen, abweichende Fassungen sind
+dort mit * gekennzeichnet. Die Verwendungen behalten ihre eigene Bewertung. Den Startzustand
+legt --varianten-zusammen fest (Standard: getrennt); die Konsole nennt die Zahl der Gruppen.
+
 Visualisierungen im Dashboard:
 
 A) Module (ein, mehrere oder alle Studiengänge; Mehrfachauswahl in der Studiengangswahl):
@@ -182,6 +194,10 @@ Benötigt nur die Python-Standardbibliothek.
 # `fb_kurz` (einheitliches Fachbereichskürzel aus FACHBEREICH_KUERZEL) und `name_basis` (Name ohne
 # Zusatz). Gleichnamige Studiengänge heißen jetzt "<Name> (<Kürzel>, CID <n>)" statt
 # "<Name> (cid_<n>)" (_eindeutige_namen); die Konsole nennt die Kürzel und meldet Fachbereiche ohne.
+#
+# 25.11.26: (Claude) v0.14 - Varianten zusammenfassen: Umschalter "Varianten: getrennt | zusammen" in der
+# Vorlage (je Variantengruppe ein Modul mit Text und Bewertung der häufigsten Fassung), Startzustand mit
+# --varianten-zusammen (meta.varianten). verdichte() zählt die Variantengruppen für die Konsole.
 
 
 import os
@@ -1155,12 +1171,22 @@ def verdichte(module):
             verwendungen.append(dict(e, abw=True) if e["mid"] in abweichend else dict(e))
 
     mehrfach = {mid: liste for mid, liste in gruppen.items() if len({e["sg"] for e in liste}) > 1}
+    # Variantengruppen mit mindestens zwei Fassungen in den eingelesenen Dateien (wie im Dashboard)
+    fassungen = {}
+    for mid, liste in gruppen.items():
+        var = liste[0].get("var")
+        if var:
+            fassungen.setdefault(var, set()).add(mid)
+    varianten = [ids for ids in fassungen.values() if len(ids) > 1]
     kennzahlen = {
         "verwendungen": len(module),
         "module": len(gruppen),
         "mehrfach": len(mehrfach),
         "verwendungen_mehrfach": sum(len(l) for l in mehrfach.values()),
         "abweichend": len(abweichend),
+        "variantengruppen": len(varianten),
+        "module_in_varianten": sum(len(ids) for ids in varianten),
+        "module_varianten_zusammen": len(gruppen) - sum(len(ids) for ids in varianten) + len(varianten),
     }
     return verwendungen, inhalte, kennzahlen
 
@@ -1189,7 +1215,8 @@ def _einbetten(vorlage, daten, titel):
 
 
 def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=DATEI_VORLAGE,
-                    titel=TITEL, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False, inhalte=None):
+                    titel=TITEL, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False, inhalte=None,
+                    varianten_zusammen=False):
     """
     Exportiert das Dashboard als eine einzelne, eigenständige HTML-Datei
     nach dir_output, die direkt im Browser lauffähig ist.
@@ -1205,7 +1232,8 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=D
 
     daten = {
         "meta": {"titel": titel, "erstellt": date.today().isoformat(), "prompt_version": prompt_version,
-                 "bereiche": bereiche, "schema": "v0.7", "prompts": prompts or [], "mit_personen": mit_personen},
+                 "bereiche": bereiche, "schema": "v0.7", "prompts": prompts or [], "mit_personen": mit_personen,
+                 "varianten": "zusammen" if varianten_zusammen else "getrennt"},
         "studiengaenge": studiengaenge,
         "module": module,
         "inhalte": inhalte or {},
@@ -1267,6 +1295,10 @@ def _parse_args():
     parser.add_argument("--prompt-dateien", nargs="+", default=[], metavar="DATEI",
                         help="Prompt-Dateien zusätzlich aufnehmen, z.B. für Läufe ohne _prompts.json "
                              "(Tag aus prompt_<tag>.md, sonst der Dateiname)")
+    parser.add_argument("--varianten-zusammen", action="store_true",
+                        help="Dashboard startet mit zusammengefassten Varianten (ähnliche Fassungen eines Moduls "
+                             "zählen als ein Modul, Text und Bewertung der häufigsten Fassung); im Dashboard "
+                             "umschaltbar. Standard: getrennt")
     parser.add_argument("--leere-module-behalten", action="store_true",
                         help="Module ohne Beschreibung mit ihren Einstufungen (meist 0) in den Kennzahlen belassen")
     parser.set_defaults(ohne_personen=True)
@@ -1318,6 +1350,10 @@ if __name__ == "__main__":
     verwendungen, inhalte, kz = verdichte(module)
     print(f"\nEindeutige Module: {kz['module']} bei {kz['verwendungen']} Verwendungen; "
           f"{kz['mehrfach']} Module in mehreren Studiengängen ({kz['verwendungen_mehrfach']} Verwendungen)")
+    if kz["variantengruppen"]:
+        print(f"Varianten: {kz['variantengruppen']} Gruppen ähnlicher Fassungen mit {kz['module_in_varianten']} Modulen; "
+              f"zusammengefasst {kz['module_varianten_zusammen']} statt {kz['module']} Module "
+              f"(Umschalter im Dashboard, Start: {'zusammen' if args.varianten_zusammen else 'getrennt'})")
     if kz["abweichend"]:
         print(f"WARNUNG: {kz['abweichend']} Module mit gleichem Inhalt sind je Studiengang unterschiedlich bewertet "
               "(Lauf ohne --dedup?); im Dashboard gekennzeichnet, 'je Modul' zeigt die erste Verwendung. "
@@ -1336,6 +1372,7 @@ if __name__ == "__main__":
         prompts=prompts,
         mit_personen=not args.ohne_personen,
         inhalte=inhalte,
+        varianten_zusammen=args.varianten_zusammen,
     )
 
     if fp is None:
