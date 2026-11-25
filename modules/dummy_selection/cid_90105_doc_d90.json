@@ -1,0 +1,330 @@
+{
+  "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+  "studiengang_meta": {
+    "course_id": "90105",
+    "name": "Soziale Arbeit M.A. (weiterbildend, berufsbegleitend)",
+    "fachbereich": "Sozial- und Gesundheitswissenschaften",
+    "standort": [
+      "Beispielhausen"
+    ],
+    "abschluss": "Master of Arts (M.A.)",
+    "abschluss_kurz": "M.A.",
+    "abschlussart": "Master",
+    "studienform": "weiterbildend, berufsbegleitend",
+    "regelstudienzeit_semester": 5,
+    "ects_gesamt": 120,
+    "po_modulhandbuch": "MPO 2025",
+    "hochschule": "Hochschule Musterstadt (fiktiv)",
+    "modulhandbuch_quelle": "pdf",
+    "his_id": null,
+    "json_datei": "cid_90105_doc_d90.json",
+    "stand": "2026-11-25",
+    "geteiltes_modulhandbuch_mit": [],
+    "dummy": true,
+    "hinweis": "Fiktive Beispieldaten zu Demonstrationszwecken. Studiengänge, Module und Personen sind frei erfunden; die Modulhandbücher sind bewusst gekürzt und decken nicht alle ECTS der Regelstudienzeit ab."
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Theorien und Ethik der Sozialen Arbeit",
+      "seite": 4,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "1. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Hanna Hummel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hanna Hummel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 4 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden vergleichen Theorien der Sozialen Arbeit kritisch und nutzen sie zur Analyse komplexer Fallsituationen. Sie begründen professionelle Entscheidungen ethisch, erkennen Spannungsfelder zwischen Hilfe und Kontrolle und reflektieren ihre eigene professionelle Haltung.",
+      "inhalte": "Theorien und Handlungskonzepte der Sozialen Arbeit, u. a. Lebensweltorientierung, systemtheoretische Ansätze und Soziale Arbeit als Menschenrechtsprofession; Professionalität und professionelles Handeln; Berufsethik und internationale ethische Prinzipien der Sozialen Arbeit; Umgang mit ethischen Dilemmata in Hilfe- und Kontrollkontexten; Fallreflexion in Kleingruppen.",
+      "pruefungsformen": "Hausarbeit (15–20 Seiten)",
+      "literatur": [
+        "Thiersch, H.: Lebensweltorientierte Soziale Arbeit. Beltz Juventa.",
+        "Staub-Bernasconi, S.: Soziale Arbeit als Handlungswissenschaft. Barbara Budrich (UTB)."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Soziale Ungleichheit, Armut und Teilhabe",
+      "seite": 6,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "1. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Sina Specht",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 4 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden analysieren Ursachen und Erscheinungsformen sozialer Ungleichheit und Armut auf der Grundlage aktueller Daten. Sie bewerten Hilfesysteme hinsichtlich ihrer Wirksamkeit und entwickeln Handlungsansätze, die Teilhabe sichern und Ausgrenzung entgegenwirken.",
+      "inhalte": "Theorien sozialer Ungleichheit; Armutskonzepte (absolute und relative Armut, Lebenslagenansatz) und Armutsberichterstattung; Bildungsungleichheit und Kinderarmut; Wohnungsnot und Wohnungslosigkeit; Energiearmut und Belastung einkommensschwacher Haushalte durch steigende Lebenshaltungskosten; Teilhabe und soziale Ausgrenzung; Handlungsansätze der Sozialen Arbeit zur Armutsprävention.",
+      "pruefungsformen": "Mündliche Prüfung (30 Minuten)",
+      "literatur": [
+        "Huster, E.-U.; Boeckh, J.; Mogge-Grotjahn, H. (Hrsg.): Handbuch Armut und soziale Ausgrenzung. Springer VS."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Empirische Forschungsmethoden",
+      "seite": 8,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Kai Kranich",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kai Kranich",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Übung 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwickeln aus einer praxisrelevanten Problemstellung eine empirisch prüfbare Forschungsfrage und wählen ein passendes Forschungsdesign. Sie erheben und analysieren quantitative und qualitative Daten methodisch korrekt, interpretieren Ergebnisse kritisch und berücksichtigen forschungsethische und datenschutzrechtliche Anforderungen.",
+      "inhalte": "• Wissenschaftstheoretische Grundlagen und Forschungslogik\n• Forschungsdesigns: explorative, deskriptive und erklärende Studien, Quer- und Längsschnitt, Experiment\n• Quantitative Datenerhebung: Fragebogenkonstruktion, Skalierung, Stichprobenziehung\n• Quantitative Auswertung: Hypothesentests, Korrelations- und Regressionsanalyse\n• Qualitative Verfahren: leitfadengestützte Interviews, Fokusgruppen, qualitative Inhaltsanalyse\n• Mixed-Methods-Ansätze und Gütekriterien empirischer Forschung\n• Forschungsethik, Datenschutz und Forschungsdatenmanagement\n• Übungen mit Statistik- und QDA-Software",
+      "pruefungsformen": "Forschungsexposé mit Datenauswertung",
+      "literatur": [
+        "Döring, N.: Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften. Springer."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Sozialpolitik und Sozialrecht",
+      "seite": 10,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "2. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Otto Otter",
+        "title": "Prof. Dr. jur."
+      },
+      "lehrende": [
+        {
+          "full_name": "Otto Otter",
+          "title": "Prof. Dr. jur."
+        }
+      ],
+      "lehrformen": "Vorlesung 2 SWS, Seminar 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden ordnen sozialpolitische Entwicklungen ein, wenden sozialrechtliche Vorschriften auf Fallkonstellationen an und unterstützen Adressat*innen bei der Durchsetzung ihrer Rechtsansprüche.",
+      "inhalte": "Grundlagen und Entwicklung des Sozialstaats; Systeme der sozialen Sicherung; ausgewählte Rechtsgebiete des Sozialgesetzbuchs, insbesondere Grundsicherung, Kinder- und Jugendhilfe sowie Rehabilitation und Teilhabe; Verwaltungsverfahren und Rechtsschutz; Datenschutz in der Sozialen Arbeit; sozialpolitische Interessenvertretung für Adressat*innen.",
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Sozialgesetzbuch (SGB), aktuelle Fassung."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Beratung in der Sozialen Arbeit",
+      "seite": 12,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "2. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Hanna Hummel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hanna Hummel",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Dario Dohle",
+          "title": "Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS, Übung 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden gestalten Beratungsprozesse methodisch fundiert und adressatengerecht, wenden Techniken der Gesprächsführung sicher an und reflektieren ihr Beratungshandeln anhand von Feedback.",
+      "inhalte": "Beratungsverständnis und Beratungsansätze (personzentriert, systemisch, lösungsorientiert); Gesprächsführung und Beziehungsgestaltung; Krisenintervention; Schuldner- und Sozialberatung; Online-Beratung; Beratung in Zwangskontexten; Übungen mit Videofeedback und kollegialer Fallberatung.",
+      "pruefungsformen": "Praktische Prüfung (Beratungssimulation) mit Reflexionsbericht",
+      "literatur": [
+        "Nestmann, F.; Engel, F.; Sickendiek, U. (Hrsg.): Das Handbuch der Beratung. dgvt."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Diversität, Inklusion und Antidiskriminierung",
+      "seite": 14,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Dario Dohle",
+        "title": "Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Dario Dohle",
+          "title": "Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erkennen Diskriminierungsrisiken in Organisationen und Hilfesystemen, analysieren sie intersektional und entwickeln Maßnahmen für eine inklusive und diskriminierungskritische Praxis.",
+      "inhalte": "Konzepte von Diversität und Intersektionalität; Formen und Mechanismen von Diskriminierung; rechtliche Grundlagen (Allgemeines Gleichbehandlungsgesetz, UN-Behindertenrechtskonvention); Geschlechterverhältnisse und Gleichstellung; Migration und Flucht; diskriminierungskritische und inklusive Organisationsentwicklung.",
+      "pruefungsformen": "Referat mit Ausarbeitung",
+      "literatur": [
+        "Walgenbach, K.: Heterogenität – Intersektionalität – Diversity in der Erziehungswissenschaft. Barbara Budrich (UTB)."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Sozialmanagement und Organisationsentwicklung",
+      "seite": 16,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "3. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Ilse Igel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ilse Igel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 4 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden analysieren Organisationen der Sozialwirtschaft, entwickeln Konzepte zu Finanzierung, Qualitätsentwicklung und Personalführung und begleiten Veränderungsprozesse in sozialen Einrichtungen.",
+      "inhalte": "Organisationen der Sozialwirtschaft und ihre Rahmenbedingungen; Finanzierung sozialer Dienste (Leistungsentgelte, Zuwendungen, Stiftungsmittel); Qualitätsmanagement und Wirkungsorientierung; Personalgewinnung und -entwicklung angesichts des Fachkräftemangels; Organisationsentwicklung und Veränderungsmanagement; nachhaltige Bewirtschaftung sozialer Einrichtungen, u. a. Beschaffung, Energieverbrauch und Ausstattung.",
+      "pruefungsformen": "Projektbericht",
+      "literatur": [
+        "Merchel, J.: Sozialmanagement. Beltz Juventa."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Gesundheitsförderung und Prävention",
+      "seite": 18,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Ilse Igel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ilse Igel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären Zusammenhänge zwischen sozialer Lage und Gesundheit und konzipieren zielgruppenspezifische Maßnahmen der Prävention und Gesundheitsförderung in unterschiedlichen Settings.",
+      "inhalte": "Gesundheitsbegriffe und Determinanten von Gesundheit; gesundheitliche Ungleichheit; Konzepte der Prävention und Gesundheitsförderung im Anschluss an die Ottawa-Charta; Settingansatz in Kommune, Schule und Betrieb; Suchtprävention; psychische Gesundheit; Gesundheitsrisiken durch Hitze und Klimawandel für vulnerable Gruppen.",
+      "pruefungsformen": "Hausarbeit",
+      "literatur": [
+        "WHO (1986): Ottawa-Charta zur Gesundheitsförderung."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Sozialraumorientierung und Gemeinwesenarbeit",
+      "seite": 20,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "3. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Sina Specht",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS, Projekt 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden führen Sozialraumanalysen durch, identifizieren Ressourcen und Bedarfe eines Quartiers und planen gemeinwesenorientierte Projekte gemeinsam mit Bewohner*innen. Sie gestalten Kooperationen zwischen professionellen Diensten und bürgerschaftlichen Initiativen.",
+      "inhalte": "Prinzipien der Sozialraumorientierung; Methoden der Sozialraumanalyse; Gemeinwesenarbeit und Quartiersmanagement; Aktivierung und Beteiligung von Bewohner*innen; Kooperation mit Verwaltung, Vereinen und Initiativen; Praxisbeispiele aus der Nachbarschaftsarbeit wie Repair-Cafés, Leih- und Tauschbörsen und Gemeinschaftsgärten; Projektarbeit in einem Stadtteil.",
+      "pruefungsformen": "Projektbericht mit Präsentation",
+      "literatur": [
+        "Hinte, W.; Treeß, H.: Sozialraumorientierung in der Jugendhilfe. Beltz Juventa."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    },
+    {
+      "modulbezeichnung": "Masterthesis mit Kolloquium",
+      "seite": 22,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 25,
+      "workload_stunden": 750,
+      "studiensemester": "4. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Studiengangsleitung Soziale Arbeit",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Studiengangs",
+          "title": null
+        }
+      ],
+      "lehrformen": "Selbstständige Arbeit, Kolloquium",
+      "voraussetzungen": "Formal: mindestens 50 ECTS",
+      "qualifikationsziele": "Die Studierenden bearbeiten eine Forschungsfrage der Sozialen Arbeit eigenständig, wählen ein angemessenes methodisches Vorgehen und stellen ihre Ergebnisse wissenschaftlich fundiert dar.",
+      "inhalte": "Selbstständige Bearbeitung einer Fragestellung aus Theorie oder Praxis der Sozialen Arbeit mit wissenschaftlichen Methoden; Verteidigung der Ergebnisse im Kolloquium.",
+      "pruefungsformen": "Masterthesis und Kolloquium",
+      "literatur": [],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)"
+    }
+  ],
+  "modules_not_found": [
+    "Praxisforschungsprojekt"
+  ],
+  "processed_modules": [
+    "Theorien und Ethik der Sozialen Arbeit",
+    "Soziale Ungleichheit, Armut und Teilhabe",
+    "Empirische Forschungsmethoden",
+    "Sozialpolitik und Sozialrecht",
+    "Beratung in der Sozialen Arbeit",
+    "Diversität, Inklusion und Antidiskriminierung",
+    "Sozialmanagement und Organisationsentwicklung",
+    "Gesundheitsförderung und Prävention",
+    "Sozialraumorientierung und Gemeinwesenarbeit",
+    "Masterthesis mit Kolloquium"
+  ]
+}

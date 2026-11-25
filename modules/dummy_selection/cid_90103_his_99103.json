@@ -1,0 +1,843 @@
+{
+  "studiengang": "Bachelor Mechatronik (BPO 2026)",
+  "studiengang_meta": {
+    "course_id": "90103",
+    "name": "Mechatronik B.Eng.",
+    "fachbereich": "Maschinenbau und Mechatronik",
+    "standort": [
+      "Musterstadt"
+    ],
+    "abschluss": "Bachelor of Engineering (B.Eng.)",
+    "abschluss_kurz": "B.Eng.",
+    "abschlussart": "Bachelor",
+    "studienform": "Vollzeit",
+    "regelstudienzeit_semester": 7,
+    "ects_gesamt": 210,
+    "po_modulhandbuch": "BPO 2026",
+    "hochschule": "Hochschule Musterstadt (fiktiv)",
+    "modulhandbuch_quelle": "his",
+    "his_id": "99103",
+    "json_datei": "cid_90103_his_99103.json",
+    "stand": "2026-11-25",
+    "geteiltes_modulhandbuch_mit": [],
+    "dummy": true,
+    "hinweis": "Fiktive Beispieldaten zu Demonstrationszwecken. Studiengänge, Module und Personen sind frei erfunden; die Modulhandbücher sind bewusst gekürzt und decken nicht alle ECTS der Regelstudienzeit ab."
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Mathematik 1",
+      "modulnummer": "EL1010",
+      "his_unit_id": "990051",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Erika Musterfrau",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erika Musterfrau",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.musterfrau@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden beherrschen die mathematischen Grundbegriffe und Rechentechniken, die in den ingenieurwissenschaftlichen Modulen des Studiums vorausgesetzt werden. Sie rechnen sicher mit komplexen Zahlen und Vektoren, lösen lineare Gleichungssysteme und untersuchen Funktionen einer Veränderlichen mit den Methoden der Differentialrechnung. Sie übersetzen einfache technische Fragestellungen in mathematische Modelle und prüfen ihre Ergebnisse auf Plausibilität.",
+      "inhalte": "• Mengen, Aussagen und Beweistechniken, vollständige Induktion\n• Komplexe Zahlen: algebraische und exponentielle Darstellung, Rechenregeln, Zeigerdarstellung sinusförmiger Größen\n• Vektorrechnung in Ebene und Raum, Skalar- und Vektorprodukt, Geraden und Ebenen\n• Matrizen und Determinanten, lineare Gleichungssysteme, Gauß-Algorithmus\n• Funktionen einer Veränderlichen: Grenzwert, Stetigkeit, elementare Funktionen\n• Differentialrechnung: Ableitungsregeln, Extremwerte, Newton-Verfahren",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Papula, L.: Mathematik für Ingenieure und Naturwissenschaftler, Band 1. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-07-04",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+      "modulnummer": "EL1030",
+      "his_unit_id": "990052",
+      "credits": 7.5,
+      "workload_stunden": 225,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden kennen die grundlegenden elektrischen Größen und ihre Zusammenhänge. Sie berechnen lineare Gleichstromnetzwerke mit systematischen Verfahren, stellen Leistungsbilanzen auf und beschreiben das Verhalten von Kondensatoren in einfachen Schaltungen. Im Labor bauen sie Schaltungen sicher auf und überprüfen berechnete Werte messtechnisch.",
+      "inhalte": "• Elektrische Ladung, Strom, Spannung, Potenzial und Energie\n• Ohmsches Gesetz, Widerstand und Leitwert, Temperaturabhängigkeit\n• Kirchhoffsche Gesetze, Reihen- und Parallelschaltung, Spannungs- und Stromteiler\n• Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad\n• Systematische Netzwerkanalyse: Maschenstrom- und Knotenpotenzialverfahren, Überlagerungssatz\n• Elektrostatisches Feld, Kapazität, Kondensator, Lade- und Entladevorgänge\n• Laborversuche: Umgang mit Labornetzgerät und Multimeter, Messungen an Gleichstromnetzwerken",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik. AULA-Verlag."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-09-07",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Programmierung",
+      "modulnummer": "EL1060",
+      "his_unit_id": "990053",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Bernd Byte",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bernd Byte",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "b.byte@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Rechnerübung 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen strukturierte C-Programme für überschaubare technische Aufgabenstellungen, setzen Zeiger und zusammengesetzte Datentypen korrekt ein und finden Fehler systematisch mit dem Debugger. Sie dokumentieren ihren Code nachvollziehbar und verwalten ihn mit einem Versionsverwaltungssystem.",
+      "inhalte": "• Aufbau von Rechnersystemen, Zahlendarstellung, Compiler und Entwicklungsumgebung\n• Programmiersprache C: Datentypen, Operatoren, Kontrollstrukturen, Funktionen\n• Felder, Zeichenketten, Zeiger und Strukturen, dynamische Speicherverwaltung\n• Dateiein- und -ausgabe, modulare Programmierung\n• Einfache Algorithmen zum Suchen und Sortieren und ihre Laufzeit\n• Debugging, Testen und Versionsverwaltung mit Git",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur am Rechner (90 Minuten)",
+      "literatur": [
+        "Kernighan, B. W.; Ritchie, D. M.: The C Programming Language. Prentice Hall."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-06-04",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Wissenschaftliches Arbeiten und Präsentieren",
+      "modulnummer": "EL1070",
+      "his_unit_id": "990054",
+      "credits": 2.5,
+      "workload_stunden": 75,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Max Mustermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Max Mustermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "kontakt_email": "m.mustermann@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminar 2 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden recherchieren Fachliteratur zielgerichtet, bewerten Quellen kritisch und belegen sie korrekt. Sie verfassen strukturierte technische Berichte, setzen KI-Werkzeuge transparent und regelkonform ein und präsentieren Arbeitsergebnisse adressatengerecht.",
+      "inhalte": "• Grundsätze guter wissenschaftlicher Praxis\n• Literaturrecherche in Bibliothekskatalogen, Fachdatenbanken und Normensammlungen\n• Zitieren und Belegen, Literaturverwaltung\n• Aufbau und Sprache technischer Berichte, Gestaltung von Abbildungen und Tabellen\n• Verantwortungsvoller und transparenter Umgang mit KI-gestützten Schreib- und Recherchewerkzeugen\n• Präsentationstechnik und Feedback",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Hausarbeit (technischer Kurzbericht) und Kurzvortrag",
+      "literatur": [
+        "Kornmeier, M.: Wissenschaftlich schreiben leicht gemacht. Haupt (UTB)."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-11-08",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Technische Mechanik 1",
+      "modulnummer": "MT1010",
+      "his_unit_id": "990055",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Bruno Biber",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bruno Biber",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "b.biber@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 100,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden schneiden mechanische Systeme frei, stellen Gleichgewichtsbedingungen auf und berechnen Lagerreaktionen und Schnittgrößen statisch bestimmter Tragwerke. Sie schaffen damit die Grundlage für die Dimensionierung von Bauteilen in Festigkeitslehre und Konstruktion.",
+      "inhalte": "• Grundbegriffe: Kraft, Moment, Kräftepaar, Freischneiden\n• Gleichgewicht ebener und räumlicher Kräftesysteme\n• Lagerreaktionen statisch bestimmter Tragwerke\n• Fachwerke: Knotenpunkt- und Ritterschnittverfahren\n• Schnittgrößen an Balken und Rahmen\n• Schwerpunktberechnung, Haftung und Reibung",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Gross, D.; Hauger, W.; Schröder, J.; Wall, W. A.: Technische Mechanik 1: Statik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-03-01",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Werkstofftechnik",
+      "modulnummer": "MT1030",
+      "his_unit_id": "990056",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Dana Dachs",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Dana Dachs",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "d.dachs@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 100,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen Gefüge und Eigenschaften technischer Werkstoffe, interpretieren Ergebnisse der Werkstoffprüfung und wählen Werkstoffe für Bauteile mechatronischer Systeme begründet aus.",
+      "inhalte": "• Aufbau metallischer Werkstoffe, Gitterfehler, Legierungen und Zustandsdiagramme\n• Eisen-Kohlenstoff-Diagramm und Wärmebehandlung von Stählen\n• Normbezeichnung und Anwendung von Stählen, Gusswerkstoffen und Nichteisenmetallen\n• Kunststoffe, technische Keramik und Verbundwerkstoffe\n• Werkstoffprüfung: Zug-, Härte- und Kerbschlagbiegeversuch\n• Werkstoffauswahl nach technischen und wirtschaftlichen Anforderungen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Bargel, H.-J.; Schulze, G. (Hrsg.): Werkstoffkunde. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-11-17",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Mathematik 2",
+      "modulnummer": "EL1020",
+      "his_unit_id": "990057",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Erika Musterfrau",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erika Musterfrau",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.musterfrau@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "Inhaltlich: Mathematik 1",
+      "qualifikationsziele": "Die Studierenden wenden die Integralrechnung auf technische Problemstellungen an und lösen gewöhnliche Differentialgleichungen, wie sie bei der Beschreibung dynamischer Systeme auftreten, analytisch und mit Hilfe der Laplace-Transformation. Sie stellen periodische Vorgänge durch Fourier-Reihen dar und schätzen die Auswirkung von Messabweichungen mit dem totalen Differential ab.",
+      "inhalte": "• Integralrechnung: bestimmtes und unbestimmtes Integral, Integrationsmethoden, uneigentliche Integrale\n• Anwendungen: Mittel- und Effektivwerte periodischer Signale, Flächen und Volumina\n• Potenz- und Taylorreihen, Fourier-Reihen\n• Gewöhnliche Differentialgleichungen erster und zweiter Ordnung, lineare Differentialgleichungen mit konstanten Koeffizienten\n• Laplace-Transformation und Lösung von Anfangswertproblemen\n• Funktionen mehrerer Veränderlicher: partielle Ableitungen, totales Differential, Fehlerfortpflanzung",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Papula, L.: Mathematik für Ingenieure und Naturwissenschaftler, Band 2. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-02-05",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+      "modulnummer": "EL1040",
+      "his_unit_id": "990058",
+      "credits": 7.5,
+      "workload_stunden": 225,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 1",
+      "qualifikationsziele": "Die Studierenden beschreiben magnetische Felder und Induktionsvorgänge und wenden diese Kenntnisse auf Spulen und Transformatoren an. Sie berechnen Wechselstromnetzwerke mit komplexen Größen, stellen Ergebnisse in Zeiger- und Bode-Diagrammen dar und bestimmen Leistungsgrößen in Ein- und Dreiphasensystemen. Sie führen Messungen an Wechselstromschaltungen durch und interpretieren die Messergebnisse.",
+      "inhalte": "• Magnetisches Feld, Durchflutungsgesetz, magnetischer Kreis\n• Induktionsgesetz, Selbst- und Gegeninduktivität, Spule, Prinzip des Transformators\n• Sinusförmige Wechselgrößen, komplexe Wechselstromrechnung, Zeigerdiagramme\n• Wirk-, Blind- und Scheinleistung, Blindleistungskompensation\n• Frequenzabhängige Netzwerke: Tief- und Hochpass, Resonanzkreise, Bode-Diagramm\n• Dreiphasensysteme: Stern- und Dreieckschaltung, Leistung im Drehstromsystem\n• Laborversuche zu Wechselstromschaltungen und Messungen mit dem Oszilloskop",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik. AULA-Verlag."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-02-20",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Physik",
+      "modulnummer": "EL1050",
+      "his_unit_id": "990059",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Max Mustermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Max Mustermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "kontakt_email": "m.mustermann@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 1 SWS",
+      "max_teilnehmende": 150,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären grundlegende physikalische Phänomene aus Mechanik, Schwingungslehre, Thermodynamik und Optik und lösen dazu quantitative Aufgaben.\nSie verstehen das Bändermodell als Grundlage für die elektrischen Eigenschaften von Festkörpern und übertragen physikalische Modelle auf einfache technische Systeme.",
+      "inhalte": "- Mechanik des Massenpunktes: Bewegungsgleichungen, Energie- und Impulssatz\n- Mechanische Schwingungen und Wellen, Resonanz und Dämpfung\n- Grundlagen der Thermodynamik: Temperatur, Wärme, Hauptsätze, Wärmetransport\n- Geometrische Optik und Wellenoptik: Brechung, Interferenz, Beugung\n- Atom- und Festkörperphysik: Atommodelle, Energiebänder, Leiter, Halb-\nleiter und Isolatoren",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Tipler, P. A.; Mosca, G.: Physik für Studierende der Naturwissenschaften und Technik. Springer Spektrum."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-06-21",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Technische Mechanik 2",
+      "modulnummer": "MT1020",
+      "his_unit_id": "990060",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Bruno Biber",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bruno Biber",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "b.biber@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 100,
+      "voraussetzungen": "Inhaltlich: Technische Mechanik 1",
+      "qualifikationsziele": "Die Studierenden berechnen Spannungen und Verformungen in einfachen Bauteilen unter verschiedenen Belastungsarten und weisen deren Festigkeit nach. Sie beschreiben Bewegungen starrer Körper und stellen die zugehörigen Bewegungsgleichungen auf.",
+      "inhalte": "• Spannungen und Verzerrungen, Hookesches Gesetz\n• Zug, Druck, Biegung, Torsion und Schub\n• Flächenträgheitsmomente und Biegelinie\n• Mehrachsige Spannungszustände und Vergleichsspannungshypothesen\n• Stabilität schlanker Stäbe: Knicken\n• Grundlagen der Kinematik und Kinetik starrer Körper",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Gross, D.; Hauger, W.; Schröder, J.; Wall, W. A.: Technische Mechanik 2: Elastostatik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-12-03",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Konstruktion und CAD",
+      "modulnummer": "MT2010",
+      "his_unit_id": "990061",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Dana Dachs",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Dana Dachs",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "d.dachs@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Rechnerpraktikum 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "Inhaltlich: Technische Mechanik 1",
+      "qualifikationsziele": "Die Studierenden erstellen normgerechte technische Zeichnungen, legen Toleranzen funktionsgerecht fest und modellieren Einzelteile und Zusammenbauten mit einem 3D-CAD-Werkzeug. Sie entwickeln Konstruktionen methodisch und gestalten sie fertigungs- und montagegerecht.",
+      "inhalte": "• Normgerechtes technisches Zeichnen, Ansichten und Schnitte\n• Maß-, Form- und Lagetoleranzen, Passungen, Oberflächenangaben\n• Ausgewählte Maschinenelemente: Schraubenverbindungen, Welle-Nabe-Verbindungen, Wälzlager\n• Methodisches Konstruieren nach VDI 2221\n• Fertigungs- und montagegerechtes Gestalten\n• 3D-CAD: Bauteil- und Baugruppenmodellierung, Zeichnungsableitung, Stücklisten\n• Konstruktionsprojekt: Gehäuse und Mechanik einer mechatronischen Baugruppe",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Konstruktionsprojekt mit Zeichnungssatz",
+      "literatur": [
+        "Hoischen, H.; Fritz, A.: Technisches Zeichnen. Cornelsen."
+      ],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-05-01",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Elektronische Bauelemente",
+      "modulnummer": "EL2010",
+      "his_unit_id": "990062",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Gesa Gallium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gesa Gallium",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "g.gallium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 1",
+      "qualifikationsziele": "Die Studierenden erklären Aufbau und Funktion der wichtigsten Halbleiterbauelemente und dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern. Sie entnehmen Datenblättern die für die Auslegung relevanten Kenngrößen und überprüfen ihre Entwürfe durch Simulation.",
+      "inhalte": "• Halbleiterphysikalische Grundlagen, pn-Übergang\n• Dioden: Kennlinien, Gleichrichterschaltungen, Z-Dioden, Leuchtdioden\n• Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb\n• Feldeffekttransistoren (MOSFET): Funktionsweise, Kennlinien, Schaltanwendungen\n• Operationsverstärker als ideales Bauelement: Grundschaltungen\n• Passive Bauelemente in der Praxis: Bauformen, Toleranzen, Datenblattangaben\n• Schaltungssimulation mit SPICE",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Tietze, U.; Schenk, Ch.; Gamm, E.: Halbleiter-Schaltungstechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-01-21",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Messtechnik",
+      "modulnummer": "EL2020",
+      "his_unit_id": "990063",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 2",
+      "qualifikationsziele": "Die Studierenden wählen geeignete Messverfahren und Messgeräte für elektrische Größen aus, führen Messungen fachgerecht durch und geben Messergebnisse mit Messunsicherheit an. Sie bewerten den Einfluss von Messgeräten auf die Messschaltung und werten Messreihen statistisch aus.",
+      "inhalte": "• Grundbegriffe: Messgröße, Messabweichung, Messunsicherheit nach GUM\n• Messung von Strom, Spannung, Widerstand, Leistung und Impedanz\n• Messbrücken und Messverstärker\n• Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung\n• Oszilloskop und rechnergestützte Messdatenerfassung\n• Statistische Auswertung von Messreihen\n• Laborpraktikum mit Messprotokollen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Messprotokolle",
+      "literatur": [
+        "Lerch, R.: Elektrische Messtechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-05-22",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Sensorik und Aktorik",
+      "modulnummer": "MT2020",
+      "his_unit_id": "990064",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Felix Fuchs",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Felix Fuchs",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "f.fuchs@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "Inhaltlich: Elektronische Bauelemente",
+      "qualifikationsziele": "Die Studierenden erklären die Wirkprinzipien gängiger Sensoren und Aktoren, wählen geeignete Komponenten für mechatronische Anwendungen aus und integrieren sie einschließlich Signalaufbereitung und Ansteuerung.",
+      "inhalte": "• Messkette und Kenngrößen von Sensoren\n• Sensorprinzipien für Weg, Winkel, Kraft, Druck, Temperatur und Beschleunigung\n• Mikromechanische Sensoren (MEMS) und integrierte Signalaufbereitung\n• Elektromagnetische, piezoelektrische und fluidische Aktoren\n• Ansteuerung von Aktoren und Leistungsverstärker\n• Auswahl und Integration von Sensoren und Aktoren in mechatronische Systeme\n• Laborpraktikum",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Hering, E.; Schönfelder, G. (Hrsg.): Sensoren in Wissenschaft und Technik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-02-18",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Regelungstechnik",
+      "modulnummer": "EL3010",
+      "his_unit_id": "990065",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Mathematik 2",
+      "qualifikationsziele": "Die Studierenden modellieren einfache dynamische Systeme, analysieren deren Verhalten im Zeit- und Frequenzbereich und beurteilen die Stabilität von Regelkreisen. Sie entwerfen und parametrieren Standardregler für vorgegebene Anforderungen und überprüfen den Entwurf in Simulation und Laborversuch.",
+      "inhalte": "• Steuerung und Regelung, Wirkungsplan\n• Modellbildung linearer zeitinvarianter Systeme, Linearisierung\n• Übertragungsfunktion, Frequenzgang, Bode- und Ortskurvendarstellung\n• Stabilität: Hurwitz- und Nyquist-Kriterium\n• Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln\n• Simulation von Regelkreisen mit MATLAB/Simulink\n• Laborversuche an realen Regelstrecken",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Lunze, J.: Regelungstechnik 1. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-03-13",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Elektrische Antriebe",
+      "modulnummer": "EL3040",
+      "his_unit_id": "990066",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 80,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 2",
+      "qualifikationsziele": "Die Studierenden beschreiben Aufbau und Betriebsverhalten der wichtigsten elektrischen Maschinen und legen Antriebssysteme einschließlich Umrichter anforderungsgerecht aus. Sie beurteilen Antriebslösungen hinsichtlich Dynamik, Kosten und Energiebedarf.",
+      "inhalte": "• Mechanische Grundlagen: Bewegungsgleichung, Lastkennlinien, Getriebe\n• Gleichstrommaschine: Aufbau, Betriebsverhalten, Drehzahlstellung\n• Drehfeldmaschinen: Asynchronmaschine und permanenterregte Synchronmaschine\n• Frequenzumrichter und Grundlagen der feldorientierten Regelung\n• Auswahl und Auslegung von Antriebssystemen\n• Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Schröder, D.: Elektrische Antriebe – Grundlagen. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-02-03",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Automatisierungstechnik",
+      "modulnummer": "EL3050",
+      "his_unit_id": "990067",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Praktikum 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen und programmieren Steuerungen für automatisierte Anlagen, binden Sensoren und Aktoren über industrielle Kommunikationssysteme an und gestalten einfache Bedienoberflächen. Sie berücksichtigen grundlegende Anforderungen der funktionalen Sicherheit.",
+      "inhalte": "• Aufbau von Automatisierungssystemen, Automatisierungspyramide\n• Speicherprogrammierbare Steuerungen nach IEC 61131-3: Programmiersprachen, Zyklusbetrieb\n• Entwurf von Verknüpfungs- und Ablaufsteuerungen\n• Industrielle Kommunikation: Feldbusse, Industrial Ethernet, OPC UA\n• Bedienen und Beobachten, Prozessvisualisierung\n• Grundbegriffe der funktionalen Sicherheit\n• Laborpraktikum an Anlagenmodellen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (60 Minuten) und Praktikumsaufgabe",
+      "literatur": [
+        "Wellenreuther, G.; Zastrow, D.: Automatisieren mit SPS. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-01-28",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Robotik",
+      "modulnummer": "MT3010",
+      "his_unit_id": "990068",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Felix Fuchs",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Felix Fuchs",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "f.fuchs@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Praktikum 2 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "Inhaltlich: Regelungstechnik",
+      "qualifikationsziele": "Die Studierenden berechnen die Kinematik serieller Roboter, planen Bewegungsbahnen und programmieren Handhabungsaufgaben an einer Roboterzelle. Sie berücksichtigen Sicherheitsanforderungen bei der Gestaltung kollaborativer Arbeitsplätze.",
+      "inhalte": "• Aufbau und Bauformen von Industrierobotern\n• Koordinatensysteme, homogene Transformationen, Denavit-Hartenberg-Konvention\n• Vorwärts- und Rückwärtskinematik, Jacobi-Matrix\n• Bahnplanung und Interpolation\n• Programmierung von Industrierobotern, Einführung in ROS\n• Greifertechnik und Sensorintegration\n• Sicherheit und Mensch-Roboter-Kollaboration\n• Laborpraktikum an einer Roboterzelle",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten) und Laborprojekt",
+      "literatur": [
+        "Weber, W.: Industrieroboter. Hanser."
+      ],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-29",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Praxisphase",
+      "modulnummer": "MT4010",
+      "his_unit_id": "990069",
+      "credits": 15,
+      "workload_stunden": 450,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Hilde Hamster",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Maschinenbau und Mechatronik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "h.hamster@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Betriebliche Tätigkeit (mindestens 10 Wochen), Begleitseminar",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 110 ECTS",
+      "qualifikationsziele": "Die Studierenden lernen betriebliche Strukturen und Abläufe kennen und übertragen Studieninhalte auf praktische Aufgaben. Sie arbeiten in interdisziplinären Teams und dokumentieren ihre Tätigkeit in einem Bericht.",
+      "inhalte": "Mindestens zehnwöchige Tätigkeit in einem Unternehmen des Maschinen- und Anlagenbaus oder der Mechatronik. Die Studierenden arbeiten in Entwicklung, Konstruktion, Fertigung oder Inbetriebnahme mit. Die Praxisphase wird durch ein Seminar vor- und nachbereitet und mit einem Praxisbericht abgeschlossen.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Praxisbericht (unbenotet)",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-10-01",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Bachelorarbeit",
+      "modulnummer": "50",
+      "his_unit_id": "990070",
+      "credits": 12,
+      "workload_stunden": 360,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Maschinenbau und Mechatronik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Maschinenbau und Mechatronik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Selbstständige Arbeit mit Betreuung",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 160 ECTS",
+      "qualifikationsziele": "Die Studierenden lösen eine Problemstellung der Mechatronik innerhalb einer vorgegebenen Frist selbstständig auf wissenschaftlicher Grundlage.",
+      "inhalte": "Bearbeitung einer Aufgabe aus Mechatronik, Maschinenbau oder Automatisierung mit wissenschaftlichen Methoden; Themenvergabe durch Lehrende des Fachbereichs; schriftliche Ausarbeitung.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Schriftliche Abschlussarbeit",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-06-26",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "modulnummer": "60",
+      "his_unit_id": "990071",
+      "credits": 3,
+      "workload_stunden": 90,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Maschinenbau und Mechatronik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Maschinenbau und Mechatronik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Mündliche Prüfung",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: bestandene Bachelorarbeit",
+      "qualifikationsziele": null,
+      "inhalte": null,
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Mündliche Prüfung",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Mechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-09-26",
+      "studiengang": "Bachelor Mechatronik (BPO 2026)"
+    }
+  ],
+  "modules_not_found": [],
+  "processed_modules": [
+    "Mathematik 1",
+    "Grundlagen der Elektrotechnik 1",
+    "Grundlagen der Programmierung",
+    "Wissenschaftliches Arbeiten und Präsentieren",
+    "Technische Mechanik 1",
+    "Werkstofftechnik",
+    "Mathematik 2",
+    "Grundlagen der Elektrotechnik 2",
+    "Physik",
+    "Technische Mechanik 2",
+    "Konstruktion und CAD",
+    "Elektronische Bauelemente",
+    "Messtechnik",
+    "Sensorik und Aktorik",
+    "Regelungstechnik",
+    "Elektrische Antriebe",
+    "Automatisierungstechnik",
+    "Robotik",
+    "Praxisphase",
+    "Bachelorarbeit",
+    "Kolloquium"
+  ]
+}
