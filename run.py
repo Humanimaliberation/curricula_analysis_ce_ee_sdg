@@ -46,17 +46,18 @@ that still have no result and aren't pending, and runs steps 3/4 only once
 nothing is pending anymore. Nothing needs to keep running in between.
 
 Examples:
-  python run.py --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-6-luna
-  python run.py --run-tag demo --prompt prompts/prompt_ce_v0_9.md --stop-after 5 --dry-run
+  python run.py --prompt prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md --model gpt-6-luna --max-workers 25 --dedup
+  python run.py --run-tag demo --prompt prompts/prompt_ce_v0_10_2.md --stop-after 5 --dry-run
   python run.py --run-tag demo --steps 4   # rebuild just the dashboard for an existing run
-  python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md
+  python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md
   python run.py --run-tag full --batch --steps 2,3,4 --prompt ...   # later: collect, then steps 3/4
 
-Deduplication (--dedup, experimental): step 1 chunks every content-identical module only once
-across all module handbooks (01_chunks/u_c<n>of<N>.json; shared handbooks are evaluated once),
-step 3 distributes each result to all its uses. Roughly halves the API calls for the full
-selection. Use a new --run-tag: a chunk folder holds only one mode. See
-scripts/_modulindex.py and the companion document (section 10).
+Deduplication (--dedup, experimental feature, recommended): 
+step 1 chunks every content-identical module only once across all module handbooks 
+(01_chunks/u_c<n>of<N>.json; shared handbooks are evaluated once),
+step 3 distributes each result to all its uses. Roughly halves the API calls for the full selection. 
+Use a new --run-tag: a chunk folder holds only one mode. 
+See scripts/_modulindex.py and the companion document (section 10).
 
 Step 2 spends real API budget, so it asks for confirmation first (showing how many chunks
 are about to be sent) unless -y/--yes is given - handy for unattended/scripted runs.

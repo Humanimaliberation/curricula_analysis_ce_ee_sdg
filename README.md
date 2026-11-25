@@ -27,24 +27,24 @@ scripts/
   00_auswahl_modulhandbuecher.py
   01_preprocess.py
   02_process.py
-  02_batch.py               # Alternative zu 02_process.py über die Batch API (asynchron, ca. 50 % günstiger)
+  02_batch.py               # Alternative zu 02_process.py über die Batch API (asynchron, ev. bis ca. 50 % günstiger)
   03_postprocess.py
   04_dashboard.py
   anknuepfung_v0_9.py
 modules/
-  json/                     # Modulhandbuch-JSONs (aus HISinOne und aus PDFs extrahiert)
-  selection/                # kuratierte Auswahl je Studiengang (00_auswahl_modulhandbuecher.py) (übernommen von extern)
+  json/                     # alle Modulhandbücher als JSON Dateien (aus HISinOne und aus PDFs extrahiert, übernommen von extern)
+  selection/                # kuratierte Auswahl von Modulhandbüchern (output von 00_auswahl_modulhandbuecher.py)
   studiengaenge.db          # Metadaten zu den Modulhandbüchern (übernommen von extern)
 prompts/
-  prompt_ce_v0_10_2.md      # aktuell: v0.10.1 + modul_id (v0.9.1: v0.9 + modul_id, für Vergleiche mit Läufen v0.9)
-  prompt_sdg_v0_10_2.md
-  begleitdokument_bewertungsschemata_v0_10.md   # Abschnitt 10: Whitelist, Deduplizierung, modul_id
-output/run_<run-tag>/       # ein kompletter Lauf (Default: Zeitstempel, siehe `run.py --run-tag`)
+  prompt_ce_v<nr>.md        # Prompt für Kreislaufwirtschaft (CE) und Elektrotechnik und Elektronikindustrie
+  prompt_sdg_v<nr>.md       # Prompt für Nachhaltigkeitsziele der UN (SDG)
+  begleitdokument_bewertungsschemata_v<nr>.md   # Erklärt die Bewertungsschemata, enthält Changelog für Promptversionen
+output/run_<run-tag>/       # Verzeichnis für ein kompletter Lauf (Default: Zeitstempel, siehe `run.py --run-tag`)
   run_info.json             # Manifest: Tag, Prompts, Modell, Argumente je Schritt
-  01_chunks/                # mit _modulindex/ (module.json, verwendungen.csv, index_info.json)
-  02_llm/<prompt-tag>/      # je Prompt ein Ordner (Prompt-Tag aus prompt_<tag>.md, sonst 1, 2, ...)
-  03_modules_rated/
-  04_dashboard/
+  01_chunks/                # Modulhandbuch Chunks mit _modulindex/ (module.json, verwendungen.csv, index_info.json)
+  02_llm/<prompt-tag>/      # durch LLM bewertete Modulhandbuch Chunks; je Prompt ein Ordner (Name aus prompt_<prompt-tag>.md, sonst 1, 2, ...)
+  03_modules_rated/         # kuratierte Auswahl von Modulhandbüchern angereichert mit LLM-Bewertungen
+  04_dashboard/             # interaktives HTML-Dashboard zur Visualisierung der bewerteten Modulhandbücher mit statistischer Auswertung
 archive/legacy_runs/        # Läufe von vor der Umstellung auf run.py, nicht mehr gepflegt
 ```
 
@@ -58,6 +58,7 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 
 | Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
 |------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `run.py` (Wrapper für die anderen Skripte) | `modules/selection/` (Default); oder `modules/json` + `modules/studiengaenge.db`| `output/run_<run-tag>/`; optional `modules/selection/` | Führt alle Skripte der Pipeline aus (Default 01 bis 04) | 
 | `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen, Metadaten aus der Datenbank ergänzen und unter kurzem Namen speichern (`cid_<cid>_his_<his-id>.json` bzw. `cid_<cid>_doc_<his-id \| d<n>>.json`) |
 | `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen; ans LLM gehen nur `modul_id`, `modulbezeichnung`, `inhalte`, `qualifikationsziele` (Whitelist); `--dedup`: jedes inhaltsgleiche Modul nur einmal |
 | `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
@@ -65,7 +66,7 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 | `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm/<prompt-tag>/` | `output/run_<run-tag>/03_modules_rated/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
 | `scripts/04_dashboard.py`                | `output/run_<run-tag>/03_modules_rated/`                                | `output/run_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
 
-**Dateinamen** (der Ordner zeigt den Verarbeitungsstand, die Namen tragen keine Suffixe wie `_rated`):
+**Dateinamen** (die Ordnernamen zeigen den Verarbeitungsstand, nicht die Dateinamen):
 
 | Schritt | Beispiel |
 |---|---|
@@ -123,9 +124,9 @@ Pflicht/Wahlpflicht, Modulgruppe und Personen gehören zur Verwendung, nicht zur
   `_modulindex/verwendungen.csv` (eine Zeile je Modul und Modulhandbuch).
 - `modul_id` (= `inhalt_id`) geht in beiden Modi ans LLM und kommt zurück (Prompts ab v0.10.2 bzw. v0.9.1);
   02 ordnet die Antwort darüber zu und fällt nur bei fehlender Kennung auf die Position zurück.
-- Dashboard: „Alle Studiengänge“ zählt standardmäßig je Modul (umschaltbar auf je Verwendung); Spalte und
-  Schlagwort „Reichweite“ (Zahl der Studiengänge); im Modulblatt „Verwendet in …“ und „Ähnliche Fassungen“.
-  Gleiche Inhalte mit verschiedener Bewertung (Läufe ohne `--dedup`) sind gekennzeichnet.
+- Dashboard: Mehrere oder alle Studiengänge zählen standardmäßig je Modul (umschaltbar auf je Verwendung);
+  Spalte und Schlagwort „Reichweite“ (Zahl der Studiengänge); im Modulblatt „Verwendet in …“ und „Ähnliche
+  Fassungen“. Gleiche Inhalte mit verschiedener Bewertung (Läufe ohne `--dedup`) sind gekennzeichnet.
 - Voraussetzung: Kein Prompt zieht den Studiengang heran (Begleitdokument, Abschnitt 10.2).
 - `python scripts/_modulindex.py` zeigt die Kennzahlen für eine Auswahl, `python scripts/_reliabilitaet.py -i
   output/run_<tag>/03_modules_rated` wertet die Mehrfachbewertungen eines Laufs ohne `--dedup` aus
@@ -140,14 +141,17 @@ mit Batch-IDs, Request-, Output- und Error-Dateien).
 
 ```bash
 # über run.py: --run-tag ist Pflicht, derselbe Befehl wird später wiederholt
-python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
+python run.py --run-tag full --batch --prompt prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md --model gpt-6-luna
 # später (holt fertige Batches ab, reicht nur fehlende Chunks neu ein, dann Schritte 3/4):
-python run.py --run-tag full --batch --steps 2,3,4 --prompt prompts/prompt_ce_v0_9.md prompts/prompt_sdg_v0_9.md --model gpt-5.5
+python run.py --run-tag full --batch --steps 2,3,4 --prompt prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md --model gpt-6-luna
 
 # oder einzeln:
-python scripts/02_batch.py submit  -i output/run_full/01_chunks -o output/run_full/02_llm/ce_v0_9 --prompt prompts/prompt_ce_v0_9.md --tag ce_v0_9 --model gpt-5.5
-python scripts/02_batch.py status  -o output/run_full/02_llm/ce_v0_9
-python scripts/02_batch.py collect -o output/run_full/02_llm/ce_v0_9
+python scripts/02_batch.py submit  -i output/run_full/01_chunks -o output/run_full/02_llm/ce_v0_10_2 --prompt prompts/prompt_ce_v0_10_2.md --tag ce_v0_10_2 --model gpt-6-luna
+python scripts/02_batch.py submit  -i output/run_full/01_chunks -o output/run_full/02_llm/sdg_v0_10_2 --prompt prompts/prompt_sdg_v0_10_2.md --tag sdg_v0_10_2 --model gpt-6-luna
+python scripts/02_batch.py status  -o output/run_full/02_llm/ce_v0_10_2
+python scripts/02_batch.py collect -o output/run_full/02_llm/ce_v0_10_2
+python scripts/02_batch.py status  -o output/run_full/02_llm/sdg_v0_10_2
+python scripts/02_batch.py collect -o output/run_full/02_llm/sdg_v0_10_2
 ```
 
 Hinweise: Prompt-Entwicklung besser synchron (schnelles Feedback), Batch für Vollläufe mit fester
@@ -155,40 +159,27 @@ Prompt-Version. Chunks ohne Ergebnis lassen sich mit `submit` erneut einreichen 
 `02_process.py` nachholen (gleiche `-o/--tag/--model`); Chunks in noch offenen Batches überspringen
 beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Admins fragen).
 
-**XML → JSON (**`scripts/00_xml2json.py`**)**:
+**Studiengangswahl im Dashboard (Mehrfachauswahl)**:
 
-Die XML-Modulhandbücher (XSL-FO aus HISinOne) sind einheitlich aufgebaut: Feldnamen stehen in grau hinterlegten Tabellenzellen (`#cccccc`), Werte in den folgenden Zellen/Zeilen; ein Modul beginnt mit dem Label „Modultitel“, der Studiengang steht auf dem Deckblatt. Ungültige Zeichenreferenzen werden vor dem Parsen entfernt.
-Aufruf: `python3 scripts/00_xml2json.py [-i Eingabedatei_oder_Ordner [...]] [-o Ausgabedatei_oder_Ordner]` (Standard: alle XML in `modules/xml/`, Ausgabe nach `modules/xml2json/`).
-
-Abdeckung der JSON-Felder:
-
-| Status                  | Felder                                                                                                                                                                                                                                                                                                                                                                              |
-|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Direkt vorhanden        | `modulbezeichnung`, `modulverantwortung`, `lehrende`, `workload_stunden`, `credits`, `studiensemester`, `dauer`, `haeufigkeit_angebot`, `qualifikationsziele`, `inhalte`, `verwendung_andere_studiengaenge`, `pruefungsvoraussetzungen`, `pruefungsformen`, `voraussetzungen_credits`, `stellenwert_note`, `literatur`, `sonstige_informationen`, `studiengang`, `ist_pflichtmodul` |
-| Abgeleitet              | `kontaktzeit` (SWS + h), `selbststudium`, `besondere_teilnahmevoraussetzungen` (formal + inhaltlich), `lehr_und_lernform(en)` (aus „Lehr- und Lernformen“), `fachbereich` (Deckblatt)                                                                                                                                                                                               |
-| Nicht in der XML        | `seite` (nur beim PDF-Rendern erzeugt), `lehrformen` (XML hat nur „Zugehörige Lehrveranstaltungen“), `vertiefungen`                                                                                                                                                                                                                                                                 |
-| Zusatzfelder nur in XML | `modulnummer`, `modulart`, `zuordnung_studiengang`, `sws`, `gruppengroesse`, `lehrveranstaltungen`, `nachhaltigkeit_sdg`                                                                                                                                                                                                                                                            |
-
-Einschränkung: Titel in `modulverantwortung`/`lehrende` werden nur teilweise abgetrennt (z.B. „LL.M.“, „LfbA“ bleiben im `full_name`). Ob die Zusatzfelder in `01_preprocess` stören, ist ungetestet.
+- Ein Klick auf einen Studiengang wählt nur diesen (wie bisher). Das Kästchen davor oder Strg+Klick
+  (Mac: ⌘+Klick) nimmt ihn zur Auswahl hinzu oder heraus; Tastatur: Enter bzw. Strg+Enter.
+- Die erste Zeile wählt alle Studiengänge bzw. bei einer Suche alle Treffer; ihr Kästchen nimmt alle
+  (Treffer) hinzu oder heraus. Die Suche findet Name, Standort, CID (`1031`, `cid 1031`) und, als ganzes
+  Wort, das Fachbereichskürzel (`E&I`, `TBW`, ...). So lässt sich z. B. ein ganzer Fachbereich als
+  Grundgesamtheit wählen.
+- Neben jedem Studiengang stehen Fachbereichskürzel und CID (`Elektrotechnik B.Eng.  E&I · CID 1031`).
+  Gleichnamige Studiengänge heißen überall im Dashboard `<Name> (<Kürzel>, CID <n>)`. Die Kürzel stehen
+  einheitlich in `FACHBEREICH_KUERZEL` (`scripts/04_dashboard.py`); fehlt eines, warnt die Konsole.
+- Bei mehreren Studiengängen zählt standardmäßig jedes Modul einmal, Pflicht/Semester/ECTS beziehen
+  sich dann auf die gewählten Studiengänge; umschaltbar auf „je Verwendung“. Ein einzelner Studiengang
+  zeigt wie bisher alle seine Verwendungen.
+- Die Auswahl steht in der Adresse, mehrere Studiengänge als wiederholtes `sg`:
+  `dashboard.html#ansicht=module&sg=cid_1029&sg=cid_1031` (außerdem `sg=alle`, `sg=keine`); ältere Links
+  mit einem `sg` gelten weiter. Der Studiengangsvergleich zeigt unverändert alle Studiengänge.
 
 # Sonstiges
 
 ##########
-
-## Überlegungen
-
-**Hürden, fehlerhafte Inputdaten, etc.**:
-
-- Uneindeutige Benennungen:
-  + Feld `studiengang` in `cid_1026_doc_Module-Descriptions_BBA-PO25_Apr25-modulliste.json`
-    * Allgemein für die Modulliste und bei einem Modul deckungsgleich
-    * Alle anderen Modulen unter sich deckungsgleich, aber nicht mit der allgemeinen Bezeichnung...
-  + Feld `andere_studiengaenge` --> Benennung oft kryptisch mit Abkürzungen und ungleich den Werten in den Feldern `studiengang` ...
-- Identische Module "Geschäftsmodelle in der 'Green Economy' (Business modelling for the 'Green Economy') (6 CP)" und "Green Economy" in der selben modulliste.json wie auch in der PDF Vorlage. --> Zwei JSON Objekte, wegen fehlerhaftem Eintrag in PDF (`Modulhandbuch_IM_Teilzeit_2026_05.pdf`)
-- Identische Module in verschiedenen Studiengängen kaum zu identifizieren, da die Felder `studiengang` und `verwendung_andere_studiengaenge` keinem einheitlichen Benennungsschema folgen und kaum korrekterweise miteinander abgeglichen werden können.
-  + Gelöst seit 19.11.2026 über die Inhaltskennung `inhalt_id` (siehe „Eindeutige Module und Deduplizierung“). `his_unit_id` ist je Vorkommen eindeutig und taugt nicht; die HIS-Modulnummer ist meist studiengangsübergreifend, aber mit Platzhaltern (50, 60, 100) und Doppelvergaben.
-  + Theoretisch für statistische Auswertungen, wenn z.B. nach Fachbereichen oder über alle Module hinweg ausgewertet werden soll, braucht es Infos wie:
-    * Dict mit Studiengängen, Fachbereichen, Standorten (ggf. standortübergreifend!), und ein eindeutiges Mapping welche Module in welchen Studiengängen vorkommen. Letzteres ist nicht wirklich machbar, ohne eindeutige Kennung der Module. (Prüfungsnummer???) (Feld `fachbereich` vorhanden, aber oft `null` als Wert, zum Teil inkorrekte Angaben in Input Daten? Beispiel `"fachbereich": "Logistik und Supply Chain Management"` in `cid_20672_doc_Modulhandbuch_WiPsy_Master_berufsbegleitend_2026_05-modulliste.json`)
 
 ## Logs
 
@@ -199,27 +190,45 @@ verwendeten Skriptpfade/Ordnernamen (`00_xml2json.py`, `00_modulliste_all_202611
 `systemprompt_ce_v0_8.md`, ...) entsprechen dem Stand VOR der Umstrukturierung vom
 10.11.26 (siehe oben) und werden hier nicht nachträglich umgeschrieben.
 
-## 19.11.2026: Whitelist, Modulindex, --dedup (noch kein API-Lauf)
+## 20.11.2026: 2x Full Run, prompts v0.10.2, gpt-6-luna, modules/selection/, synchron run, --dedup
 
-- Fehler behoben: Die Blacklist in `01_preprocess.py` nannte `nachhaltigkeit_sdg`, das Feld heißt in
-  `modules/selection/` aber `nachhaltigkeit`. Die vorbefüllte SDG-Selbstauskunft (848 Module) ging dadurch ans LLM,
-  ebenso `studiengaenge`, Semesterangaben, `modulgruppe`, `his_unit_id`, `modul_url`. Jetzt Whitelist.
-  Läufe bis 17.11. sind deshalb nur eingeschränkt mit neuen Läufen vergleichbar (v. a. SDG).
-- Vorschlag für den nächsten Lauf: `python scripts/_reliabilitaet.py -i output/run_<17.11>/03_modules_rated -o ...`
-  (Reliabilität ohne Kosten), dann `python run.py --run-tag dedup_v0_10_2 --dedup --batch --prompt
-  prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md --model gpt-6-luna` und Vergleich mit `--gegen`.
+Mit Deduplizierung (ca. 50 % weniger zu bewertender Module) <1,00 $ für beide Prompts, voller Durchgang.
 
-## Full Run 17.11.2026, prompts v0.9, gpt-6-luna, modules/selection/
+Comparison von `output/run_dedup/` und `output_run_dedup2`:
 
-Nochmal mit v0.9, weil bei v0.10 kein einziges mal Eingriffstiefe 4 vorgeschlagen wurde. 
-Kein Vorschlag mit Ist-Bezug 3 und Ziel-Bezug 4. (nur 3->3, 4->4 und 5->5, jeweils mit oder ohne Vorschlag.)
+```
+❯ python scripts/_reliabilitaet.py -i output/run_dedup/03_modules_rated/ --gegen output/run_dedup2/03_modules_rated/
+Vergleich zweier Läufe: 2107 bzw. 2107 bewertete Einheiten, gemeinsam 2107
 
-Kaum CE-Bewertungen mit 4 oder höher. Auch nicht z.B. Energieeffizienz/Stoffkreisläufe (nur CE 3). 
+Merkmal                     Einh.   Bew.  gleich    MAD     ≥2  α ord  α int  Jacc.
+ce.bezug                     1927   3854     97%   0.04     1%   0.91   0.91      –
+ee_industrie.bezug           1928   3856     93%   0.11     3%   0.93   0.94      –
+sdg.bezug                    1933   3866     89%   0.16     3%   0.92   0.92      –
+ce.eingriffstiefe            1927   3854     89%   0.26     9%   0.59   0.60      –
+sdg.eingriffstiefe           1933   3866     76%   0.55    20%   0.55   0.55      –
+ce.ziel_bezug                1927   3854     89%   0.24     8%   0.74   0.69      –
+sdg.ziel_bezug               1933   3866     78%   0.44    14%   0.77   0.77      –
+bewertbarkeit                2107   4214     98%      –      –   0.92      –      –
+ce.r_strategien              1927   3854     99%      –      –      –      –   0.99
+ce.handlungsfelder           1927   3854     98%      –      –      –      –   0.98
+ee_industrie.fachgebiete     1928   3856     92%      –      –      –      –   0.95
+sdg.ziele                    1933   3866     90%      –      –      –      –   0.93
+sdg.kompetenzfelder          1933   3866     90%      –      –      –      –   0.92
 
-Vermutung bei v0.10: CE-Bewertung fokussiert zu sehr auf R-Strategien.
-Auch wenn es um Stoffkreisläufe geht gibt das noch nicht automatisch einen hohen CE-Bezug. Hm... 
+gleich: Anteil der Einheiten mit überall gleichem Wert; MAD: mittlere absolute Abweichung je Paar;
+≥2: Anteil der Paare mit mindestens 2 Stufen Abstand; α: Krippendorffs Alpha (Bewertbarkeit: nominal);
+Jacc.: mittlerer Jaccard-Index je Paar (Codelisten).
 
-ToDo: Vorerst nicht umgesetzt.
+```
+
+**Note:** (manuelle Stichprobe)
+
+Erneuerbare Energien führen zu keiner CE Bewertung, trotz Einsparung fossiler Energieträger, wenn nicht explizit eine R-Strategie oder die Vermeidung fossiler Energieträger oder so etwas formuliert werden. 
+
+Bsp.:  "Vertiefung regenerativer Energien" (E&I, Elektrotechnik M. Eng., Verbundstudium) hat CE 0, E&E 4, SDG 5 als Bewertung erhalten. (Begründung: Regenerative Energien allein behandeln für sich keine R-Strategie.)
+
+Manche CE-Anknüpfvorschlage 0 -> 3 wirken immernoch etwas konstruiert. 
+
 
 ## Demo Run 17.11.2026, prompts v0.10, gpt-6-luna, modules/demo_selection/, Batch-API
 
@@ -313,14 +322,14 @@ Run with:
 
 Start: 12:19 Uhr 23.33 $ Budget
 
-## Nextrun (Partial) prompt_ce_v0_2_gpt-5.5 [06.10.2026]
+## Testrun (Partial, Fortsetzung) prompt_ce_v0_2_gpt-5.5 [06.10.2026]
 
-Start: 16:27 Uhr, 0.00 $ Budget Verbrauch, 9 .json files (zu Beginn schon), 649 Module
+Start: 16:27 Uhr, 0.00 USD Budget Verbrauch, 9 .json files (zu Beginn schon), 649 Module
 `python 03_postprocess_v0_3.py --all-modules --model gpt-5.5`
-Ende: 2h 23m 50s später, 23.33 $ Budget Verbraucht, 32 .json files (danach), insgesamt 2068 Module
---> 1419 Module, 1.644 US-ct pro Modul, 6.08 s pro Modul
+Ende: 2h 23m 50s später, 23.33 USD Budget Verbraucht, 32 .json files (danach), insgesamt 2068 Module
+--> 1419 Module, **1.644 US-ct pro Modul**, **6.08 s pro Modul**
 
-## Testrun Kostenmessung prompt_ce_v0_2_gpt-5.5 [23.09.2026]
+## Testrun (Partial) prompt_ce_v0_2_gpt-5.5 [23.09.2026]
 
 Ausgangssituation:
 
@@ -331,65 +340,27 @@ Ausgangssituation:
 
 Parameter:
 
-- `python <scriptname> --all-modules --model gpt-5.5`
-
-Notizen während des runs. Währenddessen wird immer schon am nächsten Chunk gearbeitet.
-
-| geschaffte Chunks | Usage \[$\] ggf. (Kommentar) ggf. Uhrzeit \[hh:mm\]                                                          |
-|-------------------|--------------------------------------------------------------------------------------------------------------|
-| 1                 | 15.08 (ev. 0 Module...) [ca. 15:30]                                                                          |
-| 2                 | 15.24                                                                                                        |
-| 3                 | 15.57                                                                                                        |
-| 4                 | 15.77                                                                                                        |
-| 6                 | 15.92                                                                                                        |
-| 7                 | 16.01 (chunk 7 von 7, 4 Module) [15:36]                                                                      |
-| 8                 | 16.14 (chunk 1 von 10)                                                                                       |
-| 9                 | 16.29                                                                                                        |
-| 10                |                                                                                                              |
-| 11                | 16.61                                                                                                        |
-| 12                | 16.78                                                                                                        |
-| 13                | 16.92 [15:42]                                                                                                |
-| 14                | 17.07                                                                                                        |
-| 15                | 17.23 (chunk 8 von 8, 8 Module)                                                                              |
-| 16                | 17.39 (chunk 10 von 10, 9 Module)                                                                            |
-| 17                | 17.61 [15:47] (chunk 1 von 10)                                                                               |
-| 18                | 17.82 [15:48]                                                                                                |
-| 19                | 18.04 [15:50]                                                                                                |
-| 20                | 18.25 [15:52]                                                                                                |
-| 21                | 18.44 [15:53]                                                                                                |
-| 22                | 18.62 [15:55]                                                                                                |
-| 23                | 18.80 [15:55]                                                                                                |
-| 24                | 18.93 [15:56]                                                                                                |
-| 25                | 19.14 [15:58] (chunk 9 von 10)                                                                               |
-| 26                | 19.36 [15:59] (chunk 1 von 5)                                                                                |
-| 27                | 19.57 [16:01]                                                                                                |
-| 28                | 19.80 [16:03]                                                                                                |
-| 29                | 19.99 [16:05]                                                                                                |
-| 30                | 20.13 [16:05] (chunk 5 von 5, 5 Module)                                                                      |
-| 31                | 20.30 [16:07] (chunk 1 von 7), 296 Module geschafft, ca. **7.5 s/Modul**; ca. **1.7905 ct/Modul** (USD-Cent) |
-| 32                |                                                                                                              |
-| 33                | 20.63 [16.09]                                                                                                |
-| 34                | 20.80 [16:11]                                                                                                |
-| 35                | 21.03 [16:12]                                                                                                |
-| ..                |                                                                                                              |
-| 40                | 21.87 [16:19]                                                                                                |
-| 41                | 22.02 [16:20]                                                                                                |
-| ..                |                                                                                                              |
-| 48                | 23.08 [16:28]                                                                                                |
-| 49                | 23.26 [16:30] 472 Module geschafft                                                                           |
-| ..                |                                                                                                              |
-| 68                | 26.48 [16:52] 649 Module geschafft, ca. **1.7689 US-ct/Modul**, **7.5809 s/Modul**                           |
+- `python <scriptname> --all-modules --model gpt-5.5`                      |
 
 **Zwischenergebnis**
 
+- 649 Module geschafft in ca. 22 Minuten, ca. **1.7689 US-ct/Modul**, **7.5809 s/Modul**
 - relativ konstant (Dauer und Kosten je Chunk alle ähnlich)
-- grob Überschlagen: ca. 70 $ für 4000 Module (nur CE & EE Bewertung, ohne SDG)
+- grob Überschlagen: ca. 70 USD für 4000 Module (nur CE & EE Bewertung, ohne SDG)
 
 
 
 # Changelog
 
 ###########
+
+[25.11.26] Dashboard: Studiengänge lassen sich einzeln an- und abwählen (Mehrfachauswahl mit Kästchen,
+Strg/⌘+Klick, Trefferzeile für alle Suchtreffer, Merkzettel unter dem Auswahlknopf), statt nur einer oder
+alle. Zählweise je Modul/je Verwendung für jede Auswahl mehrerer Studiengänge. Adresse mit mehreren `sg`.
+Neben jedem Studiengang Fachbereichskürzel und CID; Suche auch nach Kürzel, CID und Standort.
+`04_dashboard.py` v0.13: einheitliche Kürzel in `FACHBEREICH_KUERZEL` (AW, BG, EET, E&I, I&N, IW, MA, MB,
+TBW), je Studiengang `fb_kurz` und `name_basis`; gleichnamige Studiengänge heißen `<Name> (<Kürzel>, CID <n>)`
+statt `<Name> (cid_<n>)`. Siehe „Studiengangswahl im Dashboard“ unter Workflow.
 
 [19.11.26] Dashboard ohne Personennamen als Standard (`04_dashboard.py --mit-personen`, `run.py --dashboard-with-names`),
 Option zum Entfernen schon in Schritt 3 (`03_postprocess.py --ohne-personen`, `run.py --remove-names`). Prompts im Fuß

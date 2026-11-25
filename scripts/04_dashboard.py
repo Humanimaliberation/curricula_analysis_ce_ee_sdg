@@ -25,8 +25,6 @@ wird anhand der Daten selbst erkannt (Funktion `_erkenne_bereiche`) und über
 `meta.bereiche` ans Dashboard durchgereicht. Die Vorlage zeigt dann nur die
 dazu passenden Ansichten.
 
-Metadaten des Studiengangs:
-
 Prompts und Personen:
 
 Das Dashboard enthält im Fuß standardmäßig die Prompts, mit denen die Bewertungen
@@ -47,27 +45,34 @@ die vorkommenden Fachbereiche im Schlagwortfilter an; eine feste Liste der
 Fachbereiche gibt es nicht. Abweichende Schreibweisen lassen sich über
 FACHBEREICH_ALIASE vereinheitlichen; die Konsole listet dazu alle Fachbereiche.
 
+Zu jedem Fachbereich gehört ein einheitliches Kürzel (FACHBEREICH_KUERZEL, z. B.
+"E&I", "TBW"; Feld `fb_kurz`). Die Studiengangswahl des Dashboards nennt es mit der
+CID neben jedem Studiengang ("E&I · CID 1031"), Suche dort auch nach Kürzel, CID
+und Standort. Gleichnamige Studiengänge (z. B. dreimal "Elektrotechnik B.Eng.")
+erhalten im Anzeigenamen `name` überall im Dashboard den Zusatz "(Kürzel, CID n)";
+`name_basis` ist der Name ohne Zusatz. Fachbereiche ohne Kürzel meldet die Konsole.
+
 Eindeutige Module und Verwendungen:
 
 Jedes Modul trägt die Inhaltskennung `inhalt_id` (aus 03_postprocess.py, sonst hier aus
 Titel, Inhalten und Qualifikationszielen berechnet, siehe _modulindex.py). Module mit
-derselben Kennung sind ein Modul mit mehreren Verwendungen (Studiengänge). Die Ansichten je
-Studiengang zeigen alle Verwendungen; für "Alle Studiengänge" wählt das Dashboard die
-Zählweise "je Modul" (Standard, jedes Modul einmal) oder "je Verwendung". Bewertungen und
-Texte stehen je Inhalt nur einmal im HTML (DATEN.inhalte). Weichen die Bewertungen derselben
-Kennung voneinander ab (Lauf ohne --dedup), bleiben sie je Verwendung erhalten und sind im
-Modulblatt gekennzeichnet; die Konsole nennt ihre Zahl.
+derselben Kennung sind ein Modul mit mehreren Verwendungen (Studiengänge). Die Ansicht eines
+einzelnen Studiengangs zeigt alle seine Verwendungen; für mehrere oder alle Studiengänge wählt
+das Dashboard die Zählweise "je Modul" (Standard, jedes Modul einmal) oder "je Verwendung".
+Bewertungen und Texte stehen je Inhalt nur einmal im HTML (DATEN.inhalte). Weichen die
+Bewertungen derselben Kennung voneinander ab (Lauf ohne --dedup), bleiben sie je Verwendung
+erhalten und sind im Modulblatt gekennzeichnet; die Konsole nennt ihre Zahl.
 
 Visualisierungen im Dashboard:
 
-A) Module (einzelner Studiengang oder alle Studiengänge):
+A) Module (ein, mehrere oder alle Studiengänge; Mehrfachauswahl in der Studiengangswahl):
 Punkte-Raster, ein Punkt je Modul (bei mehrwertigen Y-Achsen je Modul und Code)
 X-Achse: `ce.bezug` bzw. `sdg.bezug`
 Y-Achse (auswählbar):
     CE: `ee_industrie.bezug` | `ce.r_strategien` | `ce.handlungsfelder`
     SDG: `sdg.ziele` | `sdg.kompetenzfelder`
 
-B) Anknüpfung (einzelner Studiengang oder alle Studiengänge):
+B) Anknüpfung (ein, mehrere oder alle Studiengänge):
 - Übergangsmatrix: X = Ist-Bezug, Y = `anknuepfung.ziel_bezug`,
   Punktfarbe = `anknuepfung.eingriffstiefe`; umschaltbar auf
   Y = Eingriffstiefe (Punktfarbe = Ziel-Bezug)
@@ -172,6 +177,11 @@ Benötigt nur die Python-Standardbibliothek.
 # (`nachhaltigkeit`, nur Anzeige) als mhb_sdg, darin genannte SDGs als mhb_sdg_g. Name des Studiengangs aus
 # studiengang_meta.name (Rückfall: Feld `studiengang`). Bewertbarkeit "ohne_beschreibung" aus
 # 03_postprocess.py --dedup wird ohne Meldung übernommen.
+#
+# 25.11.26: (Claude) v0.13 - Studiengangswahl mit Mehrfachauswahl (Vorlage). Je Studiengang neu
+# `fb_kurz` (einheitliches Fachbereichskürzel aus FACHBEREICH_KUERZEL) und `name_basis` (Name ohne
+# Zusatz). Gleichnamige Studiengänge heißen jetzt "<Name> (<Kürzel>, CID <n>)" statt
+# "<Name> (cid_<n>)" (_eindeutige_namen); die Konsole nennt die Kürzel und meldet Fachbereiche ohne.
 
 
 import os
@@ -209,6 +219,21 @@ PLATZHALTER_TITEL = "__TITEL__"            # Stelle in der Vorlage für den Seit
 # Metadaten des Studiengangs (Feld `studiengang_meta` auf Dateiebene)
 EXA_ID_FELDER = ("exa_id", "his_id")       # Schlüssel der EXA-ID (HISinOne-Exa); der erste belegte gilt
 FACHBEREICH_ALIASE = {}                    # Schreibweisen vereinheitlichen, z. B. {"E&I": "Elektrotechnik und Informationstechnik"}
+# Einheitliche Kürzel der Fachbereiche (nach FACHBEREICH_ALIASE) für Studiengangswahl und gleichnamige
+# Studiengänge. Die Namen sind die von 00_auswahl_modulhandbuecher.py (FB_URL_PATTERNS), die Kürzel
+# folgen den Pfaden der FH-SWF-Webseiten (fb_aw, fb_bg, fb_eet, fb_ei bzw. e___i, ...). Kommt ein
+# Fachbereich hinzu, hier ergänzen; die Konsole meldet Fachbereiche ohne Kürzel.
+FACHBEREICH_KUERZEL = {
+    "Agrarwirtschaft": "AW",
+    "Bildungs- und Gesellschaftswissenschaften": "BG",
+    "Elektrische Energietechnik": "EET",
+    "Elektrotechnik und Informationstechnik": "E&I",
+    "Informatik und Naturwissenschaften": "I&N",
+    "Ingenieur- und Wirtschaftswissenschaften": "IW",
+    "Maschinenbau": "MB",
+    "Maschinenbau-Automatisierungstechnik": "MA",
+    "Technische Betriebswirtschaft": "TBW",
+}
 
 # Schlüssel eines Dashboard-Eintrags, die zur Verwendung (Modul in einem Studiengang) gehören; alle
 # übrigen gehören zum Inhalt und stehen bei gleicher inhalt_id nur einmal in DATEN.inhalte.
@@ -731,7 +756,8 @@ def _studiengang_metadaten(meta, module, fp, meldungen):
     (z. B. der Name des Studiengangs). Fehlt die CID, gilt die Nummer im
     Dateinamen. Standort und EXA-ID haben keine Rückfallebene.
 
-    Rückgabe: dict mit fachbereich, standort (Liste), cid, exa_id
+    Rückgabe: dict mit fachbereich, fb_kurz (Kürzel aus FACHBEREICH_KUERZEL oder None),
+    standort (Liste), cid, exa_id
     """
 
     meta = meta if isinstance(meta, dict) else {}
@@ -763,10 +789,34 @@ def _studiengang_metadaten(meta, module, fp, meldungen):
 
     return {
         "fachbereich": fachbereich,
+        "fb_kurz": FACHBEREICH_KUERZEL.get(fachbereich),
         "standort": _texte(standort if isinstance(standort, list) else [standort]),
         "cid": cid or cid_datei,
         "exa_id": next((w for w in (_text(meta.get(k)) for k in EXA_ID_FELDER) if w), None),
     }
+
+
+def _eindeutige_namen(studiengaenge):
+    """
+    Anzeigenamen eindeutig machen: Gleichnamige Studiengänge (z. B. dreimal "Elektrotechnik B.Eng."
+    an verschiedenen Standorten) erhalten den Zusatz "(Kürzel, CID n)", etwa
+    "Elektrotechnik B.Eng. (E&I, CID 1031)"; ohne Kürzel nur "(CID n)". Ist ein Name danach noch
+    doppelt (z. B. zwei Dateien derselben CID), steht statt der CID die Kennung ("cid_1031_2").
+    Ändert `name` in place; `name_basis` bleibt der Name ohne Zusatz.
+    """
+
+    def mit_zusatz(sg, kennung=False):
+        teile = [sg.get("fb_kurz"), sg["id"] if kennung or not sg.get("cid") else f"CID {sg['cid']}"]
+        return f"{sg['name_basis']} ({', '.join(t for t in teile if t)})"
+
+    haeufigkeit = Counter(sg["name_basis"] for sg in studiengaenge)
+    for sg in studiengaenge:
+        sg["name"] = mit_zusatz(sg) if haeufigkeit[sg["name_basis"]] > 1 else sg["name_basis"]
+
+    noch_doppelt = Counter(sg["name"] for sg in studiengaenge)
+    for sg in studiengaenge:
+        if noch_doppelt[sg["name"]] > 1:
+            sg["name"] = mit_zusatz(sg, kennung=True)
 
 
 def _altes_format(module):
@@ -882,7 +932,6 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
         _melde(meldungen, "(alle Dateien)", "Weder CE/E&E- noch SDG-Felder gefunden; Module werden ohne Bewertungsfelder dargestellt")
 
     roh.sort(key=lambda r: (r[1].casefold(), os.path.basename(r[0])))
-    haeufigkeit = Counter(r[1] for r in roh)
 
     vergeben = set()
     studiengaenge = []
@@ -905,9 +954,10 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
         geteilt = (meta or {}).get("geteiltes_modulhandbuch_mit") or []
         studiengaenge.append({
             "id": kennung,
-            "name": f"{studiengang} ({kennung})" if haeufigkeit[studiengang] > 1 else studiengang,
+            "name": studiengang,          # bei gleichnamigen Studiengängen ergänzt, siehe _eindeutige_namen
+            "name_basis": studiengang,
             "datei": os.path.basename(fp),
-            **_studiengang_metadaten(meta, module, fp, meldungen),   # fachbereich, standort, cid, exa_id
+            **_studiengang_metadaten(meta, module, fp, meldungen),   # fachbereich, fb_kurz, standort, cid, exa_id
             "bezeichnung_mhb": (meta or {}).get("_bezeichnung_mhb"),
             "geteilt_mit": [str(c) for c in geteilt] if isinstance(geteilt, list) else [],
             "dokument_quelle": (meta or {}).get("_dokument_quelle"),
@@ -922,6 +972,8 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
             geprueft.add(signatur)
             alle_module.append(
                 _modul_eintrag(m, sg_index, fp, ziel, bereiche, ohne_texte, ohne_personen, leere_module_behalten))
+
+    _eindeutige_namen(studiengaenge)
 
     return studiengaenge, alle_module, meldungen, uebersprungen, bereiche
 
@@ -1043,14 +1095,22 @@ def _uebersicht(studiengaenge, module, bereiche):
 
 def _fachbereiche(studiengaenge):
     """
-    Fachbereiche mit der Zahl ihrer Studiengänge, so wie sie im Schlagwortfilter
-    des Dashboards erscheinen. Abweichende Schreibweisen desselben Fachbereichs
-    fallen hier auf und lassen sich über FACHBEREICH_ALIASE vereinheitlichen.
+    Fachbereiche mit Kürzel und der Zahl ihrer Studiengänge, so wie sie im
+    Schlagwortfilter und in der Studiengangswahl des Dashboards erscheinen.
+    Abweichende Schreibweisen desselben Fachbereichs fallen hier auf und lassen
+    sich über FACHBEREICH_ALIASE vereinheitlichen; Fachbereiche ohne Kürzel
+    (FACHBEREICH_KUERZEL) werden eigens gemeldet.
     """
 
     zaehlung = Counter(sg["fachbereich"] or "ohne Angabe" for sg in studiengaenge)
-    zeilen = [f"Fachbereiche im Schlagwortfilter ({len(zaehlung)}), mit Zahl der Studiengänge:"]
-    zeilen += [f"  {n:>4}  {fb}" for fb, n in sorted(zaehlung.items(), key=lambda e: e[0].casefold())]
+    ohne_kuerzel = sorted({sg["fachbereich"] for sg in studiengaenge if sg["fachbereich"] and not sg.get("fb_kurz")},
+                          key=str.casefold)
+    zeilen = [f"Fachbereiche im Schlagwortfilter ({len(zaehlung)}), mit Kürzel und Zahl der Studiengänge:"]
+    zeilen += [f"  {n:>4}  {FACHBEREICH_KUERZEL.get(fb, '–'):<4}  {fb}"
+               for fb, n in sorted(zaehlung.items(), key=lambda e: e[0].casefold())]
+    if ohne_kuerzel:
+        zeilen.append(f"WARNUNG: {len(ohne_kuerzel)} Fachbereich(e) ohne Kürzel (in der Studiengangswahl ohne "
+                      f"Kürzel; bitte in FACHBEREICH_KUERZEL ergänzen): " + "; ".join(ohne_kuerzel))
 
     return "\n".join(zeilen)
 
