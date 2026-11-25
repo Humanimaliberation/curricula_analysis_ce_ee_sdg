@@ -1,0 +1,463 @@
+From c2a1996284ebb26b8fce73b4686730a24e8041cd Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 25 Nov 2026 16:43:36 +0100
+Subject: [PATCH] Dashboard: zwei Module nebeneinander vergleichen (zweites
+ Modulblatt)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Ab 1.200 px Fensterbreite lässt sich neben dem Modulblatt ein zweites,
+angeheftetes Modulblatt öffnen:
+- Knopf "Anheften" im Modulblatt oder Umschalt+Klick (Mac: ⇧+Klick) auf
+  ein Modul in Raster, Liste, Arbeitsliste, Ablage, "Verwendet in ..."
+  und "Ähnliche Fassungen". Strg/⌘+Klick bleibt im Raster der
+  Mehrfachauswahl von Zellen vorbehalten.
+- Normale Klicks wechseln nur das rechte Modulblatt; höchstens zwei
+  Module zugleich. Das angeheftete bleibt beim Wechsel von Studiengang,
+  Ansicht, Filtern und Varianten stehen ("Verwendet in" mit Umschalt:
+  anheften ohne Studiengangswechsel).
+- Lage: links neben dem Modulblatt oder ("Nach links") am linken
+  Bildschirmrand, damit die Liste frei bleibt. Bei zwei Modulblättern
+  werden beide schmaler, sodass links mindestens 360 px frei bleiben.
+- Abschnitte (CE, E&E, SDG) klappen in beiden Modulblättern gemeinsam;
+  Raster und Liste markieren das angeheftete Modul (gepunkteter Ring,
+  Randlinie); Escape schließt zuerst das Modulblatt mit dem Fokus.
+- Nebenbei: Wechsel des Themenbereichs klappt "Verwendet in ..." nicht
+  mehr zu (nur Abschnitte mit data-bereich).
+
+Nur Vorlage; Export unverändert (04_dashboard.py v0.15, Docstring).
+Kennzahlen, Raster und Vergleich unverändert (gegen vorigen Stand geprüft).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01HhZCsHrFKj882s3St2wxrx
+---
+ README.md               |  17 +++++
+ dashboard_template.html | 143 ++++++++++++++++++++++++++++++++--------
+ scripts/04_dashboard.py |   7 ++
+ 3 files changed, 141 insertions(+), 26 deletions(-)
+
+diff --git a/README.md b/README.md
+index 466b734..df03df9 100644
+--- a/README.md
++++ b/README.md
+@@ -193,6 +193,19 @@ beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Adm
+   Adresse `&varianten=zusammen|getrennt` (nur wenn vom Startzustand abweichend). Die Konsole nennt die Zahl
+   der Gruppen (Auswahl 19.11.2026 mit `--dedup`: 149 Gruppen mit 337 Einheiten, 2.042 statt 2.230 Module).
+ 
++**Zwei Module vergleichen (Desktop, ab 1.200 px Fensterbreite)**:
++
++- Knopf „Anheften“ im Modulblatt oder Umschalt+Klick (Mac: ⇧+Klick) auf ein Modul in Raster, Liste,
++  Arbeitsliste oder „Verwendet in …“: Das Modul kommt in ein zweites Modulblatt links neben dem ersten.
++  Normale Klicks wechseln weiterhin nur das rechte Modulblatt; höchstens zwei Module zugleich.
++  Strg/⌘+Klick bleibt im Raster der Mehrfachauswahl von Zellen vorbehalten.
++- Das angeheftete Modulblatt bleibt beim Wechsel von Studiengang, Ansicht, Filtern oder Varianten stehen,
++  z. B. um dasselbe Modul in zwei Studiengängen zu vergleichen. „Nach links“ rückt es an den linken
++  Bildschirmrand, damit die Liste in der Mitte frei bleibt; „Daneben“ holt es zurück.
++- Abschnitte (CE, E&E, SDG) klappen in beiden Modulblättern gemeinsam auf und zu. Sind beide offen, werden
++  sie schmaler, sodass links mindestens 360 px des Dashboards frei bleiben. Raster und Liste markieren das
++  angeheftete Modul (gepunkteter Ring bzw. Randlinie). Escape schließt zuerst das Modulblatt mit dem Fokus.
++
+ # Sonstiges
+ 
+ ##########
+@@ -370,6 +383,10 @@ Parameter:
+ 
+ ###########
+ 
++[25.11.26] Dashboard: Zwei Module nebeneinander vergleichen (Knopf „Anheften“ bzw. Umschalt+Klick, zweites
++Modulblatt links daneben oder am linken Rand, gemeinsames Auf- und Zuklappen der Abschnitte; ab 1.200 px).
++Nur Vorlage (`04_dashboard.py` v0.15 ohne Änderung am Export). Siehe „Zwei Module vergleichen“ unter Workflow.
++
+ [25.11.26] Dashboard: Varianten (ähnliche Fassungen eines Moduls) lassen sich zusammenfassen: Umschalter
+ „Varianten: getrennt | zusammen“, je Variantengruppe ein Modul mit Text und Bewertung der häufigsten Fassung
+ (Gleichstand: alphanumerisch), im Modulblatt alle Fassungen unter „Verwendet in …“ mit `*`. Startzustand mit
+diff --git a/dashboard_template.html b/dashboard_template.html
+index ff9502c..feabee1 100644
+--- a/dashboard_template.html
++++ b/dashboard_template.html
+@@ -25,7 +25,10 @@
+   --on-b0: #17202a; --on-b1: #17202a; --on-b2: #17202a; --on-b3: #ffffff; --on-b4: #ffffff; --on-b5: #ffffff;
+   --p0: #d3d9e0; --p1: #f1a071; --p2: #eb6834; --p3: #c64c23; --p4: #9c381c; --p5: #672416;
+   --on-p0: #17202a; --on-p1: #17202a; --on-p2: #17202a; --on-p3: #ffffff; --on-p4: #ffffff; --on-p5: #ffffff;
++  /* Breite eines Modulblatts; bei zwei Modulblättern schmaler, damit links mindestens 360 px frei bleiben */
++  --blatt-b: min(480px, 100vw);
+ }
++:root.zwei-blaetter { --blatt-b: min(480px, calc((100vw - 360px) / 2)); }
+ @media (prefers-color-scheme: dark) {
+   :root:not([data-theme="light"]) {
+     color-scheme: dark;
+@@ -192,6 +195,8 @@ svg .ring { fill: none; stroke: var(--ink); stroke-width: 1.5; pointer-events: n
+ svg .ring.wahl { stroke-width: 2.5; }
+ /* Ring um eine Sammelblase: das Modul steckt in der Blase, ist aber nicht allein */
+ svg .ring.sammel { stroke-dasharray: 5 3; }
++/* Ring um das angeheftete Modul (zweites Modulblatt) */
++svg .ring.vergleich { stroke-dasharray: 2 2.5; }
+ svg .gitter { stroke: var(--line); stroke-width: 1; }
+ svg .grundlinie { stroke: var(--axis); stroke-width: 1; }
+ svg .sgpunkt { fill: var(--blue); stroke: var(--surface); stroke-width: 2; }
+@@ -241,6 +246,7 @@ svg .hantel-wert { fill: var(--ink-2); font-size: 11.5px; font-variant-numeric:
+ .ablage-gruppe { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 5px; margin: 4px 18px 0 0; }
+ .ablage-punkt { width: 14px; height: 14px; border-radius: 50%; border: 0; padding: 0; background: var(--deemph); }
+ .ablage-punkt:hover, .ablage-punkt.wahl { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink); }
++.ablage-punkt.vergleich { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink-3); }
+ .ablage-punkt.gedimmt { opacity: .45; }
+ 
+ /* Liste ------------------------------------------------------------ */
+@@ -283,6 +289,7 @@ table { border-collapse: collapse; width: 100%; }
+ .modultabelle td.zahl { text-align: center; font-variant-numeric: tabular-nums; }
+ .modultabelle tbody tr { cursor: pointer; }
+ .modultabelle tbody tr:hover, .modultabelle tbody tr.wahl { background: var(--hover); }
++.modultabelle tbody tr.vergleich, .eintrag.vergleich { background: var(--hover); box-shadow: inset 3px 0 0 var(--ink-3); }
+ .modulname { background: none; border: 0; padding: 0; text-align: left; font-weight: 550; line-height: 1.35; }
+ .neben { display: block; font-size: 12px; color: var(--ink-3); margin-top: 1px; }
+ .stufe { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 5px; font-size: 12px; font-weight: 650; font-variant-numeric: tabular-nums; }
+@@ -351,7 +358,7 @@ table { border-collapse: collapse; width: 100%; }
+ 
+ /* Modulblatt ------------------------------------------------------- */
+ .blatt {
+-  position: fixed; z-index: 30; top: 0; right: 0; bottom: 0; width: min(480px, 100vw); overflow: auto;
++  position: fixed; z-index: 30; top: 0; right: 0; bottom: 0; width: var(--blatt-b); overflow: auto;
+   background: var(--surface); border-left: 1px solid var(--border); box-shadow: var(--shadow); padding: 20px 24px 40px;
+ }
+ .blatt-kopf { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+@@ -359,6 +366,14 @@ table { border-collapse: collapse; width: 100%; }
+ .blatt h2:focus { outline: none; }
+ .blatt .herkunft { color: var(--ink-2); font-size: 13px; margin-top: 4px; }
+ .blatt .zu { flex: none; }
++.blatt-knoepfe { display: flex; gap: 6px; flex: none; }
++/* Zweites Modulblatt (angeheftet, zum Vergleich): links neben dem Modulblatt, allein am rechten Rand */
++.blatt.vergleichsblatt { z-index: 29; }
++.blatt.vergleichsblatt.angedockt { right: var(--blatt-b); }
++/* "Nach links": am linken Bildschirmrand, damit die Liste in der Mitte frei bleibt */
++.blatt.vergleichsblatt.links { left: 0; right: auto; border-left: 0; border-right: 1px solid var(--border); }
++.blatt .angeheftet { display: inline-block; margin-bottom: 6px; padding: 1px 9px; border: 1px solid var(--border); border-radius: 99px;
++  background: var(--surface-2); color: var(--ink-2); font-size: 12px; font-weight: 600; }
+ .blatt h3 { font-size: 14px; font-weight: 650; margin: 22px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+ .steckbrief { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin-top: 14px; font-size: 13px; }
+ .steckbrief dt { color: var(--ink-2); }
+@@ -487,6 +502,8 @@ table { border-collapse: collapse; width: 100%; }
+ @media (prefers-reduced-motion: no-preference) {
+   .blatt { animation: herein .16s ease-out; }
+   @keyframes herein { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
++  .blatt.vergleichsblatt.links { animation-name: herein-links; }
++  @keyframes herein-links { from { transform: translateX(-24px); opacity: 0; } to { transform: none; opacity: 1; } }
+ }
+ </style>
+ </head>
+@@ -735,6 +752,7 @@ table { border-collapse: collapse; width: 100%; }
+ </div>
+ 
+ <aside class="blatt" id="blatt" aria-labelledby="blatt-titel" hidden></aside>
++<aside class="blatt vergleichsblatt" id="blatt2" aria-labelledby="blatt2-titel" hidden></aside>
+ <div class="tipp" id="tipp" hidden></div>
+ 
+ <script type="application/json" id="dashboard-daten">__DASHBOARD_DATEN__</script>
+@@ -1124,6 +1142,8 @@ table { border-collapse: collapse; width: 100%; }
+     zellen: [],                            // Auswahl im Raster: "x|y", "x|*" (Spalte), "*|y" (Zeile), "P" (Prüfbereich)
+     felder: [],                            // gewählte Zeilen der Felder-Ansicht (Codes); Strg/⌘+Klick wählt mehrere
+     modul: null,                           // geöffnetes Modul
++    vergleich: null,                       // angeheftetes Modul (zweites Modulblatt, zum Vergleich)
++    vergleichLinks: false,                 // angeheftetes Modulblatt am linken Rand statt neben dem rechten
+     xachse: { ce: 'ce', sdg: 'sdg' },      // X-Achse im Reiter "Module", je Bereich (Bezugsstufe der Auswertung)
+     yachse: { ce: 'ee', sdg: 'g' },        // Y-Achse im Reiter "Module", je Bereich
+     ankachse: { ce: 'ziel', sdg: 'ziel' }, // Darstellung im Reiter "Anknüpfung", je Bereich
+@@ -1319,7 +1339,8 @@ table { border-collapse: collapse; width: 100%; }
+     return [el('b', { text: m.name }), !einSg() ? el('div', { class: 'fuss', text: sgText(m), style: 'margin:0 0 4px' }) : null, t,
+       unsicher ? el('div', { class: 'fuss', text: 'Einstufung als Grenzfall markiert' }) : null,
+       pruef ? el('div', { class: 'fuss', text: 'Prüfbereich: CE-Bezug höher als SDG-Bezug' }) : null,
+-      el('div', { class: 'fuss', text: neben })];
++      el('div', { class: 'fuss', text: neben }),
++      Z.modul != null && Z.modul !== m.i && vergleichMoeglich() ? el('div', { class: 'fuss', text: VERGLEICH_KLICK + ': daneben zum Vergleich öffnen' }) : null];
+   }
+ 
+   // ================================================================
+@@ -1571,6 +1592,7 @@ table { border-collapse: collapse; width: 100%; }
+     });
+     md.ringHover = sv('g'); svg.append(md.ringHover);
+     md.ringWahl = sv('g'); svg.append(md.ringWahl);
++    md.ringVergleich = sv('g'); svg.append(md.ringVergleich);
+ 
+     // Zeiger: nächstgelegener Punkt gewinnt, sonst die Zelle. Mit Strg/⌘ zählt immer die
+     // Zelle, damit sich auch dicht belegte Zellen der Auswahl hinzufügen lassen.
+@@ -1648,7 +1670,7 @@ table { border-collapse: collapse; width: 100%; }
+       if (mehr) ev.preventDefault();
+       if (z.zeile != null) { waehleLinie('*|' + z.zeile, mehr); nachWahl(); }
+       else if (z.spalte != null) { waehleLinie(z.spalte + '|*', mehr); nachWahl(); }
+-      else if (z.modul) { versteckeTipp(); oeffneModul(z.modul.i); }
++      else if (z.modul) { versteckeTipp(); oeffneModul(z.modul.i, ev); }
+       else if (z.zelle && !gesperrt(z.zelle)) { waehleZelle(z.zelle, mehr); nachWahl(); }
+     });
+ 
+@@ -1689,9 +1711,9 @@ table { border-collapse: collapse; width: 100%; }
+       if (!gruppe.length) return;
+       var span = el('span', { class: 'ablage-gruppe' }, g[1] + ' (' + gruppe.length + ')');
+       gruppe.slice(0, 120).forEach(function (m) {
+-        span.append(el('button', { type: 'button', class: 'ablage-punkt' + (aktiv && !trifft(m) ? ' gedimmt' : '') + (Z.modul === m.i ? ' wahl' : ''),
+-          'aria-label': m.name + ', ' + BEWERTBARKEIT[m.bewertbarkeit], 'data-i': m.i,
+-          onclick: function () { oeffneModul(m.i); },
++        span.append(el('button', { type: 'button', class: 'ablage-punkt' + (aktiv && !trifft(m) ? ' gedimmt' : '') + (Z.modul === m.i ? ' wahl' : '')
++          + (Z.vergleich === m.i ? ' vergleich' : ''), 'aria-label': m.name + ', ' + BEWERTBARKEIT[m.bewertbarkeit], 'data-i': m.i,
++          onclick: function (ev) { oeffneModul(m.i, ev); },
+           onpointerenter: function (ev) { zeigeTipp(modulTipp(m, F, s), ev.clientX, ev.clientY); },
+           onpointerleave: versteckeTipp }));
+       });
+@@ -1702,11 +1724,12 @@ table { border-collapse: collapse; width: 100%; }
+   // Ort eines Moduls im Raster vormerken; r ist der Radius des Rings, sammel = Teil einer Blase
+   function ortMerken(i, x, y, r, sammel) { (md.ort[i] || (md.ort[i] = [])).push({ x: x, y: y, r: r, sammel: sammel }); }
+   // Zeichnet in die Ringgruppe g je Ort des Moduls i einen Ring (Einzelpunkt durchgezogen, Blase gestrichelt)
++  // wahl: true (geöffnetes Modul) oder 'vergleich' (angeheftetes Modul, gepunktet)
+   function ringe(g, i, wahl) {
+     leeren(g);
+     if (i == null) return;
+     (md.ort[i] || []).forEach(function (o) {
+-      g.append(sv('circle', { cx: o.x, cy: o.y, r: o.r, class: 'ring' + (wahl ? ' wahl' : '') + (o.sammel ? ' sammel' : '') }));
++      g.append(sv('circle', { cx: o.x, cy: o.y, r: o.r, class: 'ring' + (wahl ? ' wahl' : '') + (o.sammel ? ' sammel' : '') + (wahl === 'vergleich' ? ' vergleich' : '') }));
+     });
+   }
+   function ringAuf(i) {
+@@ -1718,7 +1741,12 @@ table { border-collapse: collapse; width: 100%; }
+   }
+   function markiereWahl() {
+     if (md.ringWahl) ringe(md.ringWahl, Z.modul, true);
+-    document.querySelectorAll('[data-i]').forEach(function (e) { e.classList.toggle('wahl', Z.modul != null && +e.getAttribute('data-i') === Z.modul); });
++    if (md.ringVergleich) ringe(md.ringVergleich, Z.vergleich, 'vergleich');
++    document.querySelectorAll('[data-i]').forEach(function (e) {
++      var i = +e.getAttribute('data-i');
++      e.classList.toggle('wahl', Z.modul != null && i === Z.modul);
++      e.classList.toggle('vergleich', Z.vergleich != null && i === Z.vergleich);
++    });
+   }
+   // ---- Auswahl im Raster ----
+   // Einträge in Z.zellen: "x|y" (eine Zelle), "x|*" (ganze Spalte), "*|y" (ganze Zeile), "P" (Prüfbereich).
+@@ -1876,7 +1904,7 @@ table { border-collapse: collapse; width: 100%; }
+       svg.append(g);
+     });
+     leeren(halter).append(svg);
+-    md.punkte = []; md.ort = {}; md.zellen = {}; md.ringHover = md.ringWahl = md.zellwahl = null; md.geo = null; md.hoverI = null; md.spec = s;
++    md.punkte = []; md.ort = {}; md.zellen = {}; md.ringHover = md.ringWahl = md.ringVergleich = md.zellwahl = null; md.geo = null; md.hoverI = null; md.spec = s;
+ 
+     var leg = leeren($('#md-legende'));
+     leg.append(el('span', null, el('i', { class: 'heute' }), 'heute (Ist-Bewertung)'));
+@@ -2023,6 +2051,7 @@ table { border-collapse: collapse; width: 100%; }
+       unter = 'Jeder Punkt ist ein Modul: waagerecht der heutige Bezug, senkrecht, was der Vorschlag am Modul ändert; die Farbe zeigt den damit erreichbaren Bezug. Ab Tiefe 3 ändert sich ein Qualifikationsziel, bei Tiefe 4 der Kern des Moduls. Ein Klick auf eine Zelle grenzt die Liste ein (' + MEHRFACH + ' wählt weitere Zellen dazu).';
+     }
+     $('#md-titel').textContent = titel;
++    if (vergleichMoeglich()) unter += ' ' + VERGLEICH_KLICK + ' auf ein Modul öffnet ein zweites Modulblatt zum Vergleich daneben.';
+     $('#md-unter').textContent = unter;
+ 
+     if (s.felder) zeichneFelder(mods, s, F); else zeichneRaster(mods, s, F);
+@@ -2179,7 +2208,7 @@ table { border-collapse: collapse; width: 100%; }
+       zellen.push(el('td', { class: 'zahl', text: m.credits == null ? '–' : ects(m.credits) }));
+       if (HAT_MEHRFACH) zellen.push(el('td', { class: 'zahl', title: m.rw > 1 ? 'in ' + anzahl(m.rw, 'Studiengang', 'Studiengängen') : null, text: String(m.rw || 1) }));
+       tb.append(el('tr', { 'data-i': m.i,
+-        onclick: function () { oeffneModul(m.i); },
++        onclick: function (ev) { oeffneModul(m.i, ev); },
+         onpointerenter: function () { ringAuf(m.i); }, onpointerleave: function () { ringAuf(null); } }, zellen));
+     });
+     rollen.append(el('table', { class: 'modultabelle' }, el('thead', null, kopf), tb));
+@@ -2212,7 +2241,7 @@ table { border-collapse: collapse; width: 100%; }
+       teil.slice(0, Math.max(0, rest)).forEach(function (m) {
+         var neu = (m[fl.ank] || []).filter(function (c) { return (m[fl.ist] || []).indexOf(c) < 0; }).map(function (c) { return codeName(fl, c); });
+         wurzel.append(el('button', { type: 'button', class: 'eintrag', 'data-i': m.i,
+-          onclick: function () { oeffneModul(m.i); },
++          onclick: function (ev) { oeffneModul(m.i, ev); },
+           onpointerenter: function () { ringAuf(m.i); }, onpointerleave: function () { ringAuf(null); } },
+           el('span', { class: 'eintrag-kopf' }, el('b', { text: m.name }),
+             el('span', { class: 'eintrag-stufen', title: F.bezugName + ' heute → nach Umsetzung des Vorschlags' },
+@@ -2232,7 +2261,14 @@ table { border-collapse: collapse; width: 100%; }
+   // ================================================================
+   // 11  Modulblatt (Einzelansicht)
+   // ================================================================
+-  var blatt = $('#blatt'), blattHerkunft = null;
++  var blatt = $('#blatt'), blattHaupt = blatt, blattHerkunft = null;
++  // Zweites Modulblatt zum Vergleich ("angeheftet"): Es bleibt stehen, auch beim Wechsel von Studiengang,
++  // Ansicht oder Filtern, während Klicks das rechte Modulblatt wechseln. Höchstens zwei Module zugleich,
++  // nur auf breiten Bildschirmen (VERGLEICH_AB). Füllen: Knopf "Anheften" oder Umschalt+Klick auf ein Modul
++  // (Strg/⌘+Klick wählt im Raster bereits weitere Zellen).
++  var blatt2 = $('#blatt2'), blatt2Herkunft = null, VERGLEICH_AB = 1200;
++  var VERGLEICH_KLICK = IST_MAC ? '⇧+Klick' : 'Umschalt+Klick';
++  function vergleichMoeglich() { return document.documentElement.clientWidth >= VERGLEICH_AB; }
+   // neuGegen: Codes des Ist-Zustands; Codes des Vorschlags, die dort fehlen, gelten als neu
+   function marken(titel, codes, l, neuGegen) {
+     if (!codes || !codes.length) return null;
+@@ -2245,10 +2281,22 @@ table { border-collapse: collapse; width: 100%; }
+     if (!texte || !texte.length) return null;
+     return el('ul', { class: 'punkte' }, texte.map(function (t) { return el('li', { text: t }); }));
+   }
+-  function oeffneModul(i) {
+-    var m = ALLE[i];
+-    if (blatt.hidden) blattHerkunft = document.activeElement;
++  // Modulblatt öffnen. Mit Umschalt (ev.shiftKey) und offenem Modulblatt kommt das Modul stattdessen in das
++  // angeheftete zweite Modulblatt daneben; auf schmalen Bildschirmen öffnet es wie ein normaler Klick.
++  function oeffneModul(i, ev) {
++    if (ev && ev.shiftKey && vergleichMoeglich() && !blattHaupt.hidden && Z.modul !== i) { hefteAn(i); return; }
++    if (blattHaupt.hidden) blattHerkunft = document.activeElement;
+     Z.modul = i;
++    zeigeBlatt(blattHaupt, i, false);
++  }
++  function hefteAn(i) {
++    if (blatt2.hidden) blatt2Herkunft = document.activeElement;
++    Z.vergleich = i;
++    zeigeBlatt(blatt2, i, true);
++  }
++  // Baut das Modulblatt für ALLE[i] in ziel auf (blattHaupt oder blatt2; "blatt" meint hier das Ziel)
++  function zeigeBlatt(ziel, i, angeheftet) {
++    var m = ALLE[i], blatt = ziel;
+     leeren(blatt);
+     var sg = SG[m.sg];
+     // m ist eine Verwendung (Modul in einem Studiengang) oder, bei mehreren Studiengängen mit der
+@@ -2258,10 +2306,17 @@ table { border-collapse: collapse; width: 100%; }
+     var M = G || m;
+     var gruppe = G ? G.verw : (m.modul ? m.modul.verw : [m]);
+     var mehrere = !!G && G.sgs.length > 1;
+-    var titel = el('h2', { id: 'blatt-titel', tabindex: '-1', text: m.name });
++    var titel = el('h2', { id: angeheftet ? 'blatt2-titel' : 'blatt-titel', tabindex: '-1', text: m.name });
+     blatt.append(el('div', { class: 'blatt-kopf' },
+-      el('div', null, titel, el('p', { class: 'herkunft', text: mehrere ? 'in ' + anzahl(G.sgs.length, 'Studiengang', 'Studiengängen') : sg.name })),
+-      el('button', { type: 'button', class: 'knopf zu', text: 'Schließen', onclick: schliesseModul })));
++      el('div', null, angeheftet ? el('span', { class: 'angeheftet', text: 'Angeheftet zum Vergleich' }) : null,
++        titel, el('p', { class: 'herkunft', text: mehrere ? 'in ' + anzahl(G.sgs.length, 'Studiengang', 'Studiengängen') : sg.name })),
++      el('div', { class: 'blatt-knoepfe' },
++        !angeheftet && vergleichMoeglich() ? el('button', { type: 'button', class: 'knopf', text: 'Anheften',
++          title: 'Dieses Modul links anheften; ein Klick auf ein anderes Modul öffnet es daneben zum Vergleich (' + VERGLEICH_KLICK + ': direkt daneben öffnen)',
++          onclick: function () { var j = Z.modul; schliesseModul(); hefteAn(j); } }) : null,
++        angeheftet ? el('button', { type: 'button', class: 'knopf lage', onclick: function () { Z.vergleichLinks = !Z.vergleichLinks; ordneBlaetter(); } }) : null,
++        el('button', { type: 'button', class: 'knopf zu', text: 'Schließen', onclick: angeheftet ? function () { schliesseVergleich(true); } : schliesseModul }))));
++    if (angeheftet) blatt.append(el('p', { class: 'klein', text: 'Bleibt stehen, auch beim Wechsel des Studiengangs; Abschnitte klappen in beiden Modulblättern gemeinsam auf und zu. „Nach links“ hält die Liste in der Mitte frei.' }));
+     // Steckbrief: zuerst die Angaben zum Studiengang (studiengang_meta, siehe Build-Skript), dann zum Modul.
+     // Leere Modulangaben entfallen; leere Studiengangsangaben stehen als "nicht hinterlegt" da,
+     // damit Lücken in den Stammdaten sichtbar bleiben.
+@@ -2334,8 +2389,10 @@ table { border-collapse: collapse; width: 100%; }
+         if (variante && anders.indexOf(v.sg) < 0) anders.push(v.sg);
+         // Sternchen im Knopf, damit es nicht allein umbricht (inline-block: ohne Unterstreichung)
+         var name = aktuell ? el('span', { text: SG[v.sg].name }) : el('button', { type: 'button', class: 'textknopf',
+-          title: (variante ? 'Abweichende Fassung (Variante), eigens bewertet; nur in diesem Studiengang öffnen' : 'Modul nur in diesem Studiengang öffnen') + (gewaehlt ? ' (gehört zur Auswahl)' : ''),
+-          onclick: function () { waehleSg(v.sg); oeffneModul(v.i); } }, SG[v.sg].name, variante ? el('sup', { class: 'fassung', text: '*' }) : null);
++          title: (variante ? 'Abweichende Fassung (Variante), eigens bewertet; nur in diesem Studiengang öffnen' : 'Modul nur in diesem Studiengang öffnen') + (gewaehlt ? ' (gehört zur Auswahl)' : '')
++            + (vergleichMoeglich() ? '; ' + VERGLEICH_KLICK + ': anheften zum Vergleich, ohne den Studiengang zu wechseln' : ''),
++          onclick: function (ev) { if (ev.shiftKey && vergleichMoeglich()) hefteAn(v.i); else { waehleSg(v.sg); oeffneModul(v.i); } } },
++          SG[v.sg].name, variante ? el('sup', { class: 'fassung', text: '*' }) : null);
+         verwListe.append(el('li', { class: aktuell || gewaehlt ? 'aktuell' : null },
+           el('span', { class: 'verw-name' }, name),
+           m.abw || nFassungen > 1 ? stufe(v[FB.bezug], 'b', v[FB.u], FB.bezugName + (variante ? ' dieser Fassung' : '')) : null,
+@@ -2358,7 +2415,13 @@ table { border-collapse: collapse; width: 100%; }
+       var d = el('details', { class: 'bereich', 'data-bereich': key },
+         el('summary', null, el('span', { class: 'bereich-titel', text: titelText }), el('span', { class: 'bereich-werte' }, werte)));
+       d.open = !!Z.blattOffen[Z.bereich][key];
+-      d.addEventListener('toggle', function () { Z.blattOffen[Z.bereich][key] = d.open; });
++      d.addEventListener('toggle', function () {
++        Z.blattOffen[Z.bereich][key] = d.open;
++        // Im Vergleich klappt derselbe Abschnitt im anderen Modulblatt mit
++        var anderes = ziel === blattHaupt ? blatt2 : blattHaupt;
++        var d2 = anderes.hidden ? null : anderes.querySelector('details.bereich[data-bereich="' + key + '"]');
++        if (d2 && d2.open !== d.open) d2.open = d.open;
++      });
+       blatt.append(d);
+       return d;
+     }
+@@ -2438,20 +2501,43 @@ table { border-collapse: collapse; width: 100%; }
+       blatt.append(el('details', null, el('summary', { text: 'Ähnliche Fassungen in anderen Modulhandbüchern (' + andere.length + ')' }),
+         el('p', { class: 'klein', text: 'Gleiche Modulnummer oder gleicher Titel und ähnlicher Text, aber abweichende Beschreibung. Diese Fassungen sind getrennt bewertet; ein Klick öffnet sie. Mit „Varianten: zusammen“ (oben) zählen sie als ein Modul.' }),
+         el('ul', { class: 'verwendungen' }, andere.map(function (e) {
+-          return el('li', null, el('button', { type: 'button', class: 'textknopf', text: e.name, onclick: function () { oeffneModul(e.i); } }),
++          return el('li', null, el('button', { type: 'button', class: 'textknopf', text: e.name, onclick: function (ev) { oeffneModul(e.i, ev); } }),
+             stufe(e[FB.bezug], 'b', e[FB.u], FB.bezugName),
+             el('span', { class: 'neben', text: e.sgs.map(function (k) { return SG[k].name; }).join('; ') }));
+         }))));
+     }
+     blatt.hidden = false; blatt.scrollTop = 0;
+     titel.focus({ preventScroll: true });
+-    markiereWahl();
++    ordneBlaetter(); markiereWahl();
+   }
++  // Schließt das rechte Modulblatt (auch bei Wechsel von Studiengang, Ansicht oder Filtern); ein
++  // angeheftetes Modulblatt bleibt stehen und rückt an den rechten Rand.
+   function schliesseModul() {
+     if (blatt.hidden) return;
+-    blatt.hidden = true; Z.modul = null; markiereWahl();
++    blatt.hidden = true; Z.modul = null; ordneBlaetter(); markiereWahl();
+     if (blattHerkunft && document.contains(blattHerkunft)) blattHerkunft.focus({ preventScroll: true });
+   }
++  function schliesseVergleich(fokus) {
++    if (blatt2.hidden) return;
++    blatt2.hidden = true; Z.vergleich = null; ordneBlaetter(); markiereWahl();
++    if (fokus && blatt2Herkunft && document.contains(blatt2Herkunft)) blatt2Herkunft.focus({ preventScroll: true });
++  }
++  // Lage der Modulblätter: das angeheftete neben dem rechten (oder mit "Nach links" am linken Rand), allein
++  // am rechten Rand; sind beide offen, werden sie schmaler (--blatt-b), damit links 360 px frei bleiben.
++  function ordneBlaetter() {
++    blatt2.classList.toggle('links', Z.vergleichLinks);
++    blatt2.classList.toggle('angedockt', !blatt.hidden && !Z.vergleichLinks);
++    document.documentElement.classList.toggle('zwei-blaetter', !blatt.hidden && !blatt2.hidden);
++    var lage = blatt2.querySelector('.lage');
++    if (lage) {
++      lage.textContent = Z.vergleichLinks ? 'Daneben' : 'Nach links';
++      lage.title = Z.vergleichLinks ? 'Neben das rechte Modulblatt rücken (direkter Vergleich)' : 'An den linken Bildschirmrand rücken, damit die Liste in der Mitte frei bleibt';
++    }
++  }
++  // Umschalt+Klick auf ein Modul soll keinen Text markieren
++  document.addEventListener('mousedown', function (ev) {
++    if (ev.shiftKey && ev.target.closest && ev.target.closest('#liste-rollen, #md-ablage, #md-svg, .blatt .verwendungen')) ev.preventDefault();
++  });
+ 
+   // ================================================================
+   // 12  Studiengangswahl (aufklappbare, durchsuchbare Liste mit Mehrfachauswahl)
+@@ -2920,7 +3006,9 @@ table { border-collapse: collapse; width: 100%; }
+     r.addEventListener('change', function () {
+       Z.bereich = r.value; Z.zellen = []; Z.felder = []; Z.grenze = 150;
+       // Ein offenes Modulblatt übernimmt die Klappstellung des neuen Themenbereichs
+-      blatt.querySelectorAll('details.bereich').forEach(function (d) { d.open = !!Z.blattOffen[Z.bereich][d.getAttribute('data-bereich')]; });
++      [blatt, blatt2].forEach(function (b) {
++        b.querySelectorAll('details.bereich[data-bereich]').forEach(function (d) { d.open = !!Z.blattOffen[Z.bereich][d.getAttribute('data-bereich')]; });
++      });
+       Z.sortierung = { key: finde(xOptionen(Z.bereich), Z.xachse[Z.bereich]).feld, dir: -1 };
+       zeichne();
+     });
+@@ -2950,7 +3038,9 @@ table { border-collapse: collapse; width: 100%; }
+   $('#sg-filter').addEventListener('input', function (ev) { Z.sgFilter = ev.target.value; zeichneVergleich(); });
+   document.addEventListener('keydown', function (ev) {
+     if (ev.key !== 'Escape') return;
+-    if (!sgKlappe.hidden) schliesseSg(true); else if (!swKlappe.hidden) schliesseSw(true); else schliesseModul();
++    if (!sgKlappe.hidden) schliesseSg(true); else if (!swKlappe.hidden) schliesseSw(true);
++    else if (!blatt2.hidden && (blatt.hidden || blatt2.contains(document.activeElement))) schliesseVergleich(true);
++    else schliesseModul();
+   });
+ 
+   // Schlagwortfilter. Zuerst der Fachbereich (aus den Daten, sofern es mindestens zwei Einträge gibt), dann
+@@ -3241,6 +3331,7 @@ table { border-collapse: collapse; width: 100%; }
+   function beiBreite() {
+     var w = document.documentElement.clientWidth;
+     if (w === letzteBreite) return; letzteBreite = w;
++    if (!vergleichMoeglich()) schliesseVergleich(false);
+     cancelAnimationFrame(breitenTakt); breitenTakt = requestAnimationFrame(zeichne);
+   }
+   window.addEventListener('resize', beiBreite);
+diff --git a/scripts/04_dashboard.py b/scripts/04_dashboard.py
+index e3c1813..f83f4e4 100644
+--- a/scripts/04_dashboard.py
++++ b/scripts/04_dashboard.py
+@@ -99,6 +99,10 @@ Y-Achse: dieselbe Kennzahl für E&E-Bezug bzw. Ziel-Bezug, oder Anteil der
+ Module mit mindestens einer R-Strategie/einem Feld/einem SDG.
+ Gewichtung umschaltbar: je Modul gleich oder nach ECTS.
+ 
++D) Modulblatt (A und B): Ein Klick auf ein Modul öffnet es am rechten Rand. Ab 1.200 px
++Fensterbreite lässt sich ein zweites Modul daneben anheften (Knopf "Anheften" oder
++Umschalt+Klick), um zwei Module zu vergleichen.
++
+ ---
+ 
+ Arbeitsschritte:
+@@ -198,6 +202,9 @@ Benötigt nur die Python-Standardbibliothek.
+ # 25.11.26: (Claude) v0.14 - Varianten zusammenfassen: Umschalter "Varianten: getrennt | zusammen" in der
+ # Vorlage (je Variantengruppe ein Modul mit Text und Bewertung der häufigsten Fassung), Startzustand mit
+ # --varianten-zusammen (meta.varianten). verdichte() zählt die Variantengruppen für die Konsole.
++#
++# 25.11.26: (Claude) v0.15 - Nur Vorlage: zweites Modulblatt zum Vergleich zweier Module (Knopf "Anheften",
++# Umschalt+Klick; links daneben oder am linken Rand), Export unverändert.
+ 
+ 
+ import os
+-- 
+2.43.0
+

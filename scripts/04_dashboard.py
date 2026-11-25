@@ -99,6 +99,10 @@ Y-Achse: dieselbe Kennzahl für E&E-Bezug bzw. Ziel-Bezug, oder Anteil der
 Module mit mindestens einer R-Strategie/einem Feld/einem SDG.
 Gewichtung umschaltbar: je Modul gleich oder nach ECTS.
 
+D) Modulblatt (A und B): Ein Klick auf ein Modul öffnet es am rechten Rand. Ab 1.200 px
+Fensterbreite lässt sich ein zweites Modul daneben anheften (Knopf "Anheften" oder
+Umschalt+Klick), um zwei Module zu vergleichen.
+
 ---
 
 Arbeitsschritte:
@@ -198,6 +202,9 @@ Benötigt nur die Python-Standardbibliothek.
 # 25.11.26: (Claude) v0.14 - Varianten zusammenfassen: Umschalter "Varianten: getrennt | zusammen" in der
 # Vorlage (je Variantengruppe ein Modul mit Text und Bewertung der häufigsten Fassung), Startzustand mit
 # --varianten-zusammen (meta.varianten). verdichte() zählt die Variantengruppen für die Konsole.
+#
+# 25.11.26: (Claude) v0.15 - Nur Vorlage: zweites Modulblatt zum Vergleich zweier Module (Knopf "Anheften",
+# Umschalt+Klick; links daneben oder am linken Rand), Export unverändert.
 
 
 import os

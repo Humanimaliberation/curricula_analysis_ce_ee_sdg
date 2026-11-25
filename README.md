@@ -193,6 +193,19 @@ beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Adm
   Adresse `&varianten=zusammen|getrennt` (nur wenn vom Startzustand abweichend). Die Konsole nennt die Zahl
   der Gruppen (Auswahl 19.11.2026 mit `--dedup`: 149 Gruppen mit 337 Einheiten, 2.042 statt 2.230 Module).
 
+**Zwei Module vergleichen (Desktop, ab 1.200 px Fensterbreite)**:
+
+- Knopf „Anheften“ im Modulblatt oder Umschalt+Klick (Mac: ⇧+Klick) auf ein Modul in Raster, Liste,
+  Arbeitsliste oder „Verwendet in …“: Das Modul kommt in ein zweites Modulblatt links neben dem ersten.
+  Normale Klicks wechseln weiterhin nur das rechte Modulblatt; höchstens zwei Module zugleich.
+  Strg/⌘+Klick bleibt im Raster der Mehrfachauswahl von Zellen vorbehalten.
+- Das angeheftete Modulblatt bleibt beim Wechsel von Studiengang, Ansicht, Filtern oder Varianten stehen,
+  z. B. um dasselbe Modul in zwei Studiengängen zu vergleichen. „Nach links“ rückt es an den linken
+  Bildschirmrand, damit die Liste in der Mitte frei bleibt; „Daneben“ holt es zurück.
+- Abschnitte (CE, E&E, SDG) klappen in beiden Modulblättern gemeinsam auf und zu. Sind beide offen, werden
+  sie schmaler, sodass links mindestens 360 px des Dashboards frei bleiben. Raster und Liste markieren das
+  angeheftete Modul (gepunkteter Ring bzw. Randlinie). Escape schließt zuerst das Modulblatt mit dem Fokus.
+
 # Sonstiges
 
 ##########
@@ -369,6 +382,10 @@ Parameter:
 # Changelog
 
 ###########
+
+[25.11.26] Dashboard: Zwei Module nebeneinander vergleichen (Knopf „Anheften“ bzw. Umschalt+Klick, zweites
+Modulblatt links daneben oder am linken Rand, gemeinsames Auf- und Zuklappen der Abschnitte; ab 1.200 px).
+Nur Vorlage (`04_dashboard.py` v0.15 ohne Änderung am Export). Siehe „Zwei Module vergleichen“ unter Workflow.
 
 [25.11.26] Dashboard: Varianten (ähnliche Fassungen eines Moduls) lassen sich zusammenfassen: Umschalter
 „Varianten: getrennt | zusammen“, je Variantengruppe ein Modul mit Text und Bewertung der häufigsten Fassung
