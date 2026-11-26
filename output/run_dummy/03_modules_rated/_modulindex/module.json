@@ -1,0 +1,1220 @@
+{
+  "m_cc808a470d92": {
+    "modulbezeichnung": "Mathematik 1",
+    "inhalte": "• Mengen, Aussagen und Beweistechniken, vollständige Induktion\n• Komplexe Zahlen: algebraische und exponentielle Darstellung, Rechenregeln, Zeigerdarstellung sinusförmiger Größen\n• Vektorrechnung in Ebene und Raum, Skalar- und Vektorprodukt, Geraden und Ebenen\n• Matrizen und Determinanten, lineare Gleichungssysteme, Gauß-Algorithmus\n• Funktionen einer Veränderlichen: Grenzwert, Stetigkeit, elementare Funktionen\n• Differentialrechnung: Ableitungsregeln, Extremwerte, Newton-Verfahren",
+    "qualifikationsziele": "Die Studierenden beherrschen die mathematischen Grundbegriffe und Rechentechniken, die in den ingenieurwissenschaftlichen Modulen des Studiums vorausgesetzt werden. Sie rechnen sicher mit komplexen Zahlen und Vektoren, lösen lineare Gleichungssysteme und untersuchen Funktionen einer Veränderlichen mit den Methoden der Differentialrechnung. Sie übersetzen einfache technische Fragestellungen in mathematische Modelle und prüfen ihre Ergebnisse auf Plausibilität.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#1",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1010"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_44c855265600": {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+    "inhalte": "• Elektrische Ladung, Strom, Spannung, Potenzial und Energie\n• Ohmsches Gesetz, Widerstand und Leitwert, Temperaturabhängigkeit\n• Kirchhoffsche Gesetze, Reihen- und Parallelschaltung, Spannungs- und Stromteiler\n• Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad\n• Systematische Netzwerkanalyse: Maschenstrom- und Knotenpotenzialverfahren, Überlagerungssatz\n• Elektrostatisches Feld, Kapazität, Kondensator, Lade- und Entladevorgänge\n• Laborversuche: Umgang mit Labornetzgerät und Multimeter, Messungen an Gleichstromnetzwerken",
+    "qualifikationsziele": "Die Studierenden kennen die grundlegenden elektrischen Größen und ihre Zusammenhänge. Sie berechnen lineare Gleichstromnetzwerke mit systematischen Verfahren, stellen Leistungsbilanzen auf und beschreiben das Verhalten von Kondensatoren in einfachen Schaltungen. Im Labor bauen sie Schaltungen sicher auf und überprüfen berechnete Werte messtechnisch.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#2",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1030"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_a2c011ef94fd": {
+    "modulbezeichnung": "Physik",
+    "inhalte": "• Mechanik des Massenpunktes: Bewegungsgleichungen, Energie- und Impulssatz\n• Mechanische Schwingungen und Wellen, Resonanz und Dämpfung\n• Grundlagen der Thermodynamik: Temperatur, Wärme, Hauptsätze, Wärmetransport\n• Geometrische Optik und Wellenoptik: Brechung, Interferenz, Beugung\n• Atom- und Festkörperphysik: Atommodelle, Energiebänder, Leiter, Halbleiter und Isolatoren",
+    "qualifikationsziele": "Die Studierenden erklären grundlegende physikalische Phänomene aus Mechanik, Schwingungslehre, Thermodynamik und Optik und lösen dazu quantitative Aufgaben. Sie verstehen das Bändermodell als Grundlage für die elektrischen Eigenschaften von Festkörpern und übertragen physikalische Modelle auf einfache technische Systeme.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#3",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1050"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_f549af7110ad": {
+    "modulbezeichnung": "Grundlagen der Programmierung",
+    "inhalte": "• Aufbau von Rechnersystemen, Zahlendarstellung, Compiler und Entwicklungsumgebung\n• Programmiersprache C: Datentypen, Operatoren, Kontrollstrukturen, Funktionen\n• Felder, Zeichenketten, Zeiger und Strukturen, dynamische Speicherverwaltung\n• Dateiein- und -ausgabe, modulare Programmierung\n• Einfache Algorithmen zum Suchen und Sortieren und ihre Laufzeit\n• Debugging, Testen und Versionsverwaltung mit Git",
+    "qualifikationsziele": "Die Studierenden entwerfen strukturierte C-Programme für überschaubare technische Aufgabenstellungen, setzen Zeiger und zusammengesetzte Datentypen korrekt ein und finden Fehler systematisch mit dem Debugger. Sie dokumentieren ihren Code nachvollziehbar und verwalten ihn mit einem Versionsverwaltungssystem.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#4",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1060"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_aa2afceb7385": {
+    "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+    "inhalte": "• Atomaufbau, Bindungsarten und Kristallstrukturen\n• Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe\n• Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung\n• Isolierstoffe und Dielektrika: Polarisation, dielektrische Verluste, Durchschlag\n• Magnetische Werkstoffe: weich- und hartmagnetische Werkstoffe, Ferrite\n• Werkstoffe für Leiterplatten, Lote und Vergussmassen\n• Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl",
+    "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen atomarem Aufbau, Gefüge und den elektrischen, magnetischen und thermischen Eigenschaften der Werkstoffe der Elektrotechnik. Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen anhand von Kennwerten aus und begründen ihre Auswahl.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#5",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101"
+    ],
+    "cids": [
+      "90101"
+    ],
+    "modulnummern": [
+      "EL1080"
+    ],
+    "n_verwendungen": 1,
+    "variante": "v_9bb0f5b1d368"
+  },
+  "m_0e9b781aeeaf": {
+    "modulbezeichnung": "Wissenschaftliches Arbeiten und Präsentieren",
+    "inhalte": "• Grundsätze guter wissenschaftlicher Praxis\n• Literaturrecherche in Bibliothekskatalogen, Fachdatenbanken und Normensammlungen\n• Zitieren und Belegen, Literaturverwaltung\n• Aufbau und Sprache technischer Berichte, Gestaltung von Abbildungen und Tabellen\n• Verantwortungsvoller und transparenter Umgang mit KI-gestützten Schreib- und Recherchewerkzeugen\n• Präsentationstechnik und Feedback",
+    "qualifikationsziele": "Die Studierenden recherchieren Fachliteratur zielgerichtet, bewerten Quellen kritisch und belegen sie korrekt. Sie verfassen strukturierte technische Berichte, setzen KI-Werkzeuge transparent und regelkonform ein und präsentieren Arbeitsergebnisse adressatengerecht.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#6",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1070"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_be0cecb6370d": {
+    "modulbezeichnung": "Mathematik 2",
+    "inhalte": "• Integralrechnung: bestimmtes und unbestimmtes Integral, Integrationsmethoden, uneigentliche Integrale\n• Anwendungen: Mittel- und Effektivwerte periodischer Signale, Flächen und Volumina\n• Potenz- und Taylorreihen, Fourier-Reihen\n• Gewöhnliche Differentialgleichungen erster und zweiter Ordnung, lineare Differentialgleichungen mit konstanten Koeffizienten\n• Laplace-Transformation und Lösung von Anfangswertproblemen\n• Funktionen mehrerer Veränderlicher: partielle Ableitungen, totales Differential, Fehlerfortpflanzung",
+    "qualifikationsziele": "Die Studierenden wenden die Integralrechnung auf technische Problemstellungen an und lösen gewöhnliche Differentialgleichungen, wie sie bei der Beschreibung dynamischer Systeme auftreten, analytisch und mit Hilfe der Laplace-Transformation. Sie stellen periodische Vorgänge durch Fourier-Reihen dar und schätzen die Auswirkung von Messabweichungen mit dem totalen Differential ab.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#7",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1020"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_ced43a1a806e": {
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+    "inhalte": "• Magnetisches Feld, Durchflutungsgesetz, magnetischer Kreis\n• Induktionsgesetz, Selbst- und Gegeninduktivität, Spule, Prinzip des Transformators\n• Sinusförmige Wechselgrößen, komplexe Wechselstromrechnung, Zeigerdiagramme\n• Wirk-, Blind- und Scheinleistung, Blindleistungskompensation\n• Frequenzabhängige Netzwerke: Tief- und Hochpass, Resonanzkreise, Bode-Diagramm\n• Dreiphasensysteme: Stern- und Dreieckschaltung, Leistung im Drehstromsystem\n• Laborversuche zu Wechselstromschaltungen und Messungen mit dem Oszilloskop",
+    "qualifikationsziele": "Die Studierenden beschreiben magnetische Felder und Induktionsvorgänge und wenden diese Kenntnisse auf Spulen und Transformatoren an. Sie berechnen Wechselstromnetzwerke mit komplexen Größen, stellen Ergebnisse in Zeiger- und Bode-Diagrammen dar und bestimmen Leistungsgrößen in Ein- und Dreiphasensystemen. Sie führen Messungen an Wechselstromschaltungen durch und interpretieren die Messergebnisse.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#8",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL1040"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_ee21b2acde65": {
+    "modulbezeichnung": "Digitaltechnik",
+    "inhalte": "• Zahlensysteme und Codes\n• Boolesche Algebra, Normalformen, Minimierung mit KV-Diagrammen\n• Kombinatorische Schaltungen: Multiplexer, Decoder, Addierer\n• Sequentielle Schaltungen: Flipflops, Register, Zähler, endliche Automaten\n• Hardwarebeschreibung mit VHDL und Synthese auf FPGA\n• Logikfamilien und elektrische Eigenschaften digitaler Schaltungen",
+    "qualifikationsziele": "Die Studierenden entwerfen kombinatorische und sequentielle Schaltungen systematisch, minimieren logische Funktionen und beschreiben digitale Schaltungen in VHDL. Sie implementieren einfache Steuerwerke auf einem FPGA und prüfen deren Funktion im Labor.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#9",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90101",
+      "90102"
+    ],
+    "modulnummern": [
+      "EL2030"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_88f618d1c395": {
+    "modulbezeichnung": "Elektronische Bauelemente",
+    "inhalte": "• Halbleiterphysikalische Grundlagen, pn-Übergang\n• Dioden: Kennlinien, Gleichrichterschaltungen, Z-Dioden, Leuchtdioden\n• Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb\n• Feldeffekttransistoren (MOSFET): Funktionsweise, Kennlinien, Schaltanwendungen\n• Operationsverstärker als ideales Bauelement: Grundschaltungen\n• Passive Bauelemente in der Praxis: Bauformen, Toleranzen, Datenblattangaben\n• Schaltungssimulation mit SPICE",
+    "qualifikationsziele": "Die Studierenden erklären Aufbau und Funktion der wichtigsten Halbleiterbauelemente und dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern. Sie entnehmen Datenblättern die für die Auslegung relevanten Kenngrößen und überprüfen ihre Entwürfe durch Simulation.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#10",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL2010"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_8fd19e9db0e4": {
+    "modulbezeichnung": "Messtechnik",
+    "inhalte": "• Grundbegriffe: Messgröße, Messabweichung, Messunsicherheit nach GUM\n• Messung von Strom, Spannung, Widerstand, Leistung und Impedanz\n• Messbrücken und Messverstärker\n• Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung\n• Oszilloskop und rechnergestützte Messdatenerfassung\n• Statistische Auswertung von Messreihen\n• Laborpraktikum mit Messprotokollen",
+    "qualifikationsziele": "Die Studierenden wählen geeignete Messverfahren und Messgeräte für elektrische Größen aus, führen Messungen fachgerecht durch und geben Messergebnisse mit Messunsicherheit an. Sie bewerten den Einfluss von Messgeräten auf die Messschaltung und werten Messreihen statistisch aus.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#11",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL2020"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_d5090bd18c5a": {
+    "modulbezeichnung": "Analoge Schaltungstechnik",
+    "inhalte": "• Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang\n• Differenzverstärker und Stromspiegel\n• Realer Operationsverstärker: Offset, Bandbreite, Slew-Rate, Stabilität und Frequenzkompensation\n• Aktive Filter und Oszillatoren\n• Lineare Spannungsregler und Referenzspannungsquellen\n• Rauschen in elektronischen Schaltungen\n• Laborpraktikum: Aufbau und Vermessung von Verstärker- und Filterschaltungen",
+    "qualifikationsziele": "Die Studierenden analysieren und dimensionieren analoge Verstärker-, Filter- und Versorgungsschaltungen unter Berücksichtigung realer Bauelementeeigenschaften. Sie beurteilen Stabilität und Rauschverhalten und verifizieren ihre Entwürfe durch Simulation und Messung.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#12",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90101",
+      "90102"
+    ],
+    "modulnummern": [
+      "EL2040"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_fa9494573b8a": {
+    "modulbezeichnung": "Mikrocontrollertechnik",
+    "inhalte": "• Aufbau von Mikrocontrollern am Beispiel einer ARM-Cortex-M-Architektur\n• Speicherorganisation, Takt- und Resetsystem\n• Peripherie: GPIO, Timer, PWM, ADC, UART, SPI, I²C\n• Interrupt-Verarbeitung und Ereignissteuerung\n• Hardwarenahe Programmierung in C, Registerzugriffe und Treiberbibliotheken\n• Stromsparmodi und Energiebedarf batteriebetriebener Systeme\n• Projekt: Entwicklung einer Mess- und Steueranwendung auf einem Evaluationsboard",
+    "qualifikationsziele": "Die Studierenden programmieren Mikrocontroller hardwarenah, binden Peripheriekomponenten an und realisieren ereignisgesteuerte Anwendungen. Sie setzen Stromsparmodi gezielt ein und dokumentieren ihr Projekt nachvollziehbar.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#13",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101"
+    ],
+    "cids": [
+      "90101"
+    ],
+    "modulnummern": [
+      "EL2050"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_a5a52a0e0fbe": {
+    "modulbezeichnung": "Signale und Systeme",
+    "inhalte": "• Klassifikation von Signalen und Systemen, Elementarsignale\n• Lineare zeitinvariante Systeme: Impulsantwort und Faltung\n• Fourier-Reihe und Fourier-Transformation, Spektren\n• Laplace-Transformation und Übertragungsfunktion\n• Abtastung, Abtasttheorem, Aliasing\n• Zeitdiskrete Signale und Systeme, z-Transformation, digitale Filter (FIR, IIR)\n• Rechnerübungen mit Python",
+    "qualifikationsziele": "Die Studierenden beschreiben Signale und lineare Systeme im Zeit- und Frequenzbereich, wenden die Integraltransformationen sicher an und analysieren zeitdiskrete Systeme. Sie entwerfen einfache digitale Filter und überprüfen sie in Rechnerübungen.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#14",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101"
+    ],
+    "cids": [
+      "90101"
+    ],
+    "modulnummern": [
+      "EL2060"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_105049b13f55": {
+    "modulbezeichnung": "Regelungstechnik",
+    "inhalte": "• Steuerung und Regelung, Wirkungsplan\n• Modellbildung linearer zeitinvarianter Systeme, Linearisierung\n• Übertragungsfunktion, Frequenzgang, Bode- und Ortskurvendarstellung\n• Stabilität: Hurwitz- und Nyquist-Kriterium\n• Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln\n• Simulation von Regelkreisen mit MATLAB/Simulink\n• Laborversuche an realen Regelstrecken",
+    "qualifikationsziele": "Die Studierenden modellieren einfache dynamische Systeme, analysieren deren Verhalten im Zeit- und Frequenzbereich und beurteilen die Stabilität von Regelkreisen. Sie entwerfen und parametrieren Standardregler für vorgegebene Anforderungen und überprüfen den Entwurf in Simulation und Laborversuch.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#15",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90102",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL3010"
+    ],
+    "n_verwendungen": 3,
+    "variante": null
+  },
+  "m_4b064dc50e6a": {
+    "modulbezeichnung": "Leistungselektronik",
+    "inhalte": "• Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN\n• Netzgeführte Gleichrichter\n• Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler\n• Wechselrichter und Pulsweitenmodulation\n• Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung\n• Ansteuerung, Schutz und EMV-gerechter Aufbau\n• Anwendungen: Netzteile, Photovoltaik-Wechselrichter, Ladegeräte",
+    "qualifikationsziele": "Die Studierenden erklären Funktion und Betriebsverhalten grundlegender Stromrichterschaltungen, dimensionieren Leistungsteil und Kühlung und berechnen Verluste und Wirkungsgrad. Sie wählen Leistungshalbleiter anwendungsgerecht aus und berücksichtigen dabei EMV- und Sicherheitsaspekte.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#16",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90101",
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3020"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_0bfff9b3e6e1": {
+    "modulbezeichnung": "Elektrische Antriebe",
+    "inhalte": "• Mechanische Grundlagen: Bewegungsgleichung, Lastkennlinien, Getriebe\n• Gleichstrommaschine: Aufbau, Betriebsverhalten, Drehzahlstellung\n• Drehfeldmaschinen: Asynchronmaschine und permanenterregte Synchronmaschine\n• Frequenzumrichter und Grundlagen der feldorientierten Regelung\n• Auswahl und Auslegung von Antriebssystemen\n• Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+    "qualifikationsziele": "Die Studierenden beschreiben Aufbau und Betriebsverhalten der wichtigsten elektrischen Maschinen und legen Antriebssysteme einschließlich Umrichter anforderungsgerecht aus. Sie beurteilen Antriebslösungen hinsichtlich Dynamik, Kosten und Energiebedarf.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#17",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL3040"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_7dacb5bd0866": {
+    "modulbezeichnung": "Automatisierungstechnik",
+    "inhalte": "• Aufbau von Automatisierungssystemen, Automatisierungspyramide\n• Speicherprogrammierbare Steuerungen nach IEC 61131-3: Programmiersprachen, Zyklusbetrieb\n• Entwurf von Verknüpfungs- und Ablaufsteuerungen\n• Industrielle Kommunikation: Feldbusse, Industrial Ethernet, OPC UA\n• Bedienen und Beobachten, Prozessvisualisierung\n• Grundbegriffe der funktionalen Sicherheit\n• Laborpraktikum an Anlagenmodellen",
+    "qualifikationsziele": "Die Studierenden entwerfen und programmieren Steuerungen für automatisierte Anlagen, binden Sensoren und Aktoren über industrielle Kommunikationssysteme an und gestalten einfache Bedienoberflächen. Sie berücksichtigen grundlegende Anforderungen der funktionalen Sicherheit.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#18",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90101",
+      "90103"
+    ],
+    "modulnummern": [
+      "EL3050"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_f2bfad302f9d": {
+    "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+    "inhalte": "• Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung\n• Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten\n• Bauformen elektronischer Bauelemente, SMD- und THT-Bestückung\n• Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote\n• Qualitätssicherung: automatische optische Inspektion, Röntgeninspektion, In-Circuit-Test\n• Fehlerbilder und Abnahmekriterien nach IPC-A-610\n• ESD-Schutz in der Fertigung\n• Laborpraktikum: Bestückung und Löten einer Baugruppe",
+    "qualifikationsziele": "Die Studierenden beschreiben die Prozessschritte der Elektronikfertigung, wählen geeignete Fertigungs- und Lötverfahren aus und legen Prüfstrategien fest. Sie erkennen typische Fehlerbilder, ordnen ihnen Ursachen zu und beurteilen Baugruppen anhand anerkannter Abnahmekriterien.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#19",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101"
+    ],
+    "cids": [
+      "90101"
+    ],
+    "modulnummern": [
+      "EL3060"
+    ],
+    "n_verwendungen": 1,
+    "variante": "v_e71b39305ac2"
+  },
+  "m_7c759585c3bf": {
+    "modulbezeichnung": "Energieversorgungsnetze",
+    "inhalte": "Aufbau und Betrieb elektrischer Energieversorgungsnetze; Netzberechnung; aktuelle Entwicklungen.",
+    "qualifikationsziele": "Die Studierenden kennen die Grundlagen elektrischer Netze.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#20",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101"
+    ],
+    "cids": [
+      "90101"
+    ],
+    "modulnummern": [
+      "EL3070"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_e1f864089e72": {
+    "modulbezeichnung": "Leiterplattenentwurf",
+    "inhalte": "• EDA-Werkzeuge im Entwicklungsprozess elektronischer Baugruppen\n• Schaltplanerfassung, Bauteilbibliotheken und Footprints\n• Platzierung und Entflechtung, Lagenaufbau von Mehrlagenleiterplatten\n• Signalintegrität, Stromversorgung und EMV-gerechtes Layout\n• Fertigungsgerechter Entwurf: Entwurfsregeln, Nutzen, Bestückungsdaten\n• Erzeugung und Prüfung von Fertigungsunterlagen",
+    "qualifikationsziele": "Die Studierenden setzen eine Schaltung mit einem EDA-Werkzeug in ein fertigungsgerechtes Leiterplattenlayout um. Sie berücksichtigen Anforderungen an Signalintegrität und elektromagnetische Verträglichkeit und erstellen vollständige Fertigungsunterlagen.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#21",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90101",
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3030"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_c027292d7cfa": {
+    "modulbezeichnung": "Praxisphase",
+    "inhalte": "Mitarbeit an ingenieurmäßigen Aufgaben in einem Unternehmen oder einer Forschungseinrichtung der Elektrotechnik über mindestens zwölf Wochen. Die Aufgabenstellung wird zwischen Studierenden, Betrieb und betreuender Lehrperson abgestimmt. Begleitend findet ein Praxisseminar mit Erfahrungsaustausch statt; die Praxisphase schließt mit einem Bericht ab.",
+    "qualifikationsziele": "Die Studierenden wenden die im Studium erworbenen Kenntnisse in der beruflichen Praxis an, arbeiten sich in betriebliche Abläufe ein und bearbeiten eine fachliche Aufgabe weitgehend selbstständig. Sie reflektieren ihre Tätigkeit in einem schriftlichen Bericht.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#22",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90101",
+      "90102"
+    ],
+    "modulnummern": [
+      "EL4010"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_3a59d1d6e5a9": {
+    "modulbezeichnung": "Bachelorarbeit",
+    "inhalte": "Selbstständige Bearbeitung einer praxis- oder forschungsbezogenen Aufgabenstellung aus der Elektrotechnik innerhalb einer Frist von zwölf Wochen. Die Arbeit umfasst die Einarbeitung in den Stand der Technik, die Entwicklung und Umsetzung eines Lösungskonzepts sowie die Dokumentation und kritische Diskussion der Ergebnisse.",
+    "qualifikationsziele": "Die Studierenden bearbeiten eine fachliche Fragestellung selbstständig mit wissenschaftlichen Methoden, planen ihr Vorgehen im vorgegebenen Zeitrahmen und stellen ihre Ergebnisse schriftlich nachvollziehbar dar.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#23",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101"
+    ],
+    "cids": [
+      "90101"
+    ],
+    "modulnummern": [
+      "50"
+    ],
+    "n_verwendungen": 1,
+    "variante": "v_3a59d1d6e5a9"
+  },
+  "m_579767371432": {
+    "modulbezeichnung": "Kolloquium",
+    "inhalte": "Vortrag über die Ergebnisse der Bachelorarbeit (etwa 20 Minuten) mit anschließender Diskussion; Einordnung der Arbeit in den fachlichen Kontext.",
+    "qualifikationsziele": "Die Studierenden stellen die Ergebnisse ihrer Bachelorarbeit fachgerecht dar, verteidigen ihre methodischen Entscheidungen und beantworten Fragen zu fachlichen Grundlagen und angrenzenden Gebieten.",
+    "quelle": "his",
+    "repraesentant": "cid_90101_his_99101#24",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90101_his_99101",
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90101",
+      "90102"
+    ],
+    "modulnummern": [
+      "60"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_9bb0f5b1d368": {
+    "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+    "inhalte": "• Atomaufbau, Bindungsarten und Kristallstrukturen\n• Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe\n• Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung\n• Isolierstoffe und Dielektrika: Polarisation, dielektrische Verluste, Durchschlag\n• Magnetische Werkstoffe: weich- und hartmagnetische Werkstoffe, Ferrite\n• Werkstoffe für Leiterplatten, Lote und Vergussmassen\n• Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl\n• Kritische Rohstoffe der Elektronik (z. B. Gallium, Tantal, Seltenerdmetalle): Versorgungsrisiken, Substitution und Rückgewinnung",
+    "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen atomarem Aufbau, Gefüge und den elektrischen, magnetischen und thermischen Eigenschaften der Werkstoffe der Elektrotechnik. Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen anhand von Kennwerten aus und begründen ihre Auswahl auch im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#5",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL1081"
+    ],
+    "n_verwendungen": 1,
+    "variante": "v_9bb0f5b1d368"
+  },
+  "m_7610b270efd4": {
+    "modulbezeichnung": "Nachhaltige Entwicklung und Kreislaufwirtschaft",
+    "inhalte": "• Leitbild nachhaltiger Entwicklung, planetare Grenzen, Agenda 2030 und die 17 Nachhaltigkeitsziele\n• Lineares und zirkuläres Wirtschaften, Prinzipien der Kreislaufwirtschaft und R-Strategien\n• Stoffströme der Elektro- und Elektronikindustrie von der Rohstoffgewinnung bis zum Altgerät\n• Abfallhierarchie, Kreislaufwirtschaftsgesetz und EU-Aktionsplan für die Kreislaufwirtschaft im Überblick\n• Zirkuläre Geschäftsmodelle: Produkt-als-Dienstleistung, Leasing, Sharing, Rücknahmesysteme\n• Suffizienz, Nutzungsverhalten und Rebound-Effekte\n• Exkursion zu einem Betrieb für die Aufbereitung von Elektroaltgeräten",
+    "qualifikationsziele": "Die Studierenden erläutern die Prinzipien nachhaltiger Entwicklung und der Kreislaufwirtschaft, unterscheiden die R-Strategien und ordnen ihnen Maßnahmen für elektrotechnische Produkte zu. Sie beschreiben die Stoffströme der Branche, erkennen Zielkonflikte, etwa zwischen Energieeffizienz und Reparierbarkeit, und beurteilen zirkuläre Geschäftsmodelle in ihren Grundzügen.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#6",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL1090"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_aeda2bc39202": {
+    "modulbezeichnung": "Ökobilanzierung elektronischer Produkte",
+    "inhalte": "• Methodik der Ökobilanz nach DIN EN ISO 14040/14044: Ziel und Untersuchungsrahmen, Sachbilanz, Wirkungsabschätzung, Auswertung\n• Systemgrenzen, funktionelle Einheit und Allokation am Beispiel elektronischer Geräte\n• Wirkungskategorien, insbesondere Treibhauspotenzial, Ressourcenverbrauch und Toxizität\n• Datenquellen und Software für Ökobilanzen\n• Bewertung von Kreislaufszenarien: Lebensdauerverlängerung, Reparatur, Wiederverwendung und Recycling im Vergleich\n• Indikatoren für Zirkularität und Product Environmental Footprint\n• Fallstudie in Kleingruppen: Ökobilanz eines Netzteils oder eines Smartphones",
+    "qualifikationsziele": "Die Studierenden erstellen vereinfachte Ökobilanzen für elektronische Produkte, identifizieren ökologische Schwerpunkte im Lebenszyklus und vergleichen Kreislaufszenarien quantitativ. Sie beurteilen die Aussagekraft von Ökobilanzergebnissen und kommunizieren Unsicherheiten und Grenzen der Methode.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#14",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL2070"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_062bb6664c53": {
+    "modulbezeichnung": "Ecodesign und Design for Circularity",
+    "inhalte": "• Ökodesign-Anforderungen der EU (Ökodesign-Verordnung für nachhaltige Produkte) im Überblick\n• Gestaltungsprinzipien: Langlebigkeit, Modularität, Upgradefähigkeit, Reparierbarkeit, Demontage- und Recyclinggerechtheit\n• Normen zur Bewertung der Materialeffizienz (Reihe EN 4555x) und Bewertung der Reparierbarkeit\n• Werkstoffauswahl, Einsatz von Rezyklaten und Vermeidung problematischer Stoffe\n• Energieeffizienz in Nutzungsphase und Bereitschaftsbetrieb\n• Software-Updates und Ersatzteilverfügbarkeit als Faktoren der Nutzungsdauer\n• Projekt: Analyse und Redesign eines elektronischen Kleingeräts",
+    "qualifikationsziele": "Die Studierenden gestalten elektronische Produkte nach den Prinzipien des zirkulären Designs, bewerten Entwürfe hinsichtlich Reparierbarkeit, Demontierbarkeit und Recyclingfähigkeit und leiten konkrete Verbesserungsmaßnahmen ab. Sie berücksichtigen regulatorische Anforderungen und Zielkonflikte zwischen Kosten, Funktion und Umweltwirkung.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#17",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3080"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_161c47e1cf7e": {
+    "modulbezeichnung": "Produktrecht und digitaler Produktpass",
+    "inhalte": "• Herstellerverantwortung nach ElektroG und WEEE-Richtlinie\n• Stoffbeschränkungen nach RoHS und REACH\n• EU-Batterieverordnung: Sorgfaltspflichten, Rezyklatanteile, Batteriepass\n• Ökodesign-Verordnung und digitaler Produktpass: Datenanforderungen, Identifikatoren, Zugriffsrechte\n• Recht auf Reparatur und Informationspflichten der Hersteller\n• Kritische Rohstoffe und Sorgfaltspflichten in Lieferketten, Konfliktmineralien\n• Konformitätsbewertung und CE-Kennzeichnung\n• Fallübung: Konzeption eines Produktpasses für eine elektronische Baugruppe",
+    "qualifikationsziele": "Die Studierenden identifizieren die für ein elektrotechnisches Produkt geltenden umwelt- und produktrechtlichen Anforderungen, prüfen deren Einhaltung und leiten daraus Vorgaben für Entwicklung, Dokumentation und Lieferkette ab. Sie konzipieren die Datengrundlage eines digitalen Produktpasses.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#18",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3110"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_e71b39305ac2": {
+    "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+    "inhalte": "• Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung\n• Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten\n• Bauformen elektronischer Bauelemente, SMD- und THT-Bestückung\n• Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote\n• Qualitätssicherung: automatische optische Inspektion, Röntgeninspektion, In-Circuit-Test\n• Fehlerbilder und Abnahmekriterien nach IPC-A-610\n• ESD-Schutz in der Fertigung\n• Rework und Reparatur bestückter Baugruppen: Entlöten, Bauteiltausch, Reparaturgrenzen\n• Laborpraktikum: Bestückung und Löten einer Baugruppe",
+    "qualifikationsziele": "Die Studierenden beschreiben die Prozessschritte der Elektronikfertigung, wählen geeignete Fertigungs- und Lötverfahren aus und legen Prüfstrategien fest. Sie erkennen typische Fehlerbilder, ordnen ihnen Ursachen zu und beurteilen Baugruppen anhand anerkannter Abnahmekriterien. Sie planen Rework-Prozesse und bewerten Verbindungstechniken hinsichtlich ihrer Reparaturfreundlichkeit.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#19",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3061"
+    ],
+    "n_verwendungen": 1,
+    "variante": "v_e71b39305ac2"
+  },
+  "m_2c5e185176c0": {
+    "modulbezeichnung": "Recycling und Urban Mining von Elektroaltgeräten",
+    "inhalte": "• Mengen, Zusammensetzung und Wertstoffpotenzial von Elektro- und Elektronikaltgeräten\n• Sammlung und Rücknahme: Sammelgruppen, Herstellerverantwortung, Erfassungsquoten\n• Schadstoffentfrachtung und Demontage, manuell und automatisiert\n• Mechanische Aufbereitung: Zerkleinerung, Magnet-, Wirbelstrom- und sensorgestützte Sortierung\n• Metallurgische Rückgewinnung von Kupfer, Edel- und Sondermetallen aus Leiterplatten\n• Recycling von Lithium-Ionen-Batterien\n• Grenzen des Recyclings: Verdünnung, Verbundwerkstoffe, Downcycling\n• Exkursion zu einer Erstbehandlungsanlage",
+    "qualifikationsziele": "Die Studierenden beschreiben die Verfahrenskette vom Altgerät bis zum Sekundärrohstoff und planen Aufbereitungsprozesse für ausgewählte Gerätegruppen. Sie bewerten Rückgewinnungsquoten und Recyclinghemmnisse und leiten daraus Anforderungen an die Produktgestaltung ab.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#20",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3090"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_d8e4831d1c1b": {
+    "modulbezeichnung": "Instandhaltung, Reparatur und Refurbishment elektronischer Geräte",
+    "inhalte": "• Ausfallmechanismen elektronischer Baugruppen: Lötstellenermüdung, Alterung von Elektrolytkondensatoren, Feuchte, Elektromigration\n• Zuverlässigkeitskenngrößen, Lebensdauerverteilungen und beschleunigte Alterungstests\n• Systematische Fehlerdiagnose: Messverfahren, Thermografie, Boundary Scan\n• Reparaturprozesse, Ersatzteilmanagement und Dokumentation\n• Refurbishment und Remanufacturing: Prozessschritte, Prüfung, Qualitätsnachweis\n• Weiterverwendung in neuer Funktion, z. B. Traktionsbatterien als stationäre Speicher\n• Zustandsüberwachung und vorausschauende Instandhaltung\n• Reparaturlabor: Diagnose und Instandsetzung defekter Geräte",
+    "qualifikationsziele": "Die Studierenden analysieren Ausfallursachen elektronischer Geräte, diagnostizieren Fehler systematisch und setzen defekte Baugruppen fachgerecht instand. Sie planen Aufbereitungsprozesse einschließlich Prüfung und beurteilen, ob Reparatur, Aufbereitung oder Weiterverwendung in neuer Funktion technisch und wirtschaftlich sinnvoll ist.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#21",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL3100"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_8bea6cbea4a9": {
+    "modulbezeichnung": "Projekt Circular Electronics",
+    "inhalte": "Interdisziplinäres Teamprojekt zu wechselnden Aufgabenstellungen aus Unternehmen und Forschung. Verbindlich für alle Projekte sind: (1) eine Lebenszyklusanalyse des betrachteten Produkts oder Systems, (2) die Ausarbeitung und prototypische Umsetzung mindestens einer Maßnahme zur Lebensdauerverlängerung, Reparatur, Aufbereitung oder zum Recycling, (3) eine vergleichende Bewertung der Lösung mit einer vereinfachten Ökobilanz und einer Reparierbarkeitsbewertung, (4) Projektbericht und öffentliche Abschlusspräsentation.",
+    "qualifikationsziele": "Die Studierenden bearbeiten im Team eine offene technische Aufgabenstellung unter Kreislaufgesichtspunkten, wenden Methoden des zirkulären Designs und der Ökobilanzierung an und begründen ihre Lösung gegenüber Auftraggebenden. Sie organisieren ihre Projektarbeit selbstständig und reflektieren Zielkonflikte zwischen technischen, wirtschaftlichen und ökologischen Anforderungen.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#23",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "EL4020"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_b6b2de84cbdd": {
+    "modulbezeichnung": "Bachelorarbeit",
+    "inhalte": "Selbstständige Bearbeitung einer praxis- oder forschungsbezogenen Aufgabenstellung aus der Elektrotechnik innerhalb einer Frist von zwölf Wochen. Die Arbeit umfasst die Einarbeitung in den Stand der Technik, die Entwicklung und Umsetzung eines Lösungskonzepts sowie die Dokumentation und kritische Diskussion der Ergebnisse. Verbindlich für alle Arbeiten ist ein Kapitel, in dem die entwickelte Lösung hinsichtlich ihrer Reparatur- und Recyclingfähigkeit bewertet wird.",
+    "qualifikationsziele": "Die Studierenden bearbeiten eine fachliche Fragestellung selbstständig mit wissenschaftlichen Methoden, planen ihr Vorgehen im vorgegebenen Zeitrahmen und stellen ihre Ergebnisse schriftlich nachvollziehbar dar. Sie bewerten die Kreislauffähigkeit ihrer Lösung anhand nachvollziehbarer Kriterien.",
+    "quelle": "his",
+    "repraesentant": "cid_90102_his_99102#25",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90102_his_99102"
+    ],
+    "cids": [
+      "90102"
+    ],
+    "modulnummern": [
+      "50"
+    ],
+    "n_verwendungen": 1,
+    "variante": "v_3a59d1d6e5a9"
+  },
+  "m_06ac7bf69780": {
+    "modulbezeichnung": "Technische Mechanik 1",
+    "inhalte": "• Grundbegriffe: Kraft, Moment, Kräftepaar, Freischneiden\n• Gleichgewicht ebener und räumlicher Kräftesysteme\n• Lagerreaktionen statisch bestimmter Tragwerke\n• Fachwerke: Knotenpunkt- und Ritterschnittverfahren\n• Schnittgrößen an Balken und Rahmen\n• Schwerpunktberechnung, Haftung und Reibung",
+    "qualifikationsziele": "Die Studierenden schneiden mechanische Systeme frei, stellen Gleichgewichtsbedingungen auf und berechnen Lagerreaktionen und Schnittgrößen statisch bestimmter Tragwerke. Sie schaffen damit die Grundlage für die Dimensionierung von Bauteilen in Festigkeitslehre und Konstruktion.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#5",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT1010"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_fb2823ce39d1": {
+    "modulbezeichnung": "Werkstofftechnik",
+    "inhalte": "• Aufbau metallischer Werkstoffe, Gitterfehler, Legierungen und Zustandsdiagramme\n• Eisen-Kohlenstoff-Diagramm und Wärmebehandlung von Stählen\n• Normbezeichnung und Anwendung von Stählen, Gusswerkstoffen und Nichteisenmetallen\n• Kunststoffe, technische Keramik und Verbundwerkstoffe\n• Werkstoffprüfung: Zug-, Härte- und Kerbschlagbiegeversuch\n• Werkstoffauswahl nach technischen und wirtschaftlichen Anforderungen",
+    "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen Gefüge und Eigenschaften technischer Werkstoffe, interpretieren Ergebnisse der Werkstoffprüfung und wählen Werkstoffe für Bauteile mechatronischer Systeme begründet aus.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#6",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT1030"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_5e1033ed6277": {
+    "modulbezeichnung": "Technische Mechanik 2",
+    "inhalte": "• Spannungen und Verzerrungen, Hookesches Gesetz\n• Zug, Druck, Biegung, Torsion und Schub\n• Flächenträgheitsmomente und Biegelinie\n• Mehrachsige Spannungszustände und Vergleichsspannungshypothesen\n• Stabilität schlanker Stäbe: Knicken\n• Grundlagen der Kinematik und Kinetik starrer Körper",
+    "qualifikationsziele": "Die Studierenden berechnen Spannungen und Verformungen in einfachen Bauteilen unter verschiedenen Belastungsarten und weisen deren Festigkeit nach. Sie beschreiben Bewegungen starrer Körper und stellen die zugehörigen Bewegungsgleichungen auf.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#10",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT1020"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_c8a3490ba1a7": {
+    "modulbezeichnung": "Konstruktion und CAD",
+    "inhalte": "• Normgerechtes technisches Zeichnen, Ansichten und Schnitte\n• Maß-, Form- und Lagetoleranzen, Passungen, Oberflächenangaben\n• Ausgewählte Maschinenelemente: Schraubenverbindungen, Welle-Nabe-Verbindungen, Wälzlager\n• Methodisches Konstruieren nach VDI 2221\n• Fertigungs- und montagegerechtes Gestalten\n• 3D-CAD: Bauteil- und Baugruppenmodellierung, Zeichnungsableitung, Stücklisten\n• Konstruktionsprojekt: Gehäuse und Mechanik einer mechatronischen Baugruppe",
+    "qualifikationsziele": "Die Studierenden erstellen normgerechte technische Zeichnungen, legen Toleranzen funktionsgerecht fest und modellieren Einzelteile und Zusammenbauten mit einem 3D-CAD-Werkzeug. Sie entwickeln Konstruktionen methodisch und gestalten sie fertigungs- und montagegerecht.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#11",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT2010"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_ae42d82ae091": {
+    "modulbezeichnung": "Sensorik und Aktorik",
+    "inhalte": "• Messkette und Kenngrößen von Sensoren\n• Sensorprinzipien für Weg, Winkel, Kraft, Druck, Temperatur und Beschleunigung\n• Mikromechanische Sensoren (MEMS) und integrierte Signalaufbereitung\n• Elektromagnetische, piezoelektrische und fluidische Aktoren\n• Ansteuerung von Aktoren und Leistungsverstärker\n• Auswahl und Integration von Sensoren und Aktoren in mechatronische Systeme\n• Laborpraktikum",
+    "qualifikationsziele": "Die Studierenden erklären die Wirkprinzipien gängiger Sensoren und Aktoren, wählen geeignete Komponenten für mechatronische Anwendungen aus und integrieren sie einschließlich Signalaufbereitung und Ansteuerung.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#14",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT2020"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_99cb82b9c91d": {
+    "modulbezeichnung": "Robotik",
+    "inhalte": "• Aufbau und Bauformen von Industrierobotern\n• Koordinatensysteme, homogene Transformationen, Denavit-Hartenberg-Konvention\n• Vorwärts- und Rückwärtskinematik, Jacobi-Matrix\n• Bahnplanung und Interpolation\n• Programmierung von Industrierobotern, Einführung in ROS\n• Greifertechnik und Sensorintegration\n• Sicherheit und Mensch-Roboter-Kollaboration\n• Laborpraktikum an einer Roboterzelle",
+    "qualifikationsziele": "Die Studierenden berechnen die Kinematik serieller Roboter, planen Bewegungsbahnen und programmieren Handhabungsaufgaben an einer Roboterzelle. Sie berücksichtigen Sicherheitsanforderungen bei der Gestaltung kollaborativer Arbeitsplätze.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#18",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT3010"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_5504e3c778d0": {
+    "modulbezeichnung": "Praxisphase",
+    "inhalte": "Mindestens zehnwöchige Tätigkeit in einem Unternehmen des Maschinen- und Anlagenbaus oder der Mechatronik. Die Studierenden arbeiten in Entwicklung, Konstruktion, Fertigung oder Inbetriebnahme mit. Die Praxisphase wird durch ein Seminar vor- und nachbereitet und mit einem Praxisbericht abgeschlossen.",
+    "qualifikationsziele": "Die Studierenden lernen betriebliche Strukturen und Abläufe kennen und übertragen Studieninhalte auf praktische Aufgaben. Sie arbeiten in interdisziplinären Teams und dokumentieren ihre Tätigkeit in einem Bericht.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#19",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "MT4010"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_76d7331bc818": {
+    "modulbezeichnung": "Bachelorarbeit",
+    "inhalte": "Bearbeitung einer Aufgabe aus Mechatronik, Maschinenbau oder Automatisierung mit wissenschaftlichen Methoden; Themenvergabe durch Lehrende des Fachbereichs; schriftliche Ausarbeitung.",
+    "qualifikationsziele": "Die Studierenden lösen eine Problemstellung der Mechatronik innerhalb einer vorgegebenen Frist selbstständig auf wissenschaftlicher Grundlage.",
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#20",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "50"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_ce6517110814": {
+    "modulbezeichnung": "Kolloquium",
+    "inhalte": null,
+    "qualifikationsziele": null,
+    "quelle": "his",
+    "repraesentant": "cid_90103_his_99103#21",
+    "ohne_beschreibung": true,
+    "mhb_dateien": [
+      "cid_90103_his_99103"
+    ],
+    "cids": [
+      "90103"
+    ],
+    "modulnummern": [
+      "60"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_e04d70388852": {
+    "modulbezeichnung": "Strategisches Management",
+    "inhalte": "1. Strategiebegriff und Strategieprozess\n2. Analyse der Unternehmensumwelt: PESTEL, Branchenstrukturanalyse, Szenariotechnik\n3. Unternehmensanalyse: ressourcen- und kompetenzbasierter Ansatz, Wertkette\n4. Strategieformulierung auf Geschäftsfeld- und Gesamtunternehmensebene, Portfoliomethoden\n5. Nachhaltigkeit als Gegenstand strategischer Entscheidungen\n6. Strategieimplementierung und strategische Kontrolle, Balanced Scorecard\n7. Fallstudien und Unternehmensplanspiel",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen zentrale Konzepte und Instrumente des strategischen Managements und deren theoretische Grundlagen.\nFertigkeiten: Sie analysieren die strategische Ausgangslage von Unternehmen, entwickeln Strategiealternativen und bewerten diese begründet.\nKompetenzen: Sie vertreten strategische Empfehlungen gegenüber Entscheidungsträgern und reflektieren deren ökonomische, ökologische und soziale Folgen.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#1",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5010"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_b78c8ce361ba": {
+    "modulbezeichnung": "Unternehmensfinanzierung und Unternehmensbewertung",
+    "inhalte": "1. Kapitalkosten: CAPM und gewichtete Kapitalkosten (WACC)\n2. Kapitalstruktur und Ausschüttungspolitik\n3. Verfahren der Unternehmensbewertung: Discounted-Cashflow-Verfahren, Multiplikatoren\n4. Instrumente der Eigen- und Fremdkapitalfinanzierung\n5. Sustainable Finance: EU-Taxonomie, grüne Anleihen, ESG-Ratings\n6. Fallstudien zur Bewertung mittelständischer Unternehmen",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen die Theorien der Kapitalstruktur und die gängigen Verfahren der Unternehmensbewertung.\nFertigkeiten: Sie bestimmen Kapitalkosten, bewerten Unternehmen und Investitionsvorhaben und vergleichen Finanzierungsalternativen.\nKompetenzen: Sie beurteilen Finanzierungsentscheidungen auch unter Berücksichtigung von Nachhaltigkeitskriterien des Kapitalmarkts.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#2",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5020"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_34f7f6cb5c9d": {
+    "modulbezeichnung": "Marketing Management",
+    "inhalte": "1. Marketing als marktorientierte Unternehmensführung\n2. Marktforschung und Konsumentenverhalten\n3. Segmentierung, Zielgruppenauswahl und Positionierung\n4. Produkt-, Preis-, Kommunikations- und Vertriebspolitik\n5. Markenführung und Kundenbeziehungsmanagement\n6. Online-Marketing und soziale Medien\n7. Marketing-Controlling",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Konzepte und Instrumente des strategischen und operativen Marketings.\nFertigkeiten: Sie analysieren Märkte und Zielgruppen und entwickeln einen in sich stimmigen Marketing-Mix.\nKompetenzen: Sie bewerten Marketingmaßnahmen anhand von Kennzahlen und begründen Empfehlungen.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#3",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5030"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_3a8ad2d592f8": {
+    "modulbezeichnung": "Empirische Forschungsmethoden",
+    "inhalte": "• Wissenschaftstheoretische Grundlagen und Forschungslogik\n• Forschungsdesigns: explorative, deskriptive und erklärende Studien, Quer- und Längsschnitt, Experiment\n• Quantitative Datenerhebung: Fragebogenkonstruktion, Skalierung, Stichprobenziehung\n• Quantitative Auswertung: Hypothesentests, Korrelations- und Regressionsanalyse\n• Qualitative Verfahren: leitfadengestützte Interviews, Fokusgruppen, qualitative Inhaltsanalyse\n• Mixed-Methods-Ansätze und Gütekriterien empirischer Forschung\n• Forschungsethik, Datenschutz und Forschungsdatenmanagement\n• Übungen mit Statistik- und QDA-Software",
+    "qualifikationsziele": "Die Studierenden entwickeln aus einer praxisrelevanten Problemstellung eine empirisch prüfbare Forschungsfrage und wählen ein passendes Forschungsdesign. Sie erheben und analysieren quantitative und qualitative Daten methodisch korrekt, interpretieren Ergebnisse kritisch und berücksichtigen forschungsethische und datenschutzrechtliche Anforderungen.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#4",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104",
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90104",
+      "90105"
+    ],
+    "modulnummern": [
+      "WI5090"
+    ],
+    "n_verwendungen": 2,
+    "variante": null
+  },
+  "m_00025d4b32e1": {
+    "modulbezeichnung": "Wirtschaftsethik und Corporate Social Responsibility",
+    "inhalte": "1. Grundpositionen der Ethik und ihre Anwendung auf wirtschaftliches Handeln\n2. Unternehmensethik, Corporate Governance und Compliance\n3. CSR-Konzepte, Stakeholder-Management und Corporate Citizenship\n4. Menschenrechtliche Sorgfaltspflichten in globalen Lieferketten\n5. Greenwashing und glaubwürdige Nachhaltigkeitskommunikation\n6. Fallstudien: Rohstoffgewinnung für Batterien und Elektronik, Textilindustrie, Plattformarbeit",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen ethische Theorien sowie Konzepte der Unternehmensverantwortung.\nFertigkeiten: Sie identifizieren ethische Konflikte in Unternehmensentscheidungen und analysieren sie mit Hilfe ethischer Argumentationsmuster.\nKompetenzen: Sie bewerten Sorgfaltspflichten in Lieferketten und entwickeln verantwortbare Handlungsoptionen für Unternehmen.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#5",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5040"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_5d932962777b": {
+    "modulbezeichnung": "Controlling und Nachhaltigkeitsberichterstattung",
+    "inhalte": "1. Controlling-Konzeptionen und Kennzahlensysteme\n2. Nachhaltigkeitscontrolling: ökologische und soziale Kennzahlen in Planung und Steuerung\n3. Nachhaltigkeitsberichterstattung nach CSRD und ESRS: doppelte Wesentlichkeit, Themenstandards zu Klima, Ressourcennutzung und Kreislaufwirtschaft sowie eigener Belegschaft\n4. Treibhausgasbilanzierung nach dem GHG Protocol (Scope 1 bis 3)\n5. Kennzahlen zu Materialflüssen: Ressourcenzuflüsse, Rezyklatanteile, Abfallaufkommen\n6. Prüfung und Qualitätssicherung von Nachhaltigkeitsinformationen",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen die Anforderungen an die Nachhaltigkeitsberichterstattung und deren Verbindung zum Controlling.\nFertigkeiten: Sie führen eine Wesentlichkeitsanalyse durch und erheben Kennzahlen zu Emissionen und Materialflüssen eines Unternehmens.\nKompetenzen: Sie bewerten Nachhaltigkeitsinformationen kritisch und nutzen sie zur Unternehmenssteuerung.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#6",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5050"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_d3407c6752a5": {
+    "modulbezeichnung": "Supply Chain Management und Kreislauflogistik",
+    "inhalte": "1. Grundlagen und Ziele des Supply Chain Managements\n2. Beschaffungsstrategien und Lieferantenmanagement\n3. Netzwerkgestaltung, Bestandsmanagement und Bedarfsprognose\n4. Risiken globaler Lieferketten: Rohstoffverfügbarkeit, Engpässe bei Halbleitern und elektronischen Bauelementen\n5. Closed-Loop Supply Chains und Rücknahmelogistik (Reverse Logistics)\n6. Rücknahmesysteme für Elektro- und Elektronikaltgeräte, Ersatzteil- und Aufbereitungslogistik\n7. Nachhaltige Beschaffung und Lieferantenbewertung\n8. Fallstudie: Rücknahmelogistik eines Herstellers von IT-Geräten",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Planungsaufgaben und Instrumente des Supply Chain Managements einschließlich der Rücknahmelogistik.\nFertigkeiten: Sie gestalten Lieferketten unter Kosten-, Service- und Risikogesichtspunkten und konzipieren Rücknahme- und Aufbereitungsprozesse für gebrauchte Produkte.\nKompetenzen: Sie bewerten Kreislauflösungen in der Logistik wirtschaftlich und ökologisch.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#7",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5060"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_6caa3c178990": {
+    "modulbezeichnung": "Digitale Transformation und Geschäftsmodellinnovation",
+    "inhalte": "1. Treiber und Phasen der digitalen Transformation\n2. Geschäftsmodellkonzepte und Business Model Canvas\n3. Plattformökonomie und Netzwerkeffekte\n4. Servitization und datenbasierte Dienstleistungen\n5. Innovationsmethoden: Design Thinking, Lean Startup\n6. Organisation und Führung im digitalen Wandel",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Ansätze zur Beschreibung und Innovation von Geschäftsmodellen.\nFertigkeiten: Sie analysieren bestehende Geschäftsmodelle und entwickeln mit kreativen Methoden digitale Geschäftsmodellalternativen.\nKompetenzen: Sie beurteilen Chancen und Risiken digitaler Geschäftsmodelle für etablierte Unternehmen.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#8",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5070"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_137f20271144": {
+    "modulbezeichnung": "Zirkuläre Geschäftsmodelle",
+    "inhalte": "1. Prinzipien der Kreislaufwirtschaft und Wertschöpfungskreisläufe\n2. Geschäftsmodellmuster: Produkt-als-Dienstleistung, Miete und Leasing, Sharing, Rücknahme- und Pfandsysteme, Refurbishment- und Remanufacturing-Modelle\n3. Ertragsmechanik und Wirtschaftlichkeit: Restwerte, Lebenszykluskosten, Risiken\n4. Kundenakzeptanz, Nutzungsverhalten und Rebound-Effekte\n5. Partnerschaften und Ökosysteme in zirkulären Wertschöpfungsnetzwerken\n6. Fallstudien: Leasing von IT-Geräten, Handel mit aufbereiteter Elektronik, nutzungsabhängige Abrechnung von Industrieanlagen\n7. Projekt: Entwicklung eines zirkulären Geschäftsmodells mit einem Praxispartner",
+    "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Muster zirkulärer Geschäftsmodelle und deren wirtschaftliche Funktionsweise.\nFertigkeiten: Sie analysieren Geschäftsmodelle hinsichtlich ihrer Zirkularität, entwickeln zirkuläre Alternativen und berechnen deren Wirtschaftlichkeit.\nKompetenzen: Sie beurteilen Kundenakzeptanz und Zielkonflikte zirkulärer Angebote und vertreten ihre Konzepte gegenüber Praxispartnern.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#9",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "WI5080"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_4370e48c00a0": {
+    "modulbezeichnung": "Masterarbeit mit Kolloquium",
+    "inhalte": "Eigenständige wissenschaftliche Bearbeitung einer betriebswirtschaftlichen Fragestellung innerhalb von 20 Wochen; Kolloquium mit Präsentation und Verteidigung der Ergebnisse.",
+    "qualifikationsziele": "Die Studierenden bearbeiten eine komplexe betriebswirtschaftliche Fragestellung selbstständig auf dem Stand der Forschung, wählen geeignete Methoden und leiten fundierte Handlungsempfehlungen ab.",
+    "quelle": "his",
+    "repraesentant": "cid_90104_his_99104#10",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90104_his_99104"
+    ],
+    "cids": [
+      "90104"
+    ],
+    "modulnummern": [
+      "100"
+    ],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_a0b1742e00b0": {
+    "modulbezeichnung": "Theorien und Ethik der Sozialen Arbeit",
+    "inhalte": "Theorien und Handlungskonzepte der Sozialen Arbeit, u. a. Lebensweltorientierung, systemtheoretische Ansätze und Soziale Arbeit als Menschenrechtsprofession; Professionalität und professionelles Handeln; Berufsethik und internationale ethische Prinzipien der Sozialen Arbeit; Umgang mit ethischen Dilemmata in Hilfe- und Kontrollkontexten; Fallreflexion in Kleingruppen.",
+    "qualifikationsziele": "Die Studierenden vergleichen Theorien der Sozialen Arbeit kritisch und nutzen sie zur Analyse komplexer Fallsituationen. Sie begründen professionelle Entscheidungen ethisch, erkennen Spannungsfelder zwischen Hilfe und Kontrolle und reflektieren ihre eigene professionelle Haltung.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#1",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_f79b963f44b5": {
+    "modulbezeichnung": "Soziale Ungleichheit, Armut und Teilhabe",
+    "inhalte": "Theorien sozialer Ungleichheit; Armutskonzepte (absolute und relative Armut, Lebenslagenansatz) und Armutsberichterstattung; Bildungsungleichheit und Kinderarmut; Wohnungsnot und Wohnungslosigkeit; Energiearmut und Belastung einkommensschwacher Haushalte durch steigende Lebenshaltungskosten; Teilhabe und soziale Ausgrenzung; Handlungsansätze der Sozialen Arbeit zur Armutsprävention.",
+    "qualifikationsziele": "Die Studierenden analysieren Ursachen und Erscheinungsformen sozialer Ungleichheit und Armut auf der Grundlage aktueller Daten. Sie bewerten Hilfesysteme hinsichtlich ihrer Wirksamkeit und entwickeln Handlungsansätze, die Teilhabe sichern und Ausgrenzung entgegenwirken.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#2",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_2c038b61010e": {
+    "modulbezeichnung": "Sozialpolitik und Sozialrecht",
+    "inhalte": "Grundlagen und Entwicklung des Sozialstaats; Systeme der sozialen Sicherung; ausgewählte Rechtsgebiete des Sozialgesetzbuchs, insbesondere Grundsicherung, Kinder- und Jugendhilfe sowie Rehabilitation und Teilhabe; Verwaltungsverfahren und Rechtsschutz; Datenschutz in der Sozialen Arbeit; sozialpolitische Interessenvertretung für Adressat*innen.",
+    "qualifikationsziele": "Die Studierenden ordnen sozialpolitische Entwicklungen ein, wenden sozialrechtliche Vorschriften auf Fallkonstellationen an und unterstützen Adressat*innen bei der Durchsetzung ihrer Rechtsansprüche.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#4",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_60191d2f4813": {
+    "modulbezeichnung": "Beratung in der Sozialen Arbeit",
+    "inhalte": "Beratungsverständnis und Beratungsansätze (personzentriert, systemisch, lösungsorientiert); Gesprächsführung und Beziehungsgestaltung; Krisenintervention; Schuldner- und Sozialberatung; Online-Beratung; Beratung in Zwangskontexten; Übungen mit Videofeedback und kollegialer Fallberatung.",
+    "qualifikationsziele": "Die Studierenden gestalten Beratungsprozesse methodisch fundiert und adressatengerecht, wenden Techniken der Gesprächsführung sicher an und reflektieren ihr Beratungshandeln anhand von Feedback.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#5",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_cc8ab9f0920d": {
+    "modulbezeichnung": "Diversität, Inklusion und Antidiskriminierung",
+    "inhalte": "Konzepte von Diversität und Intersektionalität; Formen und Mechanismen von Diskriminierung; rechtliche Grundlagen (Allgemeines Gleichbehandlungsgesetz, UN-Behindertenrechtskonvention); Geschlechterverhältnisse und Gleichstellung; Migration und Flucht; diskriminierungskritische und inklusive Organisationsentwicklung.",
+    "qualifikationsziele": "Die Studierenden erkennen Diskriminierungsrisiken in Organisationen und Hilfesystemen, analysieren sie intersektional und entwickeln Maßnahmen für eine inklusive und diskriminierungskritische Praxis.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#6",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_36803c32f0c1": {
+    "modulbezeichnung": "Sozialmanagement und Organisationsentwicklung",
+    "inhalte": "Organisationen der Sozialwirtschaft und ihre Rahmenbedingungen; Finanzierung sozialer Dienste (Leistungsentgelte, Zuwendungen, Stiftungsmittel); Qualitätsmanagement und Wirkungsorientierung; Personalgewinnung und -entwicklung angesichts des Fachkräftemangels; Organisationsentwicklung und Veränderungsmanagement; nachhaltige Bewirtschaftung sozialer Einrichtungen, u. a. Beschaffung, Energieverbrauch und Ausstattung.",
+    "qualifikationsziele": "Die Studierenden analysieren Organisationen der Sozialwirtschaft, entwickeln Konzepte zu Finanzierung, Qualitätsentwicklung und Personalführung und begleiten Veränderungsprozesse in sozialen Einrichtungen.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#7",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_ab4e60bb56d5": {
+    "modulbezeichnung": "Gesundheitsförderung und Prävention",
+    "inhalte": "Gesundheitsbegriffe und Determinanten von Gesundheit; gesundheitliche Ungleichheit; Konzepte der Prävention und Gesundheitsförderung im Anschluss an die Ottawa-Charta; Settingansatz in Kommune, Schule und Betrieb; Suchtprävention; psychische Gesundheit; Gesundheitsrisiken durch Hitze und Klimawandel für vulnerable Gruppen.",
+    "qualifikationsziele": "Die Studierenden erklären Zusammenhänge zwischen sozialer Lage und Gesundheit und konzipieren zielgruppenspezifische Maßnahmen der Prävention und Gesundheitsförderung in unterschiedlichen Settings.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#8",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_2a1b14b0cffb": {
+    "modulbezeichnung": "Sozialraumorientierung und Gemeinwesenarbeit",
+    "inhalte": "Prinzipien der Sozialraumorientierung; Methoden der Sozialraumanalyse; Gemeinwesenarbeit und Quartiersmanagement; Aktivierung und Beteiligung von Bewohner*innen; Kooperation mit Verwaltung, Vereinen und Initiativen; Praxisbeispiele aus der Nachbarschaftsarbeit wie Repair-Cafés, Leih- und Tauschbörsen und Gemeinschaftsgärten; Projektarbeit in einem Stadtteil.",
+    "qualifikationsziele": "Die Studierenden führen Sozialraumanalysen durch, identifizieren Ressourcen und Bedarfe eines Quartiers und planen gemeinwesenorientierte Projekte gemeinsam mit Bewohner*innen. Sie gestalten Kooperationen zwischen professionellen Diensten und bürgerschaftlichen Initiativen.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#9",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  },
+  "m_3fc1d8659b99": {
+    "modulbezeichnung": "Masterthesis mit Kolloquium",
+    "inhalte": "Selbstständige Bearbeitung einer Fragestellung aus Theorie oder Praxis der Sozialen Arbeit mit wissenschaftlichen Methoden; Verteidigung der Ergebnisse im Kolloquium.",
+    "qualifikationsziele": "Die Studierenden bearbeiten eine Forschungsfrage der Sozialen Arbeit eigenständig, wählen ein angemessenes methodisches Vorgehen und stellen ihre Ergebnisse wissenschaftlich fundiert dar.",
+    "quelle": "pdf",
+    "repraesentant": "cid_90105_doc_d90#10",
+    "ohne_beschreibung": false,
+    "mhb_dateien": [
+      "cid_90105_doc_d90"
+    ],
+    "cids": [
+      "90105"
+    ],
+    "modulnummern": [],
+    "n_verwendungen": 1,
+    "variante": null
+  }
+}

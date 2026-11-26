@@ -1,0 +1,1089 @@
+{
+  "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+  "studiengang_meta": {
+    "course_id": "90104",
+    "name": "Betriebswirtschaftslehre M.Sc.",
+    "fachbereich": "Wirtschaftswissenschaften",
+    "standort": [
+      "Beispielhausen"
+    ],
+    "abschluss": "Master of Science (M.Sc.)",
+    "abschluss_kurz": "M.Sc.",
+    "abschlussart": "Master",
+    "studienform": "konsekutiv, Vollzeit",
+    "regelstudienzeit_semester": 3,
+    "ects_gesamt": 90,
+    "po_modulhandbuch": "MPO 2026",
+    "hochschule": "Hochschule Musterstadt (fiktiv)",
+    "modulhandbuch_quelle": "his",
+    "his_id": "99104",
+    "json_datei": "cid_90104_his_99104.json",
+    "stand": "2026-11-25",
+    "geteiltes_modulhandbuch_mit": [],
+    "dummy": true,
+    "hinweis": "Fiktive Beispieldaten zu Demonstrationszwecken. Studiengänge, Module und Personen sind frei erfunden; die Modulhandbücher sind bewusst gekürzt und decken nicht alle ECTS der Regelstudienzeit ab."
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Strategisches Management",
+      "modulnummer": "WI5010",
+      "his_unit_id": "990072",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Eva Eule",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Eule",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.eule@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Fallstudienseminar 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen zentrale Konzepte und Instrumente des strategischen Managements und deren theoretische Grundlagen.\nFertigkeiten: Sie analysieren die strategische Ausgangslage von Unternehmen, entwickeln Strategiealternativen und bewerten diese begründet.\nKompetenzen: Sie vertreten strategische Empfehlungen gegenüber Entscheidungsträgern und reflektieren deren ökonomische, ökologische und soziale Folgen.",
+      "inhalte": "1. Strategiebegriff und Strategieprozess\n2. Analyse der Unternehmensumwelt: PESTEL, Branchenstrukturanalyse, Szenariotechnik\n3. Unternehmensanalyse: ressourcen- und kompetenzbasierter Ansatz, Wertkette\n4. Strategieformulierung auf Geschäftsfeld- und Gesamtunternehmensebene, Portfoliomethoden\n5. Nachhaltigkeit als Gegenstand strategischer Entscheidungen\n6. Strategieimplementierung und strategische Kontrolle, Balanced Scorecard\n7. Fallstudien und Unternehmensplanspiel",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Müller-Stewens, G.; Lechner, C.: Strategisches Management. Schäffer-Poeschel."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-02-21",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Nachhaltigkeit als Gegenstand strategischer Entscheidungen",
+          "Reflexion ökonomischer, ökologischer und sozialer Folgen"
+        ],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Nachhaltigkeit und ökologische Folgen sind genannt, aber keine Kreislaufstrategie; der Bezug bleibt allgemein und ist nicht in beiden Quellen CE-spezifisch verankert.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Nachhaltigkeit als Gegenstand strategischer Entscheidungen"
+          ],
+          "andock_qualifikationsziele": [
+            "entwickeln Strategiealternativen und bewerten diese begründet."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Strategische Entscheidungen um Kreislaufstrategien und zirkuläre Geschäftsmodelle ergänzen und dafür innerhalb des bestehenden Inhalts umgewichten. Das Ziel zur Entwicklung und Bewertung von Strategiealternativen wird um Zirkularitätskriterien erweitert; strategische Optionen und Geschäftsmodelle gehören zum Fachgebiet.",
+          "r_strategien": [
+            1
+          ],
+          "handlungsfelder": [
+            9
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Nachhaltigkeit als Gegenstand strategischer Entscheidungen",
+          "Reflexion ökonomischer, ökologischer und sozialer Folgen"
+        ],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Nachhaltigkeit und Folgen werden allgemein in Inhalten und Qualifikationszielen genannt; konkrete SDG-Gegenstände sind nicht ausgewiesen.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Nachhaltigkeit als Gegenstand strategischer Entscheidungen"
+          ],
+          "andock_qualifikationsziele": [
+            "reflektieren deren ökonomische, ökologische und soziale Folgen."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Strategiealternativen um die Bewertung von Klima- und Ressourcenauswirkungen ergänzen und das Qualifikationsziel um diese Kriterien erweitern. Dafür kann ein anderer Aspekt dieses Inhaltspunkts umgewichtet werden; Nachhaltigkeitsentscheidungen sind im strategischen Management fachlich verankert.",
+          "ziele": [
+            12,
+            13
+          ],
+          "kompetenzfelder": [
+            4
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_e04d70388852",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Unternehmensfinanzierung und Unternehmensbewertung",
+      "modulnummer": "WI5020",
+      "his_unit_id": "990073",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Lotte Luchs",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Lotte Luchs",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "l.luchs@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen die Theorien der Kapitalstruktur und die gängigen Verfahren der Unternehmensbewertung.\nFertigkeiten: Sie bestimmen Kapitalkosten, bewerten Unternehmen und Investitionsvorhaben und vergleichen Finanzierungsalternativen.\nKompetenzen: Sie beurteilen Finanzierungsentscheidungen auch unter Berücksichtigung von Nachhaltigkeitskriterien des Kapitalmarkts.",
+      "inhalte": "1. Kapitalkosten: CAPM und gewichtete Kapitalkosten (WACC)\n2. Kapitalstruktur und Ausschüttungspolitik\n3. Verfahren der Unternehmensbewertung: Discounted-Cashflow-Verfahren, Multiplikatoren\n4. Instrumente der Eigen- und Fremdkapitalfinanzierung\n5. Sustainable Finance: EU-Taxonomie, grüne Anleihen, ESG-Ratings\n6. Fallstudien zur Bewertung mittelständischer Unternehmen",
+      "nachhaltigkeit": "SDG 8, SDG 13",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Brealey, R. A.; Myers, S. C.; Allen, F.: Principles of Corporate Finance. McGraw-Hill."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-12-22",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Sustainable Finance: EU-Taxonomie, grüne Anleihen, ESG-Ratings",
+          "Nachhaltigkeitskriterien des Kapitalmarkts"
+        ],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Nachhaltigkeitsfinanzierung ist genannt, jedoch ohne konkrete Kreislaufstrategie; der allgemeine Nachhaltigkeitsbezug ist nicht CE-spezifisch verankert.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Sustainable Finance: EU-Taxonomie, grüne Anleihen, ESG-Ratings"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie bewerten Unternehmen und Investitionsvorhaben und vergleichen Finanzierungsalternativen."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Sustainable Finance um Finanzierungen für Materialeffizienz und Recycling ergänzen und bestehende Nachhaltigkeitskriterien entsprechend umgewichten. Das Ziel zur Bewertung von Investitionen und Finanzierungsalternativen wird um Zirkularitätskriterien erweitert; dies ist fachlich in der nachhaltigen Unternehmensfinanzierung verankert.",
+          "r_strategien": [
+            2,
+            8
+          ],
+          "handlungsfelder": [
+            9
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele stellen keinen Bezug zu E&E-Produkten oder deren Wertschöpfungskette her.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Sustainable Finance: EU-Taxonomie, grüne Anleihen, ESG-Ratings",
+          "Finanzierungsentscheidungen unter Nachhaltigkeitskriterien des Kapitalmarkts"
+        ],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Nachhaltige Finanzierungsinstrumente stehen in den Inhalten und Nachhaltigkeitskriterien im Qualifikationsziel; konkrete SDG-Gegenstände werden nicht ausgewiesen.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Sustainable Finance: EU-Taxonomie, grüne Anleihen, ESG-Ratings"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie beurteilen Finanzierungsentscheidungen auch unter Berücksichtigung von Nachhaltigkeitskriterien des Kapitalmarkts."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Finanzierungsalternativen zusätzlich nach ihrem Beitrag zu Klimaschutz und Kreislaufwirtschaft beurteilen und das Qualifikationsziel um diese Kriterien erweitern. Andere Aspekte dieses Inhaltspunkts können dafür umgewichtet werden; Taxonomie und nachhaltige Finanzierungsinstrumente gehören zum Fachgebiet.",
+          "ziele": [
+            12,
+            13
+          ],
+          "kompetenzfelder": [
+            4,
+            6
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_b78c8ce361ba",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Marketing Management",
+      "modulnummer": "WI5030",
+      "his_unit_id": "990074",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Kai Kranich",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kai Kranich",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "k.kranich@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Fallstudienseminar 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Konzepte und Instrumente des strategischen und operativen Marketings.\nFertigkeiten: Sie analysieren Märkte und Zielgruppen und entwickeln einen in sich stimmigen Marketing-Mix.\nKompetenzen: Sie bewerten Marketingmaßnahmen anhand von Kennzahlen und begründen Empfehlungen.",
+      "inhalte": "1. Marketing als marktorientierte Unternehmensführung\n2. Marktforschung und Konsumentenverhalten\n3. Segmentierung, Zielgruppenauswahl und Positionierung\n4. Produkt-, Preis-, Kommunikations- und Vertriebspolitik\n5. Markenführung und Kundenbeziehungsmanagement\n6. Online-Marketing und soziale Medien\n7. Marketing-Controlling",
+      "nachhaltigkeit": "Nachhaltigkeitsaspekte werden in Fallstudien behandelt; Bezug zu SDG 12 (Nachhaltige/r Konsum und Produktion).",
+      "pruefungsformen": "Hausarbeit mit Präsentation",
+      "literatur": [
+        "Homburg, C.: Marketingmanagement. Springer Gabler."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": "Für die Reakkreditierung SDG-Bezug im Modulhandbuch stärker herausstellen (Hochschulstrategie).",
+      "letzte_aenderung": "2025-07-05",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Marketing allgemein, ohne Kreislaufstrategien oder Nachhaltigkeitsbezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Produkt-, Preis-, Kommunikations- und Vertriebspolitik"
+          ],
+          "andock_qualifikationsziele": [
+            "entwickeln einen in sich stimmigen Marketing-Mix."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Den Marketing-Mix um Angebote für Reparatur und aufbereitete Produkte ergänzen und innerhalb des bestehenden Inhalts umgewichten. Das Ziel zur Entwicklung eines stimmigen Marketing-Mix wird um die Vermarktung solcher Angebote erweitert; Produkt-, Preis- und Vertriebspolitik sind fachliche Marketingaufgaben.",
+          "r_strategien": [
+            4,
+            5
+          ],
+          "handlungsfelder": [
+            4
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele nennen keine elektrotechnischen oder elektronischen Produkte, Komponenten oder Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Marketing, ohne einen SDG-Gegenstand auszuweisen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Produkt-, Preis-, Kommunikations- und Vertriebspolitik"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Die Kommunikationspolitik um die Prüfung belegbarer Nachhaltigkeitsaussagen und die Vermeidung irreführender Umweltclaims ergänzen; andere Aspekte dieses Inhaltspunkts können umgewichtet werden. Glaubwürdige Produktkommunikation gehört zur fachlichen Praxis des Marketings.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            4
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_34f7f6cb5c9d",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Empirische Forschungsmethoden",
+      "modulnummer": "WI5090",
+      "his_unit_id": "990075",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Kai Kranich",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kai Kranich",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "k.kranich@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwickeln aus einer praxisrelevanten Problemstellung eine empirisch prüfbare Forschungsfrage und wählen ein passendes Forschungsdesign. Sie erheben und analysieren quantitative und qualitative Daten methodisch korrekt, interpretieren Ergebnisse kritisch und berücksichtigen forschungsethische und datenschutzrechtliche Anforderungen.",
+      "inhalte": "• Wissenschaftstheoretische Grundlagen und Forschungslogik\n• Forschungsdesigns: explorative, deskriptive und erklärende Studien, Quer- und Längsschnitt, Experiment\n• Quantitative Datenerhebung: Fragebogenkonstruktion, Skalierung, Stichprobenziehung\n• Quantitative Auswertung: Hypothesentests, Korrelations- und Regressionsanalyse\n• Qualitative Verfahren: leitfadengestützte Interviews, Fokusgruppen, qualitative Inhaltsanalyse\n• Mixed-Methods-Ansätze und Gütekriterien empirischer Forschung\n• Forschungsethik, Datenschutz und Forschungsdatenmanagement\n• Übungen mit Statistik- und QDA-Software",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Forschungsexposé mit Datenauswertung",
+      "literatur": [
+        "Döring, N.: Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften. Springer."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)\nSoziale Arbeit M.A. (weiterbildend, berufsbegleitend) (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-06-03",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele beschreiben Forschungsmethoden ohne Bezug zu Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Forschungsmethoden, nicht E&E-Produkte oder -Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Forschungsethik und Datenschutz",
+          "Forschungsethische und datenschutzrechtliche Anforderungen"
+        ],
+        "ziele": [
+          16
+        ],
+        "kompetenzfelder": [
+          6,
+          7
+        ],
+        "begruendung": "Forschungsethik und Datenschutz sind in Inhalten und Qualifikationszielen verankert; sie sind ein verbindlicher, aber nicht zentraler Teil des Methodenmoduls.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_3a8ad2d592f8",
+      "verwendungen": [
+        "cid_90104_his_99104",
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Wirtschaftsethik und Corporate Social Responsibility",
+      "modulnummer": "WI5040",
+      "his_unit_id": "990076",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Paul Pinguin",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Paul Pinguin",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "p.pinguin@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminar 4 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen ethische Theorien sowie Konzepte der Unternehmensverantwortung.\nFertigkeiten: Sie identifizieren ethische Konflikte in Unternehmensentscheidungen und analysieren sie mit Hilfe ethischer Argumentationsmuster.\nKompetenzen: Sie bewerten Sorgfaltspflichten in Lieferketten und entwickeln verantwortbare Handlungsoptionen für Unternehmen.",
+      "inhalte": "1. Grundpositionen der Ethik und ihre Anwendung auf wirtschaftliches Handeln\n2. Unternehmensethik, Corporate Governance und Compliance\n3. CSR-Konzepte, Stakeholder-Management und Corporate Citizenship\n4. Menschenrechtliche Sorgfaltspflichten in globalen Lieferketten\n5. Greenwashing und glaubwürdige Nachhaltigkeitskommunikation\n6. Fallstudien: Rohstoffgewinnung für Batterien und Elektronik, Textilindustrie, Plattformarbeit",
+      "nachhaltigkeit": "SDG 8, SDG 12 und SDG 16",
+      "pruefungsformen": "Referat mit Ausarbeitung",
+      "literatur": [
+        "Göbel, E.: Unternehmensethik. UVK (UTB).",
+        "Carroll, A. B. (1991): The Pyramid of Corporate Social Responsibility. Business Horizons 34(4), 39–48."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-02-14",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "CSR-Konzepte, Stakeholder-Management und Corporate Citizenship",
+          "Greenwashing und glaubwürdige Nachhaltigkeitskommunikation",
+          "Rohstoffgewinnung für Batterien und Elektronik"
+        ],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "CSR, Nachhaltigkeitskommunikation und Rohstoffgewinnung sind genannt, aber ohne Behandlung einer Kreislaufstrategie; die Bezüge bleiben allgemein oder anklingend.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Menschenrechtliche Sorgfaltspflichten in globalen Lieferketten",
+          "Rohstoffgewinnung für Batterien und Elektronik",
+          "Bewertung von Sorgfaltspflichten in Lieferketten"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Lieferketten und Rohstoffgewinnung für Batterien und Elektronik sind in Inhalten und Zielen durch Sorgfaltspflichten verbunden; der E&E-Bezug bleibt ein Anwendungsfeld.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Unternehmensethik, CSR und Stakeholder-Management",
+          "Menschenrechtliche Sorgfaltspflichten in globalen Lieferketten",
+          "Greenwashing und glaubwürdige Nachhaltigkeitskommunikation",
+          "Plattformarbeit, Rohstoffgewinnung und Textilindustrie"
+        ],
+        "ziele": [
+          8,
+          12,
+          16
+        ],
+        "kompetenzfelder": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "begruendung": "Unternehmensverantwortung, Lieferkettenmenschenrechte und Arbeitsformen sind in Inhalten und Qualifikationszielen verankert und prägen den Modulgegenstand; mehrere SDG-Bereiche werden fachlich behandelt.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_00025d4b32e1",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Controlling und Nachhaltigkeitsberichterstattung",
+      "modulnummer": "WI5050",
+      "his_unit_id": "990077",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Lotte Luchs",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Lotte Luchs",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "l.luchs@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen die Anforderungen an die Nachhaltigkeitsberichterstattung und deren Verbindung zum Controlling.\nFertigkeiten: Sie führen eine Wesentlichkeitsanalyse durch und erheben Kennzahlen zu Emissionen und Materialflüssen eines Unternehmens.\nKompetenzen: Sie bewerten Nachhaltigkeitsinformationen kritisch und nutzen sie zur Unternehmenssteuerung.",
+      "inhalte": "1. Controlling-Konzeptionen und Kennzahlensysteme\n2. Nachhaltigkeitscontrolling: ökologische und soziale Kennzahlen in Planung und Steuerung\n3. Nachhaltigkeitsberichterstattung nach CSRD und ESRS: doppelte Wesentlichkeit, Themenstandards zu Klima, Ressourcennutzung und Kreislaufwirtschaft sowie eigener Belegschaft\n4. Treibhausgasbilanzierung nach dem GHG Protocol (Scope 1 bis 3)\n5. Kennzahlen zu Materialflüssen: Ressourcenzuflüsse, Rezyklatanteile, Abfallaufkommen\n6. Prüfung und Qualitätssicherung von Nachhaltigkeitsinformationen",
+      "nachhaltigkeit": "SDG 12, SDG 13",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Weber, J.; Schäffer, U.: Einführung in das Controlling. Schäffer-Poeschel.",
+        "Richtlinie (EU) 2022/2464 (CSRD)."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-11-15",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Themenstandards zu Klima, Ressourcennutzung und Kreislaufwirtschaft",
+          "Kennzahlen zu Materialflüssen: Ressourcenzuflüsse, Rezyklatanteile, Abfallaufkommen",
+          "Erhebung von Kennzahlen zu Emissionen und Materialflüssen"
+        ],
+        "r_strategien": [
+          2,
+          8
+        ],
+        "handlungsfelder": [
+          8,
+          9
+        ],
+        "begruendung": "Kreislaufwirtschaft und Materialflusskennzahlen stehen in den Inhalten; Ziele verankern die Erhebung und Nutzung von Nachhaltigkeitsinformationen, nicht aber den CE-Bezug als Kern.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Berichterstattung und Materialflusskennzahlen werden branchenübergreifend behandelt; ein E&E-Bezug ist nicht dokumentiert.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Ökologische und soziale Kennzahlen in Planung und Steuerung",
+          "Themenstandards zu Klima, Ressourcennutzung und Kreislaufwirtschaft",
+          "Treibhausgasbilanzierung nach dem GHG Protocol",
+          "Kennzahlen zu Materialflüssen und Abfallaufkommen",
+          "Wesentlichkeitsanalyse und Nachhaltigkeitsinformationen"
+        ],
+        "ziele": [
+          12,
+          13
+        ],
+        "kompetenzfelder": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "begruendung": "Klima-, Ressourcen- und Kreislaufthemen sind in Inhalten und Qualifikationszielen verankert und bilden mit sozialen Kennzahlen den Kern; ökologische, soziale und wirtschaftliche Steuerung werden verbunden.",
+        "bezug": 5,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_5d932962777b",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Supply Chain Management und Kreislauflogistik",
+      "modulnummer": "WI5060",
+      "his_unit_id": "990078",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Malte Marder",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Malte Marder",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "m.marder@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Fallstudienseminar 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Planungsaufgaben und Instrumente des Supply Chain Managements einschließlich der Rücknahmelogistik.\nFertigkeiten: Sie gestalten Lieferketten unter Kosten-, Service- und Risikogesichtspunkten und konzipieren Rücknahme- und Aufbereitungsprozesse für gebrauchte Produkte.\nKompetenzen: Sie bewerten Kreislauflösungen in der Logistik wirtschaftlich und ökologisch.",
+      "inhalte": "1. Grundlagen und Ziele des Supply Chain Managements\n2. Beschaffungsstrategien und Lieferantenmanagement\n3. Netzwerkgestaltung, Bestandsmanagement und Bedarfsprognose\n4. Risiken globaler Lieferketten: Rohstoffverfügbarkeit, Engpässe bei Halbleitern und elektronischen Bauelementen\n5. Closed-Loop Supply Chains und Rücknahmelogistik (Reverse Logistics)\n6. Rücknahmesysteme für Elektro- und Elektronikaltgeräte, Ersatzteil- und Aufbereitungslogistik\n7. Nachhaltige Beschaffung und Lieferantenbewertung\n8. Fallstudie: Rücknahmelogistik eines Herstellers von IT-Geräten",
+      "nachhaltigkeit": "SDG 12",
+      "pruefungsformen": "Klausur (60 Minuten) und Fallstudienbericht",
+      "literatur": [
+        "Chopra, S.; Meindl, P.: Supply Chain Management. Pearson.",
+        "Guide, V. D. R.; Van Wassenhove, L. N. (2009): The Evolution of Closed-Loop Supply Chain Research. Operations Research 57(1), 10–18."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-01-20",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Closed-Loop Supply Chains und Rücknahmelogistik",
+          "Rücknahmesysteme für Elektro- und Elektronikaltgeräte",
+          "Ersatzteil- und Aufbereitungslogistik",
+          "Rücknahme- und Aufbereitungsprozesse für gebrauchte Produkte",
+          "Bewertung von Kreislauflösungen in der Logistik"
+        ],
+        "r_strategien": [
+          5,
+          8
+        ],
+        "handlungsfelder": [
+          6,
+          7,
+          9
+        ],
+        "begruendung": "Rücknahme, Aufbereitung und Kreislauflösungen sind in Inhalten und Zielen verankert und prägen das Modul; die Perspektive bleibt auf Logistik und Supply Chain Management fokussiert.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Engpässe bei Halbleitern und elektronischen Bauelementen",
+          "Rücknahmesysteme für Elektro- und Elektronikaltgeräte",
+          "Ersatzteil- und Aufbereitungslogistik",
+          "Rücknahmelogistik eines Herstellers von IT-Geräten",
+          "Rücknahme- und Aufbereitungsprozesse für gebrauchte Produkte"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "E&E-Rücknahmesysteme und IT-Geräte sind konkrete Inhalte; die Ziele verankern Rücknahme- und Aufbereitungslogistik für gebrauchte Produkte, nicht jedoch E&E als Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Closed-Loop Supply Chains und Rücknahmelogistik",
+          "Rücknahmesysteme für Elektro- und Elektronikaltgeräte",
+          "Ersatzteil- und Aufbereitungslogistik",
+          "Nachhaltige Beschaffung und Lieferantenbewertung",
+          "Ökonomische und ökologische Bewertung von Kreislauflösungen"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2,
+          3,
+          4
+        ],
+        "begruendung": "Kreislauflogistik, Rücknahme und Aufbereitung sind in Inhalten und Qualifikationszielen verankert und bilden neben SCM-Grundlagen einen zentralen Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_d3407c6752a5",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Digitale Transformation und Geschäftsmodellinnovation",
+      "modulnummer": "WI5070",
+      "his_unit_id": "990079",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Eva Eule",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Eva Eule",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.eule@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminar 2 SWS, Projekt 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Ansätze zur Beschreibung und Innovation von Geschäftsmodellen.\nFertigkeiten: Sie analysieren bestehende Geschäftsmodelle und entwickeln mit kreativen Methoden digitale Geschäftsmodellalternativen.\nKompetenzen: Sie beurteilen Chancen und Risiken digitaler Geschäftsmodelle für etablierte Unternehmen.",
+      "inhalte": "1. Treiber und Phasen der digitalen Transformation\n2. Geschäftsmodellkonzepte und Business Model Canvas\n3. Plattformökonomie und Netzwerkeffekte\n4. Servitization und datenbasierte Dienstleistungen\n5. Innovationsmethoden: Design Thinking, Lean Startup\n6. Organisation und Führung im digitalen Wandel",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Projektarbeit mit Präsentation",
+      "literatur": [
+        "Osterwalder, A.; Pigneur, Y.: Business Model Generation. Campus."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-05-28",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Servitization und Geschäftsmodellinnovation sind genannt, jedoch ohne Bezug zu zirkulärer Nutzung oder anderen Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Servitization und datenbasierte Dienstleistungen"
+          ],
+          "andock_qualifikationsziele": [
+            "entwickeln mit kreativen Methoden digitale Geschäftsmodellalternativen."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Servitization um Produkt-als-Dienstleistung-Modelle ergänzen, die eine intensivere Produktnutzung fördern, und innerhalb des bestehenden Inhalts umgewichten. Das Ziel zur Entwicklung digitaler Geschäftsmodellalternativen wird um zirkuläre Nutzungsmodelle erweitert; Geschäftsmodellgestaltung gehört zum Fachgebiet.",
+          "r_strategien": [
+            1
+          ],
+          "handlungsfelder": [
+            9
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Digitale Geschäftsmodelle und Transformation werden ohne Bezug zu E&E-Produkten, Komponenten oder Prozessen behandelt.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln digitale Transformation und Geschäftsmodelle, ohne einen SDG-Gegenstand auszuweisen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_6caa3c178990",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Zirkuläre Geschäftsmodelle",
+      "modulnummer": "WI5080",
+      "his_unit_id": "990080",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": false,
+      "modulgruppe": "Wahlpflichtmodule > Wahlpflichtkatalog",
+      "modulverantwortung": {
+        "full_name": "Malte Marder",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Malte Marder",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Eva Eule",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "m.marder@hs-musterstadt.example",
+      "sprache": "Deutsch oder Englisch",
+      "lehrformen": "Seminar 2 SWS, Projekt 2 SWS",
+      "max_teilnehmende": 25,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Kenntnisse: Die Studierenden kennen Muster zirkulärer Geschäftsmodelle und deren wirtschaftliche Funktionsweise.\nFertigkeiten: Sie analysieren Geschäftsmodelle hinsichtlich ihrer Zirkularität, entwickeln zirkuläre Alternativen und berechnen deren Wirtschaftlichkeit.\nKompetenzen: Sie beurteilen Kundenakzeptanz und Zielkonflikte zirkulärer Angebote und vertreten ihre Konzepte gegenüber Praxispartnern.",
+      "inhalte": "1. Prinzipien der Kreislaufwirtschaft und Wertschöpfungskreisläufe\n2. Geschäftsmodellmuster: Produkt-als-Dienstleistung, Miete und Leasing, Sharing, Rücknahme- und Pfandsysteme, Refurbishment- und Remanufacturing-Modelle\n3. Ertragsmechanik und Wirtschaftlichkeit: Restwerte, Lebenszykluskosten, Risiken\n4. Kundenakzeptanz, Nutzungsverhalten und Rebound-Effekte\n5. Partnerschaften und Ökosysteme in zirkulären Wertschöpfungsnetzwerken\n6. Fallstudien: Leasing von IT-Geräten, Handel mit aufbereiteter Elektronik, nutzungsabhängige Abrechnung von Industrieanlagen\n7. Projekt: Entwicklung eines zirkulären Geschäftsmodells mit einem Praxispartner",
+      "nachhaltigkeit": "SDG 9, SDG 12",
+      "pruefungsformen": "Projektarbeit mit Praxispartner und Präsentation",
+      "literatur": [
+        "Lacy, P.; Rutqvist, J.: Waste to Wealth. Palgrave Macmillan.",
+        "Bocken, N. et al. (2016): Product design and business model strategies for a circular economy. Journal of Industrial and Production Engineering 33(5), 308–320."
+      ],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Wahlpflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-09-04",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Prinzipien der Kreislaufwirtschaft und Wertschöpfungskreisläufe",
+          "Zirkuläre Modelle: Produkt-als-Dienstleistung, Miete, Leasing, Sharing",
+          "Rücknahme-, Refurbishment- und Remanufacturing-Modelle",
+          "Kundenakzeptanz, Nutzungsverhalten und Rebound-Effekte",
+          "Analyse und Entwicklung zirkulärer Geschäftsmodelle"
+        ],
+        "r_strategien": [
+          1,
+          5,
+          6
+        ],
+        "handlungsfelder": [
+          5,
+          9
+        ],
+        "begruendung": "Kreislaufwirtschaft und zirkuläre Geschäftsmodelle prägen Inhalte und Ziele; Kunden- und Wirtschaftsaspekte ergänzen den betriebswirtschaftlichen Kern, ohne explizit fachübergreifende Verknüpfung.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Fallstudien zu IT-Geräten, aufbereiteter Elektronik und Industrieanlagen"
+        ],
+        "fachgebiete": [],
+        "begruendung": "E&E-Produkte erscheinen in Fallstudien; die Qualifikationsziele verankern keine E&E-spezifische Kompetenz. Der Branchenbezug bleibt beispielhaft.",
+        "bezug": 1,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Prinzipien der Kreislaufwirtschaft und Wertschöpfungskreisläufe",
+          "Zirkuläre Geschäftsmodellmuster und Wirtschaftlichkeit",
+          "Kundenakzeptanz, Nutzungsverhalten und Rebound-Effekte",
+          "Geschäftsmodelle hinsichtlich ihrer Zirkularität analysieren"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          4
+        ],
+        "begruendung": "Kreislaufwirtschaft und Zirkularität prägen Inhalte und Qualifikationsziele; wirtschaftliche Funktionsweise und Rebound-Effekte ergänzen den fachlichen Kern.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Kundenakzeptanz, Nutzungsverhalten und Rebound-Effekte"
+          ],
+          "andock_qualifikationsziele": [
+            "analysieren Geschäftsmodelle hinsichtlich ihrer Zirkularität"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die Analyse um die tatsächliche Ressourceneinsparung zirkulärer Angebote unter Berücksichtigung von Rebound-Effekten erweitern. Das Qualifikationsziel ergänzt die Bewertung um dieses Kriterium; Ressourceneffekte gehören fachlich zur Kreislaufwirtschaft.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            3
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_137f20271144",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Masterarbeit mit Kolloquium",
+      "modulnummer": "100",
+      "his_unit_id": "990081",
+      "credits": 30,
+      "workload_stunden": 900,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Wirtschaftswissenschaften",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Wirtschaftswissenschaften",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch oder Englisch",
+      "lehrformen": "Selbstständige Arbeit mit Betreuung, Kolloquium",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 45 ECTS",
+      "qualifikationsziele": "Die Studierenden bearbeiten eine komplexe betriebswirtschaftliche Fragestellung selbstständig auf dem Stand der Forschung, wählen geeignete Methoden und leiten fundierte Handlungsempfehlungen ab.",
+      "inhalte": "Eigenständige wissenschaftliche Bearbeitung einer betriebswirtschaftlichen Fragestellung innerhalb von 20 Wochen; Kolloquium mit Präsentation und Verteidigung der Ergebnisse.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Masterarbeit und Kolloquium",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Betriebswirtschaftslehre M.Sc. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-08-30",
+      "studiengang": "Master Betriebswirtschaftslehre (MPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Thema und Gegenstand der Arbeit sind individuell; verbindliche CE-Themen oder Bewertungskriterien sind nicht vorgegeben.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Thema und Gegenstand der Arbeit sind individuell; verbindliche E&E-Themen oder Bewertungskriterien sind nicht vorgegeben.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Thema und Bewertungskriterien der Arbeit sind individuell; verbindliche SDG-bezogene Vorgaben fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_4370e48c00a0",
+      "verwendungen": [
+        "cid_90104_his_99104"
+      ],
+      "variante": null
+    }
+  ],
+  "modules_not_found": [],
+  "processed_modules": [
+    "Strategisches Management",
+    "Unternehmensfinanzierung und Unternehmensbewertung",
+    "Marketing Management",
+    "Empirische Forschungsmethoden",
+    "Wirtschaftsethik und Corporate Social Responsibility",
+    "Controlling und Nachhaltigkeitsberichterstattung",
+    "Supply Chain Management und Kreislauflogistik",
+    "Digitale Transformation und Geschäftsmodellinnovation",
+    "Zirkuläre Geschäftsmodelle",
+    "Masterarbeit mit Kolloquium"
+  ],
+  "modulindex": {
+    "dedup": true,
+    "norm_version": 1,
+    "dokument_quelle": null
+  }
+}

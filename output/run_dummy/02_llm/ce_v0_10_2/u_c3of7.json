@@ -1,0 +1,426 @@
+[
+    {
+        "modul_id": "m_e1f864089e72",
+        "modulbezeichnung": "Leiterplattenentwurf",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Leiterplattenlayout und Fertigungsunterlagen, aber keine Kreislaufstrategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Schaltplanerfassung, Bauteilbibliotheken und Footprints",
+                "Platzierung und Entflechtung, Lagenaufbau von Mehrlagenleiterplatten",
+                "fertigungsgerechtes Leiterplattenlayout"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Leiterplattenentwurf und EDA-Werkzeuge sind Inhalt und Qualifikationsziel; sie prägen das Modul fachspezifisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_c027292d7cfa",
+        "modulbezeichnung": "Praxisphase",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Aufgaben werden individuell abgestimmt; die verbindliche Vorgabe zur Elektrotechnik enthält keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "ingenieurmäßigen Aufgaben ... in einem Unternehmen oder einer Forschungseinrichtung der Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Der Elektrotechnik-Kontext ist verbindlich, konkrete Produkte, Prozesse oder technische Fachgebiete bleiben wegen der individuellen Aufgaben offen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_3a59d1d6e5a9",
+        "modulbezeichnung": "Bachelorarbeit",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die konkrete Fragestellung ist individuell; die verbindliche Vorgabe zur Elektrotechnik enthält keinen CE-Bezug.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "praxis- oder forschungsbezogenen Aufgabenstellung aus der Elektrotechnik"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Der Elektrotechnik-Bezug ist verbindlich, aber das konkrete Thema und damit das technische Fachgebiet bleiben individuell.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_579767371432",
+        "modulbezeichnung": "Kolloquium",
+        "bewertbarkeit": "themenoffen",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die Inhalte richten sich nach der individuellen Bachelorarbeit; verbindliche Vorgaben zu CE-Themen fehlen.",
+            "bezug": null,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Themen folgen der individuellen Bachelorarbeit; verbindliche Vorgaben zu E&E-Produkten, Prozessen oder Fachgebieten fehlen.",
+            "bezug": null,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_9bb0f5b1d368",
+        "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Kritische Rohstoffe der Elektronik: Versorgungsrisiken, Substitution und Rückgewinnung",
+                "Werkstoffauswahl im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit"
+            ],
+            "r_strategien": [
+                2,
+                8
+            ],
+            "handlungsfelder": [
+                1
+            ],
+            "begruendung": "Rohstoffsubstitution und Recyclingfähigkeit stehen in Inhalten und Zielen; sie ergänzen die werkstoffbezogene Auswahl, bilden aber nicht den Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Kritische Rohstoffe der Elektronik (z. B. Gallium, Tantal, Seltenerdmetalle): Versorgungsrisiken, Substitution und Rückgewinnung"
+                ],
+                "andock_qualifikationsziele": [
+                    "begründen ihre Auswahl auch im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitern Sie die Werkstoffauswahl um Sekundärrohstoffanteile und die Eignung von Rezyklaten; dafür wird der bestehende Auswahlpunkt entsprechend umgewichtet. Das Auswahlziel wird um diese Kriterien ergänzt, die fachlich zur werkstoffbezogenen Bewertung kritischer Rohstoffe und ihrer Rückgewinnung gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe",
+                "Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung",
+                "Werkstoffe für Leiterplatten, Lote und Vergussmassen",
+                "Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl"
+            ],
+            "fachgebiete": [
+                2
+            ],
+            "begruendung": "Werkstoffe und Halbleitertechnologien sind durch Inhalte und Ziele verankert und bestimmen den fachlichen Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7610b270efd4",
+        "modulbezeichnung": "Nachhaltige Entwicklung und Kreislaufwirtschaft",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Prinzipien der Kreislaufwirtschaft und R-Strategien",
+                "Stoffströme der Elektro- und Elektronikindustrie",
+                "Produkt-als-Dienstleistung, Leasing, Sharing, Rücknahmesysteme",
+                "Suffizienz, Nutzungsverhalten und Rebound-Effekte",
+                "Abfallhierarchie und Kreislaufwirtschaftsgesetz"
+            ],
+            "r_strategien": [
+                0,
+                1,
+                8
+            ],
+            "handlungsfelder": [
+                9
+            ],
+            "begruendung": "Kreislaufwirtschaft und Geschäftsmodelle sind Inhalt und Ziel; das Modul verbindet zudem ökologische, wirtschaftliche und gesellschaftliche Perspektiven.",
+            "bezug": 5,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Stoffströme der Elektro- und Elektronikindustrie",
+                "Maßnahmen für elektrotechnische Produkte",
+                "Aufbereitung von Elektroaltgeräten"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Die Branche und ihre Produktströme sind in Inhalten und Zielen verankert, bilden aber den Anwendungskontext eines branchenübergreifenden CE-Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_aeda2bc39202",
+        "modulbezeichnung": "Ökobilanzierung elektronischer Produkte",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Bewertung von Lebensdauerverlängerung, Reparatur, Wiederverwendung und Recycling",
+                "Indikatoren für Zirkularität",
+                "Ökobilanz eines Netzteils oder eines Smartphones"
+            ],
+            "r_strategien": [
+                3,
+                4,
+                8
+            ],
+            "handlungsfelder": [
+                8
+            ],
+            "begruendung": "Kreislaufszenarien werden in Inhalten und Zielen quantitativ verglichen; Kreislaufbewertung ist ein wichtiger Teil, aber nicht der gesamte Modulgegenstand.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Systemgrenzen, funktionelle Einheit und Allokation am Beispiel elektronischer Geräte",
+                "Ökobilanzen für elektronische Produkte",
+                "Ökobilanz eines Netzteils oder eines Smartphones"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Elektronische Produkte prägen Inhalte und Ziele als zentraler Anwendungskontext; technische Kompetenzen eines einzelnen E&E-Fachgebiets werden nicht aufgebaut.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_062bb6664c53",
+        "modulbezeichnung": "Ecodesign und Design for Circularity",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Langlebigkeit, Modularität, Upgradefähigkeit, Reparierbarkeit",
+                "Demontage- und Recyclinggerechtheit",
+                "Werkstoffauswahl, Einsatz von Rezyklaten",
+                "Energieeffizienz in Nutzungsphase und Bereitschaftsbetrieb",
+                "Software-Updates und Ersatzteilverfügbarkeit als Faktoren der Nutzungsdauer"
+            ],
+            "r_strategien": [
+                2,
+                4,
+                8,
+                10
+            ],
+            "handlungsfelder": [
+                1,
+                2,
+                8,
+                10
+            ],
+            "begruendung": "Zirkuläres Produktdesign prägt Inhalte und Ziele; die Verknüpfung technischer Gestaltung mit Regulierung und Umweltwirkungen ist ausdrücklich angelegt.",
+            "bezug": 5,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Analyse und Redesign eines elektronischen Kleingeräts",
+                "Gestaltungsprinzipien für elektronische Produkte",
+                "Ökodesign-Anforderungen der EU"
+            ],
+            "fachgebiete": [
+                2,
+                13
+            ],
+            "begruendung": "Die Gestaltung elektronischer Produkte ist in Inhalten und Zielen zentral; Materialauswahl und weitere Produktgestaltung liegen außerhalb einer einzelnen engeren Fachdisziplin.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_161c47e1cf7e",
+        "modulbezeichnung": "Produktrecht und digitaler Produktpass",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Herstellerverantwortung nach ElektroG und WEEE-Richtlinie",
+                "Rezyklatanteile und Batteriepass",
+                "Digitaler Produktpass: Datenanforderungen, Identifikatoren, Zugriffsrechte",
+                "Recht auf Reparatur und Informationspflichten der Hersteller",
+                "Kritische Rohstoffe und Sorgfaltspflichten in Lieferketten"
+            ],
+            "r_strategien": [
+                4,
+                8
+            ],
+            "handlungsfelder": [
+                10
+            ],
+            "begruendung": "Reparaturrecht, Rücknahme und Rezyklatvorgaben sind in Inhalten und Zielen als regulatorische Anforderungen verankert; das Modul behandelt daneben weiteres Produktrecht.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Herstellerverantwortung nach ElektroG und WEEE-Richtlinie",
+                "Stoffbeschränkungen nach RoHS und REACH",
+                "Konzeption eines Produktpasses für eine elektronische Baugruppe",
+                "Anforderungen für ein elektrotechnisches Produkt"
+            ],
+            "fachgebiete": [
+                13
+            ],
+            "begruendung": "Produktrecht und Produktpass für elektrotechnische Produkte prägen Inhalte und Ziele; die E&E-Kompetenz ist regulatorisch, nicht technisch.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_e71b39305ac2",
+        "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Rework und Reparatur bestückter Baugruppen",
+                "Entlöten, Bauteiltausch, Reparaturgrenzen",
+                "Reparaturfreundlichkeit von Verbindungstechniken"
+            ],
+            "r_strategien": [
+                4
+            ],
+            "handlungsfelder": [
+                6,
+                8
+            ],
+            "begruendung": "Reparatur und Reparaturfreundlichkeit stehen in Inhalten und Zielen; sie sind ein fachlich verankerter Teil der Elektronikfertigung, nicht deren Kern.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Rework und Reparatur bestückter Baugruppen: Entlöten, Bauteiltausch, Reparaturgrenzen"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie planen Rework-Prozesse und bewerten Verbindungstechniken hinsichtlich ihrer Reparaturfreundlichkeit."
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Erweitern Sie die Bewertung von Verbindungstechniken um Demontierbarkeit und sortenreine Trennbarkeit für das Recycling; dafür wird der bestehende Reparaturfokus im Inhaltspunkt umgewichtet. Das Qualifikationsziel wird um diese Bewertungskriterien ergänzt, die fachlich zur Aufbau- und Verbindungstechnik gehören.",
+                "r_strategien": [
+                    4,
+                    8
+                ],
+                "handlungsfelder": [
+                    8
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Prozesskette der Baugruppenfertigung",
+                "SMD- und THT-Bestückung",
+                "Lötverfahren und bleifreie Lote",
+                "Rework und Reparatur bestückter Baugruppen"
+            ],
+            "fachgebiete": [
+                11
+            ],
+            "begruendung": "Elektronikfertigung und Aufbau- und Verbindungstechnik prägen Inhalte und Ziele als Kern des Moduls.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

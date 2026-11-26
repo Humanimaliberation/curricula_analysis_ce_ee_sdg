@@ -1,0 +1,28 @@
+{
+  "run_tag": "dummy",
+  "created": "2026-11-26 15:35:56",
+  "steps": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "modules_input": [
+    "modules/dummy_selection/"
+  ],
+  "prompts": [
+    {
+      "path": "prompts/prompt_ce_v0_10_2.md",
+      "tag": "ce_v0_10_2"
+    },
+    {
+      "path": "prompts/prompt_sdg_v0_10_2.md",
+      "tag": "sdg_v0_10_2"
+    }
+  ],
+  "model": "gpt-6-luna",
+  "chunksize": null,
+  "llm_mode": "sync",
+  "dedup": true,
+  "steps_deferred": []
+}

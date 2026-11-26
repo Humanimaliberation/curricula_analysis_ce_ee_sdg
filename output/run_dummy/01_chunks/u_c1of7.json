@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_cc808a470d92",
+    "modulbezeichnung": "Mathematik 1",
+    "inhalte": "• Mengen, Aussagen und Beweistechniken, vollständige Induktion\n• Komplexe Zahlen: algebraische und exponentielle Darstellung, Rechenregeln, Zeigerdarstellung sinusförmiger Größen\n• Vektorrechnung in Ebene und Raum, Skalar- und Vektorprodukt, Geraden und Ebenen\n• Matrizen und Determinanten, lineare Gleichungssysteme, Gauß-Algorithmus\n• Funktionen einer Veränderlichen: Grenzwert, Stetigkeit, elementare Funktionen\n• Differentialrechnung: Ableitungsregeln, Extremwerte, Newton-Verfahren",
+    "qualifikationsziele": "Die Studierenden beherrschen die mathematischen Grundbegriffe und Rechentechniken, die in den ingenieurwissenschaftlichen Modulen des Studiums vorausgesetzt werden. Sie rechnen sicher mit komplexen Zahlen und Vektoren, lösen lineare Gleichungssysteme und untersuchen Funktionen einer Veränderlichen mit den Methoden der Differentialrechnung. Sie übersetzen einfache technische Fragestellungen in mathematische Modelle und prüfen ihre Ergebnisse auf Plausibilität."
+  },
+  {
+    "modul_id": "m_44c855265600",
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+    "inhalte": "• Elektrische Ladung, Strom, Spannung, Potenzial und Energie\n• Ohmsches Gesetz, Widerstand und Leitwert, Temperaturabhängigkeit\n• Kirchhoffsche Gesetze, Reihen- und Parallelschaltung, Spannungs- und Stromteiler\n• Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad\n• Systematische Netzwerkanalyse: Maschenstrom- und Knotenpotenzialverfahren, Überlagerungssatz\n• Elektrostatisches Feld, Kapazität, Kondensator, Lade- und Entladevorgänge\n• Laborversuche: Umgang mit Labornetzgerät und Multimeter, Messungen an Gleichstromnetzwerken",
+    "qualifikationsziele": "Die Studierenden kennen die grundlegenden elektrischen Größen und ihre Zusammenhänge. Sie berechnen lineare Gleichstromnetzwerke mit systematischen Verfahren, stellen Leistungsbilanzen auf und beschreiben das Verhalten von Kondensatoren in einfachen Schaltungen. Im Labor bauen sie Schaltungen sicher auf und überprüfen berechnete Werte messtechnisch."
+  },
+  {
+    "modul_id": "m_a2c011ef94fd",
+    "modulbezeichnung": "Physik",
+    "inhalte": "• Mechanik des Massenpunktes: Bewegungsgleichungen, Energie- und Impulssatz\n• Mechanische Schwingungen und Wellen, Resonanz und Dämpfung\n• Grundlagen der Thermodynamik: Temperatur, Wärme, Hauptsätze, Wärmetransport\n• Geometrische Optik und Wellenoptik: Brechung, Interferenz, Beugung\n• Atom- und Festkörperphysik: Atommodelle, Energiebänder, Leiter, Halbleiter und Isolatoren",
+    "qualifikationsziele": "Die Studierenden erklären grundlegende physikalische Phänomene aus Mechanik, Schwingungslehre, Thermodynamik und Optik und lösen dazu quantitative Aufgaben. Sie verstehen das Bändermodell als Grundlage für die elektrischen Eigenschaften von Festkörpern und übertragen physikalische Modelle auf einfache technische Systeme."
+  },
+  {
+    "modul_id": "m_f549af7110ad",
+    "modulbezeichnung": "Grundlagen der Programmierung",
+    "inhalte": "• Aufbau von Rechnersystemen, Zahlendarstellung, Compiler und Entwicklungsumgebung\n• Programmiersprache C: Datentypen, Operatoren, Kontrollstrukturen, Funktionen\n• Felder, Zeichenketten, Zeiger und Strukturen, dynamische Speicherverwaltung\n• Dateiein- und -ausgabe, modulare Programmierung\n• Einfache Algorithmen zum Suchen und Sortieren und ihre Laufzeit\n• Debugging, Testen und Versionsverwaltung mit Git",
+    "qualifikationsziele": "Die Studierenden entwerfen strukturierte C-Programme für überschaubare technische Aufgabenstellungen, setzen Zeiger und zusammengesetzte Datentypen korrekt ein und finden Fehler systematisch mit dem Debugger. Sie dokumentieren ihren Code nachvollziehbar und verwalten ihn mit einem Versionsverwaltungssystem."
+  },
+  {
+    "modul_id": "m_aa2afceb7385",
+    "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+    "inhalte": "• Atomaufbau, Bindungsarten und Kristallstrukturen\n• Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe\n• Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung\n• Isolierstoffe und Dielektrika: Polarisation, dielektrische Verluste, Durchschlag\n• Magnetische Werkstoffe: weich- und hartmagnetische Werkstoffe, Ferrite\n• Werkstoffe für Leiterplatten, Lote und Vergussmassen\n• Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl",
+    "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen atomarem Aufbau, Gefüge und den elektrischen, magnetischen und thermischen Eigenschaften der Werkstoffe der Elektrotechnik. Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen anhand von Kennwerten aus und begründen ihre Auswahl."
+  },
+  {
+    "modul_id": "m_0e9b781aeeaf",
+    "modulbezeichnung": "Wissenschaftliches Arbeiten und Präsentieren",
+    "inhalte": "• Grundsätze guter wissenschaftlicher Praxis\n• Literaturrecherche in Bibliothekskatalogen, Fachdatenbanken und Normensammlungen\n• Zitieren und Belegen, Literaturverwaltung\n• Aufbau und Sprache technischer Berichte, Gestaltung von Abbildungen und Tabellen\n• Verantwortungsvoller und transparenter Umgang mit KI-gestützten Schreib- und Recherchewerkzeugen\n• Präsentationstechnik und Feedback",
+    "qualifikationsziele": "Die Studierenden recherchieren Fachliteratur zielgerichtet, bewerten Quellen kritisch und belegen sie korrekt. Sie verfassen strukturierte technische Berichte, setzen KI-Werkzeuge transparent und regelkonform ein und präsentieren Arbeitsergebnisse adressatengerecht."
+  },
+  {
+    "modul_id": "m_be0cecb6370d",
+    "modulbezeichnung": "Mathematik 2",
+    "inhalte": "• Integralrechnung: bestimmtes und unbestimmtes Integral, Integrationsmethoden, uneigentliche Integrale\n• Anwendungen: Mittel- und Effektivwerte periodischer Signale, Flächen und Volumina\n• Potenz- und Taylorreihen, Fourier-Reihen\n• Gewöhnliche Differentialgleichungen erster und zweiter Ordnung, lineare Differentialgleichungen mit konstanten Koeffizienten\n• Laplace-Transformation und Lösung von Anfangswertproblemen\n• Funktionen mehrerer Veränderlicher: partielle Ableitungen, totales Differential, Fehlerfortpflanzung",
+    "qualifikationsziele": "Die Studierenden wenden die Integralrechnung auf technische Problemstellungen an und lösen gewöhnliche Differentialgleichungen, wie sie bei der Beschreibung dynamischer Systeme auftreten, analytisch und mit Hilfe der Laplace-Transformation. Sie stellen periodische Vorgänge durch Fourier-Reihen dar und schätzen die Auswirkung von Messabweichungen mit dem totalen Differential ab."
+  },
+  {
+    "modul_id": "m_ced43a1a806e",
+    "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+    "inhalte": "• Magnetisches Feld, Durchflutungsgesetz, magnetischer Kreis\n• Induktionsgesetz, Selbst- und Gegeninduktivität, Spule, Prinzip des Transformators\n• Sinusförmige Wechselgrößen, komplexe Wechselstromrechnung, Zeigerdiagramme\n• Wirk-, Blind- und Scheinleistung, Blindleistungskompensation\n• Frequenzabhängige Netzwerke: Tief- und Hochpass, Resonanzkreise, Bode-Diagramm\n• Dreiphasensysteme: Stern- und Dreieckschaltung, Leistung im Drehstromsystem\n• Laborversuche zu Wechselstromschaltungen und Messungen mit dem Oszilloskop",
+    "qualifikationsziele": "Die Studierenden beschreiben magnetische Felder und Induktionsvorgänge und wenden diese Kenntnisse auf Spulen und Transformatoren an. Sie berechnen Wechselstromnetzwerke mit komplexen Größen, stellen Ergebnisse in Zeiger- und Bode-Diagrammen dar und bestimmen Leistungsgrößen in Ein- und Dreiphasensystemen. Sie führen Messungen an Wechselstromschaltungen durch und interpretieren die Messergebnisse."
+  },
+  {
+    "modul_id": "m_ee21b2acde65",
+    "modulbezeichnung": "Digitaltechnik",
+    "inhalte": "• Zahlensysteme und Codes\n• Boolesche Algebra, Normalformen, Minimierung mit KV-Diagrammen\n• Kombinatorische Schaltungen: Multiplexer, Decoder, Addierer\n• Sequentielle Schaltungen: Flipflops, Register, Zähler, endliche Automaten\n• Hardwarebeschreibung mit VHDL und Synthese auf FPGA\n• Logikfamilien und elektrische Eigenschaften digitaler Schaltungen",
+    "qualifikationsziele": "Die Studierenden entwerfen kombinatorische und sequentielle Schaltungen systematisch, minimieren logische Funktionen und beschreiben digitale Schaltungen in VHDL. Sie implementieren einfache Steuerwerke auf einem FPGA und prüfen deren Funktion im Labor."
+  },
+  {
+    "modul_id": "m_88f618d1c395",
+    "modulbezeichnung": "Elektronische Bauelemente",
+    "inhalte": "• Halbleiterphysikalische Grundlagen, pn-Übergang\n• Dioden: Kennlinien, Gleichrichterschaltungen, Z-Dioden, Leuchtdioden\n• Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb\n• Feldeffekttransistoren (MOSFET): Funktionsweise, Kennlinien, Schaltanwendungen\n• Operationsverstärker als ideales Bauelement: Grundschaltungen\n• Passive Bauelemente in der Praxis: Bauformen, Toleranzen, Datenblattangaben\n• Schaltungssimulation mit SPICE",
+    "qualifikationsziele": "Die Studierenden erklären Aufbau und Funktion der wichtigsten Halbleiterbauelemente und dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern. Sie entnehmen Datenblättern die für die Auslegung relevanten Kenngrößen und überprüfen ihre Entwürfe durch Simulation."
+  }
+]

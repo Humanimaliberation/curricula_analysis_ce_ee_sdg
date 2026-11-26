@@ -1,0 +1,2376 @@
+{
+  "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+  "studiengang_meta": {
+    "course_id": "90101",
+    "name": "Elektrotechnik B.Eng.",
+    "fachbereich": "Elektrotechnik und Informationstechnik",
+    "standort": [
+      "Musterstadt"
+    ],
+    "abschluss": "Bachelor of Engineering (B.Eng.)",
+    "abschluss_kurz": "B.Eng.",
+    "abschlussart": "Bachelor",
+    "studienform": "Vollzeit",
+    "regelstudienzeit_semester": 7,
+    "ects_gesamt": 210,
+    "po_modulhandbuch": "BPO 2026",
+    "hochschule": "Hochschule Musterstadt (fiktiv)",
+    "modulhandbuch_quelle": "his",
+    "his_id": "99101",
+    "json_datei": "cid_90101_his_99101.json",
+    "stand": "2026-11-25",
+    "geteiltes_modulhandbuch_mit": [],
+    "dummy": true,
+    "hinweis": "Fiktive Beispieldaten zu Demonstrationszwecken. Studiengänge, Module und Personen sind frei erfunden; die Modulhandbücher sind bewusst gekürzt und decken nicht alle ECTS der Regelstudienzeit ab."
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Mathematik 1",
+      "modulnummer": "EL1010",
+      "his_unit_id": "990001",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Erika Musterfrau",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erika Musterfrau",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.musterfrau@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden beherrschen die mathematischen Grundbegriffe und Rechentechniken, die in den ingenieurwissenschaftlichen Modulen des Studiums vorausgesetzt werden. Sie rechnen sicher mit komplexen Zahlen und Vektoren, lösen lineare Gleichungssysteme und untersuchen Funktionen einer Veränderlichen mit den Methoden der Differentialrechnung. Sie übersetzen einfache technische Fragestellungen in mathematische Modelle und prüfen ihre Ergebnisse auf Plausibilität.",
+      "inhalte": "• Mengen, Aussagen und Beweistechniken, vollständige Induktion\n• Komplexe Zahlen: algebraische und exponentielle Darstellung, Rechenregeln, Zeigerdarstellung sinusförmiger Größen\n• Vektorrechnung in Ebene und Raum, Skalar- und Vektorprodukt, Geraden und Ebenen\n• Matrizen und Determinanten, lineare Gleichungssysteme, Gauß-Algorithmus\n• Funktionen einer Veränderlichen: Grenzwert, Stetigkeit, elementare Funktionen\n• Differentialrechnung: Ableitungsregeln, Extremwerte, Newton-Verfahren",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Papula, L.: Mathematik für Ingenieure und Naturwissenschaftler, Band 1. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-10-15",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Zeigerdarstellung sinusförmiger Größen"
+        ],
+        "fachgebiete": [],
+        "begruendung": "Die Zeigerdarstellung sinusförmiger Größen klingt im Inhalt an; die Ziele verankern allgemeine mathematische Kompetenzen.",
+        "bezug": 1,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen und technische Modellierung, aber keine Gegenstände eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_cc808a470d92",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+      "modulnummer": "EL1030",
+      "his_unit_id": "990002",
+      "credits": 7.5,
+      "workload_stunden": 225,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden kennen die grundlegenden elektrischen Größen und ihre Zusammenhänge. Sie berechnen lineare Gleichstromnetzwerke mit systematischen Verfahren, stellen Leistungsbilanzen auf und beschreiben das Verhalten von Kondensatoren in einfachen Schaltungen. Im Labor bauen sie Schaltungen sicher auf und überprüfen berechnete Werte messtechnisch.",
+      "inhalte": "• Elektrische Ladung, Strom, Spannung, Potenzial und Energie\n• Ohmsches Gesetz, Widerstand und Leitwert, Temperaturabhängigkeit\n• Kirchhoffsche Gesetze, Reihen- und Parallelschaltung, Spannungs- und Stromteiler\n• Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad\n• Systematische Netzwerkanalyse: Maschenstrom- und Knotenpotenzialverfahren, Überlagerungssatz\n• Elektrostatisches Feld, Kapazität, Kondensator, Lade- und Entladevorgänge\n• Laborversuche: Umgang mit Labornetzgerät und Multimeter, Messungen an Gleichstromnetzwerken",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik. AULA-Verlag."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-04-06",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Wirkungsgrad"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [],
+        "begruendung": "Der Wirkungsgrad klingt als Inhalt an; die Qualifikationsziele verankern keine Energieeffizienz als Kompetenz.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Elektrische Größen und Gleichstromnetzwerke",
+          "Netzwerkanalyse und Leistungsbilanzen",
+          "Messungen an Gleichstromnetzwerken"
+        ],
+        "fachgebiete": [
+          1
+        ],
+        "begruendung": "Elektrische Größen und Gleichstromnetzwerke prägen Inhalte und Ziele und bilden den elektrotechnischen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Wirkungsgrad und Leistungsbilanzen erscheinen im Kontext elektrischer Grundlagen, behandeln aber keine Energieeffizienz als SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Ergänze den Inhaltspunkt um den Vergleich von Wirkungsgrad und Verlusten als Energieeffizienzkriterium; andere Aspekte werden innerhalb des Punkts umgewichtet. Energieeffizienz ist ein fachlicher Maßstab der Elektrotechnik.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_44c855265600",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Physik",
+      "modulnummer": "EL1050",
+      "his_unit_id": "990003",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Max Mustermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Max Mustermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "kontakt_email": "m.mustermann@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 1 SWS",
+      "max_teilnehmende": 150,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären grundlegende physikalische Phänomene aus Mechanik, Schwingungslehre, Thermodynamik und Optik und lösen dazu quantitative Aufgaben. Sie verstehen das Bändermodell als Grundlage für die elektrischen Eigenschaften von Festkörpern und übertragen physikalische Modelle auf einfache technische Systeme.",
+      "inhalte": "• Mechanik des Massenpunktes: Bewegungsgleichungen, Energie- und Impulssatz\n• Mechanische Schwingungen und Wellen, Resonanz und Dämpfung\n• Grundlagen der Thermodynamik: Temperatur, Wärme, Hauptsätze, Wärmetransport\n• Geometrische Optik und Wellenoptik: Brechung, Interferenz, Beugung\n• Atom- und Festkörperphysik: Atommodelle, Energiebänder, Leiter, Halbleiter und Isolatoren",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Tipler, P. A.; Mosca, G.: Physik für Studierende der Naturwissenschaften und Technik. Springer Spektrum."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-03-22",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Halbleiter und Energiebänder",
+          "Bändermodell und elektrische Eigenschaften von Festkörpern"
+        ],
+        "fachgebiete": [
+          2
+        ],
+        "begruendung": "Halbleiter und Energiebänder stehen in den Inhalten; die Ziele verankern das Bändermodell und elektrische Festkörpereigenschaften. Dieser Aspekt bildet einen Teil, nicht den Kern des Moduls.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Thermodynamik und Wärmetransport sind physikalische Fachgegenstände; Energieeffizienz oder andere SDG-Gegenstände werden nicht ausgewiesen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a2c011ef94fd",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Programmierung",
+      "modulnummer": "EL1060",
+      "his_unit_id": "990004",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Bernd Byte",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bernd Byte",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "b.byte@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Rechnerübung 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen strukturierte C-Programme für überschaubare technische Aufgabenstellungen, setzen Zeiger und zusammengesetzte Datentypen korrekt ein und finden Fehler systematisch mit dem Debugger. Sie dokumentieren ihren Code nachvollziehbar und verwalten ihn mit einem Versionsverwaltungssystem.",
+      "inhalte": "• Aufbau von Rechnersystemen, Zahlendarstellung, Compiler und Entwicklungsumgebung\n• Programmiersprache C: Datentypen, Operatoren, Kontrollstrukturen, Funktionen\n• Felder, Zeichenketten, Zeiger und Strukturen, dynamische Speicherverwaltung\n• Dateiein- und -ausgabe, modulare Programmierung\n• Einfache Algorithmen zum Suchen und Sortieren und ihre Laufzeit\n• Debugging, Testen und Versionsverwaltung mit Git",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur am Rechner (90 Minuten)",
+      "literatur": [
+        "Kernighan, B. W.; Ritchie, D. M.: The C Programming Language. Prentice Hall."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-12-24",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Inhalte und Ziele behandeln allgemeine Programmierung und technische Aufgabenstellungen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und Softwarewerkzeuge ohne ausgewiesene SDG-Gegenstände.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_f549af7110ad",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+      "modulnummer": "EL1080",
+      "his_unit_id": "990005",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Cora Kobalt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Cora Kobalt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "c.kobalt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen atomarem Aufbau, Gefüge und den elektrischen, magnetischen und thermischen Eigenschaften der Werkstoffe der Elektrotechnik. Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen anhand von Kennwerten aus und begründen ihre Auswahl.",
+      "inhalte": "• Atomaufbau, Bindungsarten und Kristallstrukturen\n• Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe\n• Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung\n• Isolierstoffe und Dielektrika: Polarisation, dielektrische Verluste, Durchschlag\n• Magnetische Werkstoffe: weich- und hartmagnetische Werkstoffe, Ferrite\n• Werkstoffe für Leiterplatten, Lote und Vergussmassen\n• Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Ivers-Tiffée, E.; von Münch, W.: Werkstoffe der Elektrotechnik. Vieweg+Teubner."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": "Modul wird bei der Reakkreditierung als Nachhaltigkeitsmodul gemeldet.",
+      "letzte_aenderung": "2025-03-25",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Werkstoffeigenschaften und Werkstoffauswahl sind Gegenstand, aber Ressourceneinsatz, Kreislaufführung und Verwertung werden nicht behandelt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Werkstoffauswahl um Rohstoffkritikalität und Rezyklatanteile beziehungsweise Recyclingfähigkeit; dafür wird der bestehende Auswahlinhalt umgewichtet. Erweitere das Auswahlziel um diese Kriterien, die zur fachlichen Materialauswahl in der Elektrotechnik gehören.",
+          "r_strategien": [
+            2,
+            8
+          ],
+          "handlungsfelder": [
+            1
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Leiter-, Halbleiter-, Isolier- und magnetische Werkstoffe",
+          "Werkstoffe für Leiterplatten, Lote und Vergussmassen",
+          "Werkstoffauswahl für Bauelemente, Leitungen und Baugruppen"
+        ],
+        "fachgebiete": [
+          2
+        ],
+        "begruendung": "Werkstoffe der Elektrotechnik prägen Inhalte und Ziele und bilden den fachlichen Modulkern; weitere Perspektiven der Wertschöpfungskette sind nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Werkstoffauswahl ist fachlicher Gegenstand, aber Ressourcenverfügbarkeit, Recyclingfähigkeit oder andere SDG-Aspekte sind nicht benannt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen anhand von Kennwerten aus und begründen ihre Auswahl."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Werkstoffauswahl um Ressourcenverfügbarkeit und Recyclingfähigkeit; andere Auswahlaspekte werden innerhalb des bestehenden Punkts umgewichtet. Das Qualifikationsziel wird um diese Kriterien erweitert, da sie zur fachlichen Werkstoffauswahl gehören.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_aa2afceb7385",
+      "verwendungen": [
+        "cid_90101_his_99101"
+      ],
+      "variante": "v_9bb0f5b1d368"
+    },
+    {
+      "modulbezeichnung": "Wissenschaftliches Arbeiten und Präsentieren",
+      "modulnummer": "EL1070",
+      "his_unit_id": "990006",
+      "credits": 2.5,
+      "workload_stunden": 75,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Max Mustermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Max Mustermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "kontakt_email": "m.mustermann@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminar 2 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden recherchieren Fachliteratur zielgerichtet, bewerten Quellen kritisch und belegen sie korrekt. Sie verfassen strukturierte technische Berichte, setzen KI-Werkzeuge transparent und regelkonform ein und präsentieren Arbeitsergebnisse adressatengerecht.",
+      "inhalte": "• Grundsätze guter wissenschaftlicher Praxis\n• Literaturrecherche in Bibliothekskatalogen, Fachdatenbanken und Normensammlungen\n• Zitieren und Belegen, Literaturverwaltung\n• Aufbau und Sprache technischer Berichte, Gestaltung von Abbildungen und Tabellen\n• Verantwortungsvoller und transparenter Umgang mit KI-gestützten Schreib- und Recherchewerkzeugen\n• Präsentationstechnik und Feedback",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Hausarbeit (technischer Kurzbericht) und Kurzvortrag",
+      "literatur": [
+        "Kornmeier, M.: Wissenschaftlich schreiben leicht gemacht. Haupt (UTB)."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-02-27",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Technische Berichte, Recherche und Präsentation werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Gute wissenschaftliche Praxis und der transparente Umgang mit KI werden behandelt, jedoch ohne ausgewiesenen Bezug zu einem SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_0e9b781aeeaf",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Mathematik 2",
+      "modulnummer": "EL1020",
+      "his_unit_id": "990007",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Erika Musterfrau",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erika Musterfrau",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.musterfrau@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "Inhaltlich: Mathematik 1",
+      "qualifikationsziele": "Die Studierenden wenden die Integralrechnung auf technische Problemstellungen an und lösen gewöhnliche Differentialgleichungen, wie sie bei der Beschreibung dynamischer Systeme auftreten, analytisch und mit Hilfe der Laplace-Transformation. Sie stellen periodische Vorgänge durch Fourier-Reihen dar und schätzen die Auswirkung von Messabweichungen mit dem totalen Differential ab.",
+      "inhalte": "• Integralrechnung: bestimmtes und unbestimmtes Integral, Integrationsmethoden, uneigentliche Integrale\n• Anwendungen: Mittel- und Effektivwerte periodischer Signale, Flächen und Volumina\n• Potenz- und Taylorreihen, Fourier-Reihen\n• Gewöhnliche Differentialgleichungen erster und zweiter Ordnung, lineare Differentialgleichungen mit konstanten Koeffizienten\n• Laplace-Transformation und Lösung von Anfangswertproblemen\n• Funktionen mehrerer Veränderlicher: partielle Ableitungen, totales Differential, Fehlerfortpflanzung",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Papula, L.: Mathematik für Ingenieure und Naturwissenschaftler, Band 2. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-10-10",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Inhalte und Ziele behandeln allgemeine mathematische Methoden für technische Problemstellungen, ohne spezifischen Bezug zur E&E-Industrie.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Inhalte und Qualifikationsziele behandeln mathematische Methoden für technische Probleme, aber keine Gegenstände eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_be0cecb6370d",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+      "modulnummer": "EL1040",
+      "his_unit_id": "990008",
+      "credits": 7.5,
+      "workload_stunden": 225,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 1",
+      "qualifikationsziele": "Die Studierenden beschreiben magnetische Felder und Induktionsvorgänge und wenden diese Kenntnisse auf Spulen und Transformatoren an. Sie berechnen Wechselstromnetzwerke mit komplexen Größen, stellen Ergebnisse in Zeiger- und Bode-Diagrammen dar und bestimmen Leistungsgrößen in Ein- und Dreiphasensystemen. Sie führen Messungen an Wechselstromschaltungen durch und interpretieren die Messergebnisse.",
+      "inhalte": "• Magnetisches Feld, Durchflutungsgesetz, magnetischer Kreis\n• Induktionsgesetz, Selbst- und Gegeninduktivität, Spule, Prinzip des Transformators\n• Sinusförmige Wechselgrößen, komplexe Wechselstromrechnung, Zeigerdiagramme\n• Wirk-, Blind- und Scheinleistung, Blindleistungskompensation\n• Frequenzabhängige Netzwerke: Tief- und Hochpass, Resonanzkreise, Bode-Diagramm\n• Dreiphasensysteme: Stern- und Dreieckschaltung, Leistung im Drehstromsystem\n• Laborversuche zu Wechselstromschaltungen und Messungen mit dem Oszilloskop",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik. AULA-Verlag."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-07-02",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Magnetische Felder, Induktion und Transformatoren",
+          "Wechselstromnetzwerke und frequenzabhängige Netzwerke",
+          "Leistungsgrößen in Ein- und Dreiphasensystemen"
+        ],
+        "fachgebiete": [
+          1,
+          5
+        ],
+        "begruendung": "Wechselstromnetzwerke, Transformatoren und Dreiphasensysteme prägen Inhalte und Ziele und bilden den elektrotechnischen Modulkern; ein fachübergreifender Bezug fehlt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Blindleistungskompensation und Leistungsgrößen werden als elektrotechnische Fachinhalte behandelt, ohne Energieeffizienz als SDG-Gegenstand auszuweisen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Wirk-, Blind- und Scheinleistung, Blindleistungskompensation"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Ergänze den Inhaltspunkt um den Zusammenhang zwischen Blindleistungskompensation und der Verringerung von Netzverlusten; andere Aspekte werden innerhalb des Punkts umgewichtet. Energieeffizienz und Netzverluste gehören zur fachlichen Bewertung elektrischer Netze.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_ced43a1a806e",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Digitaltechnik",
+      "modulnummer": "EL2030",
+      "his_unit_id": "990009",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Silke Silizium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Silke Silizium",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "s.silizium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen kombinatorische und sequentielle Schaltungen systematisch, minimieren logische Funktionen und beschreiben digitale Schaltungen in VHDL. Sie implementieren einfache Steuerwerke auf einem FPGA und prüfen deren Funktion im Labor.",
+      "inhalte": "• Zahlensysteme und Codes\n• Boolesche Algebra, Normalformen, Minimierung mit KV-Diagrammen\n• Kombinatorische Schaltungen: Multiplexer, Decoder, Addierer\n• Sequentielle Schaltungen: Flipflops, Register, Zähler, endliche Automaten\n• Hardwarebeschreibung mit VHDL und Synthese auf FPGA\n• Logikfamilien und elektrische Eigenschaften digitaler Schaltungen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Fricke, K.: Digitaltechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-10-03",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Kombinatorische und sequentielle Schaltungen",
+          "Hardwarebeschreibung mit VHDL und Synthese auf FPGA",
+          "Implementierung einfacher Steuerwerke auf einem FPGA"
+        ],
+        "fachgebiete": [
+          3
+        ],
+        "begruendung": "Digitale Schaltungen, VHDL und FPGA-Implementierung prägen Inhalte und Ziele und bilden den fachlichen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Entwurf und Implementierung digitaler Schaltungen werden behandelt, jedoch ohne Bezug zu Energieeffizienz oder anderen SDG-Gegenständen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Logikfamilien und elektrische Eigenschaften digitaler Schaltungen"
+          ],
+          "andock_qualifikationsziele": [
+            "Die Studierenden entwerfen kombinatorische und sequentielle Schaltungen systematisch"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze den Schaltungsentwurf um den Energieverbrauch als Kriterium für eine energieeffiziente Implementierung; andere Entwurfsaspekte werden innerhalb des bestehenden Punkts umgewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert, da Leistungsaufnahme ein fachlicher Entwurfsmaßstab digitaler Schaltungen ist.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_ee21b2acde65",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Elektronische Bauelemente",
+      "modulnummer": "EL2010",
+      "his_unit_id": "990010",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Gesa Gallium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gesa Gallium",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "g.gallium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 1",
+      "qualifikationsziele": "Die Studierenden erklären Aufbau und Funktion der wichtigsten Halbleiterbauelemente und dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern. Sie entnehmen Datenblättern die für die Auslegung relevanten Kenngrößen und überprüfen ihre Entwürfe durch Simulation.",
+      "inhalte": "• Halbleiterphysikalische Grundlagen, pn-Übergang\n• Dioden: Kennlinien, Gleichrichterschaltungen, Z-Dioden, Leuchtdioden\n• Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb\n• Feldeffekttransistoren (MOSFET): Funktionsweise, Kennlinien, Schaltanwendungen\n• Operationsverstärker als ideales Bauelement: Grundschaltungen\n• Passive Bauelemente in der Praxis: Bauformen, Toleranzen, Datenblattangaben\n• Schaltungssimulation mit SPICE",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Tietze, U.; Schenk, Ch.; Gamm, E.: Halbleiter-Schaltungstechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-04-07",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Halbleiterbauelemente: Dioden und Transistoren",
+          "Operationsverstärker und passive Bauelemente",
+          "Schaltungsdimensionierung und Simulation mit SPICE"
+        ],
+        "fachgebiete": [
+          2,
+          3
+        ],
+        "begruendung": "Halbleiterbauelemente und elektronische Schaltungen prägen Inhalte und Ziele und bilden den fachlichen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Bauelemente werden erklärt und Schaltungen dimensioniert, aber Energieeffizienz oder andere SDG-Gegenstände sind nicht ausdrücklich verankert.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb"
+          ],
+          "andock_qualifikationsziele": [
+            "dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Dimensionierung um Verlustleistung und Energieeffizienz als Auslegungskriterien; andere Aspekte werden innerhalb des Punkts umgewichtet. Das Qualifikationsziel wird entsprechend erweitert, da Leistungsaufnahme und Verluste fachliche Kriterien des Schaltungsentwurfs sind.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_88f618d1c395",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Messtechnik",
+      "modulnummer": "EL2020",
+      "his_unit_id": "990011",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 2",
+      "qualifikationsziele": "Die Studierenden wählen geeignete Messverfahren und Messgeräte für elektrische Größen aus, führen Messungen fachgerecht durch und geben Messergebnisse mit Messunsicherheit an. Sie bewerten den Einfluss von Messgeräten auf die Messschaltung und werten Messreihen statistisch aus.",
+      "inhalte": "• Grundbegriffe: Messgröße, Messabweichung, Messunsicherheit nach GUM\n• Messung von Strom, Spannung, Widerstand, Leistung und Impedanz\n• Messbrücken und Messverstärker\n• Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung\n• Oszilloskop und rechnergestützte Messdatenerfassung\n• Statistische Auswertung von Messreihen\n• Laborpraktikum mit Messprotokollen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Messprotokolle",
+      "literatur": [
+        "Lerch, R.: Elektrische Messtechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-29",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln elektrische Messverfahren und Messunsicherheit, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Messung von Strom, Spannung, Widerstand, Leistung und Impedanz",
+          "Messbrücken und Messverstärker",
+          "Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung",
+          "Messverfahren und Messgeräte für elektrische Größen auswählen"
+        ],
+        "fachgebiete": [
+          8
+        ],
+        "begruendung": "Elektrische Messtechnik ist eigener Lerngegenstand in Inhalten und Zielen und prägt das Modul fachlich.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_8fd19e9db0e4",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Analoge Schaltungstechnik",
+      "modulnummer": "EL2040",
+      "his_unit_id": "990012",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Gesa Gallium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gesa Gallium",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "g.gallium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "Inhaltlich: Elektronische Bauelemente",
+      "qualifikationsziele": "Die Studierenden analysieren und dimensionieren analoge Verstärker-, Filter- und Versorgungsschaltungen unter Berücksichtigung realer Bauelementeeigenschaften. Sie beurteilen Stabilität und Rauschverhalten und verifizieren ihre Entwürfe durch Simulation und Messung.",
+      "inhalte": "• Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang\n• Differenzverstärker und Stromspiegel\n• Realer Operationsverstärker: Offset, Bandbreite, Slew-Rate, Stabilität und Frequenzkompensation\n• Aktive Filter und Oszillatoren\n• Lineare Spannungsregler und Referenzspannungsquellen\n• Rauschen in elektronischen Schaltungen\n• Laborpraktikum: Aufbau und Vermessung von Verstärker- und Filterschaltungen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Tietze, U.; Schenk, Ch.; Gamm, E.: Halbleiter-Schaltungstechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-16",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln analoge Schaltungen und deren Eigenschaften, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang",
+          "Differenzverstärker und Stromspiegel",
+          "Aktive Filter und Oszillatoren",
+          "Verstärker-, Filter- und Versorgungsschaltungen dimensionieren"
+        ],
+        "fachgebiete": [
+          3
+        ],
+        "begruendung": "Analoge elektronische Schaltungen sind eigener Lerngegenstand in Inhalten und Zielen und bilden den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_d5090bd18c5a",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Mikrocontrollertechnik",
+      "modulnummer": "EL2050",
+      "his_unit_id": "990013",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Silke Silizium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Silke Silizium",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Bernd Byte",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "s.silizium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Praktikum 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Programmierung, Digitaltechnik",
+      "qualifikationsziele": "Die Studierenden programmieren Mikrocontroller hardwarenah, binden Peripheriekomponenten an und realisieren ereignisgesteuerte Anwendungen. Sie setzen Stromsparmodi gezielt ein und dokumentieren ihr Projekt nachvollziehbar.",
+      "inhalte": "• Aufbau von Mikrocontrollern am Beispiel einer ARM-Cortex-M-Architektur\n• Speicherorganisation, Takt- und Resetsystem\n• Peripherie: GPIO, Timer, PWM, ADC, UART, SPI, I²C\n• Interrupt-Verarbeitung und Ereignissteuerung\n• Hardwarenahe Programmierung in C, Registerzugriffe und Treiberbibliotheken\n• Stromsparmodi und Energiebedarf batteriebetriebener Systeme\n• Projekt: Entwicklung einer Mess- und Steueranwendung auf einem Evaluationsboard",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Projektarbeit mit Abschlusspräsentation",
+      "literatur": [
+        "Wüst, K.: Mikroprozessortechnik. Vieweg+Teubner."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-09-18",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Stromsparmodi und Energiebedarf batteriebetriebener Systeme",
+          "Sie setzen Stromsparmodi gezielt ein"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "begruendung": "Energiebedarf und Stromsparmodi sind in Inhalten und Zielen verankert; sie ergänzen den Kern der Mikrocontrollertechnik.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Projekt: Entwicklung einer Mess- und Steueranwendung auf einem Evaluationsboard"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie realisieren ereignisgesteuerte Anwendungen"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänzen Sie das Projekt um den Vergleich und die Optimierung des Energiebedarfs der Anwendung; gewichten Sie dafür bestehende Projektaspekte um. Erweitern Sie das Ziel, ereignisgesteuerte Anwendungen zu realisieren, um die Bewertung ihres Energiebedarfs – ein fachtypisches Kriterium eingebetteter Systeme.",
+          "r_strategien": [
+            10
+          ],
+          "handlungsfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Aufbau von Mikrocontrollern am Beispiel einer ARM-Cortex-M-Architektur",
+          "Peripherie: GPIO, Timer, PWM, ADC, UART, SPI, I²C",
+          "Hardwarenahe Programmierung in C, Registerzugriffe und Treiberbibliotheken",
+          "Mikrocontroller hardwarenah programmieren und Peripheriekomponenten anbinden"
+        ],
+        "fachgebiete": [
+          12
+        ],
+        "begruendung": "Mikrocontroller und hardwarenahe Programmierung sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Stromsparmodi und Energiebedarf batteriebetriebener Systeme",
+          "Gezielter Einsatz von Stromsparmodi"
+        ],
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Energiebedarf und Stromsparmodi sind in Inhalten und Qualifikationszielen verankert, bilden aber nicht den Kern; weitere Nachhaltigkeitsdimensionen sind nicht ausgewiesen.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_fa9494573b8a",
+      "verwendungen": [
+        "cid_90101_his_99101"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Signale und Systeme",
+      "modulnummer": "EL2060",
+      "his_unit_id": "990014",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Silke Silizium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Silke Silizium",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "s.silizium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Mathematik 2",
+      "qualifikationsziele": "Die Studierenden beschreiben Signale und lineare Systeme im Zeit- und Frequenzbereich, wenden die Integraltransformationen sicher an und analysieren zeitdiskrete Systeme. Sie entwerfen einfache digitale Filter und überprüfen sie in Rechnerübungen.",
+      "inhalte": "• Klassifikation von Signalen und Systemen, Elementarsignale\n• Lineare zeitinvariante Systeme: Impulsantwort und Faltung\n• Fourier-Reihe und Fourier-Transformation, Spektren\n• Laplace-Transformation und Übertragungsfunktion\n• Abtastung, Abtasttheorem, Aliasing\n• Zeitdiskrete Signale und Systeme, z-Transformation, digitale Filter (FIR, IIR)\n• Rechnerübungen mit Python",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Werner, M.: Signale und Systeme. Vieweg+Teubner."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-07-19",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Signale, Systeme und digitale Filter, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Klassifikation von Signalen und Systemen, Elementarsignale",
+          "Fourier-Reihe und Fourier-Transformation, Spektren",
+          "digitale Filter (FIR, IIR)",
+          "Sie entwerfen einfache digitale Filter"
+        ],
+        "fachgebiete": [
+          7
+        ],
+        "begruendung": "Signalverarbeitung und digitale Filter sind in Inhalten und Zielen verankert und bestimmen den fachlichen Kern.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a5a52a0e0fbe",
+      "verwendungen": [
+        "cid_90101_his_99101"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Regelungstechnik",
+      "modulnummer": "EL3010",
+      "his_unit_id": "990015",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Mathematik 2",
+      "qualifikationsziele": "Die Studierenden modellieren einfache dynamische Systeme, analysieren deren Verhalten im Zeit- und Frequenzbereich und beurteilen die Stabilität von Regelkreisen. Sie entwerfen und parametrieren Standardregler für vorgegebene Anforderungen und überprüfen den Entwurf in Simulation und Laborversuch.",
+      "inhalte": "• Steuerung und Regelung, Wirkungsplan\n• Modellbildung linearer zeitinvarianter Systeme, Linearisierung\n• Übertragungsfunktion, Frequenzgang, Bode- und Ortskurvendarstellung\n• Stabilität: Hurwitz- und Nyquist-Kriterium\n• Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln\n• Simulation von Regelkreisen mit MATLAB/Simulink\n• Laborversuche an realen Regelstrecken",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Lunze, J.: Regelungstechnik 1. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-12-18",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Modellbildung, Stabilität und Reglerentwurf, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Steuerung und Regelung, Wirkungsplan",
+          "Modellbildung linearer zeitinvarianter Systeme, Linearisierung",
+          "Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln",
+          "Sie entwerfen und parametrieren Standardregler"
+        ],
+        "fachgebiete": [
+          6
+        ],
+        "begruendung": "Regelungssysteme und Reglerentwurf sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_105049b13f55",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Leistungselektronik",
+      "modulnummer": "EL3020",
+      "his_unit_id": "990016",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Leo Lithium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Leo Lithium",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "l.lithium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "Inhaltlich: Analoge Schaltungstechnik",
+      "qualifikationsziele": "Die Studierenden erklären Funktion und Betriebsverhalten grundlegender Stromrichterschaltungen, dimensionieren Leistungsteil und Kühlung und berechnen Verluste und Wirkungsgrad. Sie wählen Leistungshalbleiter anwendungsgerecht aus und berücksichtigen dabei EMV- und Sicherheitsaspekte.",
+      "inhalte": "• Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN\n• Netzgeführte Gleichrichter\n• Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler\n• Wechselrichter und Pulsweitenmodulation\n• Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung\n• Ansteuerung, Schutz und EMV-gerechter Aufbau\n• Anwendungen: Netzteile, Photovoltaik-Wechselrichter, Ladegeräte",
+      "nachhaltigkeit": "Das Modul trägt zu SDG 7 (Bezahlbare und saubere Energie) bei.",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Specovius, J.: Grundkurs Leistungselektronik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-03-02",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung",
+          "berechnen Verluste und Wirkungsgrad"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "begruendung": "Wirkungsgradoptimierung und Verlustberechnung sind in Inhalten und Zielen verankert, aber nicht der alleinige Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie wählen Leistungshalbleiter anwendungsgerecht aus"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Gewichten Sie die Wirkungsgradoptimierung anhand typischer Betriebs- und Teillastpunkte stärker und ergänzen Sie die Halbleiterauswahl um den Energiebedarf im Betrieb. Erweitern Sie das Auswahlziel um dieses Kriterium; Verluste und Wirkungsgrad sind fachtypische Auslegungskriterien der Leistungselektronik.",
+          "r_strategien": [
+            10
+          ],
+          "handlungsfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN",
+          "Netzgeführte Gleichrichter",
+          "Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler",
+          "Wechselrichter und Pulsweitenmodulation",
+          "Leistungshalbleiter anwendungsgerecht auswählen"
+        ],
+        "fachgebiete": [
+          4
+        ],
+        "begruendung": "Leistungshalbleiter und Stromrichterschaltungen sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung",
+          "Anwendungen: Netzteile, Photovoltaik-Wechselrichter, Ladegeräte",
+          "Berechnen Verluste und Wirkungsgrad"
+        ],
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Wirkungsgradoptimierung ist in Inhalten und Qualifikationszielen verankert, aber neben weiteren Stromrichterthemen kein Kern; fachübergreifende Bezüge sind nicht ausgewiesen.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_4b064dc50e6a",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Elektrische Antriebe",
+      "modulnummer": "EL3040",
+      "his_unit_id": "990017",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 80,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 2",
+      "qualifikationsziele": "Die Studierenden beschreiben Aufbau und Betriebsverhalten der wichtigsten elektrischen Maschinen und legen Antriebssysteme einschließlich Umrichter anforderungsgerecht aus. Sie beurteilen Antriebslösungen hinsichtlich Dynamik, Kosten und Energiebedarf.",
+      "inhalte": "• Mechanische Grundlagen: Bewegungsgleichung, Lastkennlinien, Getriebe\n• Gleichstrommaschine: Aufbau, Betriebsverhalten, Drehzahlstellung\n• Drehfeldmaschinen: Asynchronmaschine und permanenterregte Synchronmaschine\n• Frequenzumrichter und Grundlagen der feldorientierten Regelung\n• Auswahl und Auslegung von Antriebssystemen\n• Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Schröder, D.: Elektrische Antriebe – Grundlagen. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-08-01",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+          "hinsichtlich Dynamik, Kosten und Energiebedarf"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "begruendung": "Energieeffizienz, Teillastbetrieb und Rückspeisung sind in Inhalten und Zielen verankert; sie ergänzen den Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie"
+          ],
+          "andock_qualifikationsziele": [
+            "legen Antriebssysteme einschließlich Umrichter anforderungsgerecht aus"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Gewichten Sie die Auslegung nach dem Energiebedarf im typischen Teillastbetrieb und der Rückspeisung von Bremsenergie stärker. Erweitern Sie das Auslegungsziel um diese Effizienzkriterien; Energiebedarf und Wirkungsgrad gehören fachlich zur Auslegung elektrischer Antriebe.",
+          "r_strategien": [
+            10
+          ],
+          "handlungsfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Gleichstrommaschine: Aufbau, Betriebsverhalten, Drehzahlstellung",
+          "Drehfeldmaschinen: Asynchronmaschine und permanenterregte Synchronmaschine",
+          "Frequenzumrichter und Grundlagen der feldorientierten Regelung",
+          "Auswahl und Auslegung von Antriebssystemen"
+        ],
+        "fachgebiete": [
+          4
+        ],
+        "begruendung": "Elektrische Maschinen und Antriebssysteme sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+          "Beurteilung von Antriebslösungen hinsichtlich Energiebedarf"
+        ],
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Energieeffizienz ist in den Inhalten und die Bewertung des Energiebedarfs in den Qualifikationszielen verankert, bleibt aber ein Teilaspekt des Moduls.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_0bfff9b3e6e1",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Automatisierungstechnik",
+      "modulnummer": "EL3050",
+      "his_unit_id": "990018",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Praktikum 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen und programmieren Steuerungen für automatisierte Anlagen, binden Sensoren und Aktoren über industrielle Kommunikationssysteme an und gestalten einfache Bedienoberflächen. Sie berücksichtigen grundlegende Anforderungen der funktionalen Sicherheit.",
+      "inhalte": "• Aufbau von Automatisierungssystemen, Automatisierungspyramide\n• Speicherprogrammierbare Steuerungen nach IEC 61131-3: Programmiersprachen, Zyklusbetrieb\n• Entwurf von Verknüpfungs- und Ablaufsteuerungen\n• Industrielle Kommunikation: Feldbusse, Industrial Ethernet, OPC UA\n• Bedienen und Beobachten, Prozessvisualisierung\n• Grundbegriffe der funktionalen Sicherheit\n• Laborpraktikum an Anlagenmodellen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (60 Minuten) und Praktikumsaufgabe",
+      "literatur": [
+        "Wellenreuther, G.; Zastrow, D.: Automatisieren mit SPS. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-03-08",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Automatisierungssysteme und funktionale Sicherheit, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Speicherprogrammierbare Steuerungen nach IEC 61131-3",
+          "Industrielle Kommunikation: Feldbusse, Industrial Ethernet, OPC UA",
+          "Bedienen und Beobachten, Prozessvisualisierung",
+          "Steuerungen für automatisierte Anlagen entwerfen und programmieren"
+        ],
+        "fachgebiete": [
+          6
+        ],
+        "begruendung": "Steuerungen und Automatisierungssysteme sind in Inhalten und Zielen verankert und prägen das Modul.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Funktionale Sicherheit wird genannt, aber kein SDG-Gegenstand wie Gesundheit oder Arbeitsschutz ausdrücklich behandelt.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_7dacb5bd0866",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+      "modulnummer": "EL3060",
+      "his_unit_id": "990019",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Till Tantal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "t.tantal@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Praktikum 2 SWS",
+      "max_teilnehmende": 24,
+      "voraussetzungen": "Inhaltlich: Elektronische Bauelemente",
+      "qualifikationsziele": "Die Studierenden beschreiben die Prozessschritte der Elektronikfertigung, wählen geeignete Fertigungs- und Lötverfahren aus und legen Prüfstrategien fest. Sie erkennen typische Fehlerbilder, ordnen ihnen Ursachen zu und beurteilen Baugruppen anhand anerkannter Abnahmekriterien.",
+      "inhalte": "• Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung\n• Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten\n• Bauformen elektronischer Bauelemente, SMD- und THT-Bestückung\n• Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote\n• Qualitätssicherung: automatische optische Inspektion, Röntgeninspektion, In-Circuit-Test\n• Fehlerbilder und Abnahmekriterien nach IPC-A-610\n• ESD-Schutz in der Fertigung\n• Laborpraktikum: Bestückung und Löten einer Baugruppe",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (60 Minuten); Prüfungsvorleistung: Laborbaugruppe",
+      "literatur": [
+        "IPC-A-610: Acceptability of Electronic Assemblies."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-13",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Elektronikfertigung und bleifreie Lote, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung",
+          "Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten",
+          "SMD- und THT-Bestückung",
+          "Lötverfahren: Reflow-, Wellen- und Selektivlöten",
+          "Prozessschritte der Elektronikfertigung beschreiben"
+        ],
+        "fachgebiete": [
+          11
+        ],
+        "begruendung": "Elektronikfertigung und Baugruppenprüfung sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [],
+        "begruendung": "Bleifreie Lote klingen als Aspekt nachhaltiger Produktion in den Inhalten an, sind aber nicht in den Qualifikationszielen verankert.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote"
+          ],
+          "andock_qualifikationsziele": [
+            "wählen geeignete Fertigungs- und Lötverfahren aus"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die Auswahl bleifreier Lote wird um die Vermeidung problematischer Stoffe als Kriterium ergänzt; dafür werden bestehende Lötverfahrensdetails umgewichtet. Das Qualifikationsziel wird um die Auswahl nach diesem Kriterium erweitert, das aufgrund von Stoffbeschränkungen zur Elektronikfertigung gehört.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_f2bfad302f9d",
+      "verwendungen": [
+        "cid_90101_his_99101"
+      ],
+      "variante": "v_e71b39305ac2"
+    },
+    {
+      "modulbezeichnung": "Energieversorgungsnetze",
+      "modulnummer": "EL3070",
+      "his_unit_id": "990020",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Leo Lithium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Leo Lithium",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "l.lithium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden kennen die Grundlagen elektrischer Netze.",
+      "inhalte": "Aufbau und Betrieb elektrischer Energieversorgungsnetze; Netzberechnung; aktuelle Entwicklungen.",
+      "nachhaltigkeit": "Das Modul adressiert SDG 7 und SDG 13 (Energiewende, Klimaschutz).",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": "Modulbeschreibung unvollständig, Überarbeitung bis zum nächsten Wintersemester zugesagt.",
+      "letzte_aenderung": "2025-01-30",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "eingeschraenkt",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die knappen Angaben behandeln elektrische Energieversorgungsnetze, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Aufbau und Betrieb elektrischer Energieversorgungsnetze",
+          "Netzberechnung",
+          "Die Studierenden kennen die Grundlagen elektrischer Netze"
+        ],
+        "fachgebiete": [
+          5
+        ],
+        "begruendung": "Elektrische Netze sind in Inhalten und Zielen benannt; die knappe Beschreibung begrenzt die inhaltliche Beurteilbarkeit.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die knappen Angaben zu Netzen und Netzberechnung behandeln nicht ausdrücklich erneuerbare Energien, Energieeffizienz oder sichere und bezahlbare Versorgung.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_7c759585c3bf",
+      "verwendungen": [
+        "cid_90101_his_99101"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Leiterplattenentwurf",
+      "modulnummer": "EL3030",
+      "his_unit_id": "990021",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": false,
+      "modulgruppe": "Wahlpflichtmodule > Wahlpflichtkatalog",
+      "modulverantwortung": {
+        "full_name": "Till Tantal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "t.tantal@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 1 SWS, Rechnerpraktikum 3 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "Inhaltlich: Analoge Schaltungstechnik",
+      "qualifikationsziele": "Die Studierenden setzen eine Schaltung mit einem EDA-Werkzeug in ein fertigungsgerechtes Leiterplattenlayout um. Sie berücksichtigen Anforderungen an Signalintegrität und elektromagnetische Verträglichkeit und erstellen vollständige Fertigungsunterlagen.",
+      "inhalte": "• EDA-Werkzeuge im Entwicklungsprozess elektronischer Baugruppen\n• Schaltplanerfassung, Bauteilbibliotheken und Footprints\n• Platzierung und Entflechtung, Lagenaufbau von Mehrlagenleiterplatten\n• Signalintegrität, Stromversorgung und EMV-gerechtes Layout\n• Fertigungsgerechter Entwurf: Entwurfsregeln, Nutzen, Bestückungsdaten\n• Erzeugung und Prüfung von Fertigungsunterlagen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Projektarbeit (Layout einer Baugruppe) mit Kolloquium",
+      "literatur": [
+        "IPC-2221: Generic Standard on Printed Board Design."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Wahlpflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Wahlpflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-10-16",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Leiterplattenlayout und Fertigungsunterlagen, aber keine Kreislaufstrategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Schaltplanerfassung, Bauteilbibliotheken und Footprints",
+          "Platzierung und Entflechtung, Lagenaufbau von Mehrlagenleiterplatten",
+          "fertigungsgerechtes Leiterplattenlayout"
+        ],
+        "fachgebiete": [
+          3
+        ],
+        "begruendung": "Leiterplattenentwurf und EDA-Werkzeuge sind Inhalt und Qualifikationsziel; sie prägen das Modul fachspezifisch.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Leiterplattenentwurf und Fertigung, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_e1f864089e72",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Praxisphase",
+      "modulnummer": "EL4010",
+      "his_unit_id": "990022",
+      "credits": 15,
+      "workload_stunden": 450,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Elektrotechnik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Elektrotechnik und Informationstechnik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Betriebliche Tätigkeit (mindestens 12 Wochen), Praxisseminar 1 SWS",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 120 ECTS aus den Semestern 1 bis 5",
+      "qualifikationsziele": "Die Studierenden wenden die im Studium erworbenen Kenntnisse in der beruflichen Praxis an, arbeiten sich in betriebliche Abläufe ein und bearbeiten eine fachliche Aufgabe weitgehend selbstständig. Sie reflektieren ihre Tätigkeit in einem schriftlichen Bericht.",
+      "inhalte": "Mitarbeit an ingenieurmäßigen Aufgaben in einem Unternehmen oder einer Forschungseinrichtung der Elektrotechnik über mindestens zwölf Wochen. Die Aufgabenstellung wird zwischen Studierenden, Betrieb und betreuender Lehrperson abgestimmt. Begleitend findet ein Praxisseminar mit Erfahrungsaustausch statt; die Praxisphase schließt mit einem Bericht ab.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Praxisbericht und Präsentation im Praxisseminar (unbenotet)",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-05-11",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Aufgaben werden individuell abgestimmt; die verbindliche Vorgabe zur Elektrotechnik enthält keinen CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "ingenieurmäßigen Aufgaben ... in einem Unternehmen oder einer Forschungseinrichtung der Elektrotechnik"
+        ],
+        "fachgebiete": [],
+        "begruendung": "Der Elektrotechnik-Kontext ist verbindlich, konkrete Produkte, Prozesse oder technische Fachgebiete bleiben wegen der individuellen Aufgaben offen.",
+        "bezug": 1,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Aufgabenstellung wird individuell abgestimmt; verbindliche SDG-bezogene Themen oder Bewertungskriterien für alle Teilnehmenden fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_c027292d7cfa",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Bachelorarbeit",
+      "modulnummer": "50",
+      "his_unit_id": "990023",
+      "credits": 12,
+      "workload_stunden": 360,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Elektrotechnik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Elektrotechnik und Informationstechnik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch oder Englisch",
+      "lehrformen": "Selbstständige Arbeit mit Betreuung",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 165 ECTS und bestandene Praxisphase",
+      "qualifikationsziele": "Die Studierenden bearbeiten eine fachliche Fragestellung selbstständig mit wissenschaftlichen Methoden, planen ihr Vorgehen im vorgegebenen Zeitrahmen und stellen ihre Ergebnisse schriftlich nachvollziehbar dar.",
+      "inhalte": "Selbstständige Bearbeitung einer praxis- oder forschungsbezogenen Aufgabenstellung aus der Elektrotechnik innerhalb einer Frist von zwölf Wochen. Die Arbeit umfasst die Einarbeitung in den Stand der Technik, die Entwicklung und Umsetzung eines Lösungskonzepts sowie die Dokumentation und kritische Diskussion der Ergebnisse.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Schriftliche Abschlussarbeit",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-06-16",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die konkrete Fragestellung ist individuell; die verbindliche Vorgabe zur Elektrotechnik enthält keinen CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "praxis- oder forschungsbezogenen Aufgabenstellung aus der Elektrotechnik"
+        ],
+        "fachgebiete": [],
+        "begruendung": "Der Elektrotechnik-Bezug ist verbindlich, aber das konkrete Thema und damit das technische Fachgebiet bleiben individuell.",
+        "bezug": 1,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Aufgabenstellung ist individuell; die kritische Diskussion der Ergebnisse enthält keine verbindlichen SDG-bezogenen Kriterien.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_3a59d1d6e5a9",
+      "verwendungen": [
+        "cid_90101_his_99101"
+      ],
+      "variante": "v_3a59d1d6e5a9"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "modulnummer": "60",
+      "his_unit_id": "990024",
+      "credits": 3,
+      "workload_stunden": 90,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Elektrotechnik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Elektrotechnik und Informationstechnik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Mündliche Prüfung",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: bestandene Bachelorarbeit",
+      "qualifikationsziele": "Die Studierenden stellen die Ergebnisse ihrer Bachelorarbeit fachgerecht dar, verteidigen ihre methodischen Entscheidungen und beantworten Fragen zu fachlichen Grundlagen und angrenzenden Gebieten.",
+      "inhalte": "Vortrag über die Ergebnisse der Bachelorarbeit (etwa 20 Minuten) mit anschließender Diskussion; Einordnung der Arbeit in den fachlichen Kontext.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Mündliche Prüfung (30–45 Minuten)",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-02-18",
+      "studiengang": "Bachelor Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Inhalte richten sich nach der individuellen Bachelorarbeit; verbindliche Vorgaben zu CE-Themen fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Themen folgen der individuellen Bachelorarbeit; verbindliche Vorgaben zu E&E-Produkten, Prozessen oder Fachgebieten fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Das Thema richtet sich nach der individuellen Bachelorarbeit; verbindliche SDG-bezogene Gegenstände oder Bewertungskriterien fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_579767371432",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    }
+  ],
+  "modules_not_found": [],
+  "processed_modules": [
+    "Mathematik 1",
+    "Grundlagen der Elektrotechnik 1",
+    "Physik",
+    "Grundlagen der Programmierung",
+    "Werkstoffe der Elektrotechnik",
+    "Wissenschaftliches Arbeiten und Präsentieren",
+    "Mathematik 2",
+    "Grundlagen der Elektrotechnik 2",
+    "Digitaltechnik",
+    "Elektronische Bauelemente",
+    "Messtechnik",
+    "Analoge Schaltungstechnik",
+    "Mikrocontrollertechnik",
+    "Signale und Systeme",
+    "Regelungstechnik",
+    "Leistungselektronik",
+    "Elektrische Antriebe",
+    "Automatisierungstechnik",
+    "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+    "Energieversorgungsnetze",
+    "Leiterplattenentwurf",
+    "Praxisphase",
+    "Bachelorarbeit",
+    "Kolloquium"
+  ],
+  "modulindex": {
+    "dedup": true,
+    "norm_version": 1,
+    "dokument_quelle": null
+  }
+}

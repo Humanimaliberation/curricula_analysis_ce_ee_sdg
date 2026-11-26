@@ -1,0 +1,62 @@
+[
+  {
+    "modul_id": "m_8fd19e9db0e4",
+    "modulbezeichnung": "Messtechnik",
+    "inhalte": "• Grundbegriffe: Messgröße, Messabweichung, Messunsicherheit nach GUM\n• Messung von Strom, Spannung, Widerstand, Leistung und Impedanz\n• Messbrücken und Messverstärker\n• Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung\n• Oszilloskop und rechnergestützte Messdatenerfassung\n• Statistische Auswertung von Messreihen\n• Laborpraktikum mit Messprotokollen",
+    "qualifikationsziele": "Die Studierenden wählen geeignete Messverfahren und Messgeräte für elektrische Größen aus, führen Messungen fachgerecht durch und geben Messergebnisse mit Messunsicherheit an. Sie bewerten den Einfluss von Messgeräten auf die Messschaltung und werten Messreihen statistisch aus."
+  },
+  {
+    "modul_id": "m_d5090bd18c5a",
+    "modulbezeichnung": "Analoge Schaltungstechnik",
+    "inhalte": "• Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang\n• Differenzverstärker und Stromspiegel\n• Realer Operationsverstärker: Offset, Bandbreite, Slew-Rate, Stabilität und Frequenzkompensation\n• Aktive Filter und Oszillatoren\n• Lineare Spannungsregler und Referenzspannungsquellen\n• Rauschen in elektronischen Schaltungen\n• Laborpraktikum: Aufbau und Vermessung von Verstärker- und Filterschaltungen",
+    "qualifikationsziele": "Die Studierenden analysieren und dimensionieren analoge Verstärker-, Filter- und Versorgungsschaltungen unter Berücksichtigung realer Bauelementeeigenschaften. Sie beurteilen Stabilität und Rauschverhalten und verifizieren ihre Entwürfe durch Simulation und Messung."
+  },
+  {
+    "modul_id": "m_fa9494573b8a",
+    "modulbezeichnung": "Mikrocontrollertechnik",
+    "inhalte": "• Aufbau von Mikrocontrollern am Beispiel einer ARM-Cortex-M-Architektur\n• Speicherorganisation, Takt- und Resetsystem\n• Peripherie: GPIO, Timer, PWM, ADC, UART, SPI, I²C\n• Interrupt-Verarbeitung und Ereignissteuerung\n• Hardwarenahe Programmierung in C, Registerzugriffe und Treiberbibliotheken\n• Stromsparmodi und Energiebedarf batteriebetriebener Systeme\n• Projekt: Entwicklung einer Mess- und Steueranwendung auf einem Evaluationsboard",
+    "qualifikationsziele": "Die Studierenden programmieren Mikrocontroller hardwarenah, binden Peripheriekomponenten an und realisieren ereignisgesteuerte Anwendungen. Sie setzen Stromsparmodi gezielt ein und dokumentieren ihr Projekt nachvollziehbar."
+  },
+  {
+    "modul_id": "m_a5a52a0e0fbe",
+    "modulbezeichnung": "Signale und Systeme",
+    "inhalte": "• Klassifikation von Signalen und Systemen, Elementarsignale\n• Lineare zeitinvariante Systeme: Impulsantwort und Faltung\n• Fourier-Reihe und Fourier-Transformation, Spektren\n• Laplace-Transformation und Übertragungsfunktion\n• Abtastung, Abtasttheorem, Aliasing\n• Zeitdiskrete Signale und Systeme, z-Transformation, digitale Filter (FIR, IIR)\n• Rechnerübungen mit Python",
+    "qualifikationsziele": "Die Studierenden beschreiben Signale und lineare Systeme im Zeit- und Frequenzbereich, wenden die Integraltransformationen sicher an und analysieren zeitdiskrete Systeme. Sie entwerfen einfache digitale Filter und überprüfen sie in Rechnerübungen."
+  },
+  {
+    "modul_id": "m_105049b13f55",
+    "modulbezeichnung": "Regelungstechnik",
+    "inhalte": "• Steuerung und Regelung, Wirkungsplan\n• Modellbildung linearer zeitinvarianter Systeme, Linearisierung\n• Übertragungsfunktion, Frequenzgang, Bode- und Ortskurvendarstellung\n• Stabilität: Hurwitz- und Nyquist-Kriterium\n• Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln\n• Simulation von Regelkreisen mit MATLAB/Simulink\n• Laborversuche an realen Regelstrecken",
+    "qualifikationsziele": "Die Studierenden modellieren einfache dynamische Systeme, analysieren deren Verhalten im Zeit- und Frequenzbereich und beurteilen die Stabilität von Regelkreisen. Sie entwerfen und parametrieren Standardregler für vorgegebene Anforderungen und überprüfen den Entwurf in Simulation und Laborversuch."
+  },
+  {
+    "modul_id": "m_4b064dc50e6a",
+    "modulbezeichnung": "Leistungselektronik",
+    "inhalte": "• Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN\n• Netzgeführte Gleichrichter\n• Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler\n• Wechselrichter und Pulsweitenmodulation\n• Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung\n• Ansteuerung, Schutz und EMV-gerechter Aufbau\n• Anwendungen: Netzteile, Photovoltaik-Wechselrichter, Ladegeräte",
+    "qualifikationsziele": "Die Studierenden erklären Funktion und Betriebsverhalten grundlegender Stromrichterschaltungen, dimensionieren Leistungsteil und Kühlung und berechnen Verluste und Wirkungsgrad. Sie wählen Leistungshalbleiter anwendungsgerecht aus und berücksichtigen dabei EMV- und Sicherheitsaspekte."
+  },
+  {
+    "modul_id": "m_0bfff9b3e6e1",
+    "modulbezeichnung": "Elektrische Antriebe",
+    "inhalte": "• Mechanische Grundlagen: Bewegungsgleichung, Lastkennlinien, Getriebe\n• Gleichstrommaschine: Aufbau, Betriebsverhalten, Drehzahlstellung\n• Drehfeldmaschinen: Asynchronmaschine und permanenterregte Synchronmaschine\n• Frequenzumrichter und Grundlagen der feldorientierten Regelung\n• Auswahl und Auslegung von Antriebssystemen\n• Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+    "qualifikationsziele": "Die Studierenden beschreiben Aufbau und Betriebsverhalten der wichtigsten elektrischen Maschinen und legen Antriebssysteme einschließlich Umrichter anforderungsgerecht aus. Sie beurteilen Antriebslösungen hinsichtlich Dynamik, Kosten und Energiebedarf."
+  },
+  {
+    "modul_id": "m_7dacb5bd0866",
+    "modulbezeichnung": "Automatisierungstechnik",
+    "inhalte": "• Aufbau von Automatisierungssystemen, Automatisierungspyramide\n• Speicherprogrammierbare Steuerungen nach IEC 61131-3: Programmiersprachen, Zyklusbetrieb\n• Entwurf von Verknüpfungs- und Ablaufsteuerungen\n• Industrielle Kommunikation: Feldbusse, Industrial Ethernet, OPC UA\n• Bedienen und Beobachten, Prozessvisualisierung\n• Grundbegriffe der funktionalen Sicherheit\n• Laborpraktikum an Anlagenmodellen",
+    "qualifikationsziele": "Die Studierenden entwerfen und programmieren Steuerungen für automatisierte Anlagen, binden Sensoren und Aktoren über industrielle Kommunikationssysteme an und gestalten einfache Bedienoberflächen. Sie berücksichtigen grundlegende Anforderungen der funktionalen Sicherheit."
+  },
+  {
+    "modul_id": "m_f2bfad302f9d",
+    "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+    "inhalte": "• Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung\n• Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten\n• Bauformen elektronischer Bauelemente, SMD- und THT-Bestückung\n• Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote\n• Qualitätssicherung: automatische optische Inspektion, Röntgeninspektion, In-Circuit-Test\n• Fehlerbilder und Abnahmekriterien nach IPC-A-610\n• ESD-Schutz in der Fertigung\n• Laborpraktikum: Bestückung und Löten einer Baugruppe",
+    "qualifikationsziele": "Die Studierenden beschreiben die Prozessschritte der Elektronikfertigung, wählen geeignete Fertigungs- und Lötverfahren aus und legen Prüfstrategien fest. Sie erkennen typische Fehlerbilder, ordnen ihnen Ursachen zu und beurteilen Baugruppen anhand anerkannter Abnahmekriterien."
+  },
+  {
+    "modul_id": "m_7c759585c3bf",
+    "modulbezeichnung": "Energieversorgungsnetze",
+    "inhalte": "Aufbau und Betrieb elektrischer Energieversorgungsnetze; Netzberechnung; aktuelle Entwicklungen.",
+    "qualifikationsziele": "Die Studierenden kennen die Grundlagen elektrischer Netze."
+  }
+]

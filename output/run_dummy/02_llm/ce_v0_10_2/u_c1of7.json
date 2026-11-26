@@ -1,0 +1,344 @@
+[
+    {
+        "modul_id": "m_cc808a470d92",
+        "modulbezeichnung": "Mathematik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Zeigerdarstellung sinusförmiger Größen"
+            ],
+            "fachgebiete": [],
+            "begruendung": "Die Zeigerdarstellung sinusförmiger Größen klingt im Inhalt an; die Ziele verankern allgemeine mathematische Kompetenzen.",
+            "bezug": 1,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_44c855265600",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [],
+            "begruendung": "Der Wirkungsgrad klingt als Inhalt an; die Qualifikationsziele verankern keine Energieeffizienz als Kompetenz.",
+            "bezug": 1,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Elektrische Größen und Gleichstromnetzwerke",
+                "Netzwerkanalyse und Leistungsbilanzen",
+                "Messungen an Gleichstromnetzwerken"
+            ],
+            "fachgebiete": [
+                1
+            ],
+            "begruendung": "Elektrische Größen und Gleichstromnetzwerke prägen Inhalte und Ziele und bilden den elektrotechnischen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a2c011ef94fd",
+        "modulbezeichnung": "Physik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiter und Energiebänder",
+                "Bändermodell und elektrische Eigenschaften von Festkörpern"
+            ],
+            "fachgebiete": [
+                2
+            ],
+            "begruendung": "Halbleiter und Energiebänder stehen in den Inhalten; die Ziele verankern das Bändermodell und elektrische Festkörpereigenschaften. Dieser Aspekt bildet einen Teil, nicht den Kern des Moduls.",
+            "bezug": 3,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f549af7110ad",
+        "modulbezeichnung": "Grundlagen der Programmierung",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele behandeln allgemeine Programmierung und technische Aufgabenstellungen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_aa2afceb7385",
+        "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Werkstoffeigenschaften und Werkstoffauswahl sind Gegenstand, aber Ressourceneinsatz, Kreislaufführung und Verwertung werden nicht behandelt.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänze die Werkstoffauswahl um Rohstoffkritikalität und Rezyklatanteile beziehungsweise Recyclingfähigkeit; dafür wird der bestehende Auswahlinhalt umgewichtet. Erweitere das Auswahlziel um diese Kriterien, die zur fachlichen Materialauswahl in der Elektrotechnik gehören.",
+                "r_strategien": [
+                    2,
+                    8
+                ],
+                "handlungsfelder": [
+                    1
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Leiter-, Halbleiter-, Isolier- und magnetische Werkstoffe",
+                "Werkstoffe für Leiterplatten, Lote und Vergussmassen",
+                "Werkstoffauswahl für Bauelemente, Leitungen und Baugruppen"
+            ],
+            "fachgebiete": [
+                2
+            ],
+            "begruendung": "Werkstoffe der Elektrotechnik prägen Inhalte und Ziele und bilden den fachlichen Modulkern; weitere Perspektiven der Wertschöpfungskette sind nicht angelegt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0e9b781aeeaf",
+        "modulbezeichnung": "Wissenschaftliches Arbeiten und Präsentieren",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Technische Berichte, Recherche und Präsentation werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_be0cecb6370d",
+        "modulbezeichnung": "Mathematik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [],
+            "fachgebiete": [],
+            "begruendung": "Die Inhalte und Ziele behandeln allgemeine mathematische Methoden für technische Problemstellungen, ohne spezifischen Bezug zur E&E-Industrie.",
+            "bezug": 0,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ced43a1a806e",
+        "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Magnetische Felder, Induktion und Transformatoren",
+                "Wechselstromnetzwerke und frequenzabhängige Netzwerke",
+                "Leistungsgrößen in Ein- und Dreiphasensystemen"
+            ],
+            "fachgebiete": [
+                1,
+                5
+            ],
+            "begruendung": "Wechselstromnetzwerke, Transformatoren und Dreiphasensysteme prägen Inhalte und Ziele und bilden den elektrotechnischen Modulkern; ein fachübergreifender Bezug fehlt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_ee21b2acde65",
+        "modulbezeichnung": "Digitaltechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Kombinatorische und sequentielle Schaltungen",
+                "Hardwarebeschreibung mit VHDL und Synthese auf FPGA",
+                "Implementierung einfacher Steuerwerke auf einem FPGA"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Digitale Schaltungen, VHDL und FPGA-Implementierung prägen Inhalte und Ziele und bilden den fachlichen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_88f618d1c395",
+        "modulbezeichnung": "Elektronische Bauelemente",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Halbleiterbauelemente: Dioden und Transistoren",
+                "Operationsverstärker und passive Bauelemente",
+                "Schaltungsdimensionierung und Simulation mit SPICE"
+            ],
+            "fachgebiete": [
+                2,
+                3
+            ],
+            "begruendung": "Halbleiterbauelemente und elektronische Schaltungen prägen Inhalte und Ziele und bilden den fachlichen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]

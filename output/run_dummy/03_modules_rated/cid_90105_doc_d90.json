@@ -1,0 +1,981 @@
+{
+  "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+  "studiengang_meta": {
+    "course_id": "90105",
+    "name": "Soziale Arbeit M.A. (weiterbildend, berufsbegleitend)",
+    "fachbereich": "Sozial- und Gesundheitswissenschaften",
+    "standort": [
+      "Beispielhausen"
+    ],
+    "abschluss": "Master of Arts (M.A.)",
+    "abschluss_kurz": "M.A.",
+    "abschlussart": "Master",
+    "studienform": "weiterbildend, berufsbegleitend",
+    "regelstudienzeit_semester": 5,
+    "ects_gesamt": 120,
+    "po_modulhandbuch": "MPO 2025",
+    "hochschule": "Hochschule Musterstadt (fiktiv)",
+    "modulhandbuch_quelle": "pdf",
+    "his_id": null,
+    "json_datei": "cid_90105_doc_d90.json",
+    "stand": "2026-11-25",
+    "geteiltes_modulhandbuch_mit": [],
+    "dummy": true,
+    "hinweis": "Fiktive Beispieldaten zu Demonstrationszwecken. Studiengänge, Module und Personen sind frei erfunden; die Modulhandbücher sind bewusst gekürzt und decken nicht alle ECTS der Regelstudienzeit ab."
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Theorien und Ethik der Sozialen Arbeit",
+      "seite": 4,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "1. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Hanna Hummel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hanna Hummel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 4 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden vergleichen Theorien der Sozialen Arbeit kritisch und nutzen sie zur Analyse komplexer Fallsituationen. Sie begründen professionelle Entscheidungen ethisch, erkennen Spannungsfelder zwischen Hilfe und Kontrolle und reflektieren ihre eigene professionelle Haltung.",
+      "inhalte": "Theorien und Handlungskonzepte der Sozialen Arbeit, u. a. Lebensweltorientierung, systemtheoretische Ansätze und Soziale Arbeit als Menschenrechtsprofession; Professionalität und professionelles Handeln; Berufsethik und internationale ethische Prinzipien der Sozialen Arbeit; Umgang mit ethischen Dilemmata in Hilfe- und Kontrollkontexten; Fallreflexion in Kleingruppen.",
+      "pruefungsformen": "Hausarbeit (15–20 Seiten)",
+      "literatur": [
+        "Thiersch, H.: Lebensweltorientierte Soziale Arbeit. Beltz Juventa.",
+        "Staub-Bernasconi, S.: Soziale Arbeit als Handlungswissenschaft. Barbara Budrich (UTB)."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Soziale Arbeit als Menschenrechtsprofession",
+          "Berufsethik und internationale ethische Prinzipien",
+          "Ethische Dilemmata in Hilfe- und Kontrollkontexten",
+          "Professionelle Entscheidungen ethisch begründen"
+        ],
+        "ziele": [
+          16
+        ],
+        "kompetenzfelder": [
+          7
+        ],
+        "begruendung": "Menschenrechte sind als Gegenstand in den Inhalten verankert; die Qualifikationsziele verankern ethische Entscheidungsbegründung, aber nicht ausdrücklich menschenrechtliche Kriterien.",
+        "bezug": 2,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Soziale Arbeit als Menschenrechtsprofession"
+          ],
+          "andock_qualifikationsziele": [
+            "begründen professionelle Entscheidungen ethisch"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die ethische Begründung professioneller Entscheidungen um menschenrechtliche Kriterien ergänzen. Die Qualifikation bleibt ethische Entscheidungsbegründung; Menschenrechte gehören zum fachlichen Selbstverständnis Sozialer Arbeit.",
+          "ziele": [
+            16
+          ],
+          "kompetenzfelder": [
+            7
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a0b1742e00b0",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Soziale Ungleichheit, Armut und Teilhabe",
+      "seite": 6,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "1. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Sina Specht",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 4 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden analysieren Ursachen und Erscheinungsformen sozialer Ungleichheit und Armut auf der Grundlage aktueller Daten. Sie bewerten Hilfesysteme hinsichtlich ihrer Wirksamkeit und entwickeln Handlungsansätze, die Teilhabe sichern und Ausgrenzung entgegenwirken.",
+      "inhalte": "Theorien sozialer Ungleichheit; Armutskonzepte (absolute und relative Armut, Lebenslagenansatz) und Armutsberichterstattung; Bildungsungleichheit und Kinderarmut; Wohnungsnot und Wohnungslosigkeit; Energiearmut und Belastung einkommensschwacher Haushalte durch steigende Lebenshaltungskosten; Teilhabe und soziale Ausgrenzung; Handlungsansätze der Sozialen Arbeit zur Armutsprävention.",
+      "pruefungsformen": "Mündliche Prüfung (30 Minuten)",
+      "literatur": [
+        "Huster, E.-U.; Boeckh, J.; Mogge-Grotjahn, H. (Hrsg.): Handbuch Armut und soziale Ausgrenzung. Springer VS."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Energiearmut und steigende Lebenshaltungskosten behandeln keine CE-Strategie; die Ziele verankern keine CE-Kompetenz.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Armutskonzepte und Armutsberichterstattung",
+          "Bildungsungleichheit und Kinderarmut",
+          "Wohnungsnot und Wohnungslosigkeit",
+          "Energiearmut einkommensschwacher Haushalte",
+          "Teilhabe, soziale Ausgrenzung und Armutsprävention"
+        ],
+        "ziele": [
+          1,
+          4,
+          7,
+          10
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "begruendung": "Armut, Bildungsungleichheit, Energiearmut und Teilhabe sind in Inhalten und Qualifikationszielen verankert und prägen den fachlichen Kern.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Energiearmut und Belastung einkommensschwacher Haushalte durch steigende Lebenshaltungskosten"
+          ],
+          "andock_qualifikationsziele": [
+            "entwickeln Handlungsansätze, die Teilhabe sichern und Ausgrenzung entgegenwirken"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Handlungsansätze auch danach beurteilen, wie sie Energiearmut und die Belastung durch steigende Lebenshaltungskosten mindern. Das Qualifikationsziel wird um dieses Kriterium ergänzt; Energiearmut gehört zur sozialarbeiterischen Armutsprävention.",
+          "ziele": [
+            1,
+            7,
+            10
+          ],
+          "kompetenzfelder": [
+            5
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_f79b963f44b5",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Empirische Forschungsmethoden",
+      "seite": 8,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Kai Kranich",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Kai Kranich",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminaristische Vorlesung 2 SWS, Übung 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwickeln aus einer praxisrelevanten Problemstellung eine empirisch prüfbare Forschungsfrage und wählen ein passendes Forschungsdesign. Sie erheben und analysieren quantitative und qualitative Daten methodisch korrekt, interpretieren Ergebnisse kritisch und berücksichtigen forschungsethische und datenschutzrechtliche Anforderungen.",
+      "inhalte": "• Wissenschaftstheoretische Grundlagen und Forschungslogik\n• Forschungsdesigns: explorative, deskriptive und erklärende Studien, Quer- und Längsschnitt, Experiment\n• Quantitative Datenerhebung: Fragebogenkonstruktion, Skalierung, Stichprobenziehung\n• Quantitative Auswertung: Hypothesentests, Korrelations- und Regressionsanalyse\n• Qualitative Verfahren: leitfadengestützte Interviews, Fokusgruppen, qualitative Inhaltsanalyse\n• Mixed-Methods-Ansätze und Gütekriterien empirischer Forschung\n• Forschungsethik, Datenschutz und Forschungsdatenmanagement\n• Übungen mit Statistik- und QDA-Software",
+      "pruefungsformen": "Forschungsexposé mit Datenauswertung",
+      "literatur": [
+        "Döring, N.: Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften. Springer."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele beschreiben Forschungsmethoden ohne Bezug zu Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln allgemeine Forschungsmethoden, nicht E&E-Produkte oder -Prozesse.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Forschungsethik und Datenschutz",
+          "Forschungsethische und datenschutzrechtliche Anforderungen"
+        ],
+        "ziele": [
+          16
+        ],
+        "kompetenzfelder": [
+          6,
+          7
+        ],
+        "begruendung": "Forschungsethik und Datenschutz sind in Inhalten und Qualifikationszielen verankert; sie sind ein verbindlicher, aber nicht zentraler Teil des Methodenmoduls.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_3a8ad2d592f8",
+      "verwendungen": [
+        "cid_90104_his_99104",
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Sozialpolitik und Sozialrecht",
+      "seite": 10,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "2. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Otto Otter",
+        "title": "Prof. Dr. jur."
+      },
+      "lehrende": [
+        {
+          "full_name": "Otto Otter",
+          "title": "Prof. Dr. jur."
+        }
+      ],
+      "lehrformen": "Vorlesung 2 SWS, Seminar 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden ordnen sozialpolitische Entwicklungen ein, wenden sozialrechtliche Vorschriften auf Fallkonstellationen an und unterstützen Adressat*innen bei der Durchsetzung ihrer Rechtsansprüche.",
+      "inhalte": "Grundlagen und Entwicklung des Sozialstaats; Systeme der sozialen Sicherung; ausgewählte Rechtsgebiete des Sozialgesetzbuchs, insbesondere Grundsicherung, Kinder- und Jugendhilfe sowie Rehabilitation und Teilhabe; Verwaltungsverfahren und Rechtsschutz; Datenschutz in der Sozialen Arbeit; sozialpolitische Interessenvertretung für Adressat*innen.",
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Sozialgesetzbuch (SGB), aktuelle Fassung."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Systeme der sozialen Sicherung",
+          "Grundsicherung und Rehabilitation",
+          "Verwaltungsverfahren und Rechtsschutz",
+          "Unterstützung bei der Durchsetzung von Rechtsansprüchen"
+        ],
+        "ziele": [
+          1,
+          10,
+          16
+        ],
+        "kompetenzfelder": [
+          5,
+          6
+        ],
+        "begruendung": "Soziale Sicherung, Grundsicherung, Teilhabe und Rechtsschutz behandeln SDG-Gegenstände; beide Quellen verankern Rechtsanwendung und Anspruchsdurchsetzung, aber nicht als alleinigen Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Verwaltungsverfahren und Rechtsschutz"
+          ],
+          "andock_qualifikationsziele": [
+            "wenden sozialrechtliche Vorschriften auf Fallkonstellationen an"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Bei der Anwendung sozialrechtlicher Vorschriften auch mögliche Zugangsbarrieren zur Durchsetzung von Ansprüchen berücksichtigen. Das Qualifikationsziel wird um dieses Kriterium erweitert; Zugang zu Sozialleistungen und Rechtsschutz sind fachliche Gegenstände des Sozialrechts.",
+          "ziele": [
+            10,
+            16
+          ],
+          "kompetenzfelder": [
+            6
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_2c038b61010e",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Beratung in der Sozialen Arbeit",
+      "seite": 12,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "2. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Hanna Hummel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Hanna Hummel",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Dario Dohle",
+          "title": "Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS, Übung 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden gestalten Beratungsprozesse methodisch fundiert und adressatengerecht, wenden Techniken der Gesprächsführung sicher an und reflektieren ihr Beratungshandeln anhand von Feedback.",
+      "inhalte": "Beratungsverständnis und Beratungsansätze (personzentriert, systemisch, lösungsorientiert); Gesprächsführung und Beziehungsgestaltung; Krisenintervention; Schuldner- und Sozialberatung; Online-Beratung; Beratung in Zwangskontexten; Übungen mit Videofeedback und kollegialer Fallberatung.",
+      "pruefungsformen": "Praktische Prüfung (Beratungssimulation) mit Reflexionsbericht",
+      "literatur": [
+        "Nestmann, F.; Engel, F.; Sickendiek, U. (Hrsg.): Das Handbuch der Beratung. dgvt."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Beratungsmethoden und Beratungssettings werden behandelt; die genannten Beratungskontexte belegen keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Schuldner- und Sozialberatung"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Den Inhalt um Beratungsfälle zu Überschuldung und deren Folgen für die soziale Teilhabe ergänzen; andere Aspekte des Inhaltspunkts können dafür umgewichtet werden. Der Umgang mit Überschuldung gehört fachlich zur Schuldnerberatung.",
+          "ziele": [
+            1,
+            10
+          ],
+          "kompetenzfelder": [
+            5
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_60191d2f4813",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Diversität, Inklusion und Antidiskriminierung",
+      "seite": 14,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Dario Dohle",
+        "title": "Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Dario Dohle",
+          "title": "Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erkennen Diskriminierungsrisiken in Organisationen und Hilfesystemen, analysieren sie intersektional und entwickeln Maßnahmen für eine inklusive und diskriminierungskritische Praxis.",
+      "inhalte": "Konzepte von Diversität und Intersektionalität; Formen und Mechanismen von Diskriminierung; rechtliche Grundlagen (Allgemeines Gleichbehandlungsgesetz, UN-Behindertenrechtskonvention); Geschlechterverhältnisse und Gleichstellung; Migration und Flucht; diskriminierungskritische und inklusive Organisationsentwicklung.",
+      "pruefungsformen": "Referat mit Ausarbeitung",
+      "literatur": [
+        "Walgenbach, K.: Heterogenität – Intersektionalität – Diversity in der Erziehungswissenschaft. Barbara Budrich (UTB)."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Formen und Mechanismen von Diskriminierung",
+          "Geschlechterverhältnisse und Gleichstellung",
+          "Migration und Flucht",
+          "Inklusive und diskriminierungskritische Organisationsentwicklung",
+          "Maßnahmen für inklusive und diskriminierungskritische Praxis"
+        ],
+        "ziele": [
+          5,
+          10
+        ],
+        "kompetenzfelder": [
+          5,
+          6
+        ],
+        "begruendung": "Gleichstellung, Inklusion und Antidiskriminierung prägen Titel, Inhalte und Qualifikationsziele; der Bezug ist fachlich ausgerichtet.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "diskriminierungskritische und inklusive Organisationsentwicklung"
+          ],
+          "andock_qualifikationsziele": [
+            "entwickeln Maßnahmen für eine inklusive und diskriminierungskritische Praxis"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die Entwicklung von Maßnahmen um die Prüfung intersektionaler Zugangsbarrieren erweitern. Das Qualifikationsziel wird um dieses Kriterium ergänzt; die Analyse von Diskriminierung und inklusiver Organisation ist fachlicher Kern des Moduls.",
+          "ziele": [
+            5,
+            10
+          ],
+          "kompetenzfelder": [
+            5,
+            6
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_cc8ab9f0920d",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Sozialmanagement und Organisationsentwicklung",
+      "seite": 16,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "3. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Ilse Igel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ilse Igel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 4 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden analysieren Organisationen der Sozialwirtschaft, entwickeln Konzepte zu Finanzierung, Qualitätsentwicklung und Personalführung und begleiten Veränderungsprozesse in sozialen Einrichtungen.",
+      "inhalte": "Organisationen der Sozialwirtschaft und ihre Rahmenbedingungen; Finanzierung sozialer Dienste (Leistungsentgelte, Zuwendungen, Stiftungsmittel); Qualitätsmanagement und Wirkungsorientierung; Personalgewinnung und -entwicklung angesichts des Fachkräftemangels; Organisationsentwicklung und Veränderungsmanagement; nachhaltige Bewirtschaftung sozialer Einrichtungen, u. a. Beschaffung, Energieverbrauch und Ausstattung.",
+      "pruefungsformen": "Projektbericht",
+      "literatur": [
+        "Merchel, J.: Sozialmanagement. Beltz Juventa."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Nachhaltige Bewirtschaftung sozialer Einrichtungen: Beschaffung, Energieverbrauch, Ausstattung"
+        ],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Nachhaltige Bewirtschaftung nennt Beschaffung, Energieverbrauch und Ausstattung, aber keine konkrete R-Strategie; Ziele verankern keine CE-Kompetenz.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "nachhaltige Bewirtschaftung sozialer Einrichtungen, u. a. Beschaffung, Energieverbrauch und Ausstattung"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Den Inhaltspunkt um zirkuläre Beschaffung ergänzen, mit Vorrang für wiederverwendete oder aufbereitete Ausstattung; der bestehende Punkt wird entsprechend umgewichtet. Beschaffung und Ausstattungsmanagement gehören zur dokumentierten Bewirtschaftung sozialer Einrichtungen.",
+          "r_strategien": [
+            3,
+            5
+          ],
+          "handlungsfelder": [
+            9
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Nachhaltige Bewirtschaftung sozialer Einrichtungen",
+          "Beschaffung, Energieverbrauch und Ausstattung"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          4
+        ],
+        "begruendung": "Nachhaltige Bewirtschaftung und Beschaffung sind als eigener Inhaltspunkt verankert, aber nicht in den Qualifikationszielen; Energieverbrauch allein belegt keinen weiteren SDG-Bezug.",
+        "bezug": 2,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "nachhaltige Bewirtschaftung sozialer Einrichtungen, u. a. Beschaffung"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Den Inhaltspunkt um Ressourcenkriterien bei der Beschaffung ergänzen und andere Aspekte des Punktes entsprechend umgewichten. Nachhaltige Beschaffung gehört fachlich zum Management sozialer Einrichtungen.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            4
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_36803c32f0c1",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Gesundheitsförderung und Prävention",
+      "seite": 18,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Ilse Igel",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ilse Igel",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären Zusammenhänge zwischen sozialer Lage und Gesundheit und konzipieren zielgruppenspezifische Maßnahmen der Prävention und Gesundheitsförderung in unterschiedlichen Settings.",
+      "inhalte": "Gesundheitsbegriffe und Determinanten von Gesundheit; gesundheitliche Ungleichheit; Konzepte der Prävention und Gesundheitsförderung im Anschluss an die Ottawa-Charta; Settingansatz in Kommune, Schule und Betrieb; Suchtprävention; psychische Gesundheit; Gesundheitsrisiken durch Hitze und Klimawandel für vulnerable Gruppen.",
+      "pruefungsformen": "Hausarbeit",
+      "literatur": [
+        "WHO (1986): Ottawa-Charta zur Gesundheitsförderung."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Klimawandel und gesundheitliche Risiken behandeln keine CE-Strategie; die Ziele verankern keine CE-Kompetenz.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Inhalte und Ziele weisen keinen Bezug zu E&E-Produkten oder -Prozessen auf.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Gesundheitliche Ungleichheit",
+          "Prävention und Gesundheitsförderung",
+          "Psychische Gesundheit",
+          "Gesundheitsrisiken durch Hitze und Klimawandel für vulnerable Gruppen",
+          "Zielgruppenspezifische Maßnahmen in unterschiedlichen Settings"
+        ],
+        "ziele": [
+          3,
+          10,
+          13
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "begruendung": "Gesundheit und gesundheitliche Ungleichheit sind in Inhalten und Qualifikationszielen verankert und prägen den Modulgegenstand; Klimarisiken sind ergänzend ausgewiesen.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Gesundheitsrisiken durch Hitze und Klimawandel für vulnerable Gruppen"
+          ],
+          "andock_qualifikationsziele": [
+            "konzipieren zielgruppenspezifische Maßnahmen der Prävention und Gesundheitsförderung in unterschiedlichen Settings"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Maßnahmen auch auf Gesundheitsrisiken durch Hitze und Klimawandel sowie die besondere soziale Vulnerabilität ausrichten. Das Qualifikationsziel wird um diese Kriterien erweitert; klimabezogene Gesundheitsprävention gehört fachlich zur Gesundheitsförderung.",
+          "ziele": [
+            3,
+            10,
+            13
+          ],
+          "kompetenzfelder": [
+            5
+          ],
+          "fachuebergreifend": true
+        }
+      },
+      "inhalt_id": "m_ab4e60bb56d5",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Sozialraumorientierung und Gemeinwesenarbeit",
+      "seite": 20,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "3. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Sina Specht",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Sina Specht",
+          "title": "Prof. Dr."
+        }
+      ],
+      "lehrformen": "Seminar 2 SWS, Projekt 2 SWS",
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden führen Sozialraumanalysen durch, identifizieren Ressourcen und Bedarfe eines Quartiers und planen gemeinwesenorientierte Projekte gemeinsam mit Bewohner*innen. Sie gestalten Kooperationen zwischen professionellen Diensten und bürgerschaftlichen Initiativen.",
+      "inhalte": "Prinzipien der Sozialraumorientierung; Methoden der Sozialraumanalyse; Gemeinwesenarbeit und Quartiersmanagement; Aktivierung und Beteiligung von Bewohner*innen; Kooperation mit Verwaltung, Vereinen und Initiativen; Praxisbeispiele aus der Nachbarschaftsarbeit wie Repair-Cafés, Leih- und Tauschbörsen und Gemeinschaftsgärten; Projektarbeit in einem Stadtteil.",
+      "pruefungsformen": "Projektbericht mit Präsentation",
+      "literatur": [
+        "Hinte, W.; Treeß, H.: Sozialraumorientierung in der Jugendhilfe. Beltz Juventa."
+      ],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Nachbarschaftsbeispiele: Repair-Cafés, Leih- und Tauschbörsen"
+        ],
+        "r_strategien": [
+          1,
+          3,
+          4
+        ],
+        "handlungsfelder": [],
+        "begruendung": "Repair-Cafés sowie Leih- und Tauschbörsen erscheinen als Praxisbeispiele; Ziele verankern diese CE-Aspekte nicht als Kompetenz.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Praxisbeispiele aus der Nachbarschaftsarbeit wie Repair-Cafés, Leih- und Tauschbörsen und Gemeinschaftsgärten"
+          ],
+          "andock_qualifikationsziele": [
+            "planen gemeinwesenorientierte Projekte gemeinsam mit Bewohner*innen"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Den Inhaltspunkt stärker auf gemeinschaftliche Reparatur, Weitergabe und gemeinsame Nutzung als Praxis der Gemeinwesenarbeit ausrichten. Das Ziel zur Projektplanung wird um diese Kriterien ergänzt; fachliche Grundlage sind Aktivierung, Beteiligung und Kooperation mit bürgerschaftlichen Initiativen.",
+          "r_strategien": [
+            1,
+            3,
+            4
+          ],
+          "handlungsfelder": [
+            5
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Repair-Cafés werden ohne Bezug zu E&E-Produkten oder -Prozessen genannt; Ziele verankern keine E&E-Kompetenz.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Aktivierung und Beteiligung von Bewohner*innen",
+          "Gemeinwesenorientierte Projekte gemeinsam mit Bewohner*innen",
+          "Repair-Cafés, Leih- und Tauschbörsen und Gemeinschaftsgärten"
+        ],
+        "ziele": [
+          11,
+          12
+        ],
+        "kompetenzfelder": [
+          5
+        ],
+        "begruendung": "Beteiligung in Quartieren ist in Inhalten und Qualifikationszielen verankert; Reparatur- und Tauschbeispiele kommen ergänzend nur in den Inhalten vor.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Praxisbeispiele aus der Nachbarschaftsarbeit wie Repair-Cafés, Leih- und Tauschbörsen"
+          ],
+          "andock_qualifikationsziele": [
+            "planen gemeinwesenorientierte Projekte gemeinsam mit Bewohner*innen"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Gemeinwesenprojekte gezielt auf Reparatur, Wiederverwendung und Teilen ausrichten und die Beteiligung der Bewohner*innen dabei einbeziehen. Das Qualifikationsziel wird um diesen Kontext ergänzt; solche Initiativen gehören zur Nachbarschafts- und Gemeinwesenarbeit.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            5
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_2a1b14b0cffb",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Masterthesis mit Kolloquium",
+      "seite": 22,
+      "kopfzeile": "Modulhandbuch Master Soziale Arbeit (berufsbegleitend) – Stand: März 2026",
+      "credits": 25,
+      "workload_stunden": 750,
+      "studiensemester": "4. Sem.",
+      "ist_pflichtmodul": true,
+      "modulverantwortung": {
+        "full_name": "Studiengangsleitung Soziale Arbeit",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Studiengangs",
+          "title": null
+        }
+      ],
+      "lehrformen": "Selbstständige Arbeit, Kolloquium",
+      "voraussetzungen": "Formal: mindestens 50 ECTS",
+      "qualifikationsziele": "Die Studierenden bearbeiten eine Forschungsfrage der Sozialen Arbeit eigenständig, wählen ein angemessenes methodisches Vorgehen und stellen ihre Ergebnisse wissenschaftlich fundiert dar.",
+      "inhalte": "Selbstständige Bearbeitung einer Fragestellung aus Theorie oder Praxis der Sozialen Arbeit mit wissenschaftlichen Methoden; Verteidigung der Ergebnisse im Kolloquium.",
+      "pruefungsformen": "Masterthesis und Kolloquium",
+      "literatur": [],
+      "studiengang": "Master Soziale Arbeit (weiterbildend, berufsbegleitend)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Thema und Fragestellung sind individuell; verbindliche CE-Vorgaben oder Bewertungskriterien fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Thema und Fragestellung sind individuell; verbindliche Vorgaben mit E&E-Bezug fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Themenwahl ist offen; verbindliche SDG-bezogene Vorgaben oder Bewertungskriterien sind nicht dokumentiert.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_3fc1d8659b99",
+      "verwendungen": [
+        "cid_90105_doc_d90"
+      ],
+      "variante": null
+    }
+  ],
+  "modules_not_found": [
+    "Praxisforschungsprojekt"
+  ],
+  "processed_modules": [
+    "Theorien und Ethik der Sozialen Arbeit",
+    "Soziale Ungleichheit, Armut und Teilhabe",
+    "Empirische Forschungsmethoden",
+    "Sozialpolitik und Sozialrecht",
+    "Beratung in der Sozialen Arbeit",
+    "Diversität, Inklusion und Antidiskriminierung",
+    "Sozialmanagement und Organisationsentwicklung",
+    "Gesundheitsförderung und Prävention",
+    "Sozialraumorientierung und Gemeinwesenarbeit",
+    "Masterthesis mit Kolloquium"
+  ],
+  "modulindex": {
+    "dedup": true,
+    "norm_version": 1,
+    "dokument_quelle": null
+  }
+}

@@ -1,0 +1,2794 @@
+{
+  "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+  "studiengang_meta": {
+    "course_id": "90102",
+    "name": "Nachhaltige Elektrotechnik B.Eng.",
+    "fachbereich": "Elektrotechnik und Informationstechnik",
+    "standort": [
+      "Musterstadt"
+    ],
+    "abschluss": "Bachelor of Engineering (B.Eng.)",
+    "abschluss_kurz": "B.Eng.",
+    "abschlussart": "Bachelor",
+    "studienform": "Vollzeit",
+    "regelstudienzeit_semester": 7,
+    "ects_gesamt": 210,
+    "po_modulhandbuch": "BPO 2026",
+    "hochschule": "Hochschule Musterstadt (fiktiv)",
+    "modulhandbuch_quelle": "his",
+    "his_id": "99102",
+    "json_datei": "cid_90102_his_99102.json",
+    "stand": "2026-11-25",
+    "geteiltes_modulhandbuch_mit": [],
+    "dummy": true,
+    "hinweis": "Fiktive Beispieldaten zu Demonstrationszwecken. Studiengänge, Module und Personen sind frei erfunden; die Modulhandbücher sind bewusst gekürzt und decken nicht alle ECTS der Regelstudienzeit ab."
+  },
+  "modules": [
+    {
+      "modulbezeichnung": "Mathematik 1",
+      "modulnummer": "EL1010",
+      "his_unit_id": "990025",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Erika Musterfrau",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erika Musterfrau",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.musterfrau@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden beherrschen die mathematischen Grundbegriffe und Rechentechniken, die in den ingenieurwissenschaftlichen Modulen des Studiums vorausgesetzt werden. Sie rechnen sicher mit komplexen Zahlen und Vektoren, lösen lineare Gleichungssysteme und untersuchen Funktionen einer Veränderlichen mit den Methoden der Differentialrechnung. Sie übersetzen einfache technische Fragestellungen in mathematische Modelle und prüfen ihre Ergebnisse auf Plausibilität.",
+      "inhalte": "• Mengen, Aussagen und Beweistechniken, vollständige Induktion\n• Komplexe Zahlen: algebraische und exponentielle Darstellung, Rechenregeln, Zeigerdarstellung sinusförmiger Größen\n• Vektorrechnung in Ebene und Raum, Skalar- und Vektorprodukt, Geraden und Ebenen\n• Matrizen und Determinanten, lineare Gleichungssysteme, Gauß-Algorithmus\n• Funktionen einer Veränderlichen: Grenzwert, Stetigkeit, elementare Funktionen\n• Differentialrechnung: Ableitungsregeln, Extremwerte, Newton-Verfahren",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Papula, L.: Mathematik für Ingenieure und Naturwissenschaftler, Band 1. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-06-27",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Zeigerdarstellung sinusförmiger Größen"
+        ],
+        "fachgebiete": [],
+        "begruendung": "Die Zeigerdarstellung sinusförmiger Größen klingt im Inhalt an; die Ziele verankern allgemeine mathematische Kompetenzen.",
+        "bezug": 1,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln mathematische Grundlagen und technische Modellierung, aber keine Gegenstände eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_cc808a470d92",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Elektrotechnik 1",
+      "modulnummer": "EL1030",
+      "his_unit_id": "990026",
+      "credits": 7.5,
+      "workload_stunden": 225,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden kennen die grundlegenden elektrischen Größen und ihre Zusammenhänge. Sie berechnen lineare Gleichstromnetzwerke mit systematischen Verfahren, stellen Leistungsbilanzen auf und beschreiben das Verhalten von Kondensatoren in einfachen Schaltungen. Im Labor bauen sie Schaltungen sicher auf und überprüfen berechnete Werte messtechnisch.",
+      "inhalte": "• Elektrische Ladung, Strom, Spannung, Potenzial und Energie\n• Ohmsches Gesetz, Widerstand und Leitwert, Temperaturabhängigkeit\n• Kirchhoffsche Gesetze, Reihen- und Parallelschaltung, Spannungs- und Stromteiler\n• Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad\n• Systematische Netzwerkanalyse: Maschenstrom- und Knotenpotenzialverfahren, Überlagerungssatz\n• Elektrostatisches Feld, Kapazität, Kondensator, Lade- und Entladevorgänge\n• Laborversuche: Umgang mit Labornetzgerät und Multimeter, Messungen an Gleichstromnetzwerken",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik. AULA-Verlag."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-09-27",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Wirkungsgrad"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [],
+        "begruendung": "Der Wirkungsgrad klingt als Inhalt an; die Qualifikationsziele verankern keine Energieeffizienz als Kompetenz.",
+        "bezug": 1,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Elektrische Größen und Gleichstromnetzwerke",
+          "Netzwerkanalyse und Leistungsbilanzen",
+          "Messungen an Gleichstromnetzwerken"
+        ],
+        "fachgebiete": [
+          1
+        ],
+        "begruendung": "Elektrische Größen und Gleichstromnetzwerke prägen Inhalte und Ziele und bilden den elektrotechnischen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Wirkungsgrad und Leistungsbilanzen erscheinen im Kontext elektrischer Grundlagen, behandeln aber keine Energieeffizienz als SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Ersatzspannungs- und Ersatzstromquelle, Leistungsanpassung, Wirkungsgrad"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Ergänze den Inhaltspunkt um den Vergleich von Wirkungsgrad und Verlusten als Energieeffizienzkriterium; andere Aspekte werden innerhalb des Punkts umgewichtet. Energieeffizienz ist ein fachlicher Maßstab der Elektrotechnik.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_44c855265600",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Physik",
+      "modulnummer": "EL1050",
+      "his_unit_id": "990027",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Max Mustermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Max Mustermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "kontakt_email": "m.mustermann@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 1 SWS",
+      "max_teilnehmende": 150,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären grundlegende physikalische Phänomene aus Mechanik, Schwingungslehre, Thermodynamik und Optik und lösen dazu quantitative Aufgaben. Sie verstehen das Bändermodell als Grundlage für die elektrischen Eigenschaften von Festkörpern und übertragen physikalische Modelle auf einfache technische Systeme.",
+      "inhalte": "• Mechanik des Massenpunktes: Bewegungsgleichungen, Energie- und Impulssatz\n• Mechanische Schwingungen und Wellen, Resonanz und Dämpfung\n• Grundlagen der Thermodynamik: Temperatur, Wärme, Hauptsätze, Wärmetransport\n• Geometrische Optik und Wellenoptik: Brechung, Interferenz, Beugung\n• Atom- und Festkörperphysik: Atommodelle, Energiebänder, Leiter, Halbleiter und Isolatoren",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Tipler, P. A.; Mosca, G.: Physik für Studierende der Naturwissenschaften und Technik. Springer Spektrum."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-13",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Halbleiter und Energiebänder",
+          "Bändermodell und elektrische Eigenschaften von Festkörpern"
+        ],
+        "fachgebiete": [
+          2
+        ],
+        "begruendung": "Halbleiter und Energiebänder stehen in den Inhalten; die Ziele verankern das Bändermodell und elektrische Festkörpereigenschaften. Dieser Aspekt bildet einen Teil, nicht den Kern des Moduls.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Thermodynamik und Wärmetransport sind physikalische Fachgegenstände; Energieeffizienz oder andere SDG-Gegenstände werden nicht ausgewiesen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_a2c011ef94fd",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Programmierung",
+      "modulnummer": "EL1060",
+      "his_unit_id": "990028",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Bernd Byte",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Bernd Byte",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "b.byte@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Rechnerübung 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen strukturierte C-Programme für überschaubare technische Aufgabenstellungen, setzen Zeiger und zusammengesetzte Datentypen korrekt ein und finden Fehler systematisch mit dem Debugger. Sie dokumentieren ihren Code nachvollziehbar und verwalten ihn mit einem Versionsverwaltungssystem.",
+      "inhalte": "• Aufbau von Rechnersystemen, Zahlendarstellung, Compiler und Entwicklungsumgebung\n• Programmiersprache C: Datentypen, Operatoren, Kontrollstrukturen, Funktionen\n• Felder, Zeichenketten, Zeiger und Strukturen, dynamische Speicherverwaltung\n• Dateiein- und -ausgabe, modulare Programmierung\n• Einfache Algorithmen zum Suchen und Sortieren und ihre Laufzeit\n• Debugging, Testen und Versionsverwaltung mit Git",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur am Rechner (90 Minuten)",
+      "literatur": [
+        "Kernighan, B. W.; Ritchie, D. M.: The C Programming Language. Prentice Hall."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-04-28",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Inhalte und Ziele behandeln allgemeine Programmierung und technische Aufgabenstellungen ohne Bezug zu E&E-Produkten oder -Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Programmierung und Softwarewerkzeuge ohne ausgewiesene SDG-Gegenstände.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_f549af7110ad",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Werkstoffe der Elektrotechnik",
+      "modulnummer": "EL1081",
+      "his_unit_id": "990029",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Cora Kobalt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Cora Kobalt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "c.kobalt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erklären den Zusammenhang zwischen atomarem Aufbau, Gefüge und den elektrischen, magnetischen und thermischen Eigenschaften der Werkstoffe der Elektrotechnik. Sie wählen Werkstoffe für typische Anwendungen in Bauelementen, Leitungen und Baugruppen anhand von Kennwerten aus und begründen ihre Auswahl auch im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit.",
+      "inhalte": "• Atomaufbau, Bindungsarten und Kristallstrukturen\n• Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe\n• Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung\n• Isolierstoffe und Dielektrika: Polarisation, dielektrische Verluste, Durchschlag\n• Magnetische Werkstoffe: weich- und hartmagnetische Werkstoffe, Ferrite\n• Werkstoffe für Leiterplatten, Lote und Vergussmassen\n• Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl\n• Kritische Rohstoffe der Elektronik (z. B. Gallium, Tantal, Seltenerdmetalle): Versorgungsrisiken, Substitution und Rückgewinnung",
+      "nachhaltigkeit": "SDG 12 (Nachhaltige/r Konsum und Produktion)",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Ivers-Tiffée, E.; von Münch, W.: Werkstoffe der Elektrotechnik. Vieweg+Teubner.",
+        "Verordnung (EU) 2024/1252 (Critical Raw Materials Act)."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-06-02",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Kritische Rohstoffe der Elektronik: Versorgungsrisiken, Substitution und Rückgewinnung",
+          "Werkstoffauswahl im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit"
+        ],
+        "r_strategien": [
+          2,
+          8
+        ],
+        "handlungsfelder": [
+          1
+        ],
+        "begruendung": "Rohstoffsubstitution und Recyclingfähigkeit stehen in Inhalten und Zielen; sie ergänzen die werkstoffbezogene Auswahl, bilden aber nicht den Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Kritische Rohstoffe der Elektronik (z. B. Gallium, Tantal, Seltenerdmetalle): Versorgungsrisiken, Substitution und Rückgewinnung"
+          ],
+          "andock_qualifikationsziele": [
+            "begründen ihre Auswahl auch im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Erweitern Sie die Werkstoffauswahl um Sekundärrohstoffanteile und die Eignung von Rezyklaten; dafür wird der bestehende Auswahlpunkt entsprechend umgewichtet. Das Auswahlziel wird um diese Kriterien ergänzt, die fachlich zur werkstoffbezogenen Bewertung kritischer Rohstoffe und ihrer Rückgewinnung gehören.",
+          "r_strategien": [
+            2,
+            8
+          ],
+          "handlungsfelder": [
+            1
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Leiterwerkstoffe: Kupfer, Aluminium, Kontakt- und Widerstandswerkstoffe",
+          "Halbleiterwerkstoffe: Silizium, Verbindungshalbleiter, Dotierung",
+          "Werkstoffe für Leiterplatten, Lote und Vergussmassen",
+          "Werkstoffprüfung und anwendungsbezogene Werkstoffauswahl"
+        ],
+        "fachgebiete": [
+          2
+        ],
+        "begruendung": "Werkstoffe und Halbleitertechnologien sind durch Inhalte und Ziele verankert und bestimmen den fachlichen Kern des Moduls.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Kritische Rohstoffe, Versorgungsrisiken, Substitution und Rückgewinnung",
+          "Werkstoffauswahl nach Rohstoffkritikalität und Recyclingfähigkeit"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Rohstoffkritikalität und Recyclingfähigkeit sind in Inhalten und Qualifikationszielen verankert, bleiben aber neben den Werkstoffeigenschaften ein Teilaspekt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Kritische Rohstoffe der Elektronik (z. B. Gallium, Tantal, Seltenerdmetalle): Versorgungsrisiken, Substitution und Rückgewinnung"
+          ],
+          "andock_qualifikationsziele": [
+            "auch im Hinblick auf Rohstoffkritikalität und Recyclingfähigkeit"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze bei der Werkstoffsubstitution die Berücksichtigung von Umweltbelastungen der Rohstoffgewinnung und Rückgewinnung; gewichte dafür den bestehenden Inhaltspunkt um. Das Qualifikationsziel wird um diese Kriterien erweitert, die fachlich zur Werkstoffauswahl und Rohstoffbewertung gehören.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_9bb0f5b1d368",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": "v_9bb0f5b1d368"
+    },
+    {
+      "modulbezeichnung": "Nachhaltige Entwicklung und Kreislaufwirtschaft",
+      "modulnummer": "EL1090",
+      "his_unit_id": "990030",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "1. Semester",
+      "empfohlenes_semester": "1",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 1. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Ina Indium",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ina Indium",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Cora Kobalt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "i.indium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Seminar 2 SWS, Exkursion",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden erläutern die Prinzipien nachhaltiger Entwicklung und der Kreislaufwirtschaft, unterscheiden die R-Strategien und ordnen ihnen Maßnahmen für elektrotechnische Produkte zu. Sie beschreiben die Stoffströme der Branche, erkennen Zielkonflikte, etwa zwischen Energieeffizienz und Reparierbarkeit, und beurteilen zirkuläre Geschäftsmodelle in ihren Grundzügen.",
+      "inhalte": "• Leitbild nachhaltiger Entwicklung, planetare Grenzen, Agenda 2030 und die 17 Nachhaltigkeitsziele\n• Lineares und zirkuläres Wirtschaften, Prinzipien der Kreislaufwirtschaft und R-Strategien\n• Stoffströme der Elektro- und Elektronikindustrie von der Rohstoffgewinnung bis zum Altgerät\n• Abfallhierarchie, Kreislaufwirtschaftsgesetz und EU-Aktionsplan für die Kreislaufwirtschaft im Überblick\n• Zirkuläre Geschäftsmodelle: Produkt-als-Dienstleistung, Leasing, Sharing, Rücknahmesysteme\n• Suffizienz, Nutzungsverhalten und Rebound-Effekte\n• Exkursion zu einem Betrieb für die Aufbereitung von Elektroaltgeräten",
+      "nachhaltigkeit": "Das Modul legt die Grundlagen für alle weiteren Module mit Nachhaltigkeitsbezug im Studiengang und adressiert insbesondere SDG 12 (Nachhaltige/r Konsum und Produktion), SDG 13 (Maßnahmen zum Klimaschutz) und SDG 9 (Industrie, Innovation und Infrastruktur).",
+      "pruefungsformen": "Portfolio (Kurzreferat, Exkursionsbericht, Klausur 45 Minuten)",
+      "literatur": [
+        "Potting, J.; Hekkert, M.; Worrell, E.; Hanemaaijer, A. (2017): Circular Economy: Measuring Innovation in the Product Chain. PBL Netherlands Environmental Assessment Agency.",
+        "Kirchherr, J.; Reike, D.; Hekkert, M. (2017): Conceptualizing the circular economy: An analysis of 114 definitions. Resources, Conservation and Recycling 127, 221–232."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-09-11",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Prinzipien der Kreislaufwirtschaft und R-Strategien",
+          "Stoffströme der Elektro- und Elektronikindustrie",
+          "Produkt-als-Dienstleistung, Leasing, Sharing, Rücknahmesysteme",
+          "Suffizienz, Nutzungsverhalten und Rebound-Effekte",
+          "Abfallhierarchie und Kreislaufwirtschaftsgesetz"
+        ],
+        "r_strategien": [
+          0,
+          1,
+          8
+        ],
+        "handlungsfelder": [
+          9
+        ],
+        "begruendung": "Kreislaufwirtschaft und Geschäftsmodelle sind Inhalt und Ziel; das Modul verbindet zudem ökologische, wirtschaftliche und gesellschaftliche Perspektiven.",
+        "bezug": 5,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Stoffströme der Elektro- und Elektronikindustrie",
+          "Maßnahmen für elektrotechnische Produkte",
+          "Aufbereitung von Elektroaltgeräten"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Die Branche und ihre Produktströme sind in Inhalten und Zielen verankert, bilden aber den Anwendungskontext eines branchenübergreifenden CE-Moduls.",
+        "bezug": 3,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Leitbild nachhaltiger Entwicklung und planetare Grenzen",
+          "Kreislaufwirtschaft, R-Strategien und Stoffströme der Elektroindustrie",
+          "Abfallhierarchie und Kreislaufwirtschaftsrecht",
+          "Zirkuläre Geschäftsmodelle, Suffizienz und Rebound-Effekte",
+          "Zielkonflikte zwischen Energieeffizienz und Reparierbarkeit"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "begruendung": "Kreislaufwirtschaft, Stoffströme, Geschäftsmodelle und entsprechende Maßnahmen sind in Inhalten und Qualifikationszielen verankert und bilden den Kern; ökologische und ökonomische Aspekte werden verknüpft.",
+        "bezug": 5,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_7610b270efd4",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Mathematik 2",
+      "modulnummer": "EL1020",
+      "his_unit_id": "990031",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Erika Musterfrau",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Erika Musterfrau",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "e.musterfrau@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "Inhaltlich: Mathematik 1",
+      "qualifikationsziele": "Die Studierenden wenden die Integralrechnung auf technische Problemstellungen an und lösen gewöhnliche Differentialgleichungen, wie sie bei der Beschreibung dynamischer Systeme auftreten, analytisch und mit Hilfe der Laplace-Transformation. Sie stellen periodische Vorgänge durch Fourier-Reihen dar und schätzen die Auswirkung von Messabweichungen mit dem totalen Differential ab.",
+      "inhalte": "• Integralrechnung: bestimmtes und unbestimmtes Integral, Integrationsmethoden, uneigentliche Integrale\n• Anwendungen: Mittel- und Effektivwerte periodischer Signale, Flächen und Volumina\n• Potenz- und Taylorreihen, Fourier-Reihen\n• Gewöhnliche Differentialgleichungen erster und zweiter Ordnung, lineare Differentialgleichungen mit konstanten Koeffizienten\n• Laplace-Transformation und Lösung von Anfangswertproblemen\n• Funktionen mehrerer Veränderlicher: partielle Ableitungen, totales Differential, Fehlerfortpflanzung",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten)",
+      "literatur": [
+        "Papula, L.: Mathematik für Ingenieure und Naturwissenschaftler, Band 2. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-04-08",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Inhalte und Ziele behandeln allgemeine mathematische Methoden für technische Problemstellungen, ohne spezifischen Bezug zur E&E-Industrie.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Inhalte und Qualifikationsziele behandeln mathematische Methoden für technische Probleme, aber keine Gegenstände eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_be0cecb6370d",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Grundlagen der Elektrotechnik 2",
+      "modulnummer": "EL1040",
+      "his_unit_id": "990032",
+      "credits": 7.5,
+      "workload_stunden": 225,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Karl Kupfer",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Karl Kupfer",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "k.kupfer@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 3 SWS, Übung 2 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 120,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 1",
+      "qualifikationsziele": "Die Studierenden beschreiben magnetische Felder und Induktionsvorgänge und wenden diese Kenntnisse auf Spulen und Transformatoren an. Sie berechnen Wechselstromnetzwerke mit komplexen Größen, stellen Ergebnisse in Zeiger- und Bode-Diagrammen dar und bestimmen Leistungsgrößen in Ein- und Dreiphasensystemen. Sie führen Messungen an Wechselstromschaltungen durch und interpretieren die Messergebnisse.",
+      "inhalte": "• Magnetisches Feld, Durchflutungsgesetz, magnetischer Kreis\n• Induktionsgesetz, Selbst- und Gegeninduktivität, Spule, Prinzip des Transformators\n• Sinusförmige Wechselgrößen, komplexe Wechselstromrechnung, Zeigerdiagramme\n• Wirk-, Blind- und Scheinleistung, Blindleistungskompensation\n• Frequenzabhängige Netzwerke: Tief- und Hochpass, Resonanzkreise, Bode-Diagramm\n• Dreiphasensysteme: Stern- und Dreieckschaltung, Leistung im Drehstromsystem\n• Laborversuche zu Wechselstromschaltungen und Messungen mit dem Oszilloskop",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (120 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Hagmann, G.: Grundlagen der Elektrotechnik. AULA-Verlag."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-09-10",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Magnetische Felder, Induktion und Transformatoren",
+          "Wechselstromnetzwerke und frequenzabhängige Netzwerke",
+          "Leistungsgrößen in Ein- und Dreiphasensystemen"
+        ],
+        "fachgebiete": [
+          1,
+          5
+        ],
+        "begruendung": "Wechselstromnetzwerke, Transformatoren und Dreiphasensysteme prägen Inhalte und Ziele und bilden den elektrotechnischen Modulkern; ein fachübergreifender Bezug fehlt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Blindleistungskompensation und Leistungsgrößen werden als elektrotechnische Fachinhalte behandelt, ohne Energieeffizienz als SDG-Gegenstand auszuweisen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Wirk-, Blind- und Scheinleistung, Blindleistungskompensation"
+          ],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": 2,
+          "vorschlag": "Ergänze den Inhaltspunkt um den Zusammenhang zwischen Blindleistungskompensation und der Verringerung von Netzverlusten; andere Aspekte werden innerhalb des Punkts umgewichtet. Energieeffizienz und Netzverluste gehören zur fachlichen Bewertung elektrischer Netze.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_ced43a1a806e",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Digitaltechnik",
+      "modulnummer": "EL2030",
+      "his_unit_id": "990033",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Silke Silizium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Silke Silizium",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "s.silizium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden entwerfen kombinatorische und sequentielle Schaltungen systematisch, minimieren logische Funktionen und beschreiben digitale Schaltungen in VHDL. Sie implementieren einfache Steuerwerke auf einem FPGA und prüfen deren Funktion im Labor.",
+      "inhalte": "• Zahlensysteme und Codes\n• Boolesche Algebra, Normalformen, Minimierung mit KV-Diagrammen\n• Kombinatorische Schaltungen: Multiplexer, Decoder, Addierer\n• Sequentielle Schaltungen: Flipflops, Register, Zähler, endliche Automaten\n• Hardwarebeschreibung mit VHDL und Synthese auf FPGA\n• Logikfamilien und elektrische Eigenschaften digitaler Schaltungen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Fricke, K.: Digitaltechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-08-11",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Kombinatorische und sequentielle Schaltungen",
+          "Hardwarebeschreibung mit VHDL und Synthese auf FPGA",
+          "Implementierung einfacher Steuerwerke auf einem FPGA"
+        ],
+        "fachgebiete": [
+          3
+        ],
+        "begruendung": "Digitale Schaltungen, VHDL und FPGA-Implementierung prägen Inhalte und Ziele und bilden den fachlichen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Entwurf und Implementierung digitaler Schaltungen werden behandelt, jedoch ohne Bezug zu Energieeffizienz oder anderen SDG-Gegenständen.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Logikfamilien und elektrische Eigenschaften digitaler Schaltungen"
+          ],
+          "andock_qualifikationsziele": [
+            "Die Studierenden entwerfen kombinatorische und sequentielle Schaltungen systematisch"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze den Schaltungsentwurf um den Energieverbrauch als Kriterium für eine energieeffiziente Implementierung; andere Entwurfsaspekte werden innerhalb des bestehenden Punkts umgewichtet. Das Qualifikationsziel wird um dieses Kriterium erweitert, da Leistungsaufnahme ein fachlicher Entwurfsmaßstab digitaler Schaltungen ist.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_ee21b2acde65",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Elektronische Bauelemente",
+      "modulnummer": "EL2010",
+      "his_unit_id": "990034",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Gesa Gallium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gesa Gallium",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "g.gallium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 1",
+      "qualifikationsziele": "Die Studierenden erklären Aufbau und Funktion der wichtigsten Halbleiterbauelemente und dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern. Sie entnehmen Datenblättern die für die Auslegung relevanten Kenngrößen und überprüfen ihre Entwürfe durch Simulation.",
+      "inhalte": "• Halbleiterphysikalische Grundlagen, pn-Übergang\n• Dioden: Kennlinien, Gleichrichterschaltungen, Z-Dioden, Leuchtdioden\n• Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb\n• Feldeffekttransistoren (MOSFET): Funktionsweise, Kennlinien, Schaltanwendungen\n• Operationsverstärker als ideales Bauelement: Grundschaltungen\n• Passive Bauelemente in der Praxis: Bauformen, Toleranzen, Datenblattangaben\n• Schaltungssimulation mit SPICE",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Tietze, U.; Schenk, Ch.; Gamm, E.: Halbleiter-Schaltungstechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-02-05",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Halbleiterbauelemente: Dioden und Transistoren",
+          "Operationsverstärker und passive Bauelemente",
+          "Schaltungsdimensionierung und Simulation mit SPICE"
+        ],
+        "fachgebiete": [
+          2,
+          3
+        ],
+        "begruendung": "Halbleiterbauelemente und elektronische Schaltungen prägen Inhalte und Ziele und bilden den fachlichen Modulkern; ein fachübergreifender Bezug ist nicht angelegt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Bauelemente werden erklärt und Schaltungen dimensioniert, aber Energieeffizienz oder andere SDG-Gegenstände sind nicht ausdrücklich verankert.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Bipolartransistor: Kennlinienfelder, Arbeitspunkteinstellung, Verstärker- und Schalterbetrieb"
+          ],
+          "andock_qualifikationsziele": [
+            "dimensionieren einfache Schaltungen mit Dioden, Transistoren und Operationsverstärkern"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Dimensionierung um Verlustleistung und Energieeffizienz als Auslegungskriterien; andere Aspekte werden innerhalb des Punkts umgewichtet. Das Qualifikationsziel wird entsprechend erweitert, da Leistungsaufnahme und Verluste fachliche Kriterien des Schaltungsentwurfs sind.",
+          "ziele": [
+            7
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_88f618d1c395",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Wissenschaftliches Arbeiten und Präsentieren",
+      "modulnummer": "EL1070",
+      "his_unit_id": "990035",
+      "credits": 2.5,
+      "workload_stunden": 75,
+      "studiensemester": "2. Semester",
+      "empfohlenes_semester": "2",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 2. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Max Mustermann",
+        "title": "Prof. Dr. rer. nat."
+      },
+      "lehrende": [
+        {
+          "full_name": "Max Mustermann",
+          "title": "Prof. Dr. rer. nat."
+        }
+      ],
+      "kontakt_email": "m.mustermann@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Seminar 2 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden recherchieren Fachliteratur zielgerichtet, bewerten Quellen kritisch und belegen sie korrekt. Sie verfassen strukturierte technische Berichte, setzen KI-Werkzeuge transparent und regelkonform ein und präsentieren Arbeitsergebnisse adressatengerecht.",
+      "inhalte": "• Grundsätze guter wissenschaftlicher Praxis\n• Literaturrecherche in Bibliothekskatalogen, Fachdatenbanken und Normensammlungen\n• Zitieren und Belegen, Literaturverwaltung\n• Aufbau und Sprache technischer Berichte, Gestaltung von Abbildungen und Tabellen\n• Verantwortungsvoller und transparenter Umgang mit KI-gestützten Schreib- und Recherchewerkzeugen\n• Präsentationstechnik und Feedback",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Hausarbeit (technischer Kurzbericht) und Kurzvortrag",
+      "literatur": [
+        "Kornmeier, M.: Wissenschaftlich schreiben leicht gemacht. Haupt (UTB)."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-12-12",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keine Kreislaufstrategien.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Technische Berichte, Recherche und Präsentation werden allgemein behandelt, ohne Bezug zu E&E-Produkten oder -Prozessen.",
+        "bezug": 0,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Gute wissenschaftliche Praxis und der transparente Umgang mit KI werden behandelt, jedoch ohne ausgewiesenen Bezug zu einem SDG-Gegenstand.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_0e9b781aeeaf",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Messtechnik",
+      "modulnummer": "EL2020",
+      "his_unit_id": "990036",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Grundlagen der Elektrotechnik 2",
+      "qualifikationsziele": "Die Studierenden wählen geeignete Messverfahren und Messgeräte für elektrische Größen aus, führen Messungen fachgerecht durch und geben Messergebnisse mit Messunsicherheit an. Sie bewerten den Einfluss von Messgeräten auf die Messschaltung und werten Messreihen statistisch aus.",
+      "inhalte": "• Grundbegriffe: Messgröße, Messabweichung, Messunsicherheit nach GUM\n• Messung von Strom, Spannung, Widerstand, Leistung und Impedanz\n• Messbrücken und Messverstärker\n• Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung\n• Oszilloskop und rechnergestützte Messdatenerfassung\n• Statistische Auswertung von Messreihen\n• Laborpraktikum mit Messprotokollen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Messprotokolle",
+      "literatur": [
+        "Lerch, R.: Elektrische Messtechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-01-31",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln elektrische Messverfahren und Messunsicherheit, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Messung von Strom, Spannung, Widerstand, Leistung und Impedanz",
+          "Messbrücken und Messverstärker",
+          "Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung",
+          "Messverfahren und Messgeräte für elektrische Größen auswählen"
+        ],
+        "fachgebiete": [
+          8
+        ],
+        "begruendung": "Elektrische Messtechnik ist eigener Lerngegenstand in Inhalten und Zielen und prägt das Modul fachlich.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_8fd19e9db0e4",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Analoge Schaltungstechnik",
+      "modulnummer": "EL2040",
+      "his_unit_id": "990037",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Gesa Gallium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Gesa Gallium",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "g.gallium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "Inhaltlich: Elektronische Bauelemente",
+      "qualifikationsziele": "Die Studierenden analysieren und dimensionieren analoge Verstärker-, Filter- und Versorgungsschaltungen unter Berücksichtigung realer Bauelementeeigenschaften. Sie beurteilen Stabilität und Rauschverhalten und verifizieren ihre Entwürfe durch Simulation und Messung.",
+      "inhalte": "• Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang\n• Differenzverstärker und Stromspiegel\n• Realer Operationsverstärker: Offset, Bandbreite, Slew-Rate, Stabilität und Frequenzkompensation\n• Aktive Filter und Oszillatoren\n• Lineare Spannungsregler und Referenzspannungsquellen\n• Rauschen in elektronischen Schaltungen\n• Laborpraktikum: Aufbau und Vermessung von Verstärker- und Filterschaltungen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Tietze, U.; Schenk, Ch.; Gamm, E.: Halbleiter-Schaltungstechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-05-10",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln analoge Schaltungen und deren Eigenschaften, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang",
+          "Differenzverstärker und Stromspiegel",
+          "Aktive Filter und Oszillatoren",
+          "Verstärker-, Filter- und Versorgungsschaltungen dimensionieren"
+        ],
+        "fachgebiete": [
+          3
+        ],
+        "begruendung": "Analoge elektronische Schaltungen sind eigener Lerngegenstand in Inhalten und Zielen und bilden den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_d5090bd18c5a",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Ökobilanzierung elektronischer Produkte",
+      "modulnummer": "EL2070",
+      "his_unit_id": "990038",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "3. Semester",
+      "empfohlenes_semester": "3",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 3. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Ina Indium",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ina Indium",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "i.indium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Rechnerübung 2 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "Inhaltlich: Nachhaltige Entwicklung und Kreislaufwirtschaft",
+      "qualifikationsziele": "Die Studierenden erstellen vereinfachte Ökobilanzen für elektronische Produkte, identifizieren ökologische Schwerpunkte im Lebenszyklus und vergleichen Kreislaufszenarien quantitativ. Sie beurteilen die Aussagekraft von Ökobilanzergebnissen und kommunizieren Unsicherheiten und Grenzen der Methode.",
+      "inhalte": "• Methodik der Ökobilanz nach DIN EN ISO 14040/14044: Ziel und Untersuchungsrahmen, Sachbilanz, Wirkungsabschätzung, Auswertung\n• Systemgrenzen, funktionelle Einheit und Allokation am Beispiel elektronischer Geräte\n• Wirkungskategorien, insbesondere Treibhauspotenzial, Ressourcenverbrauch und Toxizität\n• Datenquellen und Software für Ökobilanzen\n• Bewertung von Kreislaufszenarien: Lebensdauerverlängerung, Reparatur, Wiederverwendung und Recycling im Vergleich\n• Indikatoren für Zirkularität und Product Environmental Footprint\n• Fallstudie in Kleingruppen: Ökobilanz eines Netzteils oder eines Smartphones",
+      "nachhaltigkeit": "SDG 12, SDG 13",
+      "pruefungsformen": "Projektbericht (Ökobilanz) mit Präsentation",
+      "literatur": [
+        "Klöpffer, W.; Grahl, B.: Ökobilanz (LCA). Wiley-VCH.",
+        "Hauschild, M.; Rosenbaum, R.; Olsen, S. (Hrsg.): Life Cycle Assessment – Theory and Practice. Springer."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-05",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Bewertung von Lebensdauerverlängerung, Reparatur, Wiederverwendung und Recycling",
+          "Indikatoren für Zirkularität",
+          "Ökobilanz eines Netzteils oder eines Smartphones"
+        ],
+        "r_strategien": [
+          3,
+          4,
+          8
+        ],
+        "handlungsfelder": [
+          8
+        ],
+        "begruendung": "Kreislaufszenarien werden in Inhalten und Zielen quantitativ verglichen; Kreislaufbewertung ist ein wichtiger Teil, aber nicht der gesamte Modulgegenstand.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Systemgrenzen, funktionelle Einheit und Allokation am Beispiel elektronischer Geräte",
+          "Ökobilanzen für elektronische Produkte",
+          "Ökobilanz eines Netzteils oder eines Smartphones"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Elektronische Produkte prägen Inhalte und Ziele als zentraler Anwendungskontext; technische Kompetenzen eines einzelnen E&E-Fachgebiets werden nicht aufgebaut.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Ökobilanz nach DIN EN ISO 14040/14044",
+          "Treibhauspotenzial und Ressourcenverbrauch",
+          "Kreislaufszenarien: Lebensdauerverlängerung, Reparatur und Recycling",
+          "Indikatoren für Zirkularität und Product Environmental Footprint",
+          "Ökobilanz elektronischer Produkte und Vergleich von Kreislaufszenarien"
+        ],
+        "ziele": [
+          12,
+          13
+        ],
+        "kompetenzfelder": [
+          3
+        ],
+        "begruendung": "Ökobilanzierung und Kreislaufszenarien sind in Inhalten und Qualifikationszielen verankert und bilden den Kern; der Bezug bleibt auf ökologische Wirkungen ausgerichtet.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_aeda2bc39202",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Regelungstechnik",
+      "modulnummer": "EL3010",
+      "his_unit_id": "990039",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Zora Zinn",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Zora Zinn",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "z.zinn@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 90,
+      "voraussetzungen": "Inhaltlich: Mathematik 2",
+      "qualifikationsziele": "Die Studierenden modellieren einfache dynamische Systeme, analysieren deren Verhalten im Zeit- und Frequenzbereich und beurteilen die Stabilität von Regelkreisen. Sie entwerfen und parametrieren Standardregler für vorgegebene Anforderungen und überprüfen den Entwurf in Simulation und Laborversuch.",
+      "inhalte": "• Steuerung und Regelung, Wirkungsplan\n• Modellbildung linearer zeitinvarianter Systeme, Linearisierung\n• Übertragungsfunktion, Frequenzgang, Bode- und Ortskurvendarstellung\n• Stabilität: Hurwitz- und Nyquist-Kriterium\n• Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln\n• Simulation von Regelkreisen mit MATLAB/Simulink\n• Laborversuche an realen Regelstrecken",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Klausur (90 Minuten); Prüfungsvorleistung: Testat im Praktikum",
+      "literatur": [
+        "Lunze, J.: Regelungstechnik 1. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)\nMechatronik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-07-01",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Modellbildung, Stabilität und Reglerentwurf, aber keine CE-Strategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Steuerung und Regelung, Wirkungsplan",
+          "Modellbildung linearer zeitinvarianter Systeme, Linearisierung",
+          "Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln",
+          "Sie entwerfen und parametrieren Standardregler"
+        ],
+        "fachgebiete": [
+          6
+        ],
+        "begruendung": "Regelungssysteme und Reglerentwurf sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_105049b13f55",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102",
+        "cid_90103_his_99103"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Leistungselektronik",
+      "modulnummer": "EL3020",
+      "his_unit_id": "990040",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Leo Lithium",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Leo Lithium",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "l.lithium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Praktikum 1 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "Inhaltlich: Analoge Schaltungstechnik",
+      "qualifikationsziele": "Die Studierenden erklären Funktion und Betriebsverhalten grundlegender Stromrichterschaltungen, dimensionieren Leistungsteil und Kühlung und berechnen Verluste und Wirkungsgrad. Sie wählen Leistungshalbleiter anwendungsgerecht aus und berücksichtigen dabei EMV- und Sicherheitsaspekte.",
+      "inhalte": "• Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN\n• Netzgeführte Gleichrichter\n• Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler\n• Wechselrichter und Pulsweitenmodulation\n• Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung\n• Ansteuerung, Schutz und EMV-gerechter Aufbau\n• Anwendungen: Netzteile, Photovoltaik-Wechselrichter, Ladegeräte",
+      "nachhaltigkeit": "Das Modul trägt zu SDG 7 (Bezahlbare und saubere Energie) bei.",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Specovius, J.: Grundkurs Leistungselektronik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-06-09",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung",
+          "berechnen Verluste und Wirkungsgrad"
+        ],
+        "r_strategien": [
+          10
+        ],
+        "handlungsfelder": [
+          2
+        ],
+        "begruendung": "Wirkungsgradoptimierung und Verlustberechnung sind in Inhalten und Zielen verankert, aber nicht der alleinige Modulschwerpunkt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie wählen Leistungshalbleiter anwendungsgerecht aus"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Gewichten Sie die Wirkungsgradoptimierung anhand typischer Betriebs- und Teillastpunkte stärker und ergänzen Sie die Halbleiterauswahl um den Energiebedarf im Betrieb. Erweitern Sie das Auswahlziel um dieses Kriterium; Verluste und Wirkungsgrad sind fachtypische Auslegungskriterien der Leistungselektronik.",
+          "r_strategien": [
+            10
+          ],
+          "handlungsfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN",
+          "Netzgeführte Gleichrichter",
+          "Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler",
+          "Wechselrichter und Pulsweitenmodulation",
+          "Leistungshalbleiter anwendungsgerecht auswählen"
+        ],
+        "fachgebiete": [
+          4
+        ],
+        "begruendung": "Leistungshalbleiter und Stromrichterschaltungen sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung",
+          "Anwendungen: Netzteile, Photovoltaik-Wechselrichter, Ladegeräte",
+          "Berechnen Verluste und Wirkungsgrad"
+        ],
+        "ziele": [
+          7
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Wirkungsgradoptimierung ist in Inhalten und Qualifikationszielen verankert, aber neben weiteren Stromrichterthemen kein Kern; fachübergreifende Bezüge sind nicht ausgewiesen.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_4b064dc50e6a",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Ecodesign und Design for Circularity",
+      "modulnummer": "EL3080",
+      "his_unit_id": "990041",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Till Tantal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Ina Indium",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "t.tantal@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Projekt 2 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "Inhaltlich: Ökobilanzierung elektronischer Produkte",
+      "qualifikationsziele": "Die Studierenden gestalten elektronische Produkte nach den Prinzipien des zirkulären Designs, bewerten Entwürfe hinsichtlich Reparierbarkeit, Demontierbarkeit und Recyclingfähigkeit und leiten konkrete Verbesserungsmaßnahmen ab. Sie berücksichtigen regulatorische Anforderungen und Zielkonflikte zwischen Kosten, Funktion und Umweltwirkung.",
+      "inhalte": "• Ökodesign-Anforderungen der EU (Ökodesign-Verordnung für nachhaltige Produkte) im Überblick\n• Gestaltungsprinzipien: Langlebigkeit, Modularität, Upgradefähigkeit, Reparierbarkeit, Demontage- und Recyclinggerechtheit\n• Normen zur Bewertung der Materialeffizienz (Reihe EN 4555x) und Bewertung der Reparierbarkeit\n• Werkstoffauswahl, Einsatz von Rezyklaten und Vermeidung problematischer Stoffe\n• Energieeffizienz in Nutzungsphase und Bereitschaftsbetrieb\n• Software-Updates und Ersatzteilverfügbarkeit als Faktoren der Nutzungsdauer\n• Projekt: Analyse und Redesign eines elektronischen Kleingeräts",
+      "nachhaltigkeit": "SDG 12 und SDG 9",
+      "pruefungsformen": "Projektarbeit (Redesign) mit Präsentation",
+      "literatur": [
+        "Bakker, C.; den Hollander, M.; van Hinte, E.; Zijlstra, Y.: Products That Last. BIS Publishers.",
+        "Verordnung (EU) 2024/1781 (Ökodesign-Verordnung für nachhaltige Produkte)."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-01-19",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Langlebigkeit, Modularität, Upgradefähigkeit, Reparierbarkeit",
+          "Demontage- und Recyclinggerechtheit",
+          "Werkstoffauswahl, Einsatz von Rezyklaten",
+          "Energieeffizienz in Nutzungsphase und Bereitschaftsbetrieb",
+          "Software-Updates und Ersatzteilverfügbarkeit als Faktoren der Nutzungsdauer"
+        ],
+        "r_strategien": [
+          2,
+          4,
+          8,
+          10
+        ],
+        "handlungsfelder": [
+          1,
+          2,
+          8,
+          10
+        ],
+        "begruendung": "Zirkuläres Produktdesign prägt Inhalte und Ziele; die Verknüpfung technischer Gestaltung mit Regulierung und Umweltwirkungen ist ausdrücklich angelegt.",
+        "bezug": 5,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Analyse und Redesign eines elektronischen Kleingeräts",
+          "Gestaltungsprinzipien für elektronische Produkte",
+          "Ökodesign-Anforderungen der EU"
+        ],
+        "fachgebiete": [
+          2,
+          13
+        ],
+        "begruendung": "Die Gestaltung elektronischer Produkte ist in Inhalten und Zielen zentral; Materialauswahl und weitere Produktgestaltung liegen außerhalb einer einzelnen engeren Fachdisziplin.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Ökodesign-Anforderungen der EU",
+          "Langlebigkeit, Reparierbarkeit, Demontage und Recyclinggerechtheit",
+          "Materialeffizienz und Bewertung der Reparierbarkeit",
+          "Energieeffizienz in Nutzungsphase und Bereitschaftsbetrieb",
+          "Zielkonflikte zwischen Kosten, Funktion und Umweltwirkung"
+        ],
+        "ziele": [
+          7,
+          12
+        ],
+        "kompetenzfelder": [
+          2,
+          3,
+          6
+        ],
+        "begruendung": "Zirkuläres Design, Reparierbarkeit und Energieeffizienz sind in Inhalten und Qualifikationszielen verankert und bilden den Kern; die behandelten Nachhaltigkeitsaspekte bleiben überwiegend ökologisch.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_062bb6664c53",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Produktrecht und digitaler Produktpass",
+      "modulnummer": "EL3110",
+      "his_unit_id": "990042",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "4. Semester",
+      "empfohlenes_semester": "4",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 4. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Rita Rhodium",
+        "title": "Ass. jur."
+      },
+      "lehrende": [
+        {
+          "full_name": "Rita Rhodium",
+          "title": "Ass. jur."
+        },
+        {
+          "full_name": "Bernd Byte",
+          "title": "Prof. Dr."
+        }
+      ],
+      "kontakt_email": "r.rhodium@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 2 SWS",
+      "max_teilnehmende": 60,
+      "voraussetzungen": "keine",
+      "qualifikationsziele": "Die Studierenden identifizieren die für ein elektrotechnisches Produkt geltenden umwelt- und produktrechtlichen Anforderungen, prüfen deren Einhaltung und leiten daraus Vorgaben für Entwicklung, Dokumentation und Lieferkette ab. Sie konzipieren die Datengrundlage eines digitalen Produktpasses.",
+      "inhalte": "• Herstellerverantwortung nach ElektroG und WEEE-Richtlinie\n• Stoffbeschränkungen nach RoHS und REACH\n• EU-Batterieverordnung: Sorgfaltspflichten, Rezyklatanteile, Batteriepass\n• Ökodesign-Verordnung und digitaler Produktpass: Datenanforderungen, Identifikatoren, Zugriffsrechte\n• Recht auf Reparatur und Informationspflichten der Hersteller\n• Kritische Rohstoffe und Sorgfaltspflichten in Lieferketten, Konfliktmineralien\n• Konformitätsbewertung und CE-Kennzeichnung\n• Fallübung: Konzeption eines Produktpasses für eine elektronische Baugruppe",
+      "nachhaltigkeit": "SDG 12, SDG 16",
+      "pruefungsformen": "Klausur (60 Minuten) und Fallübung",
+      "literatur": [
+        "Richtlinie 2012/19/EU (WEEE).",
+        "Verordnung (EU) 2023/1542 (Batterieverordnung).",
+        "Richtlinie (EU) 2024/1799 (Recht auf Reparatur)."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-07-09",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Herstellerverantwortung nach ElektroG und WEEE-Richtlinie",
+          "Rezyklatanteile und Batteriepass",
+          "Digitaler Produktpass: Datenanforderungen, Identifikatoren, Zugriffsrechte",
+          "Recht auf Reparatur und Informationspflichten der Hersteller",
+          "Kritische Rohstoffe und Sorgfaltspflichten in Lieferketten"
+        ],
+        "r_strategien": [
+          4,
+          8
+        ],
+        "handlungsfelder": [
+          10
+        ],
+        "begruendung": "Reparaturrecht, Rücknahme und Rezyklatvorgaben sind in Inhalten und Zielen als regulatorische Anforderungen verankert; das Modul behandelt daneben weiteres Produktrecht.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Herstellerverantwortung nach ElektroG und WEEE-Richtlinie",
+          "Stoffbeschränkungen nach RoHS und REACH",
+          "Konzeption eines Produktpasses für eine elektronische Baugruppe",
+          "Anforderungen für ein elektrotechnisches Produkt"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Produktrecht und Produktpass für elektrotechnische Produkte prägen Inhalte und Ziele; die E&E-Kompetenz ist regulatorisch, nicht technisch.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Stoffbeschränkungen nach RoHS und REACH",
+          "Herstellerverantwortung und Recht auf Reparatur",
+          "Kritische Rohstoffe und Sorgfaltspflichten in Lieferketten",
+          "Umwelt- und produktrechtliche Anforderungen und deren Einhaltung"
+        ],
+        "ziele": [
+          3,
+          12,
+          16
+        ],
+        "kompetenzfelder": [
+          6
+        ],
+        "begruendung": "Umweltrechtliche Anforderungen, Reparatur und Lieferkettenpflichten sind in Inhalten und Qualifikationszielen verankert und prägen den Kern; behandelt wird vor allem die rechtliche Perspektive.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Kritische Rohstoffe und Sorgfaltspflichten in Lieferketten, Konfliktmineralien"
+          ],
+          "andock_qualifikationsziele": [
+            "leiten daraus Vorgaben für Entwicklung, Dokumentation und Lieferkette ab."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Lieferketten-Sorgfaltspflichten um menschenrechtliche und arbeitsbezogene Kriterien; gewichte den bestehenden Inhaltspunkt entsprechend um. Das Qualifikationsziel wird um die Ableitung solcher Vorgaben erweitert, wie es zur fachüblichen menschenrechtlichen Sorgfaltspflicht in Lieferketten gehört.",
+          "ziele": [
+            8,
+            16
+          ],
+          "kompetenzfelder": [
+            5,
+            6
+          ],
+          "fachuebergreifend": true
+        }
+      },
+      "inhalt_id": "m_161c47e1cf7e",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+      "modulnummer": "EL3061",
+      "his_unit_id": "990043",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Till Tantal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "t.tantal@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Praktikum 2 SWS",
+      "max_teilnehmende": 24,
+      "voraussetzungen": "Inhaltlich: Elektronische Bauelemente",
+      "qualifikationsziele": "Die Studierenden beschreiben die Prozessschritte der Elektronikfertigung, wählen geeignete Fertigungs- und Lötverfahren aus und legen Prüfstrategien fest. Sie erkennen typische Fehlerbilder, ordnen ihnen Ursachen zu und beurteilen Baugruppen anhand anerkannter Abnahmekriterien. Sie planen Rework-Prozesse und bewerten Verbindungstechniken hinsichtlich ihrer Reparaturfreundlichkeit.",
+      "inhalte": "• Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung\n• Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten\n• Bauformen elektronischer Bauelemente, SMD- und THT-Bestückung\n• Lötverfahren: Reflow-, Wellen- und Selektivlöten, bleifreie Lote\n• Qualitätssicherung: automatische optische Inspektion, Röntgeninspektion, In-Circuit-Test\n• Fehlerbilder und Abnahmekriterien nach IPC-A-610\n• ESD-Schutz in der Fertigung\n• Rework und Reparatur bestückter Baugruppen: Entlöten, Bauteiltausch, Reparaturgrenzen\n• Laborpraktikum: Bestückung und Löten einer Baugruppe",
+      "nachhaltigkeit": "SDG 12",
+      "pruefungsformen": "Klausur (60 Minuten); Prüfungsvorleistung: Laborbaugruppe",
+      "literatur": [
+        "IPC-A-610: Acceptability of Electronic Assemblies.",
+        "IPC-7711/7721: Rework, Modification and Repair of Electronic Assemblies."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-04-25",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Rework und Reparatur bestückter Baugruppen",
+          "Entlöten, Bauteiltausch, Reparaturgrenzen",
+          "Reparaturfreundlichkeit von Verbindungstechniken"
+        ],
+        "r_strategien": [
+          4
+        ],
+        "handlungsfelder": [
+          6,
+          8
+        ],
+        "begruendung": "Reparatur und Reparaturfreundlichkeit stehen in Inhalten und Zielen; sie sind ein fachlich verankerter Teil der Elektronikfertigung, nicht deren Kern.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Rework und Reparatur bestückter Baugruppen: Entlöten, Bauteiltausch, Reparaturgrenzen"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie planen Rework-Prozesse und bewerten Verbindungstechniken hinsichtlich ihrer Reparaturfreundlichkeit."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Erweitern Sie die Bewertung von Verbindungstechniken um Demontierbarkeit und sortenreine Trennbarkeit für das Recycling; dafür wird der bestehende Reparaturfokus im Inhaltspunkt umgewichtet. Das Qualifikationsziel wird um diese Bewertungskriterien ergänzt, die fachlich zur Aufbau- und Verbindungstechnik gehören.",
+          "r_strategien": [
+            4,
+            8
+          ],
+          "handlungsfelder": [
+            8
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Prozesskette der Baugruppenfertigung",
+          "SMD- und THT-Bestückung",
+          "Lötverfahren und bleifreie Lote",
+          "Rework und Reparatur bestückter Baugruppen"
+        ],
+        "fachgebiete": [
+          11
+        ],
+        "begruendung": "Elektronikfertigung und Aufbau- und Verbindungstechnik prägen Inhalte und Ziele als Kern des Moduls.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Rework und Reparatur bestückter Baugruppen",
+          "Rework-Prozesse und Reparaturfreundlichkeit von Verbindungstechniken"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Reparatur und Reparaturfreundlichkeit sind in Inhalten und Qualifikationszielen verankert, bleiben aber neben den übrigen Fertigungs- und Prüfverfahren ein Teilaspekt.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Rework und Reparatur bestückter Baugruppen: Entlöten, Bauteiltausch, Reparaturgrenzen"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie planen Rework-Prozesse und bewerten Verbindungstechniken hinsichtlich ihrer Reparaturfreundlichkeit."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Ergänze die Rework-Planung um Kriterien für den Erhalt und die Wiederverwendung funktionsfähiger Bauteile sowie die Vermeidung von Elektronikabfällen; gewichte den Inhaltspunkt entsprechend um. Das Qualifikationsziel wird um diese Kriterien erweitert, die zur fachlichen Planung von Reparaturprozessen gehören.",
+          "ziele": [
+            12
+          ],
+          "kompetenzfelder": [
+            2
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_e71b39305ac2",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": "v_e71b39305ac2"
+    },
+    {
+      "modulbezeichnung": "Recycling und Urban Mining von Elektroaltgeräten",
+      "modulnummer": "EL3090",
+      "his_unit_id": "990044",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Cora Kobalt",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Cora Kobalt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "c.kobalt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Übung 1 SWS, Exkursion 1 SWS",
+      "max_teilnehmende": 40,
+      "voraussetzungen": "Inhaltlich: Werkstoffe der Elektrotechnik",
+      "qualifikationsziele": "Die Studierenden beschreiben die Verfahrenskette vom Altgerät bis zum Sekundärrohstoff und planen Aufbereitungsprozesse für ausgewählte Gerätegruppen. Sie bewerten Rückgewinnungsquoten und Recyclinghemmnisse und leiten daraus Anforderungen an die Produktgestaltung ab.",
+      "inhalte": "• Mengen, Zusammensetzung und Wertstoffpotenzial von Elektro- und Elektronikaltgeräten\n• Sammlung und Rücknahme: Sammelgruppen, Herstellerverantwortung, Erfassungsquoten\n• Schadstoffentfrachtung und Demontage, manuell und automatisiert\n• Mechanische Aufbereitung: Zerkleinerung, Magnet-, Wirbelstrom- und sensorgestützte Sortierung\n• Metallurgische Rückgewinnung von Kupfer, Edel- und Sondermetallen aus Leiterplatten\n• Recycling von Lithium-Ionen-Batterien\n• Grenzen des Recyclings: Verdünnung, Verbundwerkstoffe, Downcycling\n• Exkursion zu einer Erstbehandlungsanlage",
+      "nachhaltigkeit": "SDG 12 und SDG 15",
+      "pruefungsformen": "Klausur (90 Minuten)",
+      "literatur": [
+        "Martens, H.; Goldmann, D.: Recyclingtechnik. Springer Vieweg."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-07-22",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Sammlung und Rücknahme von Elektro- und Elektronikaltgeräten",
+          "Demontage, Aufbereitung und Sortierung",
+          "Rückgewinnung von Kupfer, Edel- und Sondermetallen",
+          "Recycling von Lithium-Ionen-Batterien",
+          "Bewertung von Rückgewinnungsquoten und Recyclinghemmnissen"
+        ],
+        "r_strategien": [
+          8
+        ],
+        "handlungsfelder": [
+          1,
+          2,
+          7
+        ],
+        "begruendung": "Sammlung, Demontage und Recycling werden in Inhalten und Zielen behandelt; Rückgewinnung und recyclinggerechte Produktgestaltung sind ebenfalls verankert. Diese Aspekte bilden den fachlichen Kern, die Ausrichtung bleibt fachspezifisch.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Recycling von Elektro- und Elektronikaltgeräten",
+          "Rückgewinnung von Metallen aus Leiterplatten",
+          "Recycling von Lithium-Ionen-Batterien",
+          "Planung und Bewertung von Aufbereitungsprozessen"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Recyclingprozesse für Elektroaltgeräte, Leiterplatten und Batterien werden in Inhalten und Zielen behandelt. Die E&E-Wertschöpfungskette am Lebensende bildet den Kern; das Modul bleibt fachspezifisch.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Wertstoffpotenzial von Elektro- und Elektronikaltgeräten",
+          "Schadstoffentfrachtung und Demontage",
+          "Metallurgische Rückgewinnung von Kupfer, Edel- und Sondermetallen",
+          "Recycling von Lithium-Ionen-Batterien",
+          "Rückgewinnungsquoten und Recyclinghemmnisse bewerten"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2,
+          3
+        ],
+        "begruendung": "Recycling und Rohstoffrückgewinnung sind eigene Inhalte und in den Qualifikationszielen verankert; sie prägen das Modul fachbezogen.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Metallurgische Rückgewinnung von Kupfer, Edel- und Sondermetallen aus Leiterplatten"
+          ],
+          "andock_qualifikationsziele": [
+            "Sie bewerten Rückgewinnungsquoten und Recyclinghemmnisse"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die Bewertung der Rückgewinnungswege um Energiebedarf und Treibhausgasemissionen ergänzen. Das Qualifikationsziel wird um diese Umweltwirkungen als Bewertungskriterien erweitert; solche Kriterien gehören zur fachlichen Bewertung von Recyclingverfahren.",
+          "ziele": [
+            12,
+            13
+          ],
+          "kompetenzfelder": [
+            3
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_2c5e185176c0",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Instandhaltung, Reparatur und Refurbishment elektronischer Geräte",
+      "modulnummer": "EL3100",
+      "his_unit_id": "990045",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 5. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Till Tantal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Nils Neodym",
+          "title": "Dipl.-Ing."
+        }
+      ],
+      "kontakt_email": "t.tantal@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 2 SWS, Laborpraktikum 2 SWS",
+      "max_teilnehmende": 20,
+      "voraussetzungen": "Inhaltlich: Messtechnik, Analoge Schaltungstechnik",
+      "qualifikationsziele": "Die Studierenden analysieren Ausfallursachen elektronischer Geräte, diagnostizieren Fehler systematisch und setzen defekte Baugruppen fachgerecht instand. Sie planen Aufbereitungsprozesse einschließlich Prüfung und beurteilen, ob Reparatur, Aufbereitung oder Weiterverwendung in neuer Funktion technisch und wirtschaftlich sinnvoll ist.",
+      "inhalte": "• Ausfallmechanismen elektronischer Baugruppen: Lötstellenermüdung, Alterung von Elektrolytkondensatoren, Feuchte, Elektromigration\n• Zuverlässigkeitskenngrößen, Lebensdauerverteilungen und beschleunigte Alterungstests\n• Systematische Fehlerdiagnose: Messverfahren, Thermografie, Boundary Scan\n• Reparaturprozesse, Ersatzteilmanagement und Dokumentation\n• Refurbishment und Remanufacturing: Prozessschritte, Prüfung, Qualitätsnachweis\n• Weiterverwendung in neuer Funktion, z. B. Traktionsbatterien als stationäre Speicher\n• Zustandsüberwachung und vorausschauende Instandhaltung\n• Reparaturlabor: Diagnose und Instandsetzung defekter Geräte",
+      "nachhaltigkeit": "SDG 12",
+      "pruefungsformen": "Mündliche Prüfung (30 Minuten); Prüfungsvorleistung: Reparaturprotokolle",
+      "literatur": [
+        "Birolini, A.: Reliability Engineering. Springer.",
+        "IPC-7711/7721: Rework, Modification and Repair of Electronic Assemblies."
+      ],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-11-14",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [
+          "Fehlerdiagnose und Reparatur elektronischer Baugruppen",
+          "Reparaturprozesse und Ersatzteilmanagement",
+          "Refurbishment und Remanufacturing",
+          "Weiterverwendung in neuer Funktion",
+          "Planung und Bewertung von Reparatur, Aufbereitung oder Weiterverwendung"
+        ],
+        "r_strategien": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "handlungsfelder": [
+          6
+        ],
+        "begruendung": "Reparatur, Aufbereitung, Wiederherstellung und Umnutzung werden in Inhalten und Zielen behandelt. Sie bilden den fachlichen Kern des Moduls; die Ausrichtung bleibt fachspezifisch.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Ausfallmechanismen elektronischer Baugruppen",
+          "Fehlerdiagnose elektronischer Geräte",
+          "Reparatur und Aufbereitung elektronischer Geräte"
+        ],
+        "fachgebiete": [
+          8,
+          13
+        ],
+        "begruendung": "Diagnose, Instandsetzung und Aufbereitung elektronischer Geräte werden in Inhalten und Zielen behandelt. Sie bilden den fachlichen Kern; das Modul bleibt fachspezifisch.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Reparaturprozesse und Ersatzteilmanagement",
+          "Refurbishment und Remanufacturing",
+          "Weiterverwendung in neuer Funktion",
+          "Reparatur, Aufbereitung oder Weiterverwendung beurteilen"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2
+        ],
+        "begruendung": "Reparatur, Aufbereitung und Weiterverwendung sind eigene Inhalte und in den Qualifikationszielen verankert; sie bilden den fachlichen Kern des Moduls.",
+        "bezug": 4,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "Refurbishment und Remanufacturing: Prozessschritte, Prüfung, Qualitätsnachweis"
+          ],
+          "andock_qualifikationsziele": [
+            "beurteilen, ob Reparatur, Aufbereitung oder Weiterverwendung"
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die Beurteilung von Reparatur und Aufbereitung um Materialaufwand und Treibhausgasemissionen ergänzen. Das Qualifikationsziel wird um diese Umweltwirkungen als Entscheidungskriterien erweitert; Lebensdauer- und Umweltwirkungen gehören zur fachlichen Bewertung solcher Prozesse.",
+          "ziele": [
+            12,
+            13
+          ],
+          "kompetenzfelder": [
+            3
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_d8e4831d1c1b",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Leiterplattenentwurf",
+      "modulnummer": "EL3030",
+      "his_unit_id": "990046",
+      "credits": 5,
+      "workload_stunden": 150,
+      "studiensemester": "5. Semester",
+      "empfohlenes_semester": "5",
+      "ist_pflichtmodul": false,
+      "modulgruppe": "Wahlpflichtmodule > Wahlpflichtkatalog",
+      "modulverantwortung": {
+        "full_name": "Till Tantal",
+        "title": "Prof. Dr.-Ing."
+      },
+      "lehrende": [
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "t.tantal@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Vorlesung 1 SWS, Rechnerpraktikum 3 SWS",
+      "max_teilnehmende": 30,
+      "voraussetzungen": "Inhaltlich: Analoge Schaltungstechnik",
+      "qualifikationsziele": "Die Studierenden setzen eine Schaltung mit einem EDA-Werkzeug in ein fertigungsgerechtes Leiterplattenlayout um. Sie berücksichtigen Anforderungen an Signalintegrität und elektromagnetische Verträglichkeit und erstellen vollständige Fertigungsunterlagen.",
+      "inhalte": "• EDA-Werkzeuge im Entwicklungsprozess elektronischer Baugruppen\n• Schaltplanerfassung, Bauteilbibliotheken und Footprints\n• Platzierung und Entflechtung, Lagenaufbau von Mehrlagenleiterplatten\n• Signalintegrität, Stromversorgung und EMV-gerechtes Layout\n• Fertigungsgerechter Entwurf: Entwurfsregeln, Nutzen, Bestückungsdaten\n• Erzeugung und Prüfung von Fertigungsunterlagen",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Projektarbeit (Layout einer Baugruppe) mit Kolloquium",
+      "literatur": [
+        "IPC-2221: Generic Standard on Printed Board Design."
+      ],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Wahlpflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Wahlpflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-06-02",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "vollstaendig",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Inhalte und Ziele behandeln Leiterplattenlayout und Fertigungsunterlagen, aber keine Kreislaufstrategie.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Schaltplanerfassung, Bauteilbibliotheken und Footprints",
+          "Platzierung und Entflechtung, Lagenaufbau von Mehrlagenleiterplatten",
+          "fertigungsgerechtes Leiterplattenlayout"
+        ],
+        "fachgebiete": [
+          3
+        ],
+        "begruendung": "Leiterplattenentwurf und EDA-Werkzeuge sind Inhalt und Qualifikationsziel; sie prägen das Modul fachspezifisch.",
+        "bezug": 4,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Inhalte und Qualifikationsziele behandeln Leiterplattenentwurf und Fertigung, aber keinen Gegenstand eines SDGs.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_e1f864089e72",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Projekt Circular Electronics",
+      "modulnummer": "EL4020",
+      "his_unit_id": "990047",
+      "credits": 10,
+      "workload_stunden": 300,
+      "studiensemester": "6. Semester",
+      "empfohlenes_semester": "6",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Pflichtmodule > 6. Fachsemester",
+      "modulverantwortung": {
+        "full_name": "Ina Indium",
+        "title": "Prof. Dr."
+      },
+      "lehrende": [
+        {
+          "full_name": "Ina Indium",
+          "title": "Prof. Dr."
+        },
+        {
+          "full_name": "Till Tantal",
+          "title": "Prof. Dr.-Ing."
+        },
+        {
+          "full_name": "Cora Kobalt",
+          "title": "Prof. Dr.-Ing."
+        }
+      ],
+      "kontakt_email": "i.indium@hs-musterstadt.example",
+      "sprache": "Deutsch oder Englisch",
+      "lehrformen": "Projekt 6 SWS",
+      "max_teilnehmende": 24,
+      "voraussetzungen": "Inhaltlich: Ecodesign und Design for Circularity",
+      "qualifikationsziele": "Die Studierenden bearbeiten im Team eine offene technische Aufgabenstellung unter Kreislaufgesichtspunkten, wenden Methoden des zirkulären Designs und der Ökobilanzierung an und begründen ihre Lösung gegenüber Auftraggebenden. Sie organisieren ihre Projektarbeit selbstständig und reflektieren Zielkonflikte zwischen technischen, wirtschaftlichen und ökologischen Anforderungen.",
+      "inhalte": "Interdisziplinäres Teamprojekt zu wechselnden Aufgabenstellungen aus Unternehmen und Forschung. Verbindlich für alle Projekte sind: (1) eine Lebenszyklusanalyse des betrachteten Produkts oder Systems, (2) die Ausarbeitung und prototypische Umsetzung mindestens einer Maßnahme zur Lebensdauerverlängerung, Reparatur, Aufbereitung oder zum Recycling, (3) eine vergleichende Bewertung der Lösung mit einer vereinfachten Ökobilanz und einer Reparierbarkeitsbewertung, (4) Projektbericht und öffentliche Abschlusspräsentation.",
+      "nachhaltigkeit": "SDG 9, SDG 12, SDG 17",
+      "pruefungsformen": "Projektbericht und öffentliche Abschlusspräsentation",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-01-06",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [
+          "Lebenszyklusanalyse des betrachteten Produkts oder Systems",
+          "Maßnahmen zu Lebensdauerverlängerung, Reparatur, Aufbereitung oder Recycling",
+          "Vereinfachte Ökobilanz und Reparierbarkeitsbewertung",
+          "Zirkuläres Design und Ökobilanzierung",
+          "Zielkonflikte zwischen technischen, wirtschaftlichen und ökologischen Anforderungen"
+        ],
+        "r_strategien": [
+          4,
+          5,
+          8
+        ],
+        "handlungsfelder": [
+          2,
+          6,
+          7,
+          8
+        ],
+        "begruendung": "Kreislaufmaßnahmen, Ökobilanzierung und Reparierbarkeitsbewertung sind für alle Projekte verbindlich und in den Zielen verankert. Sie bilden den Projektkern und sind ausdrücklich mit technischen, wirtschaftlichen und ökologischen Perspektiven verknüpft.",
+        "bezug": 5,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Interdisziplinäres Teamprojekt zu technischen Aufgabenstellungen",
+          "Lebenszyklusanalyse eines Produkts oder Systems",
+          "Prototypische Umsetzung einer Kreislaufmaßnahme"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Das Projekt behandelt verbindlich technische Produkt- oder Systemaufgaben und deren prototypische Umsetzung; der Titel ordnet es der Elektronik zu. Der Bezug prägt das Modul und verbindet technische, wirtschaftliche und ökologische Perspektiven.",
+        "bezug": 5,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Verbindliche Lebenszyklusanalyse des Produkts oder Systems",
+          "Maßnahme zur Lebensdauerverlängerung, Reparatur, Aufbereitung oder zum Recycling",
+          "Vereinfachte Ökobilanz und Reparierbarkeitsbewertung",
+          "Zielkonflikte zwischen technischen, wirtschaftlichen und ökologischen Anforderungen"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          2,
+          3
+        ],
+        "begruendung": "Kreislaufdesign und Lebenszyklusbewertung sind verbindlich in Inhalten und Qualifikationszielen und prägen den Kern; technische, wirtschaftliche und ökologische Anforderungen werden verknüpft.",
+        "bezug": 5,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_8bea6cbea4a9",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Praxisphase",
+      "modulnummer": "EL4010",
+      "his_unit_id": "990048",
+      "credits": 15,
+      "workload_stunden": 450,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Elektrotechnik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Elektrotechnik und Informationstechnik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Betriebliche Tätigkeit (mindestens 12 Wochen), Praxisseminar 1 SWS",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 120 ECTS aus den Semestern 1 bis 5",
+      "qualifikationsziele": "Die Studierenden wenden die im Studium erworbenen Kenntnisse in der beruflichen Praxis an, arbeiten sich in betriebliche Abläufe ein und bearbeiten eine fachliche Aufgabe weitgehend selbstständig. Sie reflektieren ihre Tätigkeit in einem schriftlichen Bericht.",
+      "inhalte": "Mitarbeit an ingenieurmäßigen Aufgaben in einem Unternehmen oder einer Forschungseinrichtung der Elektrotechnik über mindestens zwölf Wochen. Die Aufgabenstellung wird zwischen Studierenden, Betrieb und betreuender Lehrperson abgestimmt. Begleitend findet ein Praxisseminar mit Erfahrungsaustausch statt; die Praxisphase schließt mit einem Bericht ab.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Praxisbericht und Präsentation im Praxisseminar (unbenotet)",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-11-17",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Aufgaben werden individuell abgestimmt; die verbindliche Vorgabe zur Elektrotechnik enthält keinen CE-Bezug.",
+        "bezug": 0,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "ingenieurmäßigen Aufgaben ... in einem Unternehmen oder einer Forschungseinrichtung der Elektrotechnik"
+        ],
+        "fachgebiete": [],
+        "begruendung": "Der Elektrotechnik-Kontext ist verbindlich, konkrete Produkte, Prozesse oder technische Fachgebiete bleiben wegen der individuellen Aufgaben offen.",
+        "bezug": 1,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Die Aufgabenstellung wird individuell abgestimmt; verbindliche SDG-bezogene Themen oder Bewertungskriterien für alle Teilnehmenden fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_c027292d7cfa",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    },
+    {
+      "modulbezeichnung": "Bachelorarbeit",
+      "modulnummer": "50",
+      "his_unit_id": "990049",
+      "credits": 12,
+      "workload_stunden": 360,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Elektrotechnik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Elektrotechnik und Informationstechnik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch oder Englisch",
+      "lehrformen": "Selbstständige Arbeit mit Betreuung",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: mindestens 165 ECTS und bestandene Praxisphase",
+      "qualifikationsziele": "Die Studierenden bearbeiten eine fachliche Fragestellung selbstständig mit wissenschaftlichen Methoden, planen ihr Vorgehen im vorgegebenen Zeitrahmen und stellen ihre Ergebnisse schriftlich nachvollziehbar dar. Sie bewerten die Kreislauffähigkeit ihrer Lösung anhand nachvollziehbarer Kriterien.",
+      "inhalte": "Selbstständige Bearbeitung einer praxis- oder forschungsbezogenen Aufgabenstellung aus der Elektrotechnik innerhalb einer Frist von zwölf Wochen. Die Arbeit umfasst die Einarbeitung in den Stand der Technik, die Entwicklung und Umsetzung eines Lösungskonzepts sowie die Dokumentation und kritische Diskussion der Ergebnisse. Verbindlich für alle Arbeiten ist ein Kapitel, in dem die entwickelte Lösung hinsichtlich ihrer Reparatur- und Recyclingfähigkeit bewertet wird.",
+      "nachhaltigkeit": "SDG 12",
+      "pruefungsformen": "Schriftliche Abschlussarbeit",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Nachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2025-04-14",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [
+          "Verbindliche Bewertung der Reparatur- und Recyclingfähigkeit",
+          "Bewertung der Kreislauffähigkeit anhand nachvollziehbarer Kriterien"
+        ],
+        "r_strategien": [
+          4,
+          8
+        ],
+        "handlungsfelder": [
+          8
+        ],
+        "begruendung": "Die Bewertung von Reparatur- und Recyclingfähigkeit ist für alle Arbeiten verbindlich und in den Zielen verankert. Sie ist ein vorgegebener Teil, bildet aber nicht den Kern der thematisch offenen Arbeit.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [
+          "Aufgabenstellung aus der Elektrotechnik",
+          "Bewertung der Reparatur- und Recyclingfähigkeit der entwickelten Lösung"
+        ],
+        "fachgebiete": [
+          13
+        ],
+        "begruendung": "Elektrotechnische Aufgabenstellungen und die Bewertung ihrer entwickelten Lösungen sind in den Inhalten genannt; die Ziele beschreiben fachliches wissenschaftliches Arbeiten allgemein. Die technische Spezialisierung bleibt themenabhängig.",
+        "bezug": 2,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [
+          "Verbindliche Bewertung der Reparatur- und Recyclingfähigkeit",
+          "Kreislauffähigkeit der Lösung anhand nachvollziehbarer Kriterien bewerten"
+        ],
+        "ziele": [
+          12
+        ],
+        "kompetenzfelder": [
+          3
+        ],
+        "begruendung": "Die verbindliche Bewertung der Reparatur- und Recyclingfähigkeit steht in Inhalten und Qualifikationsziel, ist aber kein Kern der themenoffenen Arbeit.",
+        "bezug": 3,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [
+            "hinsichtlich ihrer Reparatur- und Recyclingfähigkeit bewertet wird."
+          ],
+          "andock_qualifikationsziele": [
+            "Sie bewerten die Kreislauffähigkeit ihrer Lösung anhand nachvollziehbarer Kriterien."
+          ],
+          "eingriffstiefe": 3,
+          "vorschlag": "Die verbindliche Bewertung um Materialaufwand und Treibhausgasemissionen der Lösung ergänzen. Das Qualifikationsziel wird um diese Umweltwirkungen erweitert; sie sind fachlich relevante Kriterien für die Kreislaufbewertung elektrotechnischer Lösungen.",
+          "ziele": [
+            12,
+            13
+          ],
+          "kompetenzfelder": [
+            3
+          ],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_b6b2de84cbdd",
+      "verwendungen": [
+        "cid_90102_his_99102"
+      ],
+      "variante": "v_3a59d1d6e5a9"
+    },
+    {
+      "modulbezeichnung": "Kolloquium",
+      "modulnummer": "60",
+      "his_unit_id": "990050",
+      "credits": 3,
+      "workload_stunden": 90,
+      "studiensemester": "7. Semester",
+      "empfohlenes_semester": "7",
+      "ist_pflichtmodul": true,
+      "modulgruppe": "Praxisphase und Abschluss",
+      "modulverantwortung": {
+        "full_name": "Vorsitz des Prüfungsausschusses Elektrotechnik",
+        "title": null
+      },
+      "lehrende": [
+        {
+          "full_name": "alle Lehrenden des Fachbereichs Elektrotechnik und Informationstechnik",
+          "title": null
+        }
+      ],
+      "kontakt_email": "pruefungsamt@hs-musterstadt.example",
+      "sprache": "Deutsch",
+      "lehrformen": "Mündliche Prüfung",
+      "max_teilnehmende": null,
+      "voraussetzungen": "Formal: bestandene Bachelorarbeit",
+      "qualifikationsziele": "Die Studierenden stellen die Ergebnisse ihrer Bachelorarbeit fachgerecht dar, verteidigen ihre methodischen Entscheidungen und beantworten Fragen zu fachlichen Grundlagen und angrenzenden Gebieten.",
+      "inhalte": "Vortrag über die Ergebnisse der Bachelorarbeit (etwa 20 Minuten) mit anschließender Diskussion; Einordnung der Arbeit in den fachlichen Kontext.",
+      "nachhaltigkeit": null,
+      "pruefungsformen": "Mündliche Prüfung (30–45 Minuten)",
+      "literatur": [],
+      "verwendung_andere_studiengaenge": "Elektrotechnik B.Eng. (Pflichtmodul)\nNachhaltige Elektrotechnik B.Eng. (Pflichtmodul)",
+      "interne_bemerkung": null,
+      "letzte_aenderung": "2026-03-14",
+      "studiengang": "Bachelor Nachhaltige Elektrotechnik (BPO 2026)",
+      "bewertbarkeit": "themenoffen",
+      "ce": {
+        "relevante_inhalte": [],
+        "r_strategien": [],
+        "handlungsfelder": [],
+        "begruendung": "Die Inhalte richten sich nach der individuellen Bachelorarbeit; verbindliche Vorgaben zu CE-Themen fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "r_strategien": [],
+          "handlungsfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "ee_industrie": {
+        "relevante_inhalte": [],
+        "fachgebiete": [],
+        "begruendung": "Die Themen folgen der individuellen Bachelorarbeit; verbindliche Vorgaben zu E&E-Produkten, Prozessen oder Fachgebieten fehlen.",
+        "bezug": null,
+        "unsicher": false
+      },
+      "sdg": {
+        "relevante_inhalte": [],
+        "ziele": [],
+        "kompetenzfelder": [],
+        "begruendung": "Das Thema richtet sich nach der individuellen Bachelorarbeit; verbindliche SDG-bezogene Gegenstände oder Bewertungskriterien fehlen.",
+        "bezug": null,
+        "unsicher": false,
+        "anknuepfung": {
+          "andock_inhalte": [],
+          "andock_qualifikationsziele": [],
+          "eingriffstiefe": null,
+          "vorschlag": null,
+          "ziele": [],
+          "kompetenzfelder": [],
+          "fachuebergreifend": false
+        }
+      },
+      "inhalt_id": "m_579767371432",
+      "verwendungen": [
+        "cid_90101_his_99101",
+        "cid_90102_his_99102"
+      ],
+      "variante": null
+    }
+  ],
+  "modules_not_found": [],
+  "processed_modules": [
+    "Mathematik 1",
+    "Grundlagen der Elektrotechnik 1",
+    "Physik",
+    "Grundlagen der Programmierung",
+    "Werkstoffe der Elektrotechnik",
+    "Nachhaltige Entwicklung und Kreislaufwirtschaft",
+    "Mathematik 2",
+    "Grundlagen der Elektrotechnik 2",
+    "Digitaltechnik",
+    "Elektronische Bauelemente",
+    "Wissenschaftliches Arbeiten und Präsentieren",
+    "Messtechnik",
+    "Analoge Schaltungstechnik",
+    "Ökobilanzierung elektronischer Produkte",
+    "Regelungstechnik",
+    "Leistungselektronik",
+    "Ecodesign und Design for Circularity",
+    "Produktrecht und digitaler Produktpass",
+    "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+    "Recycling und Urban Mining von Elektroaltgeräten",
+    "Instandhaltung, Reparatur und Refurbishment elektronischer Geräte",
+    "Leiterplattenentwurf",
+    "Projekt Circular Electronics",
+    "Praxisphase",
+    "Bachelorarbeit",
+    "Kolloquium"
+  ],
+  "modulindex": {
+    "dedup": true,
+    "norm_version": 1,
+    "dokument_quelle": null
+  }
+}

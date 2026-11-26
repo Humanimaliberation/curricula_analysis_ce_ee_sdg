@@ -1,0 +1,408 @@
+[
+    {
+        "modul_id": "m_8fd19e9db0e4",
+        "modulbezeichnung": "Messtechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln elektrische Messverfahren und Messunsicherheit, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Messung von Strom, Spannung, Widerstand, Leistung und Impedanz",
+                "Messbrücken und Messverstärker",
+                "Digitale Messtechnik: Abtastung, Analog-Digital-Umsetzung, Quantisierung",
+                "Messverfahren und Messgeräte für elektrische Größen auswählen"
+            ],
+            "fachgebiete": [
+                8
+            ],
+            "begruendung": "Elektrische Messtechnik ist eigener Lerngegenstand in Inhalten und Zielen und prägt das Modul fachlich.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_d5090bd18c5a",
+        "modulbezeichnung": "Analoge Schaltungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln analoge Schaltungen und deren Eigenschaften, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Transistorverstärker: Grundschaltungen, Kleinsignalersatzschaltbild, Frequenzgang",
+                "Differenzverstärker und Stromspiegel",
+                "Aktive Filter und Oszillatoren",
+                "Verstärker-, Filter- und Versorgungsschaltungen dimensionieren"
+            ],
+            "fachgebiete": [
+                3
+            ],
+            "begruendung": "Analoge elektronische Schaltungen sind eigener Lerngegenstand in Inhalten und Zielen und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_fa9494573b8a",
+        "modulbezeichnung": "Mikrocontrollertechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Stromsparmodi und Energiebedarf batteriebetriebener Systeme",
+                "Sie setzen Stromsparmodi gezielt ein"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energiebedarf und Stromsparmodi sind in Inhalten und Zielen verankert; sie ergänzen den Kern der Mikrocontrollertechnik.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Projekt: Entwicklung einer Mess- und Steueranwendung auf einem Evaluationsboard"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie realisieren ereignisgesteuerte Anwendungen"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Ergänzen Sie das Projekt um den Vergleich und die Optimierung des Energiebedarfs der Anwendung; gewichten Sie dafür bestehende Projektaspekte um. Erweitern Sie das Ziel, ereignisgesteuerte Anwendungen zu realisieren, um die Bewertung ihres Energiebedarfs – ein fachtypisches Kriterium eingebetteter Systeme.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau von Mikrocontrollern am Beispiel einer ARM-Cortex-M-Architektur",
+                "Peripherie: GPIO, Timer, PWM, ADC, UART, SPI, I²C",
+                "Hardwarenahe Programmierung in C, Registerzugriffe und Treiberbibliotheken",
+                "Mikrocontroller hardwarenah programmieren und Peripheriekomponenten anbinden"
+            ],
+            "fachgebiete": [
+                12
+            ],
+            "begruendung": "Mikrocontroller und hardwarenahe Programmierung sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_a5a52a0e0fbe",
+        "modulbezeichnung": "Signale und Systeme",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Signale, Systeme und digitale Filter, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Klassifikation von Signalen und Systemen, Elementarsignale",
+                "Fourier-Reihe und Fourier-Transformation, Spektren",
+                "digitale Filter (FIR, IIR)",
+                "Sie entwerfen einfache digitale Filter"
+            ],
+            "fachgebiete": [
+                7
+            ],
+            "begruendung": "Signalverarbeitung und digitale Filter sind in Inhalten und Zielen verankert und bestimmen den fachlichen Kern.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_105049b13f55",
+        "modulbezeichnung": "Regelungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Modellbildung, Stabilität und Reglerentwurf, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Steuerung und Regelung, Wirkungsplan",
+                "Modellbildung linearer zeitinvarianter Systeme, Linearisierung",
+                "Standardregler (P, PI, PID), Reglerentwurf und Einstellregeln",
+                "Sie entwerfen und parametrieren Standardregler"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Regelungssysteme und Reglerentwurf sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_4b064dc50e6a",
+        "modulbezeichnung": "Leistungselektronik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung",
+                "berechnen Verluste und Wirkungsgrad"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Wirkungsgradoptimierung und Verlustberechnung sind in Inhalten und Zielen verankert, aber nicht der alleinige Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Verlustmechanismen, Wirkungsgradoptimierung und Entwärmung"
+                ],
+                "andock_qualifikationsziele": [
+                    "Sie wählen Leistungshalbleiter anwendungsgerecht aus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Gewichten Sie die Wirkungsgradoptimierung anhand typischer Betriebs- und Teillastpunkte stärker und ergänzen Sie die Halbleiterauswahl um den Energiebedarf im Betrieb. Erweitern Sie das Auswahlziel um dieses Kriterium; Verluste und Wirkungsgrad sind fachtypische Auslegungskriterien der Leistungselektronik.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Leistungshalbleiter: Dioden, MOSFET, IGBT, Bauelemente aus SiC und GaN",
+                "Netzgeführte Gleichrichter",
+                "Gleichstromsteller: Tiefsetz-, Hochsetz- und Sperrwandler",
+                "Wechselrichter und Pulsweitenmodulation",
+                "Leistungshalbleiter anwendungsgerecht auswählen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Leistungshalbleiter und Stromrichterschaltungen sind in Inhalten und Zielen verankert und prägen den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_0bfff9b3e6e1",
+        "modulbezeichnung": "Elektrische Antriebe",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [
+                "Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie",
+                "hinsichtlich Dynamik, Kosten und Energiebedarf"
+            ],
+            "r_strategien": [
+                10
+            ],
+            "handlungsfelder": [
+                2
+            ],
+            "begruendung": "Energieeffizienz, Teillastbetrieb und Rückspeisung sind in Inhalten und Zielen verankert; sie ergänzen den Modulschwerpunkt.",
+            "bezug": 3,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [
+                    "Energieeffizienz von Antrieben: Wirkungsgradklassen, Teillastbetrieb, Rückspeisung von Bremsenergie"
+                ],
+                "andock_qualifikationsziele": [
+                    "legen Antriebssysteme einschließlich Umrichter anforderungsgerecht aus"
+                ],
+                "eingriffstiefe": 3,
+                "vorschlag": "Gewichten Sie die Auslegung nach dem Energiebedarf im typischen Teillastbetrieb und der Rückspeisung von Bremsenergie stärker. Erweitern Sie das Auslegungsziel um diese Effizienzkriterien; Energiebedarf und Wirkungsgrad gehören fachlich zur Auslegung elektrischer Antriebe.",
+                "r_strategien": [
+                    10
+                ],
+                "handlungsfelder": [
+                    2
+                ],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Gleichstrommaschine: Aufbau, Betriebsverhalten, Drehzahlstellung",
+                "Drehfeldmaschinen: Asynchronmaschine und permanenterregte Synchronmaschine",
+                "Frequenzumrichter und Grundlagen der feldorientierten Regelung",
+                "Auswahl und Auslegung von Antriebssystemen"
+            ],
+            "fachgebiete": [
+                4
+            ],
+            "begruendung": "Elektrische Maschinen und Antriebssysteme sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7dacb5bd0866",
+        "modulbezeichnung": "Automatisierungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Automatisierungssysteme und funktionale Sicherheit, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Speicherprogrammierbare Steuerungen nach IEC 61131-3",
+                "Industrielle Kommunikation: Feldbusse, Industrial Ethernet, OPC UA",
+                "Bedienen und Beobachten, Prozessvisualisierung",
+                "Steuerungen für automatisierte Anlagen entwerfen und programmieren"
+            ],
+            "fachgebiete": [
+                6
+            ],
+            "begruendung": "Steuerungen und Automatisierungssysteme sind in Inhalten und Zielen verankert und prägen das Modul.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_f2bfad302f9d",
+        "modulbezeichnung": "Elektronikfertigung und Aufbau- und Verbindungstechnik",
+        "bewertbarkeit": "vollstaendig",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Inhalte und Ziele behandeln Elektronikfertigung und bleifreie Lote, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Prozesskette der Baugruppenfertigung vom Layout bis zur Prüfung",
+                "Leiterplattentechnologie: Basismaterialien, Mehrlagen- und HDI-Leiterplatten",
+                "SMD- und THT-Bestückung",
+                "Lötverfahren: Reflow-, Wellen- und Selektivlöten",
+                "Prozessschritte der Elektronikfertigung beschreiben"
+            ],
+            "fachgebiete": [
+                11
+            ],
+            "begruendung": "Elektronikfertigung und Baugruppenprüfung sind in Inhalten und Zielen verankert und bilden den Modulschwerpunkt.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    },
+    {
+        "modul_id": "m_7c759585c3bf",
+        "modulbezeichnung": "Energieversorgungsnetze",
+        "bewertbarkeit": "eingeschraenkt",
+        "ce": {
+            "relevante_inhalte": [],
+            "r_strategien": [],
+            "handlungsfelder": [],
+            "begruendung": "Die knappen Angaben behandeln elektrische Energieversorgungsnetze, aber keine CE-Strategie.",
+            "bezug": 0,
+            "unsicher": false,
+            "anknuepfung": {
+                "andock_inhalte": [],
+                "andock_qualifikationsziele": [],
+                "eingriffstiefe": null,
+                "vorschlag": null,
+                "r_strategien": [],
+                "handlungsfelder": [],
+                "fachuebergreifend": false
+            }
+        },
+        "ee_industrie": {
+            "relevante_inhalte": [
+                "Aufbau und Betrieb elektrischer Energieversorgungsnetze",
+                "Netzberechnung",
+                "Die Studierenden kennen die Grundlagen elektrischer Netze"
+            ],
+            "fachgebiete": [
+                5
+            ],
+            "begruendung": "Elektrische Netze sind in Inhalten und Zielen benannt; die knappe Beschreibung begrenzt die inhaltliche Beurteilbarkeit.",
+            "bezug": 4,
+            "unsicher": false
+        }
+    }
+]
