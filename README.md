@@ -3,12 +3,12 @@
 Wertet Modulhandbücher in JSON Format mittels LLM (OpenAI-API kompatibel) aus und erstellt daraus angereicherte Module sowie Dashboards.
 
 Bewertet wird mithilfe zweier Prompts (optional erweiterbar):
-  1. **CE** (Circular Economy) + **E&E-Industrie**
-  2. **SDG** (Sustainable Development Goals der UN)
+
+1. **CE** (Circular Economy) + **E&E-Industrie**
+2. **SDG** (Sustainable Development Goals der UN)
 
 Für jeden der drei Bereiche werden Ist-Zustände der Module erfasst und bewertet.
 Für CE und SDG werden zudem Anknüpfungspunkte zu den jeweiligen Themenbereichen erfasst.
-
 
 # Workflow
 
@@ -56,25 +56,25 @@ Einheitliche Konvention über alle Skripte in `scripts/` hinweg:
 - `-o`/`--output`: Zielverzeichnis. Bei den Schritt-Skripten (01-04) immer Pflichtangabe (kein stiller Default), weil die Ausgabe immer zu einem bestimmten Lauf gehört; nur die beiden Skripte, die den langlebigen Bestand in `modules/` pflegen (00_xml2json, 00_auswahl), haben sinnvolle Standardpfade.
 - Debug-/Zwischendateien (rohe LLM-Antwort, wieder zusammengefügte Chunks vor der Anreicherung) werden nur auf Wunsch gespeichert (`--save-raw`, `--keep-merged-chunks`) und ihr Pfad wird automatisch aus `--output` abgeleitet (z.B. `<output>/_raw/`), statt eine eigene, mitzupflegende Ordnerangabe zu verlangen.
 
-| Skript                                   | Input                                                                         | Output                                         | Beschreibung                                                                                                                                                                    |
-|------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `run.py` (Wrapper für die anderen Skripte) | `modules/selection/` (Default); oder `modules/json` + `modules/studiengaenge.db`| `output/run_<run-tag>/`; optional `modules/selection/` | Führt alle Skripte der Pipeline aus (Default 01 bis 04) | 
-| `scripts/00_auswahl_modulhandbuecher.py` | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                           | Je Studiengang ein aktuelles Modulhandbuch auswählen, Metadaten aus der Datenbank ergänzen und unter kurzem Namen speichern (`cid_<cid>_his_<his-id>.json` bzw. `cid_<cid>_doc_<his-id \| d<n>>.json`) |
-| `scripts/01_preprocess.py`               | `modules/selection/` (Default)                                                | `output/run_<run-tag>/01_chunks/`                  | Module in Chunks à 10 aufteilen; ans LLM gehen nur `modul_id`, `modulbezeichnung`, `inhalte`, `qualifikationsziele` (Whitelist); `--dedup`: jedes inhaltsgleiche Modul nur einmal |
-| `scripts/02_process.py`                  | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                            |
-| `scripts/02_batch.py`                    | `output/run_<run-tag>/01_chunks/`                                                 | `output/run_<run-tag>/02_llm/<prompt-tag>/` | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                        |
-| `scripts/03_postprocess.py`              | `modules/selection/` (Default) + beliebig viele `02_llm/<prompt-tag>/` | `output/run_<run-tag>/03_modules_rated/` | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe |
-| `scripts/04_dashboard.py`                | `output/run_<run-tag>/03_modules_rated/`                                | `output/run_<run-tag>/04_dashboard/`               | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                          |
+| Skript                                     | Input                                                                            | Output                                                 | Beschreibung                                                                                                                                                                                            |
+|--------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `run.py` (Wrapper für die anderen Skripte) | `modules/selection/` (Default); oder `modules/json` + `modules/studiengaenge.db` | `output/run_<run-tag>/`; optional `modules/selection/` | Führt alle Skripte der Pipeline aus (Default 01 bis 04)                                                                                                                                                 |
+| `scripts/00_auswahl_modulhandbuecher.py`   | `modules/json/` + `modules/studiengaenge.db`                                     | `modules/selection/`                                   | Je Studiengang ein aktuelles Modulhandbuch auswählen, Metadaten aus der Datenbank ergänzen und unter kurzem Namen speichern (`cid_<cid>_his_<his-id>.json` bzw. `cid_<cid>_doc_<his-id \\| d<n>>.json`) |
+| `scripts/01_preprocess.py`                 | `modules/selection/` (Default)                                                   | `output/run_<run-tag>/01_chunks/`                      | Module in Chunks à 10 aufteilen; ans LLM gehen nur `modul_id`, `modulbezeichnung`, `inhalte`, `qualifikationsziele` (Whitelist); `--dedup`: jedes inhaltsgleiche Modul nur einmal                       |
+| `scripts/02_process.py`                    | `output/run_<run-tag>/01_chunks/`                                                | `output/run_<run-tag>/02_llm/<prompt-tag>/`            | Je Chunk ein API-Call ans LLM mit einem Prompt; ein Aufruf pro Prompt (z.B. CE, SDG)                                                                                                                    |
+| `scripts/02_batch.py`                      | `output/run_<run-tag>/01_chunks/`                                                | `output/run_<run-tag>/02_llm/<prompt-tag>/`            | Wie 02_process.py, aber über die Batch API: `submit` → (bis 24 h, Rechner darf aus sein) → `status` / `collect`; identische Prompts und Ergebnisdateien                                                 |
+| `scripts/03_postprocess.py`                | `modules/selection/` (Default) + beliebig viele `02_llm/<prompt-tag>/`           | `output/run_<run-tag>/03_modules_rated/`               | Chunks zusammenführen, entfernte Metadaten wieder anreichern, je Modulhandbuch als JSON + CSV exportieren; mehrere Prompt-Läufe in einem Aufruf statt verketteter Einzelaufrufe                         |
+| `scripts/04_dashboard.py`                  | `output/run_<run-tag>/03_modules_rated/`                                         | `output/run_<run-tag>/04_dashboard/`                   | Statistische Auswertungen, interaktives HTML-Dashboard                                                                                                                                                  |
 
 **Dateinamen** (die Ordnernamen zeigen den Verarbeitungsstand, nicht die Dateinamen):
 
-| Schritt | Beispiel |
-|---|---|
-| 0 Auswahl | `modules/selection/cid_256_doc_d01.json`, `modules/selection/cid_835_his_8016.json` |
-| 1 Chunks | `01_chunks/cid_256_doc_d01_c01of11.json` (nicht gefundene Module: `01_chunks/nf/cid_256_doc_d01_nf.json`); mit `--dedup`: `01_chunks/u_c001of211.json` |
-| 2 LLM | `02_llm/ce_v0_9/cid_256_doc_d01_c01of11.json`, roh: `02_llm/ce_v0_9/_raw/<gleicher Name>`; mit `--dedup`: `02_llm/<tag>/u_c001of211.json` |
-| 3 bewertet | `03_modules_rated/cid_256_doc_d01.json` + `.csv`, optional `_merged_chunks/ce_v0_9/cid_256_doc_d01.json`; Modulindex `03_modules_rated/_modulindex/` |
-| 4 Dashboard | `04_dashboard/dashboard.html` |
+| Schritt     | Beispiel                                                                                                                                               |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 0 Auswahl   | `modules/selection/cid_256_doc_d01.json`, `modules/selection/cid_835_his_8016.json`                                                                    |
+| 1 Chunks    | `01_chunks/cid_256_doc_d01_c01of11.json` (nicht gefundene Module: `01_chunks/nf/cid_256_doc_d01_nf.json`); mit `--dedup`: `01_chunks/u_c001of211.json` |
+| 2 LLM       | `02_llm/ce_v0_9/cid_256_doc_d01_c01of11.json`, roh: `02_llm/ce_v0_9/_raw/<gleicher Name>`; mit `--dedup`: `02_llm/<tag>/u_c001of211.json`              |
+| 3 bewertet  | `03_modules_rated/cid_256_doc_d01.json` + `.csv`, optional `_merged_chunks/ce_v0_9/cid_256_doc_d01.json`; Modulindex `03_modules_rated/_modulindex/`   |
+| 4 Dashboard | `04_dashboard/dashboard.html`                                                                                                                          |
 
 Prompt-Tag und Modell stehen nicht im Dateinamen: je Prompt ein eigener Ordner unter `02_llm/`, für ein anderes Modell
 ein neuer `--run-tag`. Welche Prompts und Modelle in einen Ordner geschrieben haben, protokolliert
@@ -111,26 +111,13 @@ haben deshalb dieselbe Bewertung und tragen dieselbe Kennung `inhalt_id` (`m_` +
 `scripts/_modulindex.py`). Eine Verwendung ist ein Modul in einem Modulhandbuch; Studiengang, Semester,
 Pflicht/Wahlpflicht, Modulgruppe und Personen gehören zur Verwendung, nicht zur Bewertung.
 
-- `python run.py --dedup ...` (neuer `--run-tag`): Schritt 1 schreibt jede zu bewertende Einheit einmal
-  (`01_chunks/u_c<n>of<N>.json`), geteilte Modulhandbücher (gleiche `mhb_id`, z.B. `doc_d05` für CID 896, 1420,
-  1427) werden nur einmal ausgewertet (alphanumerisch erste Datei, „Dokument-Alias“), Module ohne Inhalte und
-  Qualifikationsziele nicht gesendet. Schritt 3 verteilt die Ergebnisse auf alle Verwendungen; die Ausgabe je
-  Modulhandbuch bleibt im bisherigen Format.
-- Auswahl 19.11.2026: 4.397 Verwendungen → 2.230 Einheiten, davon 2.107 zu bewerten (−49 % der Einheiten,
-  −53 % der Zeichen); 211 statt 470 Chunks je Prompt.
-- Jedes Modul in `03_modules_rated/` trägt `inhalt_id`, `verwendungen` (alle Modulhandbücher mit demselben
-  Inhalt) und ggf. `variante` (ähnliche, nicht gleiche Fassungen: gleiche HIS-Modulnummer oder gleicher Titel
-  mit ähnlichem Text; nur Anzeige, nie Übertragung einer Bewertung). Die kanonische Zuordnung steht in
-  `_modulindex/verwendungen.csv` (eine Zeile je Modul und Modulhandbuch).
-- `modul_id` (= `inhalt_id`) geht in beiden Modi ans LLM und kommt zurück (Prompts ab v0.10.2 bzw. v0.9.1);
-  02 ordnet die Antwort darüber zu und fällt nur bei fehlender Kennung auf die Position zurück.
-- Dashboard: Mehrere oder alle Studiengänge zählen standardmäßig je Modul (umschaltbar auf je Verwendung);
-  Spalte und Schlagwort „Reichweite“ (Zahl der Studiengänge); im Modulblatt „Verwendet in …“ und „Ähnliche
-  Fassungen“. Gleiche Inhalte mit verschiedener Bewertung (Läufe ohne `--dedup`) sind gekennzeichnet.
+- `python run.py --dedup ...` (neuer `--run-tag`): Schritt 1 schreibt jede zu bewertende Einheit einmal (`01_chunks/u_c<n>of<N>.json`), geteilte Modulhandbücher (gleiche `mhb_id`, z.B. `doc_d05` für CID 896, 1420, 1427) werden nur einmal ausgewertet (alphanumerisch erste Datei, „Dokument-Alias“), Module ohne Inhalte und Qualifikationsziele nicht gesendet. Schritt 3 verteilt die Ergebnisse auf alle Verwendungen; die Ausgabe je Modulhandbuch bleibt im bisherigen Format.
+- Auswahl 19.11.2026: 4.397 Verwendungen → 2.230 Einheiten, davon 2.107 zu bewerten (−49 % der Einheiten, −53 % der Zeichen); 211 statt 470 Chunks je Prompt.
+- Jedes Modul in `03_modules_rated/` trägt `inhalt_id`, `verwendungen` (alle Modulhandbücher mit demselben Inhalt) und ggf. `variante` (ähnliche, nicht gleiche Fassungen: gleiche HIS-Modulnummer oder gleicher Titel mit ähnlichem Text; nur Anzeige, nie Übertragung einer Bewertung). Die kanonische Zuordnung steht in `_modulindex/verwendungen.csv` (eine Zeile je Modul und Modulhandbuch).
+- `modul_id` (= `inhalt_id`) geht in beiden Modi ans LLM und kommt zurück (Prompts ab v0.10.2 bzw. v0.9.1); 02 ordnet die Antwort darüber zu und fällt nur bei fehlender Kennung auf die Position zurück.
+- Dashboard: Mehrere oder alle Studiengänge zählen standardmäßig je Modul (umschaltbar auf je Verwendung); Spalte und Schlagwort „Reichweite“ (Zahl der Studiengänge); im Modulblatt „Verwendet in …“ und „Ähnliche Fassungen“. Gleiche Inhalte mit verschiedener Bewertung (Läufe ohne `--dedup`) sind gekennzeichnet.
 - Voraussetzung: Kein Prompt zieht den Studiengang heran (Begleitdokument, Abschnitt 10.2).
-- `python scripts/_modulindex.py` zeigt die Kennzahlen für eine Auswahl, `python scripts/_reliabilitaet.py -i
-  output/run_<tag>/03_modules_rated` wertet die Mehrfachbewertungen eines Laufs ohne `--dedup` aus
-  (Krippendorffs Alpha u.a.), `--gegen <Lauf B>` vergleicht zwei Läufe.
+- `python scripts/_modulindex.py` zeigt die Kennzahlen für eine Auswahl, `python scripts/_reliabilitaet.py -i output/run_<tag>/03_modules_rated` wertet die Mehrfachbewertungen eines Laufs ohne `--dedup` aus (Krippendorffs Alpha u.a.), `--gegen <Lauf B>` vergleicht zwei Läufe.
 
 **Batch-Modus (OpenAI Batch API,** `scripts/02_batch.py`**)**:
 
@@ -159,58 +146,82 @@ Prompt-Version. Chunks ohne Ergebnis lassen sich mit `submit` erneut einreichen 
 `02_process.py` nachholen (gleiche `-o/--tag/--model`); Chunks in noch offenen Batches überspringen
 beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Admins fragen).
 
-**Studiengangswahl im Dashboard (Mehrfachauswahl)**:
+## Dashboard Funktionen
 
-- Ein Klick auf einen Studiengang wählt nur diesen (wie bisher). Das Kästchen davor oder Strg+Klick
-  (Mac: ⌘+Klick) nimmt ihn zur Auswahl hinzu oder heraus; Tastatur: Enter bzw. Strg+Enter.
-- Die erste Zeile wählt alle Studiengänge bzw. bei einer Suche alle Treffer; ihr Kästchen nimmt alle
-  (Treffer) hinzu oder heraus. Die Suche findet Name, Standort, CID (`1031`, `cid 1031`) und, als ganzes
-  Wort, das Fachbereichskürzel (`E&I`, `TBW`, ...). So lässt sich z. B. ein ganzer Fachbereich als
-  Grundgesamtheit wählen.
-- Neben jedem Studiengang stehen Fachbereichskürzel und CID (`Elektrotechnik B.Eng.  E&I · CID 1031`).
-  Gleichnamige Studiengänge heißen überall im Dashboard `<Name> (<Kürzel>, CID <n>)`. Die Kürzel stehen
-  einheitlich in `FACHBEREICH_KUERZEL` (`scripts/04_dashboard.py`); fehlt eines, warnt die Konsole.
-- Bei mehreren Studiengängen zählt standardmäßig jedes Modul einmal, Pflicht/Semester/ECTS beziehen
-  sich dann auf die gewählten Studiengänge; umschaltbar auf „je Verwendung“. Ein einzelner Studiengang
-  zeigt wie bisher alle seine Verwendungen.
-- Die Auswahl steht in der Adresse, mehrere Studiengänge als wiederholtes `sg`:
-  `dashboard.html#ansicht=module&sg=cid_1029&sg=cid_1031` (außerdem `sg=alle`, `sg=keine`); ältere Links
-  mit einem `sg` gelten weiter. Der Studiengangsvergleich zeigt unverändert alle Studiengänge.
+Ein Demo-Dashboard ist unter [Demo-Dashboard](dashboard.html) erreichbar.
+
+Defaultmäßig gibt es drei Tabs im Dashboard: „Module“ (Status Quo), "Anknüpfung" (Potenzial) und "Studiengänge vergleichen".
+
+### Themenbereiche, Visualisierung und darstellbare Größen
+
+Je nachdem, ob beide Prompts aus `prompts/prompt_ce_v0_10_2.md` und `prompts/prompt_sdg_v0_10_2.md` verwendet wurden, lässt sich zwischen den Themenbereichen "CE & E&E-Industrie" und "SDG" wechseln. Wurde nur eine der beiden Prompts verwendet, erscheint nur der entsprechende Themenbereich.
+
+Kern der Visualisierung in allen Ansichten ist ein 2D Graph (Bubble-Graph oder Punktwolke) und eine tabellarische Liste der Module oder Studiengänge. Die darzustellenden Größen entlang der Achsen im 2D Graph können einzeln ausgewählt werden. Im Template ist _hardcoded_ eine eingeschränkte Auswahl der verfügbaren Achsauswahlen getroffen, um sinnvolle Standardansichten mit funktionierendem Layout zu definieren.
+
+Bei den darstellbaren Größen handelt es sich um verschiedene Metriken, welche über die beiden Prompts `prompts/prompt_ce_v0_10_2.md` und `prompts/prompt_sdg_v0_10_2.md` definiert sind. Darunter fallen zum Beispiel:
+- **CE**: Bezug, Handlungsfelder, R-Strategien; Anknüpfung (Ziel-Bezug, Eingriffstiefe, Ziel-Handlungsfelder, Ziel-R-Strategien)
+- **E&E-Industrie**: Bezug, Elektrotechnik-Fachgebiete
+- **SDG**: Bezug, SDGs, SDG-Kompetenzfelder; Anknüpfung (Ziel-Bezug, Eingriffstiefe, Ziel-SDGs, Ziel-SDG-Kompetenzfelder)
+
+### Filterung und Auswahl
+
+Im Tab "Module" und im Tab "Anknüpfung" lassen sich Module von ausgewählten Studiengängen filtern und anzeigen (Mehrfachauswahl möglich).
+
+Das Dashboard ermöglicht zahlreiche interaktive Filter-, Auswahl- und Sortiermöglichkeiten.
+
+**Einige Features:**
+- Filterung anhand von Studiengängen
+- Filterung von Modulen mit fuzzy search (Text Suchfeld) für tabellarische Liste, berücksichtigt alle Moduldaten (z.B. Modulbezeichnung, -inhalte, -qualifikationsziele, Feldinhalte aus der LLM-Bewertung, usw.)
+- Große 2D Bubble-Graph Achsenauswahl
+- Filterung nach Zellen, Zeilen oder Spalten im 2D Bubble Graph (Mehrfachauswahl möglich, s. "Key Shortcuts")
+- Filterung nach Schlagworten (Mehrfachauswahl möglich) wie Fachbereiche, Reichweite (Vorkommen in _n_ Studiengängen) CE-Handlungsfelder, R-Strategien, SDGs, ... mit UND-Verknüpfung zwischen Schlagwortkategorien und ODER-Verknüpfung innerhalb einer Schlagwortkategorie. (Wie typische Filter in Onlineshops.)
+- Modulauswahl für Detailansicht und Highlighting im Bubblegraph (auch bei wechselnder Achsenauswahl)
+- Modulvergleich in der Detailansicht (ein Modul wird "angeheftet", ein zweites zum Vergleich ausgewählt)
 
 **Varianten im Dashboard (Umschalter „Varianten: getrennt | zusammen“)**:
 
-- Varianten sind ähnliche, nicht gleiche Fassungen eines Moduls in verschiedenen Modulhandbüchern (gleiche
-  HIS-Modulnummer oder gleicher Titel mit ähnlichem Text; Feld `variante` aus Schritt 3). Sie sind getrennt
-  bewertet. Keine Änderung an den Schritten 1–3 nötig.
+- Varianten sind ähnliche, nicht gleiche Fassungen eines Moduls in verschiedenen Modulhandbüchern (gleiche HIS-Modulnummer oder gleicher Titel mit ähnlichem Text; Feld `variante` aus Schritt 3). Sie sind getrennt bewertet. Keine Änderung an den Schritten 1–3 nötig.
 - „getrennt“ (Standard): jede Fassung ist ein eigenes Modul, im Modulblatt unter „Ähnliche Fassungen“.
-- „zusammen“: unter „je Modul“ zählt jede Variantengruppe als ein Modul. Text und Bewertung stammen von der
-  häufigsten Fassung in den gewählten Studiengängen (Zahl der Verwendungen); bei Gleichstand alphanumerisch
-  nach Modulname, dann nach dem ersten Studiengang der Fassung, zuletzt nach `inhalt_id`. Reichweite und
-  „Verwendet in …“ umfassen alle Fassungen; abweichende Fassungen sind dort mit `*` und ihrer eigenen Stufe
-  gekennzeichnet. „je Verwendung“ und die Ansicht eines einzelnen Studiengangs behalten die Bewertung jeder
-  Verwendung.
-- Startzustand: `04_dashboard.py --varianten-zusammen` bzw. `run.py --dashboard-merge-variants`; in der
-  Adresse `&varianten=zusammen|getrennt` (nur wenn vom Startzustand abweichend). Die Konsole nennt die Zahl
-  der Gruppen (Auswahl 19.11.2026 mit `--dedup`: 149 Gruppen mit 337 Einheiten, 2.042 statt 2.230 Module).
+- „zusammen“: unter „je Modul“ zählt jede Variantengruppe als ein Modul. Text und Bewertung stammen von der häufigsten Fassung in den gewählten Studiengängen (Zahl der Verwendungen); bei Gleichstand alphanumerisch nach Modulname, dann nach dem ersten Studiengang der Fassung, zuletzt nach `inhalt_id`. Reichweite und „Verwendet in …“ umfassen alle Fassungen; abweichende Fassungen sind dort mit `*` und ihrer eigenen Stufe gekennzeichnet. „je Verwendung“ und die Ansicht eines einzelnen Studiengangs behalten die Bewertung jeder Verwendung.
+- Startzustand: `04_dashboard.py --varianten-zusammen` bzw. `run.py --dashboard-merge-variants`; in der Adresse `&varianten=zusammen|getrennt` (nur wenn vom Startzustand abweichend). Die Konsole nennt die Zahl der Gruppen (Auswahl 19.11.2026 mit `--dedup`: 149 Gruppen mit 337 Einheiten, 2.042 statt 2.230 Module).
 
-**Zwei Module vergleichen (Desktop, ab 1.200 px Fensterbreite)**:
+**Key Shortcuts**
 
-- Knopf „Anheften“ im Modulblatt oder Umschalt+Klick (Mac: ⇧+Klick) auf ein Modul in Raster, Liste,
-  Arbeitsliste oder „Verwendet in …“: Das Modul kommt in ein zweites Modulblatt links neben dem ersten.
-  Normale Klicks wechseln weiterhin nur das rechte Modulblatt; höchstens zwei Module zugleich.
-  Strg/⌘+Klick bleibt im Raster der Mehrfachauswahl von Zellen vorbehalten.
-- Das angeheftete Modulblatt bleibt beim Wechsel von Studiengang, Ansicht, Filtern oder Varianten stehen,
-  z. B. um dasselbe Modul in zwei Studiengängen zu vergleichen. „Nach links“ rückt es an den linken
-  Bildschirmrand, damit die Liste in der Mitte frei bleibt; „Daneben“ holt es zurück.
-- Abschnitte (CE, E&E, SDG) klappen in beiden Modulblättern gemeinsam auf und zu. Sind beide offen, werden
-  sie schmaler, sodass links mindestens 360 px des Dashboards frei bleiben. Raster und Liste markieren das
-  angeheftete Modul (gepunkteter Ring bzw. Randlinie). Escape schließt zuerst das Modulblatt mit dem Fokus.
+- `Strg`/`⌘` + Klick: Mehrfachauswahl von Zellen im Raster.
+- `Umschalt` + Klick (Mac: ⇧ + Klick): Modul anheften für den Vergleich.
+- `Escape`: Schließt zuerst das Modulblatt mit dem Fokus.
 
-# Sonstiges
+### Dashboard URL Parameter
+Die URL des Dashboards kann genutzt werden, um bestimmte Ansichten und Filter direkt aufzurufen. Parameter in der URL werden nach dem `#`-Zeichen angegeben, z. B. `dashboard.html#ansicht=module&sg=cid_1029&sg=cid_1031`.
+
+Mögliche Parameter sind unter anderem:
+- `ansicht`: Welche Ansicht angezeigt werden soll (`module`, `anknuepfung`, `vergleich`).
+- `sg`: Ausgewählte Studiengänge (CID oder `alle`/`keine`), mehrfach möglich.
+- `varianten`: Darstellung der Varianten (`getrennt` oder `zusammen`).
+
+Die Einstellung der Achsen im Graph und Filter nach einzelnen Modulen wie `CE 3, SDG 2` sind derzeit noch nicht via URL möglich.
+
+
+# Datenquelle
+
+Die aufbereiteten Modulhandbücher der Fachhochschule Südwestfalen in JSON-Format in `modules/json/` wurden dankenswerterweise von @KapyGenius und @cgawron bereitgestellt, inklusive der Datenbank `modules/studiengaenge.db`, welche für die Vorauswahl der Modulhandbücher in Schritt 0 genutzt werden.
+Die Modulhandbücher entstammen einer Pipeline bei der die Website der Fachhochschule für Modulhandbücher in PDF-Format und für Einträge im HISinOne System für Modulhandbücher abge"crawl"t wurden.
+
+Die Vollständigkeit und Korrektheit der Daten - weder der Eingangs-, noch der Ausgangsdaten - wird gewährleistet.
+
+Die Anwendung in diesem Repository ist rein experimentell.
+
+# Lizenz
+
+Dieses Repository ist unter der Lizenz _Creative Commons Licence Zero 1.0_ (CC0) veröffentlicht. 
+
+**Eingeschlossen** bei dieser Lizenz sind sämtliche Skripte, Templates und Dokumentationen z.B. in Form der `README.md`.
+
+**Ausgenommen** von dieser Lizenz sind alle von extern eingebundene Daten in `modules/` (wie Modulhandbücher und eine Studiengangsdatenbank), sowie die sämtliche daraus erzeugten Ausgabedateien (z.B. LLM-Bewertungen der Modulhandbücher und Dashboards) in `output/`.
 
 ##########
 
-## Logs
+# Run Logs
 
 ###### 
 
@@ -247,17 +258,15 @@ sdg.kompetenzfelder          1933   3866     90%      –      –      –     
 gleich: Anteil der Einheiten mit überall gleichem Wert; MAD: mittlere absolute Abweichung je Paar;
 ≥2: Anteil der Paare mit mindestens 2 Stufen Abstand; α: Krippendorffs Alpha (Bewertbarkeit: nominal);
 Jacc.: mittlerer Jaccard-Index je Paar (Codelisten).
-
 ```
 
 **Note:** (manuelle Stichprobe)
 
-Erneuerbare Energien führen zu keiner CE Bewertung, trotz Einsparung fossiler Energieträger, wenn nicht explizit eine R-Strategie oder die Vermeidung fossiler Energieträger oder so etwas formuliert werden. 
+Erneuerbare Energien führen zu keiner CE Bewertung, trotz Einsparung fossiler Energieträger, wenn nicht explizit eine R-Strategie oder die Vermeidung fossiler Energieträger oder so etwas formuliert werden.
 
 Bsp.:  "Vertiefung regenerativer Energien" (E&I, Elektrotechnik M. Eng., Verbundstudium) hat CE 0, E&E 4, SDG 5 als Bewertung erhalten. (Begründung: Regenerative Energien allein behandeln für sich keine R-Strategie.)
 
-Manche CE-Anknüpfvorschlage 0 -> 3 wirken immernoch etwas konstruiert. 
-
+Manche CE-Anknüpfvorschlage 0 -> 3 wirken immernoch etwas konstruiert.
 
 ## Demo Run 17.11.2026, prompts v0.10, gpt-6-luna, modules/demo_selection/, Batch-API
 
@@ -268,20 +277,22 @@ ca: 36 Module für 6 ct, ca. 0,16667 ct/Modul pro Prompt, bzw. ca. 0,08333 ct/Mo
 
 ## Full Run 17.11.2026, prompts v0.10, gpt-6-luna, modules/selection/
 
-Budget aufgestockt. 
+Budget aufgestockt.
 Anfang: 13,16 $. (Hintergrund Batch: ???)
 Danach: 9,78 $. (Hintergrund Batch: ce 5/34 und sdg 27/34 done)
 
-Call mit: 
+Call mit:
+
 ```bash
 python run.py --modules modules/selection/ --prompt prompts/prompt_ce_v0_10.md prompts/prompt_sdg_v0_10.md --run-tag demo_full --max-workers 50 --model gpt-6-luna -y --save-raw
 ```
 
-Achtung: Im Hintergrund läuft noch Batch-API Call mit `modules/demo_selection/` als Input... 
+Achtung: Im Hintergrund läuft noch Batch-API Call mit `modules/demo_selection/` als Input...
 
 ## Run 17.11.2026, prompts v0.9, gpt-6-luna, eigene Selektion von MHBs
 
 In `modules/demo_selection/`:
+
 ```
 cid_898_his_10937-modulliste.json
 cid_1032_doc_Modulhandbuch_VB_ET_2020_Januar_2025-modulliste.json
@@ -289,14 +300,16 @@ cid_1419_doc_Modulhandbuch_Technische_Informatik_2024_Juli_2024-modulliste.json
 cid_20096_his_17252-modulliste.json
 ```
 
-Bei den ersten 5 Chunks nicht auf die Kosten geachtet. 
+Bei den ersten 5 Chunks nicht auf die Kosten geachtet.
 Beim zweiten Anlauf mit den restlichen Chunks:
+
 ```
 Summary: 29 file(s), 279 module(s) processed, total budget used: $0.0000 (incomplete: budget info missing for some calls)
 Summary: 29 file(s), 279 module(s) processed, total budget used: $0.0000 (incomplete: budget info missing for some calls)
 ```
-Credit balance von 3,63 USD runter auf 3,41 USD runter. 
-22 ct für 279 Module und beide Prompts. --> 0,07885 ct pro Modul für beide Prompts. 
+
+Credit balance von 3,63 USD runter auf 3,41 USD runter.
+22 ct für 279 Module und beide Prompts. --> 0,07885 ct pro Modul für beide Prompts.
 (statt ca. 6,00 ct pro Modul mit gpt-5.5 und beiden prompts v0_9)
 
 ## Run 10.11.2026, prompt v0.8, gpt-5.5 xml2json (exa) + pdfjson datasource selection
@@ -369,15 +382,13 @@ Ausgangssituation:
 
 Parameter:
 
-- `python <scriptname> --all-modules --model gpt-5.5`                      |
+- `python <scriptname> --all-modules --model gpt-5.5` |
 
 **Zwischenergebnis**
 
 - 649 Module geschafft in ca. 22 Minuten, ca. **1.7689 US-ct/Modul**, **7.5809 s/Modul**
 - relativ konstant (Dauer und Kosten je Chunk alle ähnlich)
 - grob Überschlagen: ca. 70 USD für 4000 Module (nur CE & EE Bewertung, ohne SDG)
-
-
 
 # Changelog
 
@@ -441,17 +452,16 @@ mehr ohne Weiteres zur neuen `modules/selection/` → für neue Auswertungen ab 
 Anfrageaufbau und Antwortprüfung von `02_process.py` nach `_common.py` verschoben, damit beide Wege
 identisch prompten; `02_process.py` überspringt Chunks, die noch in einem offenen Batch stecken.
 
-[16.11.26] Datenquelle aktualisiert: 
-- Alle Modulhandbücher als JSON in `modules/json/` 
-- Modulhandbücher Metadaten in `modules/studiengaenge.db`. 
+[16.11.26] Datenquelle aktualisiert:
+
+- Alle Modulhandbücher als JSON in `modules/json/`
+- Modulhandbücher Metadaten in `modules/studiengaenge.db`.
 - Vorauswahl und Anreicherung der JSON mit Metadaten via `scripts/00_auswahl_modulhandbuecher.py`
 
 [10.11.26] Repo umstrukturiert: Skripte liegen jetzt in `scripts/`, Moduldaten in `modules/`,
 Prompts in `prompts/`, jeder Lauf schreibt nach `output/run_<run-tag>/`, ältere Läufe liegen unter
 `archive/legacy_runs/`. `run.py` im Repo-Root orchestriert einen kompletten Durchlauf; jedes
 Skript in `scripts/` bleibt daneben einzeln aufrufbar (`python scripts/NN_*.py --help`).
-
-
 
 ## Systemprompt
 
@@ -562,4 +572,3 @@ v0.1: einzelne Module
   + erste Version, die die JSON-Dateien einzelner Module einliest und via API an LLM sendet.
   + Neu: Speicherung der LLM-Ausgabe als rohe Textdatei für Debugging bei inkorrektem JSON-Output.
   + Note: Testlauf ca. 0,40 $ pro Modul mit systemprompt v9.1 und gpt-5.5
-

@@ -1,14 +1,20 @@
-__pycache__/
-
-# modules/ is committed in full (source + curated data), not treated as generated/disposable.
+# module handbocks and study course databank not committed due to different authorship
+modules/
+# exception: dummydata
+!modules/dummy_generator/
+!modules/dummy_selection/
 
 # per-run output of run.py / scripts/*.py (output/run_<tag>/, e.g. output/run_20261110_1432/)
-#output/
+output/
+# exception: dummydata and demo
+!output/run_dummy/
+!output/run_dedup/
 
-# historic/dated run data kept only on disk, not in git (see archive/legacy_runs/ itself
-# for pre-existing tracked exceptions such as archived dashboard.html snapshots)
-archive/legacy_runs/
-
+# historic/dated outputs and scripts
+archive/
 bak/
-.~lock.*
 *.bak
+
+# auxillary data
+__pycache__/
+.~lock.*
