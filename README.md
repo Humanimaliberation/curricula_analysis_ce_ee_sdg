@@ -44,8 +44,7 @@ output/run_<run-tag>/       # Verzeichnis für ein kompletter Lauf (Default: Zei
   01_chunks/                # Modulhandbuch Chunks mit _modulindex/ (module.json, verwendungen.csv, index_info.json)
   02_llm/<prompt-tag>/      # durch LLM bewertete Modulhandbuch Chunks; je Prompt ein Ordner (Name aus prompt_<prompt-tag>.md, sonst 1, 2, ...)
   03_modules_rated/         # kuratierte Auswahl von Modulhandbüchern angereichert mit LLM-Bewertungen
-  04_dashboard/             # interaktives HTML-Dashboard zur Visualisierung der bewerteten Modulhandbücher mit statistischer Auswertung
-archive/legacy_runs/        # Läufe von vor der Umstellung auf run.py, nicht mehr gepflegt
+  04_dashboard/             # interaktives HTML-Dashboard zur Visualisierung der bewerteten Modulhandbücher
 ```
 
 ## Anwendung der Skripte
