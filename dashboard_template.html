@@ -85,6 +85,8 @@ a { color: var(--link); }
 .kopf h1 { font-size: 24px; line-height: 1.2; font-weight: 650; letter-spacing: -.01em; }
 .kopf-unter { color: var(--ink-2); margin-top: 4px; max-width: 70ch; }
 .kopf-stand { color: var(--ink-2); font-size: 13px; text-align: right; }
+.kopf-meldung { display: block; max-width: 48ch; margin: 2px 0 0 auto; }
+.kopf-meldung:empty { display: none; }
 
 /* Reiter ----------------------------------------------------------- */
 .reiter { display: flex; gap: 4px 28px; flex-wrap: wrap; border-bottom: 1px solid var(--border); }
@@ -113,6 +115,11 @@ input[type="search"] { width: 100%; }
 input[type="search"]::placeholder { color: var(--ink-3); opacity: 1; }
 .knopf { background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 5px 11px; font-size: 13px; min-height: 32px; }
 .knopf:hover { border-color: var(--axis); background: var(--surface-2); }
+.adresshinweis { display: flex; align-items: flex-start; gap: 12px; max-width: 110ch; margin: 0 0 14px; padding: 8px 8px 8px 12px;
+  border-left: 3px solid var(--orange); border-radius: 0 7px 7px 0; background: var(--surface); font-size: 13px; color: var(--ink-2); }
+.adresshinweis > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.adresshinweis p + p { margin-top: 4px; }
+.adresshinweis .knopf { flex: none; min-height: 0; padding: 0 8px; font-size: 15px; line-height: 1.5; }
 .textknopf { background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; text-underline-offset: 2px; font-size: 13px; }
 
 /* Arbeitsbereich --------------------------------------------------- */
@@ -499,6 +506,7 @@ table { border-collapse: collapse; width: 100%; }
   .diagramm { padding: 16px 14px 18px; }
   .finder { grid-template-columns: minmax(0, 1fr); }
   .kopf-stand { text-align: left; }
+  .kopf-meldung { margin-left: 0; }
   .tafel-kopf, .tafel-koerper, .steuerung, .skalen { padding-left: 14px; padding-right: 14px; }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -525,7 +533,9 @@ table { border-collapse: collapse; width: 100%; }
     <h1 id="titel">Modulbewertung</h1>
     <p class="kopf-unter">Bezug der Module zu Kreislaufwirtschaft (CE) und zur Elektro- und Elektronikindustrie (E&amp;E), abgeleitet aus den Modulhandbüchern</p>
   </div>
-  <p class="kopf-stand"><span id="stand"></span><br><a href="#lesehilfe">Lesehilfe zu Stufen und Kennzahlen</a></p>
+  <p class="kopf-stand"><span id="stand"></span><br><a href="#lesehilfe">Lesehilfe zu Stufen und Kennzahlen</a><br>
+    <button type="button" class="textknopf" id="link-kopieren" title="Die Adresse dieser Seite hält Reiter, Studiengänge, Filter, Achsen, Suche, Schlagworte, die Auswahl im Diagramm und geöffnete Modulblätter fest; sie lässt sich als Link weitergeben">Link zu dieser Ansicht kopieren</button><span id="ansicht-zurueck-halter" hidden> · <button type="button" class="textknopf" id="ansicht-zurueck" title="Themenbereich, Filter, Achsen, Zählweise, Varianten, Suche, Schlagworte und Auswahl auf den Ausgangszustand setzen und Modulblätter schließen; Reiter und Studiengänge bleiben">Ansicht zurücksetzen</button></span>
+    <span class="kopf-meldung" id="link-meldung" role="status"></span></p>
 </header>
 
 <div class="rahmen">
@@ -569,6 +579,8 @@ table { border-collapse: collapse; width: 100%; }
     <button type="button" class="textknopf" id="filter-zurueck" hidden>Filter zurücksetzen</button>
     <span class="feldname" id="filter-status" aria-live="polite"></span>
   </div>
+  <!-- Hinweis zu einem Link: übergangene Angaben, abweichender Datenstand -->
+  <div class="adresshinweis" id="adresshinweis" role="status" hidden></div>
 </div>
 
 <main id="inhalt" class="rahmen">
@@ -1169,6 +1181,8 @@ table { border-collapse: collapse; width: 100%; }
   }
   function eindeutige() { return Z.varianten === 'zusammen' ? EINDEUTIG_V : EINDEUTIG; }
   setzeVarianten(Z.varianten);
+  // Ausgangszustand: Bezug für die Adresse (sie nennt nur Abweichungen) und für "Ansicht zurücksetzen"
+  var Z_START = JSON.parse(JSON.stringify(Z));
 
   // Filter: verändern die Grundgesamtheit
   function inAuswahl(m) {
@@ -2096,6 +2110,7 @@ table { border-collapse: collapse; width: 100%; }
     return dir * (x - y);
   }
   function zeichneListe(mods, s, F) {
+    merkeAdresse();
     var gefunden = mods.filter(function (m) { return trifft(m) && inZelle(m, s, F); });
     var st = leeren($('#liste-status'));
     st.append(gefunden.length === mods.length ? anzahl(mods.length, 'Modul', 'Module') : ganz(gefunden.length) + ' von ' + anzahl(mods.length, 'Modul', 'Modulen'));
@@ -2268,7 +2283,9 @@ table { border-collapse: collapse; width: 100%; }
   // Ansicht oder Filtern, während Klicks das rechte Modulblatt wechseln. Höchstens zwei Module zugleich,
   // nur auf breiten Bildschirmen (VERGLEICH_AB). Füllen: Knopf "Anheften" oder Umschalt+Klick auf ein Modul
   // (Strg/⌘+Klick wählt im Raster bereits weitere Zellen).
-  var blatt2 = $('#blatt2'), blatt2Herkunft = null, VERGLEICH_AB = 1200;
+  // vergleichText: Kennung des angehefteten Moduls für die Adresse, beim Anheften festgehalten (es bleibt über
+  // Wechsel von Studiengang und Zählweise stehen, sein Objekt in ALLE womöglich nicht)
+  var blatt2 = $('#blatt2'), blatt2Herkunft = null, VERGLEICH_AB = 1200, vergleichText = null;
   var VERGLEICH_KLICK = IST_MAC ? '⇧+Klick' : 'Umschalt+Klick';
   function vergleichMoeglich() { return document.documentElement.clientWidth >= VERGLEICH_AB; }
   // neuGegen: Codes des Ist-Zustands; Codes des Vorschlags, die dort fehlen, gelten als neu
@@ -2293,7 +2310,7 @@ table { border-collapse: collapse; width: 100%; }
   }
   function hefteAn(i) {
     if (blatt2.hidden) blatt2Herkunft = document.activeElement;
-    Z.vergleich = i;
+    Z.vergleich = i; vergleichText = modulText(i);
     zeigeBlatt(blatt2, i, true);
   }
   // Baut das Modulblatt für ALLE[i] in ziel auf (blattHaupt oder blatt2; "blatt" meint hier das Ziel)
@@ -2510,18 +2527,18 @@ table { border-collapse: collapse; width: 100%; }
     }
     blatt.hidden = false; blatt.scrollTop = 0;
     titel.focus({ preventScroll: true });
-    ordneBlaetter(); markiereWahl();
+    ordneBlaetter(); markiereWahl(); merkeAdresse();
   }
   // Schließt das rechte Modulblatt (auch bei Wechsel von Studiengang, Ansicht oder Filtern); ein
   // angeheftetes Modulblatt bleibt stehen und rückt an den rechten Rand.
   function schliesseModul() {
     if (blatt.hidden) return;
-    blatt.hidden = true; Z.modul = null; ordneBlaetter(); markiereWahl();
+    blatt.hidden = true; Z.modul = null; ordneBlaetter(); markiereWahl(); merkeAdresse();
     if (blattHerkunft && document.contains(blattHerkunft)) blattHerkunft.focus({ preventScroll: true });
   }
   function schliesseVergleich(fokus) {
     if (blatt2.hidden) return;
-    blatt2.hidden = true; Z.vergleich = null; ordneBlaetter(); markiereWahl();
+    blatt2.hidden = true; Z.vergleich = null; vergleichText = null; ordneBlaetter(); markiereWahl(); merkeAdresse();
     if (fokus && blatt2Herkunft && document.contains(blatt2Herkunft)) blatt2Herkunft.focus({ preventScroll: true });
   }
   // Lage der Modulblätter: das angeheftete neben dem rechten (oder mit "Nach links" am linken Rand), allein
@@ -2718,6 +2735,7 @@ table { border-collapse: collapse; width: 100%; }
   }
 
   function zeichneVergleich() {
+    merkeAdresse();
     var F = domainFelder(Z.bereich);
     var xOpts = xOptionen(Z.bereich), xOpt = finde(xOpts, Z.vgXachse[Z.bereich]);
     var yOpt = finde(vgYOptionen(Z.bereich, xOpt.id), Z.vgYachse[Z.bereich]);
@@ -2926,8 +2944,10 @@ table { border-collapse: collapse; width: 100%; }
   // 14  Steuerung: Reiter, Filter, Suche
   // ================================================================
   var reiter = Array.prototype.slice.call(document.querySelectorAll('.reiter [role="tab"]'));
-  function setzeReiter(name, fokus) {
-    Z.reiter = name; Z.zellen = []; Z.felder = []; Z.grenze = 150;
+  // auswahlBehalten: gewählte Zellen bzw. Zeilen behalten (beim Übernehmen der Ansicht aus der Adresse)
+  function setzeReiter(name, fokus, auswahlBehalten) {
+    Z.reiter = name; Z.grenze = 150;
+    if (!auswahlBehalten) { Z.zellen = []; Z.felder = []; }
     reiter.forEach(function (b) {
       var an = b.getAttribute('data-reiter') === name;
       b.setAttribute('aria-selected', an ? 'true' : 'false'); b.tabIndex = an ? 0 : -1;
@@ -2949,9 +2969,10 @@ table { border-collapse: collapse; width: 100%; }
     });
   });
 
-  // Ansicht und Studiengänge stehen im Anker der Adresse, damit sich Ansichten verlinken lassen:
-  // #ansicht=anknuepfung&sg=cid_256, mehrere Studiengänge als wiederholtes sg (&sg=cid_1029&sg=cid_1031),
-  // dazu sg=alle bzw. sg=keine; Zählweise und Varianten nur, wenn vom Standard abweichend.
+  // Die Ansicht steht im Anker der Adresse, damit sich Ansichten verlinken und neu laden lassen, z. B.
+  // #ansicht=module&sg=cid_1029&sg=cid_1031&bereich=sdg&y=ce. Der Anker nennt nur, was vom Ausgangszustand
+  // abweicht; fehlende Angaben gelten als Ausgangszustand. Werte aus der Adresse werden geprüft, unpassende
+  // übergangen und im Hinweis unter der Filterzeile genannt. Parameter: README, "Dashboard URL Parameter".
   var adresseSchreiben = false;
   // Studiengang aus der Adresse: Kennung (cid_1029) oder CID allein (1029)
   function sgAusText(w) {
@@ -2984,32 +3005,314 @@ table { border-collapse: collapse; width: 100%; }
     ev.preventDefault();
     springeZu(ziel);
   });
+  // Bekannte Parameter; alle übrigen nennt der Hinweis als übergangen
+  var PARAMETER = ['ansicht', 'sg', 'zaehlung', 'varianten', 'bereich', 'art', 'offen', 'einstufung', 'x', 'y', 'darstellung',
+    'kennzahl', 'gewicht', 'suche', 'schlagworte', 'auswahl', 'modul', 'angeheftet', 'stand'];
+  function ids(optionen) { return optionen.map(function (o) { return o.id; }); }
+  function aufsteigend(a, b) { return a - b; }
+  // Schlagworte: je Gruppe Kürzel der Liste und Codes, z. B. schlagworte=hf:6,7 (Kürzel siehe LISTEN, fb, rw).
+  // Fachbereiche über ihr Kürzel (ei, mb, …) bzw. ihren Namen statt über ihre Position in der Liste.
+  function fbSchluessel(c) {
+    return klein(FB_KURZ[c] || FACHBEREICHE[c]).replace(/&/g, '').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  function codeText(l, c) { return l.id === 'fb' ? fbSchluessel(c) : String(c); }
+  function codeAusText(l, w) {
+    w = klein(w).trim();
+    if (l.id === 'fb') { for (var c = 0; c < FACHBEREICHE.length; c++) if (fbSchluessel(c) === w) return c; return null; }
+    if (l.id === 'r') w = w.replace(/^r/, '');                 // R8 wie 8
+    if (!/^\d+$/.test(w)) return null;
+    var n = +w;
+    return n >= l.min && n <= l.max ? n : null;
+  }
+  // Auswahl im Raster: Zelle "3-2", Spalte "3-*", Zeile "*-2", Zeile ohne Zuordnung "*-oz", Prüfbereich "P".
+  // Nur, was im aktuellen Raster wählbar ist (keine laut Bewertungsschema ausgeschlossenen Zellen).
+  function auswahlText(k) { return k === 'P' ? 'P' : k.replace('|', '-'); }
+  function auswahlAusText(w, s) {
+    if (w === 'P') return s.pruef ? 'P' : null;
+    var m = /^(\d|\*)-(\d+|oz|\*)$/.exec(w);
+    if (!m || (m[1] === '*' && m[2] === '*') || (m[1] !== '*' && +m[1] > 5)) return null;
+    if (m[2] === 'oz') { if (!(s.opt && s.opt.mehrwertig)) return null; }
+    else if (m[2] !== '*' && s.zeilen.indexOf(+m[2]) < 0) return null;
+    if (m[1] !== '*' && m[2] !== '*' && m[2] !== 'oz' && !s.erlaubt(+m[1], +m[2])) return null;
+    return m[1] + '|' + m[2];
+  }
+  // Modul: Kennung des Inhalts (mid); bei einer Verwendung dazu der Studiengang, z. B. m_…​.cid_1029.
+  // Steht dasselbe Modul mehrfach im selben Modulhandbuch, tragen die weiteren ~2, ~3, …
+  function modulText(i) {
+    var m = i == null ? null : ALLE[i];
+    if (!m || !m.mid) return null;
+    if (m.eindeutig) return m.mid;
+    var gleiche = SG[m.sg].module.filter(function (v) { return v.mid === m.mid; }), nr = gleiche.indexOf(m) + 1;
+    return m.mid + '.' + encodeURIComponent(SG[m.sg].id) + (nr > 1 ? '~' + nr : '');
+  }
+  // Index in ALLE oder null. Ohne Studiengang das Modul der aktuellen Zählweise und Variantendarstellung,
+  // bei einer Teilauswahl ("je Modul") das Modul der Auswahl.
+  function modulAusText(w) {
+    var punkt = w.indexOf('.'), mid = punkt < 0 ? w : w.slice(0, punkt), rest = punkt < 0 ? '' : w.slice(punkt + 1), nr = 1;
+    var t = /~(\d+)$/.exec(rest);
+    if (t) { nr = +t[1]; rest = rest.slice(0, t.index); }
+    var verw = MODULE.filter(function (v) { return v.mid === mid; });
+    if (!verw.length) return null;
+    if (punkt >= 0) {
+      var s = sgAusText(rest);
+      var hier = s ? verw.filter(function (v) { return v.sg === s.i; }) : [];
+      return hier.length ? (hier[nr - 1] || hier[0]).i : null;
+    }
+    var e = verw[0].modul;
+    if (mehrereSg() && !alleSg() && Z.zaehlung === 'modul') {
+      var teil = auswahlTeil().modul.filter(function (x) { return x.modul === e; })[0];
+      if (teil) e = teil;
+    }
+    return e.i;
+  }
+  // Datenstand: Prüfsumme (FNV-1a, 32 Bit) über Studiengänge, Verwendungen und Bewertungen, nicht über
+  // Texte und Erstellungsdatum. Links auf Auswahl, Treffer oder Module tragen sie als stand=…
+  var DATENSTAND = null;
+  var STAND_FELDER = ['pflicht', 'credits', 'bewertbarkeit', 'var', 'ce', 'ee', 'sdg', 'ce_t', 'ce_z', 'sdg_t', 'sdg_z',
+    'ce_r', 'ce_hf', 'ee_fg', 'sdg_g', 'sdg_kf', 'ce_ar', 'ce_ahf', 'sdg_ag', 'sdg_akf'];
+  function datenstand() {
+    if (DATENSTAND) return DATENSTAND;
+    var h = 0x811c9dc5;
+    function rein(w) {
+      var s = w == null ? '' : String(w);
+      for (var k = 0; k < s.length; k++) { h ^= s.charCodeAt(k); h = Math.imul(h, 16777619); }
+      h ^= 0x1f; h = Math.imul(h, 16777619);
+    }
+    SG.forEach(function (s) { rein(s.id); });
+    MODULE.forEach(function (m) { rein(SG[m.sg].id); rein(m.mid); STAND_FELDER.forEach(function (f) { rein(m[f]); }); });
+    return (DATENSTAND = ('0000000' + (h >>> 0).toString(16)).slice(-8));
+  }
+  // Zustand auf den Ausgangszustand setzen; mit behalten bleiben Reiter und Studiengänge.
+  // Modulblätter vorher schließen (schliesseModul, schliesseVergleich), denn Z.modul und Z.vergleich werden null.
+  function grundzustand(behalten) {
+    var neu = JSON.parse(JSON.stringify(Z_START));
+    if (behalten) { neu.reiter = Z.reiter; neu.sgs = Z.sgs.slice(); }
+    Object.keys(neu).forEach(function (k) { Z[k] = neu[k]; });
+    setzeVarianten(Z.varianten);
+  }
+  // Liest den Anker in den Zustand Z. Fehlende Angaben gelten als Ausgangszustand, unpassende werden
+  // übergangen und in r.fehl gesammelt (für den Hinweis). Gibt { h, fehl, hinweise } zurück.
   function liesAdresse() {
     var roh = location.hash.replace(/^#/, '');
-    var h = new URLSearchParams(sprungziel(roh) ? '' : roh);
-    var a = h.get('ansicht'), s = [];
+    var h = new URLSearchParams(sprungziel(roh) ? '' : roh), r = { h: h, fehl: [], hinweise: [] };
+    function fehl(k, w) { r.fehl.push(k + '=' + w); }
+    // Wert aus einer Liste erlaubter Werte; fehlt er, gilt std
+    function wert(k, erlaubt, std) {
+      var w = h.get(k);
+      if (w == null || w === '') return std;
+      if (erlaubt.indexOf(w) >= 0) return w;
+      fehl(k, w); return std;
+    }
+    grundzustand(false);
+    h.forEach(function (w, k) { if (PARAMETER.indexOf(k) < 0) fehl(k, w); });
+    if (h.get('ansicht') === 'potenzial') h.set('ansicht', 'anknuepfung');      // Links aus älteren Dashboards
+    Z.reiter = wert('ansicht', ['module', 'anknuepfung', 'vergleich'], Z.reiter);
     // sg mehrfach (sg=cid_1029&sg=cid_1031) oder durch Kommas getrennt (sg=1029,1031)
+    var s = [];
     h.getAll('sg').forEach(function (w) { s = s.concat(w.split(',').map(function (x) { return x.trim(); }).filter(Boolean)); });
-    if (a === 'potenzial') a = 'anknuepfung';      // Links aus älteren Dashboards
-    if (a === 'module' || a === 'anknuepfung' || a === 'vergleich') Z.reiter = a;
     if (s.length === 1 && s[0] === 'alle') setzeSgs(SG.map(function (g) { return g.i; }));
     else if (s.length === 1 && s[0] === 'keine') setzeSgs([]);
     else if (s.length) {
-      var gefunden = s.map(sgAusText).filter(Boolean).map(function (g) { return g.i; });
+      var gefunden = [];
+      s.forEach(function (w) { var g = sgAusText(w); if (g) gefunden.push(g.i); else fehl('sg', w); });
       if (gefunden.length) setzeSgs(gefunden);
     }
-    Z.zaehlung = h.get('zaehlung') === 'verwendung' ? 'verwendung' : 'modul';
-    var v = h.get('varianten');
-    setzeVarianten(v === 'zusammen' || v === 'getrennt' ? v : VARIANTEN_START);
+    Z.zaehlung = wert('zaehlung', ['modul', 'verwendung'], Z.zaehlung);
+    setzeVarianten(wert('varianten', ['getrennt', 'zusammen'], VARIANTEN_START));
+    // Themenbereich nur, wenn beide Auswertungen vorliegen
+    Z.bereich = wert('bereich', ['ce', 'sdg'].filter(function (b) { return BEREICHE[b]; }), Z.bereich);
+    Z.art = wert('art', ['alle', 'pflicht', 'wahl'], Z.art);
+    Z.offen = wert('offen', ['aus', 'ein'], Z.offen);
+    Z.einstufung = wert('einstufung', ['alle', 'ohne_eingeschraenkt', 'sicher'], Z.einstufung);
+    // Achsen und Darstellung gelten je Reiter; die Angaben anderer Reiter bleiben unbeachtet
+    var b = Z.bereich;
+    if (Z.reiter === 'module') {
+      Z.xachse[b] = wert('x', ids(xOptionen(b)), Z.xachse[b]);
+      Z.yachse[b] = wert('y', ids(yOptionen(b, Z.xachse[b])), Z.yachse[b]);
+    } else if (Z.reiter === 'anknuepfung') {
+      Z.ankachse[b] = wert('darstellung', ids(ankOptionen(b)), Z.ankachse[b]);
+    } else {
+      Z.vgXachse[b] = wert('x', ids(xOptionen(b)), Z.vgXachse[b]);
+      Z.vgYachse[b] = wert('y', ids(vgYOptionen(b, Z.vgXachse[b])), Z.vgYachse[b]);
+    }
+    Z.kennzahl = wert('kennzahl', ['mittel', 'median', 'anteil1', 'anteil2', 'anteil3'], Z.kennzahl);
+    Z.gewicht = wert('gewicht', ['gleich', 'ects'], Z.gewicht);
+    Z.sortierung = { key: finde(xOptionen(b), Z.xachse[b]).feld, dir: -1 };
+    // Suche: in "Module" und "Anknüpfung" die Modulsuche, im Studiengangsvergleich die Studiengangssuche
+    var suche = (h.get('suche') || '').trim().slice(0, 200);
+    if (Z.reiter === 'vergleich') Z.sgFilter = suche; else Z.suche = suche;
+    // Schlagworte: je Gruppe einmal, z. B. schlagworte=hf:6,7&schlagworte=r:8
+    var listen = alleListen();
+    h.getAll('schlagworte').forEach(function (w) {
+      var t = w.split(':'), l = listen.filter(function (x) { return x.id === t[0]; })[0];
+      if (!l || t.length !== 2) { fehl('schlagworte', w); return; }
+      var codes = Z.tags[l.ist] || [];
+      t[1].split(',').forEach(function (c) {
+        var n = codeAusText(l, c);
+        if (n == null) fehl('schlagworte', l.id + ':' + c); else if (codes.indexOf(n) < 0) codes.push(n);
+      });
+      if (codes.length) Z.tags[l.ist] = codes.sort(aufsteigend);
+    });
+    // Auswahl im Diagramm, geprüft gegen das Raster bzw. die Felder-Ansicht der gewählten Achsen
+    if (Z.reiter !== 'vergleich' && h.get('auswahl')) {
+      var spec = aktuelleSpec(domainFelder(b));
+      h.get('auswahl').split(',').forEach(function (w) {
+        w = w.trim();
+        if (!w) return;
+        var k = spec.felder ? codeAusText(spec.liste, w) : auswahlAusText(w, spec), ziel = spec.felder ? Z.felder : Z.zellen;
+        if (k == null) fehl('auswahl', w); else if (ziel.indexOf(k) < 0) ziel.push(k);
+      });
+    }
+    r.modul = h.get('modul') || null; r.angeheftet = h.get('angeheftet') || null;
+    var stand = h.get('stand');
+    if (stand && !/^[0-9a-f]{8}$/.test(stand)) fehl('stand', stand);
+    else if (stand && stand !== datenstand()) {
+      var datum = /^(\d{4})-(\d{2})-(\d{2})/.exec((DATEN.meta && DATEN.meta.erstellt) || '');
+      r.hinweise.push('Der Link stammt von einem anderen Datenstand (Kennung ' + stand + '; dieses Dashboard: ' + datenstand()
+        + (datum ? ', erstellt am ' + datum[3] + '.' + datum[2] + '.' + datum[1] : '') + '). Auswahl, Treffer und Modulblätter können deshalb '
+        + 'von der geteilten Ansicht abweichen.');
+    }
+    return r;
   }
+  // Modulblätter aus dem Link öffnen (nach dem Zeichnen, damit die Module der Auswahl vorliegen)
+  function oeffneAusAdresse(r) {
+    var haupt = r.modul ? modulAusText(r.modul) : null, an = r.angeheftet ? modulAusText(r.angeheftet) : null;
+    function fehlt(w, was) {
+      r.hinweise.push('Das ' + was + ' aus dem Link (' + kuerzen(w, 48) + ') wurde in diesem Dashboard nicht gefunden, vermutlich weil '
+        + 'sich sein Text, seine Zuordnung zum Studiengang oder der Datenstand geändert hat.');
+    }
+    if (r.modul && haupt == null) fehlt(r.modul, 'Modul');
+    if (r.angeheftet && an == null) fehlt(r.angeheftet, 'angeheftete Modul');
+    if (an != null && an === haupt) an = null;
+    if (an != null && !vergleichMoeglich()) {
+      r.hinweise.push(haupt == null ? 'Angeheftete Module erscheinen erst ab 1.200 px Fensterbreite neben dem Modulblatt; das Modul aus dem Link ist deshalb als Modulblatt geöffnet.'
+        : 'Angeheftete Module erscheinen erst ab 1.200 px Fensterbreite neben dem Modulblatt; das angeheftete Modul aus dem Link wurde deshalb übergangen.');
+      if (haupt == null) haupt = an;
+      an = null;
+    }
+    if (an != null) hefteAn(an);
+    if (haupt != null) oeffneModul(haupt);
+  }
+  // Bedienelemente nach dem Zustand stellen (nach liesAdresse bzw. grundzustand)
+  function zeigeSteuerung() {
+    function radio(name, w) { var e = $('input[name="' + name + '"][value="' + w + '"]'); if (e) e.checked = true; }
+    radio('bereich', Z.bereich); radio('art', Z.art); radio('offen', Z.offen); radio('zaehlung', Z.zaehlung);
+    radio('varianten', Z.varianten); radio('gewicht', Z.gewicht); radio('skala', Z.skala); radio('form', Z.form);
+    $('#einstufung').value = Z.einstufung; $('#kennzahl').value = Z.kennzahl;
+    $('#suche').value = Z.suche; $('#sg-filter').value = Z.sgFilter;
+  }
+  // Anker aus dem Zustand: nur, was vom Ausgangszustand abweicht; Studiengänge, Zählweise und Varianten
+  // nicht im Studiengangsvergleich (dort ohne Wirkung)
+  function adressTeile() {
+    var t = ['ansicht=' + Z.reiter], b = Z.bereich, vg = Z.reiter === 'vergleich';
+    if (!vg) {
+      if (alleSg()) t.push('sg=alle');
+      else if (!Z.sgs.length) t.push('sg=keine');
+      else Z.sgs.forEach(function (i) { t.push('sg=' + encodeURIComponent(SG[i].id)); });
+      if (mehrereSg() && Z.zaehlung === 'verwendung') t.push('zaehlung=verwendung');
+      if (Z.varianten !== VARIANTEN_START) t.push('varianten=' + Z.varianten);
+    }
+    if (Z.bereich !== Z_START.bereich) t.push('bereich=' + b);
+    if (Z.art !== Z_START.art) t.push('art=' + Z.art);
+    if (Z.offen !== Z_START.offen) t.push('offen=' + Z.offen);
+    if (Z.einstufung !== Z_START.einstufung) t.push('einstufung=' + Z.einstufung);
+    if (Z.reiter === 'module') {
+      if (Z.xachse[b] !== Z_START.xachse[b]) t.push('x=' + Z.xachse[b]);
+      if (Z.yachse[b] !== Z_START.yachse[b]) t.push('y=' + Z.yachse[b]);
+    } else if (Z.reiter === 'anknuepfung') {
+      if (Z.ankachse[b] !== Z_START.ankachse[b]) t.push('darstellung=' + Z.ankachse[b]);
+    } else {
+      if (Z.kennzahl !== Z_START.kennzahl) t.push('kennzahl=' + Z.kennzahl);
+      if (Z.gewicht !== Z_START.gewicht) t.push('gewicht=' + Z.gewicht);
+      if (Z.vgXachse[b] !== Z_START.vgXachse[b]) t.push('x=' + Z.vgXachse[b]);
+      if (Z.vgYachse[b] !== Z_START.vgYachse[b]) t.push('y=' + Z.vgYachse[b]);
+    }
+    // Fokus: Suche, Schlagworte, Auswahl im Diagramm, Modulblätter; dazu der Datenstand
+    var fokus = [];
+    if (!vg) {
+      if (Z.suche) fokus.push('suche=' + encodeURIComponent(Z.suche));
+      alleListen().forEach(function (l) {
+        var codes = Z.tags[l.ist] || [];
+        if (codes.length) fokus.push('schlagworte=' + l.id + ':' + codes.map(function (c) { return codeText(l, c); }).join(','));
+      });
+      var felderAnsicht = Z.reiter === 'anknuepfung' && Z.ankachse[b].indexOf('f_') === 0;
+      var auswahl = felderAnsicht ? Z.felder.map(String) : Z.zellen.map(auswahlText);
+      if (auswahl.length) fokus.push('auswahl=' + auswahl.join(','));
+    } else if (Z.sgFilter.trim()) fokus.push('suche=' + encodeURIComponent(Z.sgFilter.trim()));
+    var mt = modulText(Z.modul);
+    if (mt) fokus.push('modul=' + mt);
+    if (Z.vergleich != null && vergleichText) fokus.push('angeheftet=' + vergleichText);
+    if (fokus.length) fokus.push('stand=' + datenstand());
+    return t.concat(fokus);
+  }
+  var letzteAdresse = null, merkTakt = false;
   function schreibeAdresse() {
     if (!adresseSchreiben) return;
-    var sgTeil = alleSg() ? '&sg=alle' : !Z.sgs.length ? '&sg=keine' : Z.sgs.map(function (i) { return '&sg=' + encodeURIComponent(SG[i].id); }).join('');
-    var anker = '#ansicht=' + Z.reiter + (Z.reiter === 'vergleich' ? '' : sgTeil)
-      + (Z.reiter !== 'vergleich' && mehrereSg() && Z.zaehlung === 'verwendung' ? '&zaehlung=verwendung' : '')
-      + (Z.reiter !== 'vergleich' && Z.varianten !== VARIANTEN_START ? '&varianten=' + Z.varianten : '');
+    var teile = adressTeile(), anker = '#' + teile.join('&');
+    // "Ansicht zurücksetzen" nur, wenn mehr als Reiter und Studiengänge festgehalten ist
+    $('#ansicht-zurueck-halter').hidden = !teile.some(function (t) { return !/^(ansicht|sg)=/.test(t); });
+    letzteAdresse = anker;
     try { if (location.hash !== anker) history.replaceState(null, '', anker); } catch (e) { /* in manchen eingebetteten Vorschauen nicht erlaubt */ }
   }
+  // Nach jeder Änderung aufrufen: schreibt den Anker einmal, nachdem der laufende Ablauf (Zeichnen) fertig ist
+  function merkeAdresse() {
+    if (!adresseSchreiben || merkTakt) return;
+    merkTakt = true;
+    Promise.resolve().then(function () { merkTakt = false; schreibeAdresse(); });
+  }
+  // Hinweis unter der Filterzeile: übergangene Angaben eines Links und weitere Hinweise (r aus liesAdresse)
+  function zeigeAdresshinweis(r) {
+    var box = leeren($('#adresshinweis')), saetze = r.hinweise.slice();
+    if (r.fehl.length) saetze.unshift('Diese Angaben im Link passen nicht zu diesem Dashboard und wurden übergangen: '
+      + r.fehl.map(function (f) { return kuerzen(f, 60); }).join('; ') + '.');
+    box.hidden = !saetze.length;
+    if (!saetze.length) return;
+    box.append(el('div', null, saetze.map(function (t) { return el('p', { text: t }); })),
+      el('button', { type: 'button', class: 'knopf', 'aria-label': 'Hinweis schließen', text: '×', onclick: function () { box.hidden = true; } }));
+  }
+  // Ansicht aus dem Anker übernehmen (beim Laden und bei hashchange) bzw. zurücksetzen (zurueck = true)
+  function uebernimmAnsicht(zurueck) {
+    adresseSchreiben = false;
+    schliesseSg(false); schliesseSw(false); versteckeTipp();
+    schliesseModul(); schliesseVergleich(false);
+    var ziel = zurueck ? null : sprungziel(location.hash.replace(/^#/, ''));
+    var r = zurueck ? (grundzustand(true), { fehl: [], hinweise: [] }) : liesAdresse();
+    zeigeSteuerung();
+    setzeReiter(Z.reiter, false, true);
+    if (!zurueck) oeffneAusAdresse(r);
+    zeigeAdresshinweis(r);
+    adresseSchreiben = true;
+    if (ziel) springeZu(ziel);
+    schreibeAdresse();
+  }
+  $('#ansicht-zurueck').addEventListener('click', function () { uebernimmAnsicht(true); $('#link-kopieren').focus(); });
+  // Link zu dieser Ansicht kopieren; bei einer lokalen Datei zählt für andere nur der Teil ab "#"
+  var linkTakt = null;
+  function meldeLink(text) {
+    var m = $('#link-meldung');
+    m.textContent = text;
+    clearTimeout(linkTakt); linkTakt = setTimeout(function () { m.textContent = ''; }, 8000);
+  }
+  function kopiereAlt(text) {
+    var t = el('textarea', { readonly: true, style: 'position:fixed;top:0;left:0;opacity:0' });
+    t.value = text; document.body.append(t); t.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    t.remove();
+    return ok;
+  }
+  $('#link-kopieren').addEventListener('click', function () {
+    schreibeAdresse();
+    var url = location.href, lokal = location.protocol === 'file:';
+    function fertig(ok) {
+      meldeLink(!ok ? 'Kopieren war nicht möglich; der Link steht in der Adresszeile.'
+        : lokal ? 'Link kopiert. Er verweist auf diese lokale Datei; zum Weitergeben genügt der Teil ab „#“, angehängt an den Pfad zur eigenen Kopie des Dashboards.'
+        : 'Link kopiert.');
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(function () { fertig(true); }, function () { fertig(kopiereAlt(url)); });
+    else fertig(kopiereAlt(url));
+  });
 
   // Kopfzeile: Zahl der Studiengänge und Module (je nach Variantenmodus), Verwendungen, Stand
   function zeichneStand() {
@@ -3019,7 +3322,7 @@ table { border-collapse: collapse; width: 100%; }
       + (HAT_MEHRFACH ? ' (' + anzahl(MODULE.length, 'Verwendung', 'Verwendungen') + ')' : '') + (datum ? ', Stand ' + datum[3] + '.' + datum[2] + '.' + datum[1] : '');
   }
   function zeichne() {
-    schreibeAdresse(); zeichneStand();
+    merkeAdresse(); zeichneStand();
     var gefiltert = Z.art !== 'alle' || Z.einstufung !== 'alle' || Z.offen !== 'aus';
     $('#filter-zurueck').hidden = !gefiltert;
     var basis = zaehlbasis(), n = basis.filter(inAuswahl).length;
@@ -3373,19 +3676,13 @@ table { border-collapse: collapse; width: 100%; }
   window.addEventListener('resize', beiBreite);
   letzteBreite = document.documentElement.clientWidth;
 
-  var startziel = sprungziel(location.hash.replace(/^#/, ''));
-  liesAdresse();
-  setzeReiter(Z.reiter, false);
-  adresseSchreiben = true;
-  if (startziel) springeZu(startziel);
-  schreibeAdresse();
+  uebernimmAnsicht(false);
+  // Geänderter Anker (von Hand, über einen Link in derselben Seite): Sprungmarke anspringen und den Zustand
+  // wieder in den Anker schreiben, sonst die Ansicht aus dem Anker übernehmen
   window.addEventListener('hashchange', function () {
-    // Von Hand eingegebene Sprungmarke: hinspringen, Zustand im Anker wiederherstellen
     var ziel = sprungziel(location.hash.replace(/^#/, ''));
     if (ziel) { springeZu(ziel); schreibeAdresse(); return; }
-    function stand() { return Z.reiter + '|' + Z.sgs.join(',') + '|' + Z.zaehlung + '|' + Z.varianten; }
-    var vorher = stand(); liesAdresse();
-    if (vorher !== stand()) setzeReiter(Z.reiter, false);
+    if (location.hash !== letzteAdresse) uebernimmAnsicht(false);
   });
 })();
 </script>

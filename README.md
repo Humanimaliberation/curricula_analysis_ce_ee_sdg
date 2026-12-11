@@ -177,6 +177,7 @@ Das Dashboard ermöglicht zahlreiche interaktive Filter-, Auswahl- und Sortierm�
 - Filterung nach Schlagworten (Mehrfachauswahl möglich) wie Fachbereiche, Reichweite (Vorkommen in _n_ Studiengängen) CE-Handlungsfelder, R-Strategien, SDGs, ... mit UND-Verknüpfung zwischen Schlagwortkategorien und ODER-Verknüpfung innerhalb einer Schlagwortkategorie. (Wie typische Filter in Onlineshops.)
 - Modulauswahl für Detailansicht und Highlighting im Bubblegraph (auch bei wechselnder Achsenauswahl)
 - Modulvergleich in der Detailansicht (ein Modul wird "angeheftet", ein zweites zum Vergleich ausgewählt)
+- Ansicht als Link: Die Adresse hält Filter, Achsen, Suche, Schlagworte, Auswahl und geöffnete Modulblätter fest (s. „Dashboard URL Parameter“)
 
 **Varianten im Dashboard (Umschalter „Varianten: getrennt | zusammen“)**:
 
@@ -192,17 +193,53 @@ Das Dashboard ermöglicht zahlreiche interaktive Filter-, Auswahl- und Sortierm�
 - `Escape`: Schließt zuerst das Modulblatt mit dem Fokus.
 
 ### Dashboard URL Parameter
-Die URL des Dashboards kann genutzt werden, um bestimmte Ansichten und Filter direkt aufzurufen. Parameter in der URL werden nach dem `#`-Zeichen angegeben, z. B. `dashboard.html#ansicht=module&sg=cid_1029&sg=cid_1031`.
+Die Adresse des Dashboards hält die aktuelle Ansicht fest. Ein Link führt deshalb genau zu dieser Ansicht, und sie bleibt beim Neuladen erhalten. Die Parameter stehen nach dem `#`-Zeichen, z. B. `dashboard.html#ansicht=module&sg=cid_1029&sg=cid_1031&bereich=sdg&y=ce`.
 
-Mögliche Parameter sind unter anderem:
-- `ansicht`: Welche Ansicht angezeigt werden soll (`module`, `anknuepfung`, `vergleich`).
-- `sg`: Ausgewählte Studiengänge als Kennung (`cid_1029`) oder als CID allein (`1029`); mehrfach (`sg=cid_1029&sg=cid_1031`) oder durch Kommas getrennt (`sg=1029,1031`); dazu `alle` und `keine`. Unbekannte Werte werden übergangen.
-- `zaehlung`: Zählweise bei mehreren Studiengängen (`modul` oder `verwendung`); steht nur in der Adresse, wenn `verwendung` gewählt ist.
-- `varianten`: Darstellung der Varianten (`getrennt` oder `zusammen`); steht nur in der Adresse, wenn vom Startzustand abweichend.
+Im Kopf des Dashboards kopiert „Link zu dieser Ansicht kopieren“ die Adresse. „Ansicht zurücksetzen“ setzt alles außer Reiter und Studiengängen auf den Ausgangszustand.
 
-Sprungmarken wie der Link zur Lesehilfe ändern die Adresse nicht; die Ansicht bleibt beim Neuladen und Weitergeben erhalten.
+- Die Adresse nennt nur, was vom Ausgangszustand abweicht. Fehlende Parameter gelten als Ausgangszustand.
+- Unbekannte Parameter und unpassende Werte werden übergangen. Ein Hinweis unter der Filterzeile nennt sie.
+- `x`, `y` und `darstellung` gelten für den Reiter in `ansicht`. Angaben für andere Reiter bleiben unbeachtet.
+- Bei einer lokal oder über eine Cloud geteilten Datei verweist der Link auf den eigenen Dateipfad. Für andere zählt dann nur der Teil ab `#`, angehängt an den Pfad zu ihrer Kopie.
 
-Die Einstellung der Achsen im Graph und Filter nach einzelnen Modulen wie `CE 3, SDG 2` sind derzeit noch nicht via URL möglich.
+| Parameter     | Werte                                                                                                 | Reiter                 | Standard                                         |
+|---------------|-------------------------------------------------------------------------------------------------------|------------------------|--------------------------------------------------|
+| `ansicht`     | `module`, `anknuepfung`, `vergleich`                                                                  | alle                   | `module`                                         |
+| `sg`          | Kennung (`cid_1029`) oder CID (`1029`), mehrfach (`sg=cid_1029&sg=cid_1031`) oder durch Kommas getrennt (`sg=1029,1031`); `alle`, `keine` | Module, Anknüpfung     | erster Studiengang                               |
+| `zaehlung`    | `modul`, `verwendung` (nur bei mehreren Studiengängen wirksam)                                         | Module, Anknüpfung     | `modul`                                          |
+| `varianten`   | `getrennt`, `zusammen`                                                                                | Module, Anknüpfung     | `--varianten-zusammen` beim Bau, sonst `getrennt` |
+| `bereich`     | `ce`, `sdg` (nur, wenn beide Auswertungen vorliegen)                                                  | alle                   | `ce`                                             |
+| `art`         | `alle`, `pflicht`, `wahl`                                                                             | alle                   | `alle`                                           |
+| `offen`       | `aus`, `ein` (themenoffene Module)                                                                    | alle                   | `aus`                                            |
+| `einstufung`  | `alle`, `ohne_eingeschraenkt`, `sicher`                                                               | alle                   | `alle`                                           |
+| `x`           | Bezugsstufe des Themenbereichs: `ce`, `ee` bzw. `sdg`                                                  | Module, Vergleich      | `ce` bzw. `sdg`                                  |
+| `y`           | Bezugsstufen `ce`, `ee`, `sdg` (ohne den Wert von `x`) und Kategorienlisten `r`, `hf`, `fg`, `g`, `kf`; im Vergleich zusätzlich `ziel` | Module, Vergleich      | Module: `ee` bzw. `g`; Vergleich: `ee` bzw. `ziel` |
+| `darstellung` | `ziel`, `tiefe`, `f_r`, `f_hf` (bei `bereich=sdg`: `f_g`, `f_kf`)                                       | Anknüpfung             | `ziel`                                           |
+| `kennzahl`    | `mittel`, `median`, `anteil1`, `anteil2`, `anteil3`                                                   | Vergleich              | `mittel`                                         |
+| `gewicht`     | `gleich`, `ects`                                                                                      | Vergleich              | `gleich`                                         |
+| `suche`       | Suchtext, URL-kodiert; in „Module“ und „Anknüpfung“ die Modulsuche, im Vergleich die Studiengangssuche  | alle                   | leer                                             |
+| `schlagworte` | je Gruppe einmal: Liste und Codes, z. B. `schlagworte=hf:6,7&schlagworte=r:8`; Listen siehe unten        | Module, Anknüpfung     | keine                                            |
+| `auswahl`     | Raster: Zelle `3-2` (X-Y), Spalte `3-*`, Zeile `*-2`, Zeile „ohne Zuordnung“ `*-oz`, Prüfbereich `P`; Felder-Ansicht der Anknüpfung: Codes; durch Kommas getrennt | Module, Anknüpfung     | keine                                            |
+| `modul`       | geöffnetes Modulblatt: `inhalt_id` (`m_e04d70388852`), bei einer Verwendung mit Studiengang (`m_e04d70388852.cid_1029`) | alle                   | keines                                           |
+| `angeheftet`  | angeheftetes Modulblatt, Schreibweise wie `modul`; erst ab 1.200 px Fensterbreite                       | alle                   | keines                                           |
+| `stand`       | Datenstand, 8 Hex-Zeichen; steht in Links mit Suche, Schlagworten, Auswahl oder Modulblättern          | alle                   | –                                                |
+
+Kürzel der Kategorienlisten: `r` R-Strategien, `hf` CE-Handlungsfelder, `fg` E&E-Fachgebiete, `g` SDGs, `kf` SDG-Kompetenzfelder. Für `y` stehen nur die Listen der vorliegenden Auswertungen zur Wahl. Bei `schlagworte` kommen `fb` (Fachbereich, über das Kürzel ohne Sonderzeichen wie `ei`, `mb` oder, ohne Kürzel, über den Namen wie `sozial-und-gesundheitswissenschaften`) und `rw` (Reichweite, Zahl der Studiengänge) hinzu; die Codes sind die Nummern der Prompts.
+
+Module und Datenstand:
+- Module stehen über ihre `inhalt_id` in der Adresse, die auch neue Läufe übersteht. Ändert sich der Text eines Moduls, ändert sich die Kennung. Der Link findet das Modul dann nicht mehr, und ein Hinweis nennt es.
+- Bei einer Verwendung steht der Studiengang dabei, damit das Modulblatt diesen Studiengang beschreibt. Steht dasselbe Modul mehrfach im selben Modulhandbuch (Auswahl 19.11.2026: zehn Fälle, neun davon in CID 1412), tragen die weiteren `~2`, `~3` usw.
+- `stand` ist eine Prüfsumme über Studiengänge, Verwendungen und Bewertungen, nicht über Texte oder das Erstellungsdatum. Weicht sie beim Öffnen ab, weist das Dashboard darauf hin: Zellen, Treffer und Module können dann andere sein als beim Teilen. Wer eine Ansicht dauerhaft belegen will (z. B. in einem Bericht), legt die Dashboard-Datei des Laufs mit ab.
+
+Beispiele:
+- `#ansicht=module&sg=cid_1029&y=sdg`: CE- gegen SDG-Bezug eines Studiengangs, mit Prüfbereich „CE-Bezug höher als SDG-Bezug“.
+- `#ansicht=anknuepfung&sg=alle&darstellung=f_hf`: CE-Handlungsfelder heute und mit Vorschlägen über alle Studiengänge.
+- `#ansicht=vergleich&kennzahl=anteil3&gewicht=ects&y=ziel`: Studiengänge nach Anteil verbindlicher CE-Bezüge, heute und mit Vorschlägen, nach ECTS gewichtet.
+- `#ansicht=module&sg=cid_1029&y=sdg&auswahl=P&modul=m_e04d70388852.cid_1029&stand=e471b813`: Module im Prüfbereich eines Studiengangs, eines davon geöffnet.
+
+Nicht in der Adresse stehen Sortierung, Achsenskalierung, die Form der Verteilung, die Lage des angehefteten Modulblatts und aufgeklappte Abschnitte. Beim Wechsel des Reiters entfällt die Auswahl im Diagramm wie bisher.
+
+Sprungmarken wie der Link zur Lesehilfe ändern die Adresse nicht.
 
 
 # Datenquelle
@@ -396,6 +433,17 @@ Parameter:
 # Changelog
 
 ###########
+
+[11.12.26] Dashboard, Adresse: Suche (`suche`), Schlagworte (`schlagworte`), Auswahl von Zellen, Zeilen, Spalten und
+Prüfbereich bzw. der Zeilen der Felder-Ansicht (`auswahl`) sowie geöffnetes und angeheftetes Modulblatt (`modul`,
+`angeheftet`, über `inhalt_id`) stehen in der Adresse. Solche Links tragen den Datenstand (`stand`, Prüfsumme über
+Bewertungen); weicht er ab oder fehlt ein Modul, nennt ein Hinweis das. Nur Vorlage. Siehe „Dashboard URL Parameter“.
+
+[11.12.26] Dashboard, Adresse: Themenbereich, Modulart, themenoffene Module, Einstufungen, Achsen (`x`, `y`), Darstellung im
+Reiter „Anknüpfung“ sowie Kennzahl und Gewichtung im Studiengangsvergleich stehen in der Adresse, also alles, was die
+Kennzahlen bestimmt. Die Adresse nennt nur Abweichungen vom Ausgangszustand. Unpassende Angaben werden übergangen und in einem
+Hinweis genannt. Neu im Kopf: „Link zu dieser Ansicht kopieren“ und „Ansicht zurücksetzen“. Nur Vorlage. Siehe „Dashboard URL
+Parameter“.
 
 [11.12.26] Dashboard, Adresse: Sprungmarken („Lesehilfe zu Stufen und Kennzahlen“, „Zum Inhalt springen“)
 überschreiben den Anker nicht mehr. Bisher gingen dabei Studiengangswahl, Zählweise, Varianten, Zellauswahl und
