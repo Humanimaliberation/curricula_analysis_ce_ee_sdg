@@ -61,6 +61,12 @@ See scripts/_modulindex.py and the companion document (section 10).
 
 Step 2 spends real API budget, so it asks for confirmation first (showing how many chunks
 are about to be sent) unless -y/--yes is given - handy for unattended/scripted runs.
+
+University profile (--hochschulprofil, default: hochschulprofil.toml in the repo root): everything
+university-specific in steps 1-4 (LLM endpoint and model, file names, module numbers, identifiers and
+faculties of the study programmes, dashboard title); see scripts/_konfiguration.py and the README.
+run.py passes it on to every step via the environment variable HOCHSCHULPROFIL. Step 0 is specific to
+the FH SWF data sources and doesn't read it.
 """
 
 from __future__ import annotations
@@ -75,6 +81,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
+import _konfiguration as konf  # noqa: E402
 from _common import derive_prompt_id, pending_batch_files, write_run_info  # noqa: E402
 
 SCRIPTS_DIR = REPO_ROOT / "scripts"
@@ -136,7 +143,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--model", metavar="MODEL",
         help="Step 2 only: LLM model used for the API calls, e.g. 'gpt-6-luna' or 'gpt-5-mini' "
-             "(default: scripts/02_process.py's own default).",
+             "(default: [llm] modell in the university profile).",
     )
     parser.add_argument(
         "--openai-api-key", metavar="KEY",
@@ -146,7 +153,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--base-url", metavar="URL",
         help="Step 2 only: forwarded to scripts/02_process.py's --base-url, overriding the "
-             "OPENAI_API_BASE_URL environment variable (falls back to 02_process.py's own default).",
+             "OPENAI_API_BASE_URL environment variable (falls back to [llm] base_url in the university profile).",
     )
     parser.add_argument(
         "--dedup", action="store_true",
@@ -189,8 +196,14 @@ def parse_args() -> argparse.Namespace:
              "(JSON and CSV; forwarded as --ohne-personen). The dashboard omits them anyway.",
     )
     parser.add_argument(
+        "--hochschulprofil", metavar="PATH",
+        help="University profile for steps 1-4 (default: hochschulprofil.toml in the repo root, or the "
+             "environment variable HOCHSCHULPROFIL); passed on to every step. See scripts/_konfiguration.py.",
+    )
+    parser.add_argument(
         "--dashboard-title", metavar="TITLE",
-        help="Step 4 only: page title for the dashboard (forwarded as --titel).",
+        help="Step 4 only: page title for the dashboard (forwarded as --titel; default: [dashboard] titel "
+             "in the university profile).",
     )
     parser.add_argument(
         "--dashboard-with-names", action="store_true",
@@ -323,7 +336,7 @@ def _confirm_step_2(dir_chunks: Path, n_prompts: int, stop_after, model, assume_
 
     print(f"Step 2 will send up to {per_stage} chunk(s) per prompt to the LLM API "
           f"({n_prompts} prompt(s) -> up to {per_stage * n_prompts} call(s) total, "
-          f"model: {model or 'scripts/02_process.py default'}).")
+          f"model: {konf.llm_modell(model)}, endpoint: {konf.llm_base_url() or 'OpenAI default'}).")
     if batch:
         print("Batch mode: finished batches are collected first; only chunks without a result "
               "and not already pending are submitted (Batch API pricing, results within 24 h).")
@@ -360,6 +373,14 @@ def _rerun_command(steps) -> str:
 def main():
     args = parse_args()
 
+    # University profile: check it before any step runs; the environment variable passes it on to the steps
+    try:
+        if args.hochschulprofil:
+            konf.setze_hochschulprofil(args.hochschulprofil)
+        profil = konf.hochschulprofil()
+    except konf.KonfigurationsFehler as exc:
+        raise SystemExit(f"ERROR: {exc}")
+
     run_tag = args.run_tag or time.strftime("%Y%m%d_%H%M")
     output_root = REPO_ROOT / "output" / f"run_{run_tag}"
 
@@ -371,6 +392,8 @@ def main():
     print(f"Run-Tag: {run_tag}")
     print(f"Output:  {output_root}")
     print(f"Steps:   {','.join(str(s) for s in args.steps)}")
+    print(f"Profile: {profil['datei'] or 'none (neutral defaults)'}"
+          + (f" ({profil['hochschule']})" if profil["hochschule"] else ""))
     print()
 
     if 0 in args.steps:
@@ -527,6 +550,7 @@ def main():
             "chunksize": args.chunksize,
             "llm_mode": "batch" if args.batch else "sync",
             "dedup": bool(args.dedup),
+            "hochschulprofil": profil["datei"],
             "steps_deferred": deferred,
         })
         print(f"run_info.json geschrieben nach: {output_root / 'run_info.json'}")

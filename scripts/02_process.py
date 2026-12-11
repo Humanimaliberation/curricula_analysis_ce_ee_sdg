@@ -12,6 +12,9 @@ Use one output directory per prompt and model: neither is part of the file names
 Which prompts and models wrote into a directory is recorded in <output>/_prompts.json;
 a second prompt, a second model or a changed prompt text there triggers a warning.
 
+Endpoint and default model come from the university profile (hochschulprofil.toml, [llm]; see
+scripts/_konfiguration.py); --base-url / OPENAI_API_BASE_URL and --model take precedence.
+
 Run `python scripts/02_process.py --help` for the full list of command line options.
 For the asynchronous, 50 %-discounted Batch API variant see scripts/02_batch.py;
 both build requests and validate responses with the same functions (_common.py).
@@ -23,13 +26,13 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from openai import OpenAI
 from pathlib import Path
 
+import _konfiguration as konf
 from _common import (
     build_llm_request, chunk_keys, collect_input_paths, derive_prompt_id, llm_output_exists, llm_output_paths,
     long_path, pending_batch_files, read_prompt_file, register_prompt, save_llm_result,
 )
 
-DEFAULT_MODEL = "gpt-6-luna"  # e.g. "gpt-5.5" / "gpt-5-mini" / "gpt-4o"
-DEFAULT_BASE_URL = "https://hub.ki.fh-swf.de/v1"
+# Endpoint and default model: university profile ([llm] in hochschulprofil.toml), see _konfiguration.py
 
 # ---------------------------------------------------------------------------
 # Kommandozeilenargumente
@@ -83,10 +86,9 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--model",
-        default=DEFAULT_MODEL,
         metavar="MODEL",
-        help=f"LLM model used for the API call (default: {DEFAULT_MODEL}). Recorded in "
-             "<output>/_prompts.json, not in the file names.",
+        help="LLM model used for the API call (default: [llm] modell in the university profile, "
+             f"else {konf.MODELL_STANDARD}). Recorded in <output>/_prompts.json, not in the file names.",
     )
     parser.add_argument(
         "--openai-api-key",
@@ -97,8 +99,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--base-url",
         metavar="URL",
-        help="Override the OPENAI_API_BASE_URL environment variable "
-             f"(falls back to {DEFAULT_BASE_URL!r}).",
+        help="Override the OPENAI_API_BASE_URL environment variable (falls back to [llm] base_url in "
+             "the university profile, else the OpenAI default endpoint).",
     )
     parser.add_argument(
         "--save-raw",
@@ -248,7 +250,12 @@ def main():
     args = parse_args()
 
     api_key = args.openai_api_key or os.getenv("OPENAI_API_KEY")
-    base_url = args.base_url or os.getenv("OPENAI_API_BASE_URL", DEFAULT_BASE_URL)
+    try:
+        base_url = konf.llm_base_url(args.base_url)     # --base-url, OPENAI_API_BASE_URL, profile, OpenAI default
+        args.model = konf.llm_modell(args.model)        # --model, profile, MODELL_STANDARD
+    except konf.KonfigurationsFehler as exc:
+        raise SystemExit(f"ERROR: {exc}")
+    print(f"Endpoint: {base_url or 'OpenAI default'}, model: {args.model}")
     # Read exactly like 02_batch.py (line endings unchanged): same text sent, hash = file hash
     systemprompt = read_prompt_file(args.prompt)
     tag = args.tag or derive_prompt_id(args.prompt, fallback=Path(args.prompt).stem)

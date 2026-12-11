@@ -36,20 +36,30 @@ lässt sie weg. Namen von Modulverantwortlichen und Lehrenden sind standardmäß
 enthalten; `--mit-personen` nimmt sie auf (03_postprocess.py --ohne-personen entfernt sie
 schon aus den Ergebnissen).
 
+Hochschulprofil und Codelisten:
+
+Alles Hochschulspezifische steht im Hochschulprofil (hochschulprofil.toml im Repo-Root, ein anderes über
+--hochschulprofil bzw. die Umgebungsvariable HOCHSCHULPROFIL): Titel, Name der Hochschule, Fachbereiche mit
+Kürzeln und Aliasen sowie die Kennungen der Studiengänge (an der FH SWF CID und EXA-ID). Die Bezeichnungen der
+Codes, Bezugsstufen und Eingriffstiefen stehen in prompts/codelisten.toml. Beides liest _konfiguration.py;
+dieses Skript prüft damit die Codes und gibt Profil und Codelisten an das Dashboard weiter (meta.kennungen,
+meta.codelisten, meta.regeln). Die Vorlage enthält keine eigenen Codelisten. Die Bezeichnungen werden mit den
+Prompts des Laufs abgeglichen; Abweichungen meldet die Konsole.
+
 Metadaten des Studiengangs:
 
-Fachbereich, Standort(e), CID und EXA-ID stammen aus dem Feld
-`studiengang_meta` auf Dateiebene (Anreicherung aus studiengaenge.db, siehe
-`_studiengang_metadaten`). Das Dashboard zeigt sie im Modulblatt und bietet
-die vorkommenden Fachbereiche im Schlagwortfilter an; eine feste Liste der
-Fachbereiche gibt es nicht. Abweichende Schreibweisen lassen sich über
-FACHBEREICH_ALIASE vereinheitlichen; die Konsole listet dazu alle Fachbereiche.
+Fachbereich, Standort(e) und Kennungen stammen aus dem Feld `studiengang_meta` auf
+Dateiebene (an der FH SWF aus studiengaenge.db, siehe `_studiengang_metadaten`), Kennungen
+ersatzweise aus dem Dateinamen ([dateinamen] im Profil). Das Dashboard zeigt sie im
+Modulblatt und bietet die vorkommenden Fachbereiche im Schlagwortfilter an; eine feste Liste
+der Fachbereiche gibt es nicht. Abweichende Schreibweisen lassen sich über die Aliase im Profil
+vereinheitlichen; die Konsole listet dazu alle Fachbereiche.
 
-Zu jedem Fachbereich gehört ein einheitliches Kürzel (FACHBEREICH_KUERZEL, z. B.
-"E&I", "TBW"; Feld `fb_kurz`). Die Studiengangswahl des Dashboards nennt es mit der
-CID neben jedem Studiengang ("E&I · CID 1031"), Suche dort auch nach Kürzel, CID
-und Standort. Gleichnamige Studiengänge (z. B. dreimal "Elektrotechnik B.Eng.")
-erhalten im Anzeigenamen `name` überall im Dashboard den Zusatz "(Kürzel, CID n)";
+Zu jedem Fachbereich gehört ein einheitliches Kürzel (Profil, z. B. "E&I", "TBW"; Feld
+`fb_kurz`). Die Studiengangswahl des Dashboards nennt es mit den Kennungen, die das Profil dafür
+vorsieht, neben jedem Studiengang ("E&I · CID 1031"), Suche dort auch nach Kürzel, Kennung und
+Standort. Gleichnamige Studiengänge (z. B. dreimal "Elektrotechnik B.Eng.") erhalten im
+Anzeigenamen `name` überall im Dashboard den Zusatz "(Kürzel, CID n)" mit der Kennung für Links;
 `name_basis` ist der Name ohne Zusatz. Fachbereiche ohne Kürzel meldet die Konsole.
 
 Eindeutige Module und Verwendungen:
@@ -205,6 +215,14 @@ Benötigt nur die Python-Standardbibliothek.
 #
 # 25.11.26: (Claude) v0.15 - Nur Vorlage: zweites Modulblatt zum Vergleich zweier Module (Knopf "Anheften",
 # Umschalt+Klick; links daneben oder am linken Rand), Export unverändert.
+#
+# 11.12.26: (Claude) v0.16 - Hochschulprofil und Codelisten (_konfiguration.py): TITEL, FACHBEREICH_ALIASE,
+# FACHBEREICH_KUERZEL, EXA_ID_FELDER und CODES entfallen. Studiengänge tragen `kennungen` (Werte in der
+# Reihenfolge der Kennungen im Profil) statt `cid` und `exa_id`; die Kennung für Links kommt aus der Kennung
+# mit link = true (FH SWF: cid_<CID>, wie bisher). Neu in meta: hochschule, kennungen, codelisten (Listen,
+# Bezugsstufen, Eingriffstiefen, Bewertbarkeiten) und regeln (verbindlich, ziel_moeglich, tiefe_erlaubt aus
+# anknuepfung_v0_9). Abgleich der Codelisten mit den Prompts des Laufs. Neu: --hochschulprofil; --titel ohne
+# Angabe aus dem Profil.
 
 
 import os
@@ -220,6 +238,7 @@ import statistics
 
 import anknuepfung_v0_9            # Ziel-Bezug und Konsistenzprüfungen der Anknüpfung ab Schema v0.9
 import _modulindex                 # Inhaltskennung (inhalt_id) für Module ohne Kennung aus 03_postprocess.py
+import _konfiguration as konf      # Hochschulprofil und Codelisten
 from _common import (REPO_ROOT, collect_input_paths, derive_prompt_id, load_prompt_log, prompt_sha256,
                      read_prompt_file)
 
@@ -233,30 +252,26 @@ from collections import Counter
 DATEI_VORLAGE = REPO_ROOT / "dashboard_template.html"  # HTML-Vorlage, liegt im Repo-Root
 DATEI_OUTPUT = "dashboard.html"            # Dateiname des Dashboards in DIR_OUTPUT
 
-TITEL = "KreisEL Modulbewertung"           # Überschrift und Seitentitel des Dashboards
 PROMPT_VERSION = "ce v0.8 / sdg v0.8"      # Version(en) des Bewertungsprompts, erscheint in der Fußzeile
 
 PLATZHALTER_DATEN = "__DASHBOARD_DATEN__"  # Stelle in der Vorlage für die Moduldaten (JSON)
 PLATZHALTER_TITEL = "__TITEL__"            # Stelle in der Vorlage für den Seitentitel
 
-# Metadaten des Studiengangs (Feld `studiengang_meta` auf Dateiebene)
-EXA_ID_FELDER = ("exa_id", "his_id")       # Schlüssel der EXA-ID (HISinOne-Exa); der erste belegte gilt
-FACHBEREICH_ALIASE = {}                    # Schreibweisen vereinheitlichen, z. B. {"E&I": "Elektrotechnik und Informationstechnik"}
-# Einheitliche Kürzel der Fachbereiche (nach FACHBEREICH_ALIASE) für Studiengangswahl und gleichnamige
-# Studiengänge. Die Namen sind die von 00_auswahl_modulhandbuecher.py (FB_URL_PATTERNS), die Kürzel
-# folgen den Pfaden der FH-SWF-Webseiten (fb_aw, fb_bg, fb_eet, fb_ei bzw. e___i, ...). Kommt ein
-# Fachbereich hinzu, hier ergänzen; die Konsole meldet Fachbereiche ohne Kürzel.
-FACHBEREICH_KUERZEL = {
-    "Agrarwirtschaft": "AW",
-    "Bildungs- und Gesellschaftswissenschaften": "BG",
-    "Elektrische Energietechnik": "EET",
-    "Elektrotechnik und Informationstechnik": "E&I",
-    "Informatik und Naturwissenschaften": "I&N",
-    "Ingenieur- und Wirtschaftswissenschaften": "IW",
-    "Maschinenbau": "MB",
-    "Maschinenbau-Automatisierungstechnik": "MA",
-    "Technische Betriebswirtschaft": "TBW",
-}
+# Hochschulspezifisches (Titel, Name, Fachbereiche mit Kürzeln und Aliasen, Kennungen der Studiengänge) steht
+# im Hochschulprofil (hochschulprofil.toml), Codes, Bezugsstufen und Eingriffstiefen in prompts/codelisten.toml;
+# siehe _konfiguration.py. _konfigurieren() lädt beides und setzt daraus PROFIL, CODELISTEN, CODES, VERBINDLICH
+# und BEWERTBARKEITEN.
+PROFIL = None
+CODELISTEN = None
+CODES = {}                                 # Feld -> (kleinster Code, größter Code, Code "Sonstiges" oder None)
+VERBINDLICH = 3                            # Schwelle "verbindlicher Bezug" ([bezug] verbindlich_ab)
+BEWERTBARKEITEN = []                       # Werte von `bewertbarkeit` in der Modellausgabe
+
+# Schlüssel der Codelisten im Dashboard je Kürzel aus codelisten.toml: (Ist-Zustand, Anknüpfung)
+LISTEN_SCHLUESSEL = {"r": ("ce_r", "ce_ar"), "hf": ("ce_hf", "ce_ahf"), "fg": ("ee_fg", None),
+                     "g": ("sdg_g", "sdg_ag"), "kf": ("sdg_kf", "sdg_akf")}
+# Auswertung (Prompt), zu der ein Bewertungsobjekt der Modellausgabe gehört
+BEREICH_JE_OBJEKT = {"ce": "ce", "ee_industrie": "ce", "sdg": "sdg"}
 
 # Schlüssel eines Dashboard-Eintrags, die zur Verwendung (Modul in einem Studiengang) gehören; alle
 # übrigen gehören zum Inhalt und stehen bei gleicher inhalt_id nur einmal in DATEN.inhalte.
@@ -267,16 +282,7 @@ TEXT_SCHLUESSEL = ("ziele", "inhalte", "mhb_sdg", "mhb_sdg_g", "var")
 # SDG-Nennungen im Freitext `nachhaltigkeit` (HISinOne), z.B. "SDG 9", "SDG9, SDG12", "SDGs 3, 6 und 12"
 SDG_NENNUNG = re.compile(r"\bSDGs?\s*(\d{1,2}(?:\s*(?:,|/|&|und|sowie|bzw\.?|oder)\s*(?:SDG\s*)?\d{1,2}\b)*)", re.I)
 
-# Erlaubte Werte und Codebereiche laut prompt_ce_v0_8.md / prompt_sdg_v0_8.md
-BEWERTBARKEITEN = ["vollstaendig", "eingeschraenkt", "themenoffen"]
 STUFEN_BEREICH = [0, 5]                    # bezug/ziel_bezug: Ganzzahl 0 bis 5
-CODES = {                                  # (kleinster Code, größter Code, Code "Sonstiges" oder None)
-    "ce.r_strategien": (0, 10, None),      # R0 bis R10 (R10 = Energieeffizienz, CE im weiteren Sinne)
-    "ce.handlungsfelder": (1, 11, 11),
-    "ee_industrie.fachgebiete": (1, 13, 13),
-    "sdg.ziele": (1, 17, None),
-    "sdg.kompetenzfelder": (1, 8, 8),
-}
 
 # Erreichbarer Ziel-Bezug je Ist-Bezug und Eingriffstiefe (Tabelle `ziel_bezug` im Prompt).
 # Zwei Werte bedeuten: 5 nur bei fachübergreifender Anlage, sonst 4.
@@ -289,9 +295,35 @@ ZIEL_TABELLE = {
     5: {1: (5,), 2: (5,), 3: (5,)},
 }
 
-# Schwelle "verbindlicher Bezug" (Stufe 3: in Inhalten UND Qualifikationszielen verankert).
-# Dieselbe Schwelle steht in dashboard_template.html (VERBINDLICH); bei Änderungen an beiden Stellen anpassen.
-VERBINDLICH = 3
+
+
+def _konfigurieren():
+    """
+    Lädt Hochschulprofil und Codelisten (einmal) und setzt PROFIL, CODELISTEN, CODES, VERBINDLICH und
+    BEWERTBARKEITEN. Fehler in den Dateien lösen konf.KonfigurationsFehler aus.
+    """
+    global PROFIL, CODELISTEN, CODES, VERBINDLICH, BEWERTBARKEITEN
+    if PROFIL is not None:
+        return
+    cl = konf.codelisten()
+    fehlend = sorted(set(LISTEN_SCHLUESSEL) - set(cl["listen"]))
+    if fehlend:
+        raise konf.KonfigurationsFehler(f"{cl['datei']}: Codelisten fehlen: {', '.join(fehlend)}")
+    for lid, l in cl["listen"].items():
+        if lid not in LISTEN_SCHLUESSEL:
+            print(f"WARNUNG: Codeliste '{lid}' ({l['name']}) aus {cl['datei']} ist dem Dashboard unbekannt und bleibt unbeachtet.")
+        elif l["objekt"] not in BEREICH_JE_OBJEKT:
+            raise konf.KonfigurationsFehler(f"{cl['datei']}: [listen.{lid}] feld {l['feld']}: unbekanntes Objekt {l['objekt']}")
+    PROFIL = konf.hochschulprofil()
+    CODELISTEN = cl
+    CODES = {l["feld"]: (l["min"], l["max"], l["sonstiges"]) for lid, l in cl["listen"].items() if lid in LISTEN_SCHLUESSEL}
+    VERBINDLICH = cl["bezug"]["verbindlich_ab"]
+    BEWERTBARKEITEN = [k for k in cl["bewertbarkeit"] if k != "ohne_beschreibung"]
+
+
+def _link_index():
+    """Position der Kennung für Links (link = true) in PROFIL["kennungen"], sonst None."""
+    return next((i for i, k in enumerate(PROFIL["kennungen"]) if k["link"]), None)
 
 
 # ============================================================
@@ -745,16 +777,21 @@ def _modul_eintrag(m, sg_index, fp, meldungen, bereiche, ohne_texte=False, ohne_
 # DATEN EINLESEN
 # ============================================================
 
-def _kennung(fp, vergeben):
+def _kennung(fp, kennungen, vergeben):
     """
-    Kennung des Studiengangs für Links ins Dashboard (#sg=cid_256):
-    "cid_256" aus dem Dateinamen, sonst der Dateiname ohne Endung. Bereits
-    vergebene Kennungen bekommen eine laufende Nummer.
+    Kennung des Studiengangs für Links ins Dashboard (#sg=cid_256): Name und Wert der Kennung
+    mit link = true im Hochschulprofil (FH SWF: "cid_256"), sonst der Dateiname ohne Endung.
+    Bereits vergebene Kennungen bekommen eine laufende Nummer.
     """
 
-    dateiname = os.path.basename(fp)
-    treffer = re.search(r"cid_(\d+)", dateiname)
-    basis = f"cid_{treffer.group(1)}" if treffer else os.path.splitext(dateiname)[0]
+    link = _link_index()
+    wert = kennungen[link] if link is not None else None
+    if wert:
+        # Nur Zeichen, die in der Adresse unverändert bleiben (cid_1029, sg_nr_A-12)
+        basis = (konf.kuerzel_fuer_links(PROFIL["kennungen"][link]["name"]).replace("-", "_") + "_"
+                 + re.sub(r"[^0-9A-Za-z.-]+", "_", wert).strip("_"))
+    else:
+        basis = os.path.splitext(os.path.basename(fp))[0]
 
     kennung = basis
     nr = 2
@@ -771,25 +808,26 @@ def _kennung(fp, vergeben):
 def _studiengang_metadaten(meta, module, fp, meldungen):
     """
     Metadaten des Studiengangs für Modulblatt und Schlagwortfilter:
-    Fachbereich, Standort(e), CID und EXA-ID.
+    Fachbereich, Standort(e) und die Kennungen aus dem Hochschulprofil (FH SWF: CID, EXA-ID).
 
     Quelle ist das Feld "studiengang_meta" der Datei. Fehlt dort der
     Fachbereich, gilt der Wert, den mindestens die Hälfte der Module im Feld
     "fachbereich" nennt; vereinzelte Angaben dort sind oft Extraktionsfehler
-    (z. B. der Name des Studiengangs). Fehlt die CID, gilt die Nummer im
-    Dateinamen. Standort und EXA-ID haben keine Rückfallebene.
+    (z. B. der Name des Studiengangs). Kennungen mit dateiname = true fallen auf
+    den Dateinamen zurück ([dateinamen] studiengang); Standort und übrige Kennungen
+    haben keine Rückfallebene.
 
-    Rückgabe: dict mit fachbereich, fb_kurz (Kürzel aus FACHBEREICH_KUERZEL oder None),
-    standort (Liste), cid, exa_id
+    Rückgabe: dict mit fachbereich, fb_kurz (Kürzel aus dem Profil oder None),
+    standort (Liste), kennungen (Werte in der Reihenfolge der Kennungen im Profil, fehlende None)
     """
 
     meta = meta if isinstance(meta, dict) else {}
-    treffer = re.search(r"cid_(\d+)", os.path.basename(fp))
-    cid_datei = treffer.group(1) if treffer else None
+    sg_datei = konf.zerlege_dateiname(os.path.splitext(os.path.basename(fp))[0])[0]
 
-    if not meta:
-        _melde(meldungen, fp, "kein Feld 'studiengang_meta': Standort und EXA-ID fehlen, "
-                              "Fachbereich aus den Modulangaben, CID aus dem Dateinamen")
+    # Erwartet das Profil Angaben aus studiengang_meta (Schritt 0), ist ihr Fehlen eine Meldung wert
+    if not meta and any(k["felder"] for k in PROFIL["kennungen"]):
+        _melde(meldungen, fp, "kein Feld 'studiengang_meta': Standort und Kennungen fehlen, Fachbereich aus den "
+                              "Modulangaben" + (", Kennung aus dem Dateinamen" if sg_datei else ""))
 
     fachbereich = _text(meta.get("fachbereich"))
 
@@ -798,38 +836,45 @@ def _studiengang_metadaten(meta, module, fp, meldungen):
         if haeufigster and 2 * haeufigster[0][1] >= len(module):
             fachbereich = haeufigster[0][0]
 
-    fachbereich = FACHBEREICH_ALIASE.get(fachbereich, fachbereich)
+    fachbereich = konf.fachbereich_name(fachbereich)
 
-    if not fachbereich:
+    if not fachbereich and PROFIL["fachbereiche"]:
         _melde(meldungen, fp, "kein Fachbereich bekannt; im Schlagwortfilter unter 'ohne Angabe'")
 
-    cid = _text(meta.get("course_id"))
-
-    if cid and cid_datei and cid != cid_datei:
-        _melde(meldungen, fp, f"studiengang_meta.course_id {cid} weicht von der CID im Dateinamen ({cid_datei}) ab")
+    kennungen = []
+    for k in PROFIL["kennungen"]:
+        feld, wert = next(((f, w) for f, w in ((f, _text(meta.get(f))) for f in k["felder"]) if w), (None, None))
+        if k["dateiname"]:
+            if wert and sg_datei and wert != sg_datei:
+                _melde(meldungen, fp, f"studiengang_meta.{feld} {wert} weicht von der {k['name']} im Dateinamen ({sg_datei}) ab")
+            wert = wert or sg_datei
+        kennungen.append(wert)
 
     standort = meta.get("standort")
 
     return {
         "fachbereich": fachbereich,
-        "fb_kurz": FACHBEREICH_KUERZEL.get(fachbereich),
+        "fb_kurz": konf.fachbereich_kuerzel(fachbereich),
         "standort": _texte(standort if isinstance(standort, list) else [standort]),
-        "cid": cid or cid_datei,
-        "exa_id": next((w for w in (_text(meta.get(k)) for k in EXA_ID_FELDER) if w), None),
+        "kennungen": kennungen,
     }
 
 
 def _eindeutige_namen(studiengaenge):
     """
     Anzeigenamen eindeutig machen: Gleichnamige Studiengänge (z. B. dreimal "Elektrotechnik B.Eng."
-    an verschiedenen Standorten) erhalten den Zusatz "(Kürzel, CID n)", etwa
-    "Elektrotechnik B.Eng. (E&I, CID 1031)"; ohne Kürzel nur "(CID n)". Ist ein Name danach noch
-    doppelt (z. B. zwei Dateien derselben CID), steht statt der CID die Kennung ("cid_1031_2").
+    an verschiedenen Standorten) erhalten den Zusatz "(Kürzel, <Kennung für Links>)", etwa
+    "Elektrotechnik B.Eng. (E&I, CID 1031)"; ohne Kürzel nur "(CID 1031)", ohne Kennung für Links die
+    Kennung des Studiengangs im Dashboard ("cid_1031" bzw. der Dateiname). Ist ein Name danach noch
+    doppelt (z. B. zwei Dateien derselben CID), steht statt der CID diese Kennung ("cid_1031_2").
     Ändert `name` in place; `name_basis` bleibt der Name ohne Zusatz.
     """
 
+    link = _link_index()
+
     def mit_zusatz(sg, kennung=False):
-        teile = [sg.get("fb_kurz"), sg["id"] if kennung or not sg.get("cid") else f"CID {sg['cid']}"]
+        wert = sg["kennungen"][link] if link is not None else None
+        teile = [sg.get("fb_kurz"), sg["id"] if kennung or not wert else f"{PROFIL['kennungen'][link]['name']} {wert}"]
         return f"{sg['name_basis']} ({', '.join(t for t in teile if t)})"
 
     haeufigkeit = Counter(sg["name_basis"] for sg in studiengaenge)
@@ -889,6 +934,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
     Rückgabe: (studiengaenge, module, meldungen, uebersprungen, bereiche)
     """
 
+    _konfigurieren()
     roh = []
     meldungen = []
     uebersprungen = []
@@ -963,7 +1009,8 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
 
     for sg_index, (fp, studiengang, module, nicht_gefunden, meta) in enumerate(roh):
 
-        kennung = _kennung(fp, vergeben)
+        sg_meta = _studiengang_metadaten(meta, module, fp, meldungen)   # fachbereich, fb_kurz, standort, kennungen
+        kennung = _kennung(fp, sg_meta["kennungen"], vergeben)
 
         doppelt = [n for n, anzahl in Counter(_text(m.get("modulbezeichnung")) for m in module).items() if anzahl > 1]
 
@@ -980,7 +1027,7 @@ def lade_module(input_paths, ohne_texte=False, ohne_personen=False, leere_module
             "name": studiengang,          # bei gleichnamigen Studiengängen ergänzt, siehe _eindeutige_namen
             "name_basis": studiengang,
             "datei": os.path.basename(fp),
-            **_studiengang_metadaten(meta, module, fp, meldungen),   # fachbereich, fb_kurz, standort, cid, exa_id
+            **sg_meta,
             "bezeichnung_mhb": (meta or {}).get("_bezeichnung_mhb"),
             "geteilt_mit": [str(c) for c in geteilt] if isinstance(geteilt, list) else [],
             "dokument_quelle": (meta or {}).get("_dokument_quelle"),
@@ -1121,19 +1168,19 @@ def _fachbereiche(studiengaenge):
     Fachbereiche mit Kürzel und der Zahl ihrer Studiengänge, so wie sie im
     Schlagwortfilter und in der Studiengangswahl des Dashboards erscheinen.
     Abweichende Schreibweisen desselben Fachbereichs fallen hier auf und lassen
-    sich über FACHBEREICH_ALIASE vereinheitlichen; Fachbereiche ohne Kürzel
-    (FACHBEREICH_KUERZEL) werden eigens gemeldet.
+    sich über die Aliase im Hochschulprofil vereinheitlichen; Fachbereiche ohne
+    Kürzel im Profil werden eigens gemeldet.
     """
 
     zaehlung = Counter(sg["fachbereich"] or "ohne Angabe" for sg in studiengaenge)
     ohne_kuerzel = sorted({sg["fachbereich"] for sg in studiengaenge if sg["fachbereich"] and not sg.get("fb_kurz")},
                           key=str.casefold)
     zeilen = [f"Fachbereiche im Schlagwortfilter ({len(zaehlung)}), mit Kürzel und Zahl der Studiengänge:"]
-    zeilen += [f"  {n:>4}  {FACHBEREICH_KUERZEL.get(fb, '–'):<4}  {fb}"
+    zeilen += [f"  {n:>4}  {konf.fachbereich_kuerzel(fb) or '–':<4}  {fb}"
                for fb, n in sorted(zaehlung.items(), key=lambda e: e[0].casefold())]
     if ohne_kuerzel:
         zeilen.append(f"WARNUNG: {len(ohne_kuerzel)} Fachbereich(e) ohne Kürzel (in der Studiengangswahl ohne "
-                      f"Kürzel; bitte in FACHBEREICH_KUERZEL ergänzen): " + "; ".join(ohne_kuerzel))
+                      f"Kürzel; bitte im Hochschulprofil unter [[fachbereiche]] ergänzen): " + "; ".join(ohne_kuerzel))
 
     return "\n".join(zeilen)
 
@@ -1221,8 +1268,36 @@ def _einbetten(vorlage, daten, titel):
     return vorlage.replace(PLATZHALTER_TITEL, html.escape(titel)).replace(PLATZHALTER_DATEN, daten_json)
 
 
+def _codelisten_fuer_dashboard():
+    """
+    Codelisten, Bezugsstufen, Eingriffstiefen und Bewertbarkeiten für meta.codelisten. Je Liste: Kürzel,
+    Bezeichnungen, Schreibweisen, Codebereich, `namen` (Index = Code, davor null), die Schlüssel der Codes im
+    Dashboard (`ist`, `ank`) und die Auswertung (`bereich`: ce oder sdg).
+    """
+    cl = CODELISTEN
+    listen = []
+    for lid, (ist, ank) in LISTEN_SCHLUESSEL.items():
+        l = cl["listen"][lid]
+        listen.append({"id": lid, "name": l["name"], "dativ": l["dativ"], "kurz": l["kurz"], "code": l["code"],
+                       "code_kurz": l["code_kurz"], "min": l["min"], "max": l["max"], "sonstiges": l["sonstiges"],
+                       "namen": [l["codes"].get(c) for c in range(l["max"] + 1)], "ist": ist, "ank": ank,
+                       "bereich": BEREICH_JE_OBJEKT[l["objekt"]]})
+    t = cl["eingriffstiefe"]
+    return {"schema": cl["schema"], "bezug": {"kurz": cl["bezug"]["kurz"], "lang": cl["bezug"]["lang"]},
+            "tiefe": {"kurz": t["kurz"], "lang": t["lang"], "aenderung": t["aenderung"]},
+            "bewertbarkeit": cl["bewertbarkeit"], "listen": listen}
+
+
+def _regeln_fuer_dashboard():
+    """Regeln der Bewertungsschemata für die Raster: Schwelle "verbindlich", erreichbare Ziel-Bezüge je
+    Ist-Bezug und zulässige Ist-Bezüge je Eingriffstiefe (aus anknuepfung_v0_9)."""
+    return {"verbindlich": VERBINDLICH,
+            "ziel_moeglich": {str(b): z for b, z in anknuepfung_v0_9.ziel_moeglich().items()},
+            "tiefe_erlaubt": {str(t): [b for b in range(6) if anknuepfung_v0_9.tiefe_zulaessig(b, t)] for t in (1, 2, 3, 4)}}
+
+
 def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=DATEI_VORLAGE,
-                    titel=TITEL, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False, inhalte=None,
+                    titel=None, prompt_version=PROMPT_VERSION, prompts=None, mit_personen=False, inhalte=None,
                     varianten_zusammen=False):
     """
     Exportiert das Dashboard als eine einzelne, eigenständige HTML-Datei
@@ -1237,10 +1312,15 @@ def exportiere_html(studiengaenge, module, bereiche, dir_output, datei_vorlage=D
         print("         Bitte das Skript im Projektordner ausführen, in dem auch die Vorlage liegt.")
         return None
 
+    _konfigurieren()
+    titel = titel or PROFIL["titel"]
     daten = {
         "meta": {"titel": titel, "erstellt": date.today().isoformat(), "prompt_version": prompt_version,
                  "bereiche": bereiche, "schema": "v0.7", "prompts": prompts or [], "mit_personen": mit_personen,
-                 "varianten": "zusammen" if varianten_zusammen else "getrennt"},
+                 "varianten": "zusammen" if varianten_zusammen else "getrennt",
+                 "hochschule": PROFIL["hochschule"],
+                 "kennungen": [{"name": k["name"], "link": k["link"], "auswahl": k["auswahl"]} for k in PROFIL["kennungen"]],
+                 "codelisten": _codelisten_fuer_dashboard(), "regeln": _regeln_fuer_dashboard()},
         "studiengaenge": studiengaenge,
         "module": module,
         "inhalte": inhalte or {},
@@ -1285,8 +1365,11 @@ def _parse_args():
                         help=f"Ordner für {DATEI_OUTPUT}")
     parser.add_argument("--vorlage", default=DATEI_VORLAGE,
                         help=f"HTML-Vorlage (Standard: {DATEI_VORLAGE})")
-    parser.add_argument("--titel", default=TITEL,
-                        help=f"Titel des Dashboards (Standard: {TITEL})")
+    parser.add_argument("--titel",
+                        help="Titel des Dashboards (Standard: [dashboard] titel im Hochschulprofil)")
+    parser.add_argument("--hochschulprofil", metavar="DATEI",
+                        help=f"Hochschulprofil (Standard: {konf.DATEI_PROFIL.name} im Repo-Root bzw. Umgebungsvariable "
+                             f"{konf.UMGEBUNG_PROFIL}); siehe _konfiguration.py")
     parser.add_argument("--prompt-version", nargs="+", default=[PROMPT_VERSION],
                         help="Version(en) des Bewertungsprompts für die Fußzeile, ein oder "
                              "mehrere Werte (werden mit ' / ' verbunden angezeigt). "
@@ -1317,6 +1400,14 @@ if __name__ == "__main__":
 
     args = _parse_args()
 
+    try:
+        if args.hochschulprofil:
+            konf.setze_hochschulprofil(args.hochschulprofil)
+        _konfigurieren()
+    except konf.KonfigurationsFehler as e:
+        sys.exit(f"FEHLER: {e}")
+    print(f"Hochschulprofil: {PROFIL['datei'] or 'keines (neutrale Standards)'}; Codelisten: {CODELISTEN['datei']}")
+
     studiengaenge, module, meldungen, uebersprungen, bereiche = lade_module(
         args.input_paths,
         ohne_texte=args.ohne_texte,
@@ -1343,9 +1434,20 @@ if __name__ == "__main__":
         for fp in uebersprungen:
             print(f"  {fp}")
 
-    prompts = []
-    if not args.ohne_prompts:
-        prompts, prompt_meldungen = lade_prompts(args.input_paths, args.prompt_dateien)
+    prompts, prompt_meldungen = lade_prompts(args.input_paths, args.prompt_dateien)
+    mit_text = [(p["datei"] or p["tag"] or "Prompt", p["text"]) for p in prompts if p["text"]]
+    if mit_text:
+        abweichungen, geprueft, _ohne = konf.pruefe_codelisten(CODELISTEN["listen"], mit_text)
+        if abweichungen:
+            print(f"\nWARNUNG: Codelisten ({CODELISTEN['datei']}) und Prompts des Laufs weichen ab; das Dashboard "
+                  f"zeigt die Bezeichnungen der Codelisten:")
+            for text in abweichungen:
+                print(f"  {text}")
+        elif geprueft:
+            print(f"\nCodelisten passen zu den Prompts des Laufs ({len(geprueft)} Listen geprüft).")
+    if args.ohne_prompts:
+        prompts = []
+    else:
         print(f"\nPrompts im Dashboard ({len(prompts)}):" if prompts else
               "\nWARNUNG: Keine Prompts gefunden (kein _prompts.json in den Eingabeordnern); siehe --prompt-dateien.")
         for p in prompts:

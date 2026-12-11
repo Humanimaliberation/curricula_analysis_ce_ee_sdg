@@ -783,6 +783,15 @@ table { border-collapse: collapse; width: 100%; }
     document.body.classList.add('ohne-daten');
     return;
   }
+  var META = DATEN.meta || {};
+  // Codelisten und Regeln liefert das Build-Skript (ab 04_dashboard.py v0.16); ohne sie lässt sich nichts beschriften
+  if (!META.codelisten || !META.regeln) {
+    document.body.classList.add('ohne-daten');
+    document.querySelector('.vorlagenhinweis h1').textContent = 'Daten passen nicht zur Vorlage';
+    document.querySelector('.vorlagenhinweis p').textContent = 'Den Daten fehlen Codelisten und Regeln (meta.codelisten, meta.regeln). '
+      + 'Das Dashboard bitte mit scripts/04_dashboard.py ab v0.16 neu bauen.';
+    return;
+  }
   var thema = new URLSearchParams(location.search).get('theme');
   if (thema === 'light' || thema === 'dark') document.documentElement.setAttribute('data-theme', thema);
 
@@ -796,57 +805,25 @@ table { border-collapse: collapse; width: 100%; }
     if (c) Object.keys(c).forEach(function (k) { if (!(k in m)) m[k] = c[k]; });
   });
   // Welche Themenbereiche vorliegen, erkennt das Build-Skript (_erkenne_bereiche()).
-  var BEREICHE = (DATEN.meta && DATEN.meta.bereiche) || { ce: true, sdg: false };
+  var BEREICHE = META.bereiche || { ce: true, sdg: false };
 
   // ================================================================
-  // 2  Skalen und Beschriftungen (Stand: Systemprompts v0.9)
+  // 2  Skalen, Codelisten und Regeln (aus den Daten)
   // ================================================================
-  var BEZUG = ['Kein Bezug',
-    'Bezug nur am Rande: klingt lediglich an, z. B. als Begriff, Beispiel oder Randaspekt',
-    'Vereinzelter Bezug in einer Quelle: eigener Lerngegenstand in den Inhalten oder in den Qualifikationszielen, nicht in beiden',
-    'Verbindlicher Bezug: in Inhalten und Qualifikationszielen verankert und damit prüfungsrelevant, aber nicht Kern des Moduls',
-    'Zentraler Bezug: bildet den Kern des Moduls und bleibt fachspezifisch',
-    'Zentraler, fachübergreifender Bezug: Kern des Moduls und ausdrücklich fachübergreifend angelegt'];
-  var BEZUG_KURZ = ['kein Bezug', 'am Rande', 'vereinzelt', 'verbindlich', 'zentral', 'zentral, fachübergreifend'];
-  var TIEFE = [null, 'Kontext', 'Inhalt', 'Qualifikationsziel', 'Schwerpunkt'];
-  var TIEFE_LANG = [null,
-    'Kontext: Ein Beispiel, eine Aufgabe, eine Fallstudie oder ein Datensatz wird ersetzt. Inhaltsbeschreibung und Qualifikationsziele bleiben unverändert.',
-    'Inhalt: Ein Aspekt wird ausdrücklicher Bestandteil eines Inhaltspunkts. Die Qualifikationsziele bleiben unverändert.',
-    'Qualifikationsziel: Wie Inhalt; zusätzlich wird ein bestehendes Qualifikationsziel um ein Kriterium oder einen Kontext erweitert.',
-    'Schwerpunkt: Der Bezug wird neben dem fachlichen Kern zum gleichrangigen Kern; mehrere Inhaltspunkte und Ziele, ggf. ergänzter Modultitel.'];
-  var TIEFE_WER = [null, 'ein Beispiel wird ersetzt; keine Änderung der Modulbeschreibung',
-    'ein Inhaltspunkt wird ergänzt; Qualifikationsziele bleiben unverändert',
-    'Inhalt und ein Qualifikationsziel werden erweitert; Änderung der Modulbeschreibung',
-    'mehrere Inhaltspunkte und Ziele, ggf. Modultitel; in der Regel Gremienbeschluss'];
-  var R_STRATEGIE = ['R0 Refuse (Vermeiden)', 'R1 Rethink (Umdenken)', 'R2 Reduce (Reduzieren)', 'R3 Reuse (Wiederverwenden)',
-    'R4 Repair (Reparieren)', 'R5 Refurbish (Aufbereiten)', 'R6 Remanufacture (Wiederherstellen)', 'R7 Repurpose (Umnutzen)',
-    'R8 Recycle (Recyceln)', 'R9 Recover (Energetisch verwerten)', 'R10 Energieeffizienz'];
-  var CE_HF = [null, 'Rohstoffe und Werkstoffe', 'Produkt- und Systementwicklung', 'Produktion und Fertigung', 'Marketing und Vertrieb',
-    'Nutzung, Konsum und Gesellschaft', 'Instandhaltung, Reparatur und Aufbereitung', 'Rücknahme, Demontage und Verwertung',
-    'Ökobilanzierung und Kreislaufbewertung', 'Management und Geschäftsmodelle', 'Recht, Regulierung und Politik', 'Sonstiges'];
-  var EE_FG = [null, 'Grundlagen der Elektrotechnik und Elektronik', 'Werkstoffe und Halbleitertechnologien',
-    'Elektronische Schaltungstechnik, Leiterplattenentwicklung und CAD/EDA', 'Leistungselektronik, elektrische Maschinen und Antriebe',
-    'Elektrische Energietechnik', 'Systemtheorie, Regelungs- und Automatisierungstechnik',
-    'Signal-, Filter-, Nachrichten- und Kommunikationstechnik', 'Sensorik, Aktorik und Messtechnik', 'Photonik',
-    'Elektromagnetische Verträglichkeit und Hochfrequenztechnik', 'Fertigungs- und Aufbautechnik der Elektronik',
-    'Embedded Systems, hardwarenahe Softwareentwicklung und eingebettete Sicherheit', 'Sonstiges'];
-  // SDG 1 bis 17; Index 0 bleibt ungenutzt, damit SDG_LISTE[code] direkt passt.
-  var SDG_LISTE = [null, 'SDG 1 Keine Armut', 'SDG 2 Kein Hunger', 'SDG 3 Gesundheit und Wohlergehen',
-    'SDG 4 Hochwertige Bildung', 'SDG 5 Geschlechtergleichheit', 'SDG 6 Sauberes Wasser und Sanitäreinrichtungen',
-    'SDG 7 Bezahlbare und saubere Energie', 'SDG 8 Menschenwürdige Arbeit und Wirtschaftswachstum',
-    'SDG 9 Industrie, Innovation und Infrastruktur', 'SDG 10 Weniger Ungleichheiten',
-    'SDG 11 Nachhaltige Städte und Gemeinden', 'SDG 12 Nachhaltige/r Konsum und Produktion',
-    'SDG 13 Maßnahmen zum Klimaschutz', 'SDG 14 Leben unter Wasser', 'SDG 15 Leben an Land',
-    'SDG 16 Frieden, Gerechtigkeit und starke Institutionen', 'SDG 17 Partnerschaften zur Erreichung der Ziele'];
-  var SDG_KF = [null, 'Umwelt- und Klimasysteme', 'Nachhaltige Technik-, Produkt- und Prozessgestaltung', 'Nachhaltigkeitsbewertung',
-    'Ökonomie und nachhaltiges Wirtschaften', 'Gesellschaft, Gesundheit und Arbeit', 'Recht, Politik und Governance',
-    'Ethik und Verantwortung', 'Sonstiges'];
-  var BEWERTBARKEIT = { vollstaendig: 'vollständig bewertbar', eingeschraenkt: 'eingeschränkt bewertbar',
-    themenoffen: 'themenoffen', ohne_beschreibung: 'ohne Beschreibung im Modulhandbuch' };
-  // Schwelle "verbindlicher Bezug"; dieselbe Schwelle steht im Build-Skript (VERBINDLICH).
-  var VERBINDLICH = 3;
-  // Mögliche Ziel-Bezüge je Ist-Bezug laut Tabelle `ziel_bezug` im Prompt (ohne Vorschlag: Ziel = Ist).
-  var ZIEL_MOEGLICH = { 0: [0, 1, 2, 3], 1: [1, 2, 3], 2: [2, 3], 3: [3, 4, 5], 4: [4, 5], 5: [5] };
+  // Die Bezeichnungen der Bezugsstufen, Eingriffstiefen, Bewertbarkeiten und Codes stehen in
+  // prompts/codelisten.toml; das Build-Skript gibt sie als meta.codelisten mit, dazu die Regeln der
+  // Anknüpfung aus anknuepfung_v0_9.py (meta.regeln). Die Vorlage enthält keine eigenen Listen.
+  var CL = META.codelisten, REGELN = META.regeln;
+  var BEZUG = CL.bezug.lang;                 // Index = Stufe 0 bis 5
+  var BEZUG_KURZ = CL.bezug.kurz;
+  var TIEFE = CL.tiefe.kurz;                 // Index = Eingriffstiefe 1 bis 4 (Index 0 null)
+  var TIEFE_LANG = CL.tiefe.lang;
+  var TIEFE_WER = CL.tiefe.aenderung;        // was am Modul geändert wird
+  var BEWERTBARKEIT = CL.bewertbarkeit;
+  var VERBINDLICH = REGELN.verbindlich;      // Schwelle "verbindlicher Bezug"
+  // Erreichbare Ziel-Bezüge je Ist-Bezug (ohne Vorschlag: Ziel = Ist) und zulässige Ist-Bezüge je Eingriffstiefe
+  var ZIEL_MOEGLICH = REGELN.ziel_moeglich;
+  var TIEFE_ERLAUBT = REGELN.tiefe_erlaubt;
 
   // ================================================================
   // 2b  Achsen: Bezugsstufen und Kategorienlisten beider Auswertungen
@@ -859,16 +836,16 @@ table { border-collapse: collapse; width: 100%; }
     ee: { id: 'ee', feld: 'ee', u: 'ee_u', z: null, bereich: 'ce', label: 'E&E-Industrie-Bezug', name: 'E&E-Bezug', kurz: 'E&E' },
     sdg: { id: 'sdg', feld: 'sdg', u: 'sdg_u', z: 'sdg_z', bereich: 'sdg', label: 'SDG-Bezug', name: 'SDG-Bezug', kurz: 'SDG' }
   };
-  // Kategorienlisten: je Modul mehrere Codes möglich. Vergeben werden sie nur mit Bezug zum
-  // jeweiligen Thema (z. B. ein CE-Handlungsfeld nur bei Kompetenzen zu Kreislaufstrategien).
-  var LISTEN = {
-    r: { id: 'r', label: 'R-Strategien', dativ: 'R-Strategien', ist: 'ce_r', ank: 'ce_ar', min: 0, max: 10, namen: R_STRATEGIE, mitCode: false, bereich: 'ce' },
-    hf: { id: 'hf', label: 'CE-Handlungsfelder', dativ: 'CE-Handlungsfeldern', ist: 'ce_hf', ank: 'ce_ahf', min: 1, max: 11, namen: CE_HF, mitCode: true, bereich: 'ce' },
-    fg: { id: 'fg', label: 'E&E-Fachgebiete', dativ: 'E&E-Fachgebieten', ist: 'ee_fg', ank: null, min: 1, max: 13, namen: EE_FG, mitCode: true, bereich: 'ce' },
-    g: { id: 'g', label: 'SDGs', dativ: 'SDGs', ist: 'sdg_g', ank: 'sdg_ag', min: 1, max: 17, namen: SDG_LISTE, mitCode: false, bereich: 'sdg' },
-    kf: { id: 'kf', label: 'SDG-Kompetenzfelder', dativ: 'SDG-Kompetenzfeldern', ist: 'sdg_kf', ank: 'sdg_akf', min: 1, max: 8, namen: SDG_KF, mitCode: true, bereich: 'sdg' }
-  };
-  var LISTEN_JE_BEREICH = { ce: ['r', 'hf', 'fg'], sdg: ['g', 'kf'] };
+  // Kategorienlisten (meta.codelisten.listen): je Modul mehrere Codes möglich. Vergeben werden sie nur mit
+  // Bezug zum jeweiligen Thema (z. B. ein CE-Handlungsfeld nur bei Kompetenzen zu Kreislaufstrategien).
+  // code: Schreibweise vor der Bezeichnung ("R{}", "SDG {}", "{}"), codeKurz: ohne Bezeichnung (Achse, Merkzettel);
+  // ist/ank: Schlüssel der Codes je Modul (Ist-Zustand, Anknüpfung); bereich: Auswertung (ce, sdg).
+  var LISTEN = {}, LISTEN_JE_BEREICH = { ce: [], sdg: [] };
+  CL.listen.forEach(function (l) {
+    LISTEN[l.id] = { id: l.id, label: l.name, dativ: l.dativ, kurz: l.kurz, ist: l.ist, ank: l.ank, min: l.min, max: l.max,
+      namen: l.namen, code: l.code, codeKurz: l.code_kurz, bereich: l.bereich };
+    LISTEN_JE_BEREICH[l.bereich].push(l.id);
+  });
   var BEREICH_NAME = { ce: 'Kreislaufwirtschaft und E&E-Industrie', sdg: 'Nachhaltigkeit (SDG)' };
 
   // Bündelt, was zwischen den Themenbereichen (gewählte Auswertung) verschieden ist:
@@ -878,22 +855,32 @@ table { border-collapse: collapse; width: 100%; }
       b: 'sdg', bezug: 'sdg', u: 'sdg_u', t: 'sdg_t', z: 'sdg_z', zu: 'sdg_zu', v: 'sdg_v', beg: 'sdg_beg', inh: 'sdg_inh',
       ai: 'sdg_ai', aq: 'sdg_aq', fu: 'sdg_fu',
       partner: null, partnerU: null, name: 'SDG', bezugName: 'SDG-Bezug', thema: 'Nachhaltigkeitsthemen',
-      listen: [LISTEN.g, LISTEN.kf] };
+      listen: ankListen('sdg') };
     return {
       b: 'ce', bezug: 'ce', u: 'ce_u', t: 'ce_t', z: 'ce_z', zu: 'ce_zu', v: 'ce_v', beg: 'ce_beg', inh: 'ce_inh',
       ai: 'ce_ai', aq: 'ce_aq', fu: 'ce_fu',
       partner: 'ee', partnerU: 'ee_u', name: 'CE', bezugName: 'CE-Bezug', thema: 'Kreislaufwirtschaft',
-      listen: [LISTEN.r, LISTEN.hf] };
+      listen: ankListen('ce') };
   }
-  function codeName(l, c) { var n = l.namen[c]; return n ? (l.mitCode ? c + ' ' + n : n) : String(c); }
+  // Listen einer Auswertung, die auch in der Anknüpfung vorkommen (CE: R-Strategien, Handlungsfelder)
+  function ankListen(bereich) { return LISTEN_JE_BEREICH[bereich].map(function (k) { return LISTEN[k]; }).filter(function (l) { return l.ank; }); }
+  // Code in der Schreibweise der Liste: mit Bezeichnung ("R8 Recycle (Recyceln)", "6 Instandhaltung, …"),
+  // kurz ("R8", "6") und als Zelle des Rasters ("R8", "SDG 7", "HF 6"). Listen ohne code (Fachbereich,
+  // Reichweite) zeigen nur die Bezeichnung.
+  function codeName(l, c) {
+    var n = l.namen[c], t = l.code ? l.code.replace('{}', c) : '';
+    return n ? (t ? t + ' ' + n : n) : (t || String(c));
+  }
+  function codeKurz(l, c) { return (l.codeKurz || '{}').replace('{}', c); }
+  function codeZelle(l, c) { return l.codeKurz && l.codeKurz !== '{}' ? codeKurz(l, c) : l.kurz + ' ' + c; }
 
   function stufenOption(st) {
     return { id: st.id, label: st.label, name: st.name, kurz: st.kurz, feld: st.feld, u: st.u, z: st.z, mehrwertig: false,
       gruppe: 'Bezugsstufen', achsentitel: st.label + ' (0 kein Bezug, 5 zentral)' };
   }
   function listenOption(l) {
-    return { id: l.id, label: l.label, kurz: l.label, feld: l.ist, mehrwertig: true, liste: l, min: l.min, max: l.max,
-      gruppe: BEREICH_NAME[l.bereich], achsentitel: l.label + ' (' + (l.id === 'r' ? 'R0 bis R10' : l.min + ' bis ' + l.max) + ')' };
+    return { id: l.id, label: l.label, kurz: l.label, spalte: l.kurz, feld: l.ist, mehrwertig: true, liste: l, min: l.min, max: l.max,
+      gruppe: BEREICH_NAME[l.bereich], achsentitel: l.label + ' (' + codeKurz(l, l.min) + ' bis ' + codeKurz(l, l.max) + ')' };
   }
   // X-Achse (Reiter "Module" und Studiengangsvergleich): eine Bezugsstufe der gewählten Auswertung.
   function xOptionen(bereich) {
@@ -1018,25 +1005,39 @@ table { border-collapse: collapse; width: 100%; }
   SG.forEach(function (s) { if (s.fachbereich && FACHBEREICHE.indexOf(s.fachbereich) < 0) FACHBEREICHE.push(s.fachbereich); });
   FACHBEREICHE.sort(function (a, b) { return a.localeCompare(b, 'de'); });
   if (SG.some(function (s) { return !s.fachbereich; })) FACHBEREICHE.push(OHNE_FB);
-  // Kürzel je Fachbereich (Build-Skript: FACHBEREICH_KUERZEL, je Studiengang fb_kurz), z. B. "E&I"
+  // Kürzel je Fachbereich (Hochschulprofil, je Studiengang fb_kurz), z. B. "E&I"
   var FB_KURZ = FACHBEREICHE.map(function (fb) {
     var s = SG.filter(function (x) { return x.fachbereich === fb && x.fb_kurz; })[0]; return s ? s.fb_kurz : null;
   });
   var FB_LISTE = { id: 'fb', label: 'Fachbereich', dativ: 'Fachbereichen', ist: 'sg_fb', ank: null, min: 0, max: FACHBEREICHE.length - 1,
-    namen: FACHBEREICHE.map(function (fb, c) { return FB_KURZ[c] ? fb + ' (' + FB_KURZ[c] + ')' : fb; }), mitCode: false, bereich: null };
+    namen: FACHBEREICHE.map(function (fb, c) { return FB_KURZ[c] ? fb + ' (' + FB_KURZ[c] + ')' : fb; }), code: '', codeKurz: '{}', kurz: 'FB', bereich: null };
   // Fachbereich mit Kürzel, z. B. "Elektrotechnik und Informationstechnik (E&I)"
   function fbText(s) { return s.fachbereich ? s.fachbereich + (s.fb_kurz ? ' (' + s.fb_kurz + ')' : '') : null; }
-  // Kennung eines Studiengangs für die Auswahl: Kürzel des Fachbereichs und CID, z. B. "E&I · CID 1031"
-  function sgKennung(s) { return [s.fb_kurz, s.cid ? 'CID ' + s.cid : null].filter(Boolean).join(' · '); }
+  // Kennungen der Studiengänge laut Hochschulprofil (meta.kennungen; Werte je Studiengang in s.kennungen, gleiche
+  // Reihenfolge). link: Kennung für Links (sg=1029) und gleichnamige Studiengänge; auswahl: in der Studiengangswahl.
+  var KENNUNGEN = META.kennungen || [];
+  var LINK_KN = KENNUNGEN.map(function (k) { return !!k.link; }).indexOf(true);
+  function kennungWert(s, i) { return i >= 0 && s.kennungen ? s.kennungen[i] || null : null; }
+  function kennungText(s, i) { var w = kennungWert(s, i); return w ? KENNUNGEN[i].name + ' ' + w : null; }
+  // Name einer Kennung vor ihrem Wert in Suche und Adresse, tolerant bei Satz- und Leerzeichen ("SG-Nr.", "sg nr", "sgnr")
+  function kennungMuster(k) { return klein(k.name).replace(/[^a-z0-9äöüß]+/g, '.?') + '[\\s_:-]*'; }
+  // Was die Daten überhaupt enthalten: nur dann zeigen Modulblatt und Suche Fachbereich bzw. Standort
+  var HAT_FB = SG.some(function (s) { return s.fachbereich; });
+  var HAT_STANDORT = SG.some(function (s) { return (s.standort || []).length; });
+  // Kennung eines Studiengangs für die Auswahl: Kürzel des Fachbereichs und Kennungen, z. B. "E&I · CID 1031"
+  function sgKennung(s) {
+    return [s.fb_kurz].concat(KENNUNGEN.map(function (k, i) { return k.auswahl ? kennungText(s, i) : null; })).filter(Boolean).join(' · ');
+  }
   function sgBasisname(s) { return s.name_basis || s.name; }
 
-  // Suche in der Studiengangswahl (sgTreffer): Name und Standorte als Teilwort, CID ab der ersten Ziffer,
-  // Fachbereichskürzel nur als ganzes Wort ("MA" findet den Fachbereich, nicht jedes "ma" im Namen)
+  // Suche in der Studiengangswahl (sgTreffer): Name und Standorte als Teilwort, Kennungen der Auswahl ab dem ersten
+  // Zeichen, Fachbereichskürzel nur als ganzes Wort ("MA" findet den Fachbereich, nicht jedes "ma" im Namen)
   var KUERZEL = {};
   SG.forEach(function (s, i) {
     s.i = i; s.module = []; s.fb = FACHBEREICHE.indexOf(s.fachbereich || OHNE_FB);
     s.suchName = klein([s.name].concat(s.standort || []).join(' '));
-    s.suchKurz = klein(s.fb_kurz); s.suchCid = String(s.cid || '');
+    s.suchKurz = klein(s.fb_kurz);
+    s.suchKennung = KENNUNGEN.map(function (k, i) { return k.auswahl ? klein(kennungWert(s, i)) : ''; }).filter(Boolean);
     if (s.fb_kurz) KUERZEL[s.suchKurz] = true;
   });
   MODULE.forEach(function (m, i) {
@@ -1136,7 +1137,7 @@ table { border-collapse: collapse; width: 100%; }
   var RW_NAMEN = [null]; for (var rwi = 1; rwi <= RW_MAX; rwi++) RW_NAMEN.push(rwi + (rwi === 1 ? ' Studiengang' : ' Studiengänge'));
   // Reichweite als Schlagwortgruppe (Zahl der Studiengänge, in denen das Modul vorkommt)
   var RW_LISTE = { id: 'rw', label: 'Reichweite', dativ: 'Reichweiten', ist: 'rw_c', ank: null,
-    min: 1, max: RW_MAX, namen: RW_NAMEN, mitCode: false, bereich: null };
+    min: 1, max: RW_MAX, namen: RW_NAMEN, code: '', codeKurz: '{}', kurz: 'SG', bereich: null };
   function sgText(m) { return m.eindeutig && m.sgs.length > 1 ? anzahl(m.sgs.length, 'Studiengang', 'Studiengänge') : SG[m.sg].name; }
   // Varianten zu Beginn getrennt oder zusammen (Build-Skript: --varianten-zusammen)
   var VARIANTEN_START = HAT_VARIANTEN && DATEN.meta && DATEN.meta.varianten === 'zusammen' ? 'zusammen' : 'getrennt';
@@ -1416,14 +1417,11 @@ table { border-collapse: collapse; width: 100%; }
         s.zeilen = [];
         for (var c = opt.max; c >= opt.min; c--) s.zeilen.push(c);
         s.y = function (m) { var codes = m[opt.feld] || []; return codes.length ? codes : ['oz']; };
-        s.tick = function (y) { return y === 'oz' ? 'ohne' : (opt.id === 'r' ? 'R' + y : String(y)); };
+        s.tick = function (y) { return y === 'oz' ? 'ohne' : codeKurz(opt.liste, y); };
         s.yName = function (y) { return y === 'oz' ? opt.label + ': ohne Zuordnung' : codeName(opt.liste, +y); };
         // Ausgeschriebene Beschriftung der Y-Achse (wird bei Platzmangel gekürzt, voll im Tooltip)
         s.tickLang = function (y) { return y === 'oz' ? 'ohne Zuordnung' : codeName(opt.liste, +y); };
-        s.yKurz = function (y) {
-          if (y === 'oz') return 'ohne ' + opt.label;
-          return opt.id === 'r' ? 'R' + y : opt.id === 'g' ? 'SDG ' + y : (SPALTE_KURZ[opt.id] || opt.kurz) + ' ' + y;
-        };
+        s.yKurz = function (y) { return y === 'oz' ? 'ohne ' + opt.label : codeZelle(opt.liste, y); };
       }
       s.yTitel = opt.achsentitel;
       s.kategorien = [{ label: 'ein Modul', f: 'var(--blue)', on: 'var(--on-b3)' }];
@@ -1457,8 +1455,8 @@ table { border-collapse: collapse; width: 100%; }
       s.yTitel = 'Eingriffstiefe des Vorschlags';
       s.kategorien = [0, 1, 2, 3, 4, 5].map(function (z) { var f = farbeStufe(z); f.label = 'Ziel ' + z; return f; });
       s.kategorie = function (m) { return m[F.z] == null ? 0 : m[F.z]; };
-      // Tiefe 4 nur bei heutigem Bezug 3 (und nicht bei themenoffenen Modulen)
-      s.erlaubt = function (x, y) { return y !== 4 || x === 3; };
+      // Manche Tiefen nur bei bestimmten heutigen Bezügen (Tiefe 4 nur bei Bezug 3; meta.regeln.tiefe_erlaubt)
+      s.erlaubt = function (x, y) { return !y || (TIEFE_ERLAUBT[y] || []).indexOf(x) >= 0; };
     }
     return s;
   }
@@ -1933,7 +1931,6 @@ table { border-collapse: collapse; width: 100%; }
   // ================================================================
   // 10  Modulansicht (Reiter "Module" und "Anknüpfung")
   // ================================================================
-  var SPALTE_KURZ = { ee: 'E&E', r: 'R', hf: 'HF', g: 'SDGs', kf: 'KF', fg: 'FG' };
   // Achsen des Reiters "Module"; eine ungültige Wahl (z. B. X = Y nach Wechsel der X-Achse)
   // fällt auf die erste Option zurück und wird so auch im Zustand vermerkt.
   function aktuelleAchsen() {
@@ -2154,11 +2151,12 @@ table { border-collapse: collapse; width: 100%; }
       var tg = el('span', { class: 'merkzettel-gruppe' });
       tagListen.forEach(function (l, i) {
         var codes = Z.tags[l.ist];
-        // Kurzform je Code: R-Strategien "R8", Fachbereiche ihr Kürzel (sonst gekürzter Name), sonst die Nummer
+        // Kurzform je Code: Fachbereiche ihr Kürzel (sonst gekürzter Name), sonst die Kurzschreibweise der Liste ("R8", "7");
+    // ein einzelner Code einer Liste ohne eigene Schreibweise (code "{}", z. B. Handlungsfelder) mit seiner Bezeichnung
         function fbKurz(c) { return FB_KURZ[c] || kuerzen(FACHBEREICHE[c], 22); }
         var kurz = l.id === 'fb' ? oderListe(codes.map(fbKurz))
-          : codes.length === 1 && !(l.id === 'r' || l.id === 'g') ? kuerzen(codeName(l, codes[0]), 30) : oderListe(codes.map(function (c) {
-            return l.id === 'r' ? 'R' + c : String(c); }));
+          : codes.length === 1 && (l.code || '{}') === '{}' ? kuerzen(codeName(l, codes[0]), 30)
+          : oderListe(codes.map(function (c) { return codeKurz(l, c); }));
         if (i > 0) tg.append(el('span', { class: 'und', text: 'und' }));
         tg.append(el('span', { class: 'merkzettel', title: l.label + ': ' + oderListe(codes.map(function (c) { return codeName(l, c); })) }, l.label + ': ' + kurz,
           el('button', { type: 'button', 'aria-label': 'Schlagworte ' + l.label + ' aufheben', text: '×', onclick: function () {
@@ -2195,7 +2193,7 @@ table { border-collapse: collapse; width: 100%; }
     });
     var spalten = [{ key: 'name', label: 'Modul', cls: '', sortierbar: true, titel: 'Modulname' },
       { key: xO.feld, label: xO.kurz, cls: 'zahl', sortierbar: true, titel: xO.label },
-      { key: yOpt.feld, label: SPALTE_KURZ[yOpt.id] || yOpt.kurz, cls: 'zahl', sortierbar: !yOpt.mehrwertig, titel: yOpt.mehrwertig ? 'Zahl der ' + yOpt.label : yOpt.label }];
+      { key: yOpt.feld, label: yOpt.spalte || yOpt.kurz, cls: 'zahl', sortierbar: !yOpt.mehrwertig, titel: yOpt.mehrwertig ? 'Zahl der ' + yOpt.label : yOpt.label }];
     if (mitZiel) spalten.push({ key: F.z, label: 'Ziel', cls: 'zahl', sortierbar: true, titel: 'Ziel-Bezug nach Umsetzung des Vorschlags' });
     spalten.push({ key: 'credits', label: 'ECTS', cls: 'zahl', sortierbar: true, titel: 'ECTS' });
     if (HAT_MEHRFACH) spalten.push({ key: 'rw', label: 'SG', cls: 'zahl', sortierbar: true, titel: 'Reichweite: Zahl der Studiengänge mit diesem Modul' });
@@ -2353,19 +2351,21 @@ table { border-collapse: collapse; width: 100%; }
       G.sgs.forEach(function (k) { [].concat(wert(SG[k]) || []).forEach(function (x) { if (x && w.indexOf(x) < 0) w.push(x); }); });
       return w.join(', ');
     }
+    // Fachbereich und Standort nur, wenn die Daten sie für mindestens einen Studiengang enthalten; Kennungen laut
+    // Hochschulprofil (bei mehreren Studiengängen nur die für Links und Auswahl)
     if (mehrere) {
-      zeile('sg', 'Fachbereich', vereint(fbText));
-      zeile('sg', 'Standort', vereint(function (s) { return s.standort; }));
-      zeile('sg', 'CID', vereint(function (s) { return s.cid; }));
+      if (HAT_FB) zeile('sg', 'Fachbereich', vereint(fbText));
+      if (HAT_STANDORT) zeile('sg', 'Standort', vereint(function (s) { return s.standort; }));
+      KENNUNGEN.forEach(function (k, i) { if (k.link || k.auswahl) zeile('sg', k.name, vereint(function (s) { return kennungWert(s, i); })); });
     } else {
-      zeile('sg', 'Fachbereich', fbText(sg));
-      zeile('sg', 'Standort', (sg.standort || []).join(', '));
-      zeile('sg', 'CID', sg.cid);
-      zeile('sg', 'EXA-ID', sg.exa_id);
+      if (HAT_FB) zeile('sg', 'Fachbereich', fbText(sg));
+      if (HAT_STANDORT) zeile('sg', 'Standort', (sg.standort || []).join(', '));
+      KENNUNGEN.forEach(function (k, i) { zeile('sg', k.name, kennungWert(sg, i)); });
       if (sg.bezeichnung_mhb) zeile('sg', 'Bezeichnung im Modulhandbuch', sg.bezeichnung_mhb);
       if ((sg.geteilt_mit || []).length) {
         zeile('sg', 'Gemeinsames Modulhandbuch mit', sg.geteilt_mit.map(function (c) {
-          var g = SG.filter(function (x) { return x.cid === c; })[0]; return g ? g.name : 'CID ' + c;
+          var g = SG.filter(function (x) { return kennungWert(x, LINK_KN) === c; })[0];
+          return g ? g.name : (LINK_KN >= 0 ? KENNUNGEN[LINK_KN].name + ' ' : '') + c;
         }).join('; '));
       }
     }
@@ -2490,7 +2490,7 @@ table { border-collapse: collapse; width: 100%; }
       istZustand(dCe, m.ce, m.ce_u, m.ce_beg, m.ce_inh, C.listen.map(function (l) { return marken(l.label, m[l.ist], l); }));
       anknuepfung(dCe, C);
       var dEe = bereich('ee', 'Elektro- und Elektronikindustrie (E&E)', stufe(m.ee, 'b', m.ee_u));
-      istZustand(dEe, m.ee, m.ee_u, m.ee_beg, m.ee_inh, [marken('E&E-Fachgebiete', m.ee_fg, LISTEN.fg)]);
+      istZustand(dEe, m.ee, m.ee_u, m.ee_beg, m.ee_inh, [marken(LISTEN.fg.label, m.ee_fg, LISTEN.fg)]);
     }
     if (BEREICHE.sdg) {
       var S = domainFelder('sdg');
@@ -2569,13 +2569,18 @@ table { border-collapse: collapse; width: 100%; }
   var sgKnopf = $('#sg-knopf'), sgKlappe = $('#sg-klappe'), sgSuche = $('#sg-suche'), sgListe = $('#sg-liste'), sgAktiv = 0, sgEintraege = [];
   $('#sg-regel').textContent = 'Ein Klick wählt nur diesen Studiengang. Das Kästchen davor oder ' + MEHRFACH
     + ' nimmt ihn zur Auswahl hinzu oder heraus (Tastatur: Enter bzw. ' + (IST_MAC ? '⌘' : 'Strg') + '+Enter).';
-  // Jedes Wort der Suche muss passen (siehe KUERZEL); "cid 1031" und "cid_1031" suchen die CID 1031
+  // Jedes Wort der Suche muss passen (siehe KUERZEL); der Name einer Kennung vor ihrem Wert zählt nicht mit
+  // ("cid 1031" und "cid_1031" suchen die CID 1031). Wörter aus Ziffern treffen Kennungen ab dem Anfang.
+  var KENNUNG_VOR = KENNUNGEN.filter(function (k) { return k.auswahl; }).map(function (k) {
+    return new RegExp('(^|\\s)' + kennungMuster(k) + '(?=\\d)', 'g');
+  });
   function sgTreffer(q) {
-    var worte = q.replace(/\bcid[\s_]*(?=\d)/g, '').split(/\s+/).filter(Boolean);
+    KENNUNG_VOR.forEach(function (rx) { q = q.replace(rx, '$1'); });
+    var worte = q.split(/\s+/).filter(Boolean);
     return SG.filter(function (s) {
       return worte.every(function (w) {
         if (KUERZEL[w]) return s.suchKurz === w;
-        return s.suchName.indexOf(w) >= 0 || (/^\d+$/.test(w) && s.suchCid.indexOf(w) === 0);
+        return s.suchName.indexOf(w) >= 0 || (/^\d+$/.test(w) && s.suchKennung.some(function (k) { return k.indexOf(w) === 0; }));
       });
     });
   }
@@ -2636,7 +2641,8 @@ table { border-collapse: collapse; width: 100%; }
   // Knopf: ein Studiengang mit Kürzel und CID, sonst die Zahl der gewählten; darunter Merkzettel der Teilauswahl
   function zeichneSgKnopf() {
     var t = leeren($('#sg-knopf-text')), s = einSg();
-    if (s) t.append(sgBasisname(s), sgKennung(s) ? el('span', { class: 'sg-kennung', text: sgKennung(s) }) : null);
+    // append() schriebe null als Text "null"; anhaengen() überspringt es
+    if (s) { t.append(sgBasisname(s)); anhaengen(t, sgKennung(s) ? el('span', { class: 'sg-kennung', text: sgKennung(s) }) : null); }
     else t.append(alleSg() ? 'Alle Studiengänge' : !Z.sgs.length ? 'Kein Studiengang gewählt' : Z.sgs.length + ' von ' + anzahl(SG.length, 'Studiengang', 'Studiengängen'));
     sgKnopf.title = s ? s.name + (fbText(s) ? '\nFachbereich ' + fbText(s) : '') : mehrereSg() && !alleSg() ? Z.sgs.map(function (i) { return SG[i].name; }).join('\n') : '';
     var mz = leeren($('#sg-merkzettel')), teil = mehrereSg() && !alleSg();
@@ -2650,7 +2656,7 @@ table { border-collapse: collapse; width: 100%; }
     } else {
       Z.sgs.forEach(function (i) {
         var g = SG[i], kurz = kuerzen(sgBasisname(g), 22) + (g.fb_kurz ? ' · ' + g.fb_kurz : '');
-        mz.append(el('span', { class: 'merkzettel', title: g.name + (g.cid ? ', CID ' + g.cid : '') }, kurz,
+        mz.append(el('span', { class: 'merkzettel', title: g.name + (kennungText(g, LINK_KN) ? ', ' + kennungText(g, LINK_KN) : '') }, kurz,
           el('button', { type: 'button', 'aria-label': g.name + ' aus der Auswahl nehmen', text: '×', onclick: function () {
             waehleSgs(Z.sgs.filter(function (x) { return x !== i; }), false); } })));
       });
@@ -2974,14 +2980,15 @@ table { border-collapse: collapse; width: 100%; }
   // abweicht; fehlende Angaben gelten als Ausgangszustand. Werte aus der Adresse werden geprüft, unpassende
   // übergangen und im Hinweis unter der Filterzeile genannt. Parameter: README, "Dashboard URL Parameter".
   var adresseSchreiben = false;
-  // Studiengang aus der Adresse: Kennung (cid_1029) oder CID allein (1029)
+  // Studiengang aus der Adresse: Kennung im Dashboard (cid_1029) oder Wert der Kennung für Links allein (1029)
   function sgAusText(w) {
     w = String(w || '').trim();
     if (!w) return null;
     var s = SG.filter(function (g) { return g.id === w; })[0];
-    if (s) return s;
-    var cid = w.replace(/^cid[\s_]*/i, '');
-    return SG.filter(function (g) { return g.cid != null && String(g.cid) === cid; })[0] || null;
+    if (s || LINK_KN < 0) return s || null;
+    var vor = new RegExp('^' + kennungMuster(KENNUNGEN[LINK_KN]), 'i');
+    var wert = w.replace(vor, '');
+    return SG.filter(function (g) { return kennungWert(g, LINK_KN) != null && String(kennungWert(g, LINK_KN)) === wert; })[0] || null;
   }
   // Sprungmarken (Lesehilfe, "Zum Inhalt springen") verändern den Anker nicht, denn er hält die Ansicht fest.
   // Ein Anker ohne "=", der ein Element bezeichnet (z. B. #lesehilfe), gilt als Sprungmarke.
@@ -3020,7 +3027,8 @@ table { border-collapse: collapse; width: 100%; }
   function codeAusText(l, w) {
     w = klein(w).trim();
     if (l.id === 'fb') { for (var c = 0; c < FACHBEREICHE.length; c++) if (fbSchluessel(c) === w) return c; return null; }
-    if (l.id === 'r') w = w.replace(/^r/, '');                 // R8 wie 8
+    var vor = klein((l.codeKurz || '{}').split('{}')[0]);
+    if (vor && w.indexOf(vor) === 0) w = w.slice(vor.length);  // R8 wie 8
     if (!/^\d+$/.test(w)) return null;
     var n = +w;
     return n >= l.min && n <= l.max ? n : null;
@@ -3468,7 +3476,8 @@ table { border-collapse: collapse; width: 100%; }
     sk.append(skala('Bezug, Stufe', 'b', 0, 5), tiefen);
     var meta = DATEN.meta || {};
     if (meta.titel) { $('#titel').textContent = meta.titel; document.title = meta.titel; }
-    $('#fuss-text').textContent = 'Die Einstufungen und Anknüpfungsvorschläge wurden mit einem Sprachmodell aus den Texten der Modulhandbücher abgeleitet' + (meta.prompt_version ? ' (Prompt ' + meta.prompt_version + ')' : '') + '. Sie beschreiben, was in den Modulbeschreibungen dokumentiert ist, nicht die tatsächliche Lehre; die Vorschläge sind Anregungen für das Gespräch mit den Lehrenden.';
+    $('#fuss-text').textContent = 'Die Einstufungen und Anknüpfungsvorschläge wurden mit einem Sprachmodell aus den Texten der Modulhandbücher'
+      + (meta.hochschule ? ' der ' + meta.hochschule : '') + ' abgeleitet' + (meta.prompt_version ? ' (Prompt ' + meta.prompt_version + ')' : '') + '. Sie beschreiben, was in den Modulbeschreibungen dokumentiert ist, nicht die tatsächliche Lehre; die Vorschläge sind Anregungen für das Gespräch mit den Lehrenden.';
     $('.kopf-unter').textContent = BEREICHE.ce && BEREICHE.sdg
       ? 'Bezug der Module zu Kreislaufwirtschaft (CE), zur Elektro- und Elektronikindustrie (E&E) und zu den UN-Nachhaltigkeitszielen (SDGs) sowie Vorschläge zur Anknüpfung, abgeleitet aus den Modulhandbüchern'
       : BEREICHE.sdg
@@ -3478,6 +3487,10 @@ table { border-collapse: collapse; width: 100%; }
     var bereichRadio = $('input[name="bereich"][value="' + Z.bereich + '"]');
     if (bereichRadio) bereichRadio.checked = true;
     if (!OFFEN_GESAMT) $('input[name="offen"]').closest('.filter-gruppe').hidden = true;
+    // Suchfeld der Studiengangswahl: nennt nur, was die Daten enthalten
+    var suchbar = ['Studiengang'].concat(SG.some(function (x) { return x.fb_kurz; }) ? ['Fachbereichskürzel'] : [],
+      KENNUNGEN.filter(function (k) { return k.auswahl; }).map(function (k) { return k.name; }), HAT_STANDORT ? ['Standort'] : []);
+    $('#sg-suche').setAttribute('placeholder', oderListe(suchbar) + ' suchen');
     SG.forEach(function (s) { $('#fuss-liste').append(el('li', { text: s.name + (s.datei ? ': ' + s.datei : '') })); });
     // Ohne Personenangaben (Standard des Build-Skripts) sucht die Suche nur in Modulen und Inhalten
     if (!MODULE.some(function (m) { return m.verantwortung || (m.lehrende || []).length; })) $('#suche').setAttribute('placeholder', 'Modul oder Inhalt suchen');

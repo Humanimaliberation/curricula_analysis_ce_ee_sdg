@@ -1,0 +1,205 @@
+# =====================================================================================================
+# Codelisten und Skalen der Bewertungsschemata
+# =====================================================================================================
+# Einzige Stelle für die Bezeichnungen der Codes, Bezugsstufen und Eingriffstiefen außerhalb der Prompts.
+# Daraus lesen Schritt 3 (Codespalten der CSV), Schritt 4 (Prüfung der Codes) und das Dashboard (Achsen,
+# Schlagworte, Modulblatt, Lesehilfe).
+#
+# Gehört zu prompts/prompt_ce_v0_10_2.md und prompts/prompt_sdg_v0_10_2.md. Ändert ein Prompt Codes oder
+# Bezeichnungen, hier nachziehen. Schritt 4 gleicht die Bezeichnungen mit den Prompts des Laufs ab und meldet
+# Codes, deren Bezeichnung dort fehlt; ebenso:
+#     python scripts/_konfiguration.py --prompts prompts/prompt_ce_v0_10_2.md prompts/prompt_sdg_v0_10_2.md
+#
+# Die Bezeichnungen hier dürfen kürzer sein als im Prompt (alle Wörter müssen dort in der Zeile des Codes
+# vorkommen). Die Kürzel der Listen (r, hf, fg, g, kf) stehen in Links des Dashboards (y=hf,
+# schlagworte=hf:6) und im Code; nicht umbenennen.
+#
+# Format: TOML (https://toml.io). Unbekannte Einträge führen zu einer Fehlermeldung.
+
+schema = "v0.10.2"
+
+
+[bezug]
+# Stufe, ab der ein Bezug verbindlich ist (in Inhalten und Qualifikationszielen verankert)
+verbindlich_ab = 3
+
+# Stufen 0 bis 5 in dieser Reihenfolge; kurz: Tooltips, Achsen, Tabellen; lang: Lesehilfe und Modulblatt
+[[bezug.stufen]]
+kurz = "kein Bezug"
+lang = "Kein Bezug"
+
+[[bezug.stufen]]
+kurz = "am Rande"
+lang = "Bezug nur am Rande: klingt lediglich an, z. B. als Begriff, Beispiel oder Randaspekt"
+
+[[bezug.stufen]]
+kurz = "vereinzelt"
+lang = "Vereinzelter Bezug in einer Quelle: eigener Lerngegenstand in den Inhalten oder in den Qualifikationszielen, nicht in beiden"
+
+[[bezug.stufen]]
+kurz = "verbindlich"
+lang = "Verbindlicher Bezug: in Inhalten und Qualifikationszielen verankert und damit prüfungsrelevant, aber nicht Kern des Moduls"
+
+[[bezug.stufen]]
+kurz = "zentral"
+lang = "Zentraler Bezug: bildet den Kern des Moduls und bleibt fachspezifisch"
+
+[[bezug.stufen]]
+kurz = "zentral, fachübergreifend"
+lang = "Zentraler, fachübergreifender Bezug: Kern des Moduls und ausdrücklich fachübergreifend angelegt"
+
+
+[eingriffstiefe]
+# Tiefen 1 bis 4 in dieser Reihenfolge; aenderung: was am Modul geändert wird (Arbeitsliste)
+
+[[eingriffstiefe.stufen]]
+kurz = "Kontext"
+lang = "Kontext: Ein Beispiel, eine Aufgabe, eine Fallstudie oder ein Datensatz wird ersetzt. Inhaltsbeschreibung und Qualifikationsziele bleiben unverändert."
+aenderung = "ein Beispiel wird ersetzt; keine Änderung der Modulbeschreibung"
+
+[[eingriffstiefe.stufen]]
+kurz = "Inhalt"
+lang = "Inhalt: Ein Aspekt wird ausdrücklicher Bestandteil eines Inhaltspunkts. Die Qualifikationsziele bleiben unverändert."
+aenderung = "ein Inhaltspunkt wird ergänzt; Qualifikationsziele bleiben unverändert"
+
+[[eingriffstiefe.stufen]]
+kurz = "Qualifikationsziel"
+lang = "Qualifikationsziel: Wie Inhalt; zusätzlich wird ein bestehendes Qualifikationsziel um ein Kriterium oder einen Kontext erweitert."
+aenderung = "Inhalt und ein Qualifikationsziel werden erweitert; Änderung der Modulbeschreibung"
+
+[[eingriffstiefe.stufen]]
+kurz = "Schwerpunkt"
+lang = "Schwerpunkt: Der Bezug wird neben dem fachlichen Kern zum gleichrangigen Kern; mehrere Inhaltspunkte und Ziele, ggf. ergänzter Modultitel."
+aenderung = "mehrere Inhaltspunkte und Ziele, ggf. Modultitel; in der Regel Gremienbeschluss"
+
+
+[bewertbarkeit]
+# Werte des Feldes bewertbarkeit; ohne_beschreibung vergibt die Pipeline selbst (Module ohne Inhalte und Ziele)
+vollstaendig = "vollständig bewertbar"
+eingeschraenkt = "eingeschränkt bewertbar"
+themenoffen = "themenoffen"
+ohne_beschreibung = "ohne Beschreibung im Modulhandbuch"
+
+
+# -----------------------------------------------------------------------------------------------------
+# Codelisten
+# -----------------------------------------------------------------------------------------------------
+# Je Liste ein Block [listen.<kürzel>] mit:
+#   feld        Feld in der Ausgabe des Modells (Ist-Zustand); in der Anknüpfung gleichnamig unter anknuepfung
+#   name        Bezeichnung der Liste; dativ: nach "mit" ("Module mit CE-Handlungsfeldern")
+#   kurz        Kurzzeichen der Liste (Spaltenkopf, Zellen im Raster wie "HF 6")
+#   code        Schreibweise eines Codes vor seiner Bezeichnung, {} steht für die Zahl ("R8 Recycle (Recyceln)",
+#               "SDG 7 Bezahlbare und saubere Energie", "6 Instandhaltung, ..."). Standard: "{}"
+#   code_kurz   Schreibweise ohne Bezeichnung (Achse, Merkzettel), z. B. "R{}" -> R8. Standard: "{}"
+#   sonstiges   Code "Sonstiges", der nicht mit anderen Codes kombiniert wird. Standard: keiner
+#   codes       Code = Bezeichnung; die Codes müssen lückenlos aufeinander folgen
+
+[listen.r]
+feld = "ce.r_strategien"
+name = "R-Strategien"
+dativ = "R-Strategien"
+kurz = "R"
+code = "R{}"
+code_kurz = "R{}"
+
+[listen.r.codes]
+0 = "Refuse (Vermeiden)"
+1 = "Rethink (Umdenken)"
+2 = "Reduce (Reduzieren)"
+3 = "Reuse (Wiederverwenden)"
+4 = "Repair (Reparieren)"
+5 = "Refurbish (Aufbereiten)"
+6 = "Remanufacture (Wiederherstellen)"
+7 = "Repurpose (Umnutzen)"
+8 = "Recycle (Recyceln)"
+9 = "Recover (Energetisch verwerten)"
+10 = "Energieeffizienz"
+
+
+[listen.hf]
+feld = "ce.handlungsfelder"
+name = "CE-Handlungsfelder"
+dativ = "CE-Handlungsfeldern"
+kurz = "HF"
+sonstiges = 11
+
+[listen.hf.codes]
+1 = "Rohstoffe und Werkstoffe"
+2 = "Produkt- und Systementwicklung"
+3 = "Produktion und Fertigung"
+4 = "Marketing und Vertrieb"
+5 = "Nutzung, Konsum und Gesellschaft"
+6 = "Instandhaltung, Reparatur und Aufbereitung"
+7 = "Rücknahme, Demontage und Verwertung"
+8 = "Ökobilanzierung und Kreislaufbewertung"
+9 = "Management und Geschäftsmodelle"
+10 = "Recht, Regulierung und Politik"
+11 = "Sonstiges"
+
+
+[listen.fg]
+feld = "ee_industrie.fachgebiete"
+name = "E&E-Fachgebiete"
+dativ = "E&E-Fachgebieten"
+kurz = "FG"
+sonstiges = 13
+
+[listen.fg.codes]
+1 = "Grundlagen der Elektrotechnik und Elektronik"
+2 = "Werkstoffe und Halbleitertechnologien"
+3 = "Elektronische Schaltungstechnik, Leiterplattenentwicklung und CAD/EDA"
+4 = "Leistungselektronik, elektrische Maschinen und Antriebe"
+5 = "Elektrische Energietechnik"
+6 = "Systemtheorie, Regelungs- und Automatisierungstechnik"
+7 = "Signal-, Filter-, Nachrichten- und Kommunikationstechnik"
+8 = "Sensorik, Aktorik und Messtechnik"
+9 = "Photonik"
+10 = "Elektromagnetische Verträglichkeit und Hochfrequenztechnik"
+11 = "Fertigungs- und Aufbautechnik der Elektronik"
+12 = "Embedded Systems, hardwarenahe Softwareentwicklung und eingebettete Sicherheit"
+13 = "Sonstiges"
+
+
+[listen.g]
+feld = "sdg.ziele"
+name = "SDGs"
+dativ = "SDGs"
+kurz = "SDG"
+code = "SDG {}"
+
+[listen.g.codes]
+1 = "Keine Armut"
+2 = "Kein Hunger"
+3 = "Gesundheit und Wohlergehen"
+4 = "Hochwertige Bildung"
+5 = "Geschlechtergleichheit"
+6 = "Sauberes Wasser und Sanitäreinrichtungen"
+7 = "Bezahlbare und saubere Energie"
+8 = "Menschenwürdige Arbeit und Wirtschaftswachstum"
+9 = "Industrie, Innovation und Infrastruktur"
+10 = "Weniger Ungleichheiten"
+11 = "Nachhaltige Städte und Gemeinden"
+12 = "Nachhaltige/r Konsum und Produktion"
+13 = "Maßnahmen zum Klimaschutz"
+14 = "Leben unter Wasser"
+15 = "Leben an Land"
+16 = "Frieden, Gerechtigkeit und starke Institutionen"
+17 = "Partnerschaften zur Erreichung der Ziele"
+
+
+[listen.kf]
+feld = "sdg.kompetenzfelder"
+name = "SDG-Kompetenzfelder"
+dativ = "SDG-Kompetenzfeldern"
+kurz = "KF"
+sonstiges = 8
+
+[listen.kf.codes]
+1 = "Umwelt- und Klimasysteme"
+2 = "Nachhaltige Technik-, Produkt- und Prozessgestaltung"
+3 = "Nachhaltigkeitsbewertung"
+4 = "Ökonomie und nachhaltiges Wirtschaften"
+5 = "Gesellschaft, Gesundheit und Arbeit"
+6 = "Recht, Politik und Governance"
+7 = "Ethik und Verantwortung"
+8 = "Sonstiges"

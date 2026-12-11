@@ -1,0 +1,134 @@
+# =====================================================================================================
+# Hochschulprofil
+# =====================================================================================================
+# Alles, was in den Schritten 1 bis 4 der Pipeline hochschulspezifisch ist, steht in dieser Datei.
+#
+# Für eine andere Hochschule: Datei kopieren, anpassen und verwenden mit
+#     python run.py --hochschulprofil <Datei> ...
+# oder für einzelne Skripte über die Umgebungsvariable HOCHSCHULPROFIL=<Datei>.
+#
+# Fehlt ein Eintrag, gilt der in den Kommentaren genannte Standard. Ohne Profil (Datei fehlt) läuft die
+# Pipeline mit diesen Standards: keine Kennungen, Fachbereiche ohne Kürzel, Endpunkt von OpenAI.
+# Schritt 0 (scripts/00_auswahl_modulhandbuecher.py) ist auf die Datenquellen der FH SWF zugeschnitten und
+# liest diese Datei nicht.
+#
+# Format: TOML (https://toml.io). Texte stehen in "…", reguläre Ausdrücke in '…' (dort gilt \ unverändert).
+# Unbekannte Einträge (z. B. Tippfehler) führen zu einer Fehlermeldung.
+# Prüfen: python scripts/_konfiguration.py
+
+
+[hochschule]
+# Name der Hochschule; erscheint im Fuß des Dashboards. Standard: keiner.
+name = "Fachhochschule Südwestfalen"
+
+
+[dashboard]
+# Überschrift und Seitentitel. Standard: "Modulbewertung". Vorrang hat run.py --dashboard-title.
+titel = "KreisEL Modulbewertung"
+
+
+[llm]
+# OpenAI-kompatibler Endpunkt für Schritt 2. Vorrang haben --base-url und die Umgebungsvariable
+# OPENAI_API_BASE_URL. Standard: Endpunkt der OpenAI-Bibliothek (api.openai.com).
+base_url = "https://hub.ki.fh-swf.de/v1"
+# Modell für Schritt 2. Vorrang hat --model. Standard: gpt-6-luna.
+modell = "gpt-6-luna"
+
+
+[dateinamen]
+# Was sich aus den Dateinamen der Modulhandbücher (ohne .json) in modules/selection/ ablesen lässt, als
+# regulärer Ausdruck; gilt jeweils die erste Klammergruppe. Beispiel FH SWF: cid_1029_his_15033.json
+#
+# Kennung des Studiengangs: Rückfall für Kennungen mit dateiname = true (siehe [[kennungen]]).
+# Standard: leer (keine Kennung aus dem Dateinamen).
+studiengang = 'cid_(\d+)'
+# Kennung des Dokuments: Dateien mit derselben Kennung enthalten dasselbe Modulhandbuch, das mehreren
+# Studiengängen zugeordnet ist; mit --dedup wird es nur einmal ausgewertet (Dokument-Alias).
+# Standard: leer (jede Datei ist ein eigenes Dokument).
+dokument = '^cid_\d+_((?:his|doc)_[A-Za-z0-9]+)$'
+# Dokumente aus einem Campus-Management-System (strukturierter Text, hier HISinOne), erkannt an der
+# Kennung des Dokuments. Bei gleichem Inhalt dient ihr Text als Vorlage, und nur ihre Modulnummern zählen
+# für Varianten (siehe [module]). Standard: leer (alle Dokumente gelten als strukturiert).
+strukturiert = '^his_'
+
+
+[module]
+# Modulnummern (Feld modulnummer), die studiengangsübergreifend dasselbe Modul bezeichnen. Module mit
+# derselben solchen Nummer gelten als Varianten (ähnliche Fassungen). Standard: leer, d. h. Varianten nur
+# über gleichen Titel und ähnlichen Text.
+# FH SWF: HIS-Modulnummern aus zwei Buchstaben und vier bis fünf Ziffern; kürzere Nummern (50, MA100)
+# sind Platzhalter für Kolloquium, Abschlussarbeit oder Praxisphase mit verschiedenen Inhalten.
+modulnummer_global = '^[A-Z]{2}\d{4,5}$'
+
+
+# -----------------------------------------------------------------------------------------------------
+# Kennungen der Studiengänge
+# -----------------------------------------------------------------------------------------------------
+# Je Kennung ein Block [[kennungen]]; das Modulblatt zeigt sie in dieser Reihenfolge (fehlt ein Wert:
+# "nicht hinterlegt"). Ohne Blöcke zeigt das Dashboard keine Kennungen.
+#   name       Bezeichnung im Dashboard
+#   felder     Schlüssel in studiengang_meta (aus Schritt 0); der erste belegte gilt. Standard: keine.
+#   dateiname  true: Rückfall auf die Kennung aus [dateinamen] studiengang. Standard: false.
+#   link       true: Kennung für Links ins Dashboard (#sg=cid_1029, auch sg=1029) und zur Unterscheidung
+#              gleichnamiger Studiengänge. Höchstens eine Kennung. Ohne: der Dateiname.
+#   auswahl    true: neben dem Namen in der Studiengangswahl, dort auch durchsuchbar. Standard: false.
+
+[[kennungen]]
+name = "CID"
+felder = ["course_id"]
+dateiname = true
+link = true
+auswahl = true
+
+[[kennungen]]
+name = "EXA-ID"
+felder = ["exa_id", "his_id"]
+
+
+# -----------------------------------------------------------------------------------------------------
+# Fachbereiche
+# -----------------------------------------------------------------------------------------------------
+# Je Fachbereich ein Block [[fachbereiche]].
+#   name       wie in studiengang_meta.fachbereich bzw. im Modulfeld fachbereich
+#   kuerzel    in Studiengangswahl, Schlagwortfilter und Modulblatt; in Links ohne Sonderzeichen und klein
+#              (E&I -> schlagworte=fb:ei). Ein geändertes Kürzel macht geteilte Links ungültig.
+#   aliase     andere Schreibweisen in den Daten, die zu diesem Fachbereich gehören. Standard: keine.
+# Fachbereiche ohne Block erscheinen ohne Kürzel; Schritt 4 nennt sie in der Konsole.
+# FH SWF: Die Namen schreibt Schritt 0 (FB_URL_PATTERNS); die Kürzel folgen den Pfaden der Webseiten
+# (fb_aw, fb_bg, fb_eet, fb_ei bzw. e___i, ...). Eine offizielle Kürzelliste war nicht auffindbar.
+
+[[fachbereiche]]
+name = "Agrarwirtschaft"
+kuerzel = "AW"
+
+[[fachbereiche]]
+name = "Bildungs- und Gesellschaftswissenschaften"
+kuerzel = "BG"
+
+[[fachbereiche]]
+name = "Elektrische Energietechnik"
+kuerzel = "EET"
+
+[[fachbereiche]]
+name = "Elektrotechnik und Informationstechnik"
+kuerzel = "E&I"
+
+[[fachbereiche]]
+name = "Informatik und Naturwissenschaften"
+kuerzel = "I&N"
+
+[[fachbereiche]]
+name = "Ingenieur- und Wirtschaftswissenschaften"
+kuerzel = "IW"
+
+[[fachbereiche]]
+name = "Maschinenbau"
+kuerzel = "MB"
+
+[[fachbereiche]]
+name = "Maschinenbau-Automatisierungstechnik"
+kuerzel = "MA"
+
+[[fachbereiche]]
+name = "Technische Betriebswirtschaft"
+kuerzel = "TBW"

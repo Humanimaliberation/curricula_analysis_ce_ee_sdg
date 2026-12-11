@@ -68,8 +68,8 @@ from urllib.parse import unquote, urlparse
 
 # --------------------------------------------------------------------------- #
 # Fachbereiche (as of 11/2026, cf. fh-swf.de › Über uns › Einrichtungen)
-# The dashboard abbreviates these names (AW, BG, EET, E&I, ...) via FACHBEREICH_KUERZEL in
-# scripts/04_dashboard.py; when adding or renaming a Fachbereich here, update that mapping too.
+# The dashboard abbreviates these names (AW, BG, EET, E&I, ...) via [[fachbereiche]] in
+# hochschulprofil.toml; when adding or renaming a Fachbereich here, update the profile too.
 # --------------------------------------------------------------------------- #
 FB_URL_PATTERNS: list[tuple[str, str]] = [
     (r"fb_?aw(_\d+)?", "Agrarwirtschaft"),

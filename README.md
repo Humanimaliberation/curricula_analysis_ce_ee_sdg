@@ -20,8 +20,10 @@ Für CE und SDG werden zudem Anknüpfungspunkte zu den jeweiligen Themenbereiche
 run.py                     # ein Aufruf für den kompletten Durchlauf
 README.md
 requirements.txt           # pip install -r requirements.txt
+hochschulprofil.toml       # alles Hochschulspezifische der Schritte 1-4 (siehe „Anpassung an eine andere Hochschule“)
 scripts/
   _common.py                # gemeinsame Hilfsfunktionen (REPO_ROOT, -i/--input-Handling, ...)
+  _konfiguration.py         # liest und prüft Hochschulprofil und Codelisten (als Skript: Übersicht und Abgleich mit den Prompts)
   _modulindex.py            # Inhaltskennung inhalt_id, Verwendungen, Dokument-Aliase, Varianten (auch als Skript: Kennzahlen)
   _reliabilitaet.py         # Reliabilität aus Mehrfachbewertungen bzw. Vergleich zweier Läufe (ohne API-Kosten)
   00_auswahl_modulhandbuecher.py
@@ -36,6 +38,7 @@ modules/
   selection/                # kuratierte Auswahl von Modulhandbüchern (output von 00_auswahl_modulhandbuecher.py)
   studiengaenge.db          # Metadaten zu den Modulhandbüchern (übernommen von extern)
 prompts/
+  codelisten.toml           # Codes und Bezeichnungen der Bewertungsschemata (Stufen, Eingriffstiefen, R-Strategien, SDGs, ...)
   prompt_ce_v<nr>.md        # Prompt für Kreislaufwirtschaft (CE) und Elektrotechnik und Elektronikindustrie
   prompt_sdg_v<nr>.md       # Prompt für Nachhaltigkeitsziele der UN (SDG)
   begleitdokument_bewertungsschemata_v<nr>.md   # Erklärt die Bewertungsschemata, enthält Changelog für Promptversionen
@@ -145,6 +148,53 @@ Prompt-Version. Chunks ohne Ergebnis lassen sich mit `submit` erneut einreichen 
 `02_process.py` nachholen (gleiche `-o/--tag/--model`); Chunks in noch offenen Batches überspringen
 beide Skripte. Über den LiteLLM-Hub ggf. `--routing header|managed` nötig (Admins fragen).
 
+## Anpassung an eine andere Hochschule
+
+Die Schritte 1 bis 4 sind nicht an die FH SWF gebunden. Was hochschulspezifisch ist, steht in zwei Dateien; Code und
+Dashboard-Vorlage bleiben unverändert. Schritt 0 (`00_auswahl_modulhandbuecher.py`) ist dagegen auf die Quellen der
+FH SWF zugeschnitten (PDF- und HISinOne-Extraktion, `studiengaenge.db`) und für andere Hochschulen durch eine eigene
+Aufbereitung zu ersetzen.
+
+**Hochschulprofil (`hochschulprofil.toml`)**: Name der Hochschule und Titel des Dashboards, LLM-Endpunkt und Modell,
+Fachbereiche mit Kürzeln (z. B. `E&I`) und abweichenden Schreibweisen, die Kennungen der Studiengänge (FH SWF: CID und
+EXA-ID) sowie Muster für Dateinamen und Modulnummern. Jeder Eintrag ist in der Datei kommentiert. Alle Abschnitte sind
+optional; ohne sie gelten neutrale Standards (keine Kennungen, keine Fachbereichskürzel, Dashboard-Titel „Modulbewertung“).
+Ein anderes Profil wählt `run.py --hochschulprofil <Datei>` (auch `04_dashboard.py`) oder die Umgebungsvariable
+`HOCHSCHULPROFIL`; Angaben auf der Kommandozeile (`--model`, `--base-url`, `--dashboard-title`) gehen dem Profil vor.
+
+```toml
+# Minimales Profil einer anderen Hochschule
+[hochschule]
+name = "Hochschule Musterstadt"
+
+[[kennungen]]               # Kennung der Studiengänge für Links (#sg=4711) und die Studiengangswahl
+name = "SG-Nr."
+felder = ["sg_nr"]          # Schlüssel in studiengang_meta
+link = true
+auswahl = true
+
+[[fachbereiche]]
+name = "Fakultät Technik"
+kuerzel = "T"
+aliase = ["Technik"]
+```
+
+**Codelisten (`prompts/codelisten.toml`)**: Bezeichnungen der Bezugsstufen, Eingriffstiefen, Bewertbarkeiten und der
+Codes (R-Strategien, CE-Handlungsfelder, E&E-Fachgebiete, SDGs, SDG-Kompetenzfelder), wie sie Dashboard (Achsen,
+Schlagworte, Modulblatt) und CSV (eine Spalte je Code) zeigen. Sie gehören zu einer Prompt-Version: Wer Codes oder
+Bezeichnungen in einem Prompt ändert, passt die Codelisten an. Schritt 4 gleicht beide ab und warnt bei Abweichungen.
+
+**Eingabedaten** für Schritt 1: je Modulhandbuch eine JSON-Datei `{"studiengang": "...", "modules": [...],
+"studiengang_meta": {...}}`. Je Modul nötig sind `modulbezeichnung`, `inhalte` und `qualifikationsziele` (nur diese gehen
+ans LLM); das Dashboard nutzt, falls vorhanden, außerdem `credits`, `ist_pflichtmodul`, `studiensemester`, `vertiefungen`,
+`fachbereich`, `modulnummer` (Varianten) und `nachhaltigkeit` (SDG-Selbstauskunft). `studiengang_meta` ist optional und
+liefert `name`, `fachbereich`, `standort` sowie die Felder der Kennungen. Der Dateiname ist frei wählbar; tragen ihn die
+Muster unter `[dateinamen]` aus, dient er als Rückfall für eine Kennung und zur Erkennung geteilter Modulhandbücher.
+
+**Prüfen**: `python scripts/_konfiguration.py` zeigt, was aus Profil und Codelisten gelesen wurde, meldet Fehler mit
+Datei und Eintrag und gleicht die Codelisten mit den aktuellen Prompts ab. `python run.py --dry-run` zeigt Profil, Modell
+und Endpunkt eines geplanten Laufs.
+
 ## Dashboard Funktionen
 
 Ein Demo-Dashboard ist unter [Demo-Dashboard](dashboard.html) erreichbar.
@@ -204,7 +254,7 @@ Im Kopf des Dashboards kopiert „Link zu dieser Ansicht kopieren“ die Adresse
 | Parameter     | Werte                                                                                                 | Reiter                 | Standard                                         |
 |---------------|-------------------------------------------------------------------------------------------------------|------------------------|--------------------------------------------------|
 | `ansicht`     | `module`, `anknuepfung`, `vergleich`                                                                  | alle                   | `module`                                         |
-| `sg`          | Kennung (`cid_1029`) oder CID (`1029`), mehrfach (`sg=cid_1029&sg=cid_1031`) oder durch Kommas getrennt (`sg=1029,1031`); `alle`, `keine` | Module, Anknüpfung     | erster Studiengang                               |
+| `sg`          | Kennung (`cid_1029`) oder CID (`1029`; Kennung mit `link = true` im Hochschulprofil), mehrfach (`sg=cid_1029&sg=cid_1031`) oder durch Kommas getrennt (`sg=1029,1031`); `alle`, `keine` | Module, Anknüpfung     | erster Studiengang                               |
 | `zaehlung`    | `modul`, `verwendung` (nur bei mehreren Studiengängen wirksam)                                         | Module, Anknüpfung     | `modul`                                          |
 | `varianten`   | `getrennt`, `zusammen`                                                                                | Module, Anknüpfung     | `--varianten-zusammen` beim Bau, sonst `getrennt` |
 | `bereich`     | `ce`, `sdg` (nur, wenn beide Auswertungen vorliegen)                                                  | alle                   | `ce`                                             |
@@ -432,6 +482,23 @@ Parameter:
 # Changelog
 
 ###########
+
+[11.12.26] Übertragbarkeit der Schritte 1–4: Hochschulspezifisches steht im Hochschulprofil (`hochschulprofil.toml`,
+gelesen von `scripts/_konfiguration.py`): Name, Dashboard-Titel, LLM-Endpunkt und Modell, Fachbereiche mit Kürzeln und
+Aliasen (bisher `FACHBEREICH_KUERZEL`/`FACHBEREICH_ALIASE` in `04_dashboard.py`), Kennungen der Studiengänge (bisher CID und
+EXA-ID fest im Code und in der Vorlage), Dateinamen- und Modulnummernmuster (bisher in `_modulindex.py`). Neu:
+`run.py --hochschulprofil`, `04_dashboard.py --hochschulprofil`. Codes und Bezeichnungen der Bewertungsschemata stehen nur
+noch in `prompts/codelisten.toml`; `04_dashboard.py` (v0.16) prüft die Codes damit, gleicht sie mit den Prompts ab und gibt
+sie mit den Regeln der Anknüpfung (`anknuepfung_v0_9.py`) an die Vorlage weiter, die keine eigenen Listen mehr enthält.
+Studiengänge tragen im Export `kennungen` statt `cid`/`exa_id`; Links (`sg=cid_1029`) bleiben gültig. Ohne Kennungen,
+Fachbereiche oder Standorte blendet das Dashboard die zugehörigen Zeilen, Suchhinweise und Zusätze aus. Für die FH SWF
+bleibt das Dashboard bis auf die Spaltenüberschrift „SDG“ (statt „SDGs“) gleich.
+
+[11.12.26] `03_postprocess.py` v0.10: Die CSV enthält wieder eine Spalte je Code (z. B. `ce.r_strategien.08_Recycle_Recyceln`)
+für R-Strategien, CE-Handlungsfelder, E&E-Fachgebiete, SDGs und SDG-Kompetenzfelder. Bisher stammten die Codespalten noch
+aus Schema v0.2 (`ce.liste`, `ce.kompetenzfelder`, `eeindustrie.ekompetenzfelder`) und blieben seit Schema v0.7 leer.
+
+[11.12.26] Dashboard: Bei einem Studiengang ohne Fachbereichskürzel und CID zeigte der Auswahlknopf „null“ hinter dem Namen.
 
 [11.12.26] Dashboard, Adresse: Suche (`suche`), Schlagworte (`schlagworte`), Auswahl von Zellen, Zeilen, Spalten und
 Prüfbereich bzw. der Zeilen der Felder-Ansicht (`auswahl`) sowie geöffnetes und angeheftetes Modulblatt (`modul`,

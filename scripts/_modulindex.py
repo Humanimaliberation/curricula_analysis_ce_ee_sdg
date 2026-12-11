@@ -12,17 +12,23 @@ Grundgedanke (Konzept: claude/konzept_modul_deduplizierung.md im Projekt):
   gekennzeichnet durch `inhalt_id` = "m_" + 12 Hex-Zeichen SHA-256 über die normalisierten
   Felder (siehe normalisiere()). Die Kennung ändert sich genau dann, wenn sich der
   bewertungsrelevante Text ändert.
-- Eine Verwendung ist ein Modul an einer Position eines Modulhandbuchs (`mhb_datei`,
-  der Dateistamm `cid_<cid>_<mhb_id>`). Studiengang, Semester, Pflicht/Wahlpflicht,
+- Eine Verwendung ist ein Modul an einer Position eines Modulhandbuchs (`mhb_datei`, der
+  Dateistamm, an der FH SWF `cid_<cid>_<mhb_id>`). Studiengang, Semester, Pflicht/Wahlpflicht,
   Modulgruppe, Modulnummer und Personen gehören zur Verwendung, nicht zur Bewertung.
 - Ein Dokument (`mhb_id`, z.B. `doc_d05` oder `his_8016`) kann mehreren Studiengängen
   zugeordnet sein (geteiltes Modulhandbuch). Mit aliase=True wird es nur einmal
   ausgewertet: Alle Dateien mit derselben `mhb_id` verwenden die Module der alphanumerisch
   ersten Datei (Dokument-Alias). So fällt das Rauschen getrennter PDF-Extraktionen
   desselben Dokuments weg.
-- Varianten fassen ähnliche, nicht gleiche Einheiten zusammen (gleiche HIS-Modulnummer,
-  oder gleicher Titel und Textähnlichkeit ab VARIANTEN_SCHWELLE). Sie dienen nur der
+- Varianten fassen ähnliche, nicht gleiche Einheiten zusammen (gleiche studiengangsübergreifende
+  Modulnummer, oder gleicher Titel und Textähnlichkeit ab VARIANTEN_SCHWELLE). Sie dienen nur der
   Anzeige; eine Bewertung wird nie über eine Variante übertragen.
+
+Hochschulspezifisch und deshalb im Hochschulprofil (hochschulprofil.toml, siehe _konfiguration.py):
+wie sich Studiengang und Dokument aus dem Dateinamen ergeben ([dateinamen] studiengang, dokument),
+welche Dokumente strukturiert vorliegen (strukturiert; Spalte `quelle` "his", sonst "pdf") und welche
+Modulnummern studiengangsübergreifend gelten ([module] modulnummer_global). Ohne diese Angaben ist jede
+Datei ein eigenes Dokument, und Varianten ergeben sich nur über Titel und Text.
 
 Kanonisch ist die Tabelle der Verwendungen (eine Zeile je Modul und Modulhandbuch). Beide
 Sichtweisen (Modul -> Modulhandbücher, Modulhandbuch -> Module) sind Gruppierungen davon.
@@ -45,9 +51,12 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 
+import _konfiguration as konf
 from _common import REPO_ROOT, collect_input_paths, long_path
 
 # 19.11.26: (Claude) v0.1 - Erste Fassung (Inhaltskennung, Verwendungen, Dokument-Aliase, Varianten)
+# 11.12.26: (Claude) v0.2 - Dateinamen, strukturierte Quellen und studiengangsübergreifende Modulnummern aus
+#           dem Hochschulprofil statt fest für die FH SWF (DATEINAME, MODULNUMMER_GLOBAL entfallen)
 
 # ============================================================
 # EINSTELLUNGEN
@@ -57,10 +66,7 @@ NORM_VERSION = 1                     # bei Änderung der Normalisierung erhöhen
 INHALT_FELDER = ("modulbezeichnung", "inhalte", "qualifikationsziele")  # bewertungsrelevant laut Prompts
 NUTZLAST_FELDER = INHALT_FELDER      # Whitelist der Felder, die ans LLM gehen (plus modul_id)
 VARIANTEN_SCHWELLE = 0.8             # Ähnlichkeit (Wortebene) für Varianten bei gleichem Titel
-# HIS-Modulnummern mit 4-5 Ziffern sind studiengangsübergreifend; kürzere (50, 60, 100, MA100,
-# IW102) sind Platzhalter für Kolloquium, Abschlussarbeit oder Praxisphase mit verschiedenen Inhalten.
-MODULNUMMER_GLOBAL = re.compile(r"^[A-Z]{2}\d{4,5}$")
-DATEINAME = re.compile(r"^cid_(?P<cid>\d+)_(?P<mhb>(?:his|doc)_[A-Za-z0-9]+)$")
+# Studiengangsübergreifende Modulnummern und Aufbau der Dateinamen: Hochschulprofil (siehe oben)
 INDEX_ORDNER = "_modulindex"         # Unterordner (Metadaten, beginnt mit "_")
 
 VERWENDUNG_SPALTEN = ["inhalt_id", "mhb_datei", "cid", "mhb_id", "position", "modulbezeichnung",
@@ -114,9 +120,17 @@ def nutzlast(modul: dict, kennung: str) -> dict:
 
 
 def zerlege_dateiname(stamm: str):
-    """'cid_1420_doc_d05' -> ('1420', 'doc_d05'); andere Namen -> (None, stamm)."""
-    treffer = DATEINAME.match(stamm)
-    return (treffer.group("cid"), treffer.group("mhb")) if treffer else (None, stamm)
+    """
+    Dateistamm -> (Kennung des Studiengangs oder None, Kennung des Dokuments) nach [dateinamen] im
+    Hochschulprofil; ohne Dokumentkennung ist der Stamm selbst das Dokument.
+    FH SWF: 'cid_1420_doc_d05' -> ('1420', 'doc_d05'); 'ba_info' -> (None, 'ba_info').
+    """
+    studiengang, dokument = konf.zerlege_dateiname(stamm)
+    return studiengang, (dokument if dokument is not None else stamm)
+
+
+def _hat_dokumentkennung(stamm: str) -> bool:
+    return konf.zerlege_dateiname(stamm)[1] is not None
 
 
 def _token_aehnlichkeit(a: str, b: str) -> float:
@@ -165,9 +179,8 @@ def dokument_aliase(dateien: list[dict]) -> tuple[dict, list[str]]:
     """
     je_dokument = defaultdict(list)
     for d in dateien:
-        cid, mhb_id = zerlege_dateiname(d["stamm"])
-        if cid is not None:
-            je_dokument[mhb_id].append(d)
+        if _hat_dokumentkennung(d["stamm"]):
+            je_dokument[zerlege_dateiname(d["stamm"])[1]].append(d)
 
     aliase, meldungen = {}, []
     for mhb_id, gruppe in sorted(je_dokument.items()):
@@ -183,6 +196,8 @@ def dokument_aliase(dateien: list[dict]) -> tuple[dict, list[str]]:
                 meldungen.append(f"{d['stamm']}: {n} Module, Quelle {quelle['stamm']} hat {n_quelle}; "
                                  "verwendet werden die Module der Quelle")
         cids = {zerlege_dateiname(d["stamm"])[0] for d in gruppe}
+        if None in cids:      # ohne Studiengangskennung im Dateinamen keine Prüfung gegen studiengang_meta
+            continue
         for d in gruppe:
             meta = d["daten"].get("studiengang_meta") or {}
             geteilt = set(str(c) for c in (meta.get("geteiltes_modulhandbuch_mit") or []))
@@ -224,15 +239,16 @@ class _UnionFind:
 
 def _varianten(module: dict, verwendungen: list) -> dict:
     """
-    Variantengruppen über Einheiten mit gleicher globaler HIS-Modulnummer oder gleichem
+    Variantengruppen über Einheiten mit gleicher studiengangsübergreifender Modulnummer oder gleichem
     normalisiertem Titel und Textähnlichkeit ab VARIANTEN_SCHWELLE.
     Rückgabe: {inhalt_id: variante} nur für Einheiten in Gruppen mit mindestens zwei Einheiten.
     """
     uf = _UnionFind()
     je_nummer = defaultdict(set)
+    nummer_global = konf.hochschulprofil()["modulnummer_global"]
     for v in verwendungen:
         nummer = str(v.get("modulnummer") or "").strip()
-        if v["quelle"] == "his" and MODULNUMMER_GLOBAL.match(nummer):
+        if nummer_global is not None and v["quelle"] == "his" and nummer_global.search(nummer):
             je_nummer[nummer].add(v["inhalt_id"])
     for ids in je_nummer.values():
         ids = sorted(ids)
@@ -288,7 +304,7 @@ def baue_index(dateien: list[dict], aliase: dict | None = None) -> dict:
         cid, mhb_id = zerlege_dateiname(stamm)
         quelle_datei = aliase.get(stamm)
         liste = module_der_datei(d, nach_stamm, aliase)
-        herkunft = "his" if (mhb_id or "").startswith("his_") else "pdf"
+        herkunft = "his" if konf.ist_strukturiert(mhb_id) else "pdf"   # "his": strukturierte Quelle
         info[stamm] = {"cid": cid, "mhb_id": mhb_id, "dokument_quelle": quelle_datei, "anzahl_module": len(liste)}
         ids = []
         for pos, m in enumerate(liste, start=1):

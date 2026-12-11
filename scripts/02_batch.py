@@ -34,6 +34,9 @@ synchronously with 02_process.py using the same -i/-o/--tag/--model.
 Routing through a LiteLLM proxy (such as the FH SWF hub) may need
 --routing header|managed, depending on the proxy configuration; ask its admins.
 
+Endpoint and default model come from the university profile (hochschulprofil.toml, [llm]; see
+scripts/_konfiguration.py); --base-url / OPENAI_API_BASE_URL and --model take precedence.
+
 Run `python scripts/02_batch.py <command> --help` for all options of a command.
 """
 
@@ -48,13 +51,13 @@ from pathlib import Path
 
 from openai import OpenAI
 
+import _konfiguration as konf
 from _common import (
     BATCH_DIR_NAME, build_llm_request, chunk_keys, collect_input_paths, derive_prompt_id, llm_output_exists,
     llm_output_paths, long_path, pending_batch_files, register_prompt, save_llm_result,
 )
 
-DEFAULT_MODEL = "gpt-6-luna"                    # keep in sync with 02_process.py
-DEFAULT_BASE_URL = "https://hub.ki.fh-swf.de/v1"  # keep in sync with 02_process.py
+# Endpoint and default model: university profile ([llm] in hochschulprofil.toml), see _konfiguration.py
 
 ENDPOINT = "/v1/chat/completions"
 MANIFEST_FORMAT = "02_batch/1"
@@ -105,8 +108,8 @@ def parse_args(argv=None) -> argparse.Namespace:
     )
     common.add_argument(
         "--base-url", metavar="URL",
-        help="Override the OPENAI_API_BASE_URL environment variable (falls back to "
-             f"{DEFAULT_BASE_URL!r}; status/collect/cancel default to the URL stored at submit).",
+        help="Override the OPENAI_API_BASE_URL environment variable (falls back to [llm] base_url in the "
+             "university profile, else the OpenAI default; status/collect/cancel default to the URL stored at submit).",
     )
 
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -123,9 +126,10 @@ def parse_args(argv=None) -> argparse.Namespace:
                    help="Label of the prompt, e.g. 'ce_v0_9' (default: derived from 'prompt_<tag>.md', else the "
                         "prompt file name). Stored in the manifest and in <output>/_prompts.json "
                         "(to detect a second prompt writing into the same output directory).")
-    p.add_argument("--model", default=DEFAULT_MODEL, metavar="MODEL",
-                   help=f"LLM model, written into every request, the manifest and <output>/_prompts.json "
-                        f"(not into the file names; default: {DEFAULT_MODEL}).")
+    p.add_argument("--model", metavar="MODEL",
+                   help="LLM model, written into every request, the manifest and <output>/_prompts.json "
+                        f"(not into the file names; default: [llm] modell in the university profile, else "
+                        f"{konf.MODELL_STANDARD}).")
     p.add_argument("--save-raw", action="store_true",
                    help="On collect, also save each raw model response under <output>/_raw/ (same file name as the result; "
                         f"the complete batch output is always kept under <output>/{BATCH_DIR_NAME}/).")
@@ -241,9 +245,8 @@ def _attempts_without_result(manifests, tag, model):
 
 def _client(args, manifest=None):
     api_key = args.openai_api_key or os.getenv("OPENAI_API_KEY")
-    base_url = (args.base_url
-                or (manifest or {}).get("base_url")
-                or os.getenv("OPENAI_API_BASE_URL", DEFAULT_BASE_URL))
+    # --base-url, then the URL stored at submit, then OPENAI_API_BASE_URL, then the profile (None: OpenAI default)
+    base_url = konf.llm_base_url(args.base_url or (manifest or {}).get("base_url"))
     # Generous timeout: uploading/downloading large batch files can take a while.
     return OpenAI(api_key=api_key, base_url=base_url, timeout=600)
 
@@ -352,7 +355,7 @@ def cmd_submit(args):
     if not files:
         print("Nothing to submit.")
         return 0
-    base_url = args.base_url or os.getenv("OPENAI_API_BASE_URL", DEFAULT_BASE_URL)
+    base_url = konf.llm_base_url(args.base_url)
 
     requests, lines = {}, []
     for n, fp_in in enumerate(files, start=1):
@@ -671,6 +674,12 @@ def cmd_collect(args):
 
 def main(argv=None):
     args = parse_args(argv)
+    try:
+        if args.command == "submit":
+            args.model = konf.llm_modell(args.model)   # --model, profile, MODELL_STANDARD
+        konf.hochschulprofil()                          # report profile errors before any API call
+    except konf.KonfigurationsFehler as exc:
+        raise SystemExit(f"ERROR: {exc}")
     commands = {"submit": cmd_submit, "status": cmd_status, "collect": cmd_collect, "cancel": cmd_cancel}
     return commands[args.command](args)
 

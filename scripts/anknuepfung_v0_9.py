@@ -12,6 +12,10 @@ from difflib import SequenceMatcher
 
 ZITAT_SCHWELLE = 0.9  # Mindestähnlichkeit eines Andock-Zitats mit der Eingabe
 
+# Eingriffstiefen, die nur bei bestimmten Bezugsstufen zulässig sind (Tiefe 4 "Schwerpunkt" nur bei bezug 3);
+# alle übrigen Tiefen sind bei jeder Stufe zulässig. Das Dashboard leitet daraus seine Raster ab.
+TIEFE_NUR_BEI_BEZUG = {4: (3,)}
+
 # Feldnamen je Schema: (Codes der Strategien bzw. SDGs, Kompetenz- bzw. Handlungsfelder)
 FELDER = {"ce": ("r_strategien", "handlungsfelder"), "sdg": ("ziele", "kompetenzfelder")}
 
@@ -30,6 +34,24 @@ def ziel_bezug(bezug: int | None, tiefe: int | None, fachuebergreifend: bool = F
     if fachuebergreifend and (bezug, tiefe) in {(3, 4), (4, 3)}:
         return 5
     return max(bezug, tiefe)
+
+
+def tiefe_zulaessig(bezug: int, tiefe: int) -> bool:
+    """Ob eine Eingriffstiefe bei dieser Bezugsstufe zulässig ist (siehe TIEFE_NUR_BEI_BEZUG)."""
+    return bezug in TIEFE_NUR_BEI_BEZUG.get(tiefe, (bezug,))
+
+
+def ziel_moeglich() -> dict:
+    """Erreichbare Ziel-Bezüge je Ist-Bezug 0 bis 5 (ohne Vorschlag: Ziel = Ist), aus ziel_bezug() und
+    tiefe_zulaessig(); z. B. {0: [0, 1, 2, 3], ..., 3: [3, 4, 5], ...}."""
+    moeglich = {}
+    for bezug in range(6):
+        werte = {bezug}
+        for tiefe in (1, 2, 3, 4):
+            if tiefe_zulaessig(bezug, tiefe):
+                werte.update(ziel_bezug(bezug, tiefe, fu) for fu in (False, True))
+        moeglich[bezug] = sorted(werte)
+    return moeglich
 
 
 def _als_text(wert) -> str:
@@ -111,7 +133,7 @@ def pruefe_anknuepfung(objekt: dict, eingabe: dict, bewertbarkeit: str, schema: 
     if tiefe == 4:
         if len(ai) < 2 or len(aq) < 2:
             befunde.append("Tiefe 4: mehrere Andock-Inhalte und -Ziele erwartet")
-        if bezug != 3 or themenoffen:
+        if not tiefe_zulaessig(bezug, 4) or themenoffen:
             befunde.append("Tiefe 4 nur bei bezug 3 und nicht themenoffen zulässig")
 
     # Kompetenz- bzw. Handlungsfelder und Stufe 5

@@ -50,6 +50,7 @@ import argparse
 from _common import (PERSONEN_FELDER, PROMPT_LOG_NAME, REPO_ROOT, collect_input_paths, load_prompt_log,
                      long_path)
 import _modulindex as mi
+import _konfiguration as konf      # Codelisten (prompts/codelisten.toml) für die Codespalten der CSV
 
 # 29.09.26: (Matthias) v0.2 - Neuentwurf: Chunks werden über modules/*.json
 # wiedergefunden, mit den beim Preprocessing entfernten Metadaten
@@ -67,6 +68,10 @@ import _modulindex as mi
 # 19.11.26: (Claude) v0.9 - Modulindex: inhalt_id, verwendungen, variante je Modul, <Output>/_modulindex/;
 #           Modus --dedup (Ergebnis je Bewertungseinheit auf alle Verwendungen verteilen, Dokument-Aliase);
 #           Prüfung modul_id gegen inhalt_id; "modul_id" wird nicht in die Ergebnisse übernommen
+# 11.12.26: (Claude) v0.10 - Codespalten der CSV aus prompts/codelisten.toml (Felder ce.r_strategien,
+#           ce.handlungsfelder, ee_industrie.fachgebiete, sdg.ziele, sdg.kompetenzfelder) statt der
+#           Listen von Schema v0.2 (ce.liste, ce.kompetenzfelder, eeindustrie.ekompetenzfelder), deren
+#           Spalten seit Schema v0.7 leer blieben; Codespalten nur für Felder, die in der Datei vorkommen
 
 # ============================================================
 # EINSTELLUNGEN
@@ -138,65 +143,22 @@ def parse_args() -> argparse.Namespace:
 # DICTIONARIES / DATENSTRUKTUREN
 # ============================================================
 
-# Dictionaries for name mapping numeric values to descriptive text
-# Used for verbose CSV export to provide human-readable column headers
+# Codefelder für die CSV: Neben der direkten Transkription (z. B. "ce.r_strategien" == "2; 8") erhält
+# jeder Code eine eigene "1"/"0"-Spalte (z. B. "ce.r_strategien.08_Recycle_Recyceln"). Felder und
+# Bezeichnungen stehen in prompts/codelisten.toml (Ist-Zustand je Codeliste; siehe _konfiguration.py).
+FELDER_MIT_CODES = None                    # abgeflachter Feldname -> {Code: Bezeichnung}; siehe felder_mit_codes()
 
-# 9R-Strategien der Kreislaufwirtschaft nach Potting et al. (2017)
-# (muss exakt mit der Codierung in systemprompt_ce_v0_2.md übereinstimmen;
-dict_ce_liste = { 
-    0: "Refuse",
-    1: "Rethink",
-    2: "Reduce",
-    3: "Reuse",
-    4: "Repair",
-    5: "Refurbish",
-    6: "Remanufacture",
-    7: "Repurpose",
-    8: "Recycle",
-    9: "Recover"
-}
 
-# Kreislaufwirtschafts-Kompetenzfelder
-dict_ce_kompetenzfelder = {
-    0: "Keines",
-    1: "Nachhaltiges Produkt- und Systemdesign",
-    2: "Materialwissenschaft und Werkstoffkreisläufe",
-    3: "Produktions- und Verfahrenstechnik",
-    4: "Recycling- und Kreislauftechnik",
-    5: "Ökobilanzierung und Umweltwirkungsanalyse",
-    6: "Management und Ökonomie",
-    7: "Recht, Politik und Gesellschaft",
-    8: "Metakompetenzen für die CE-Transformation",
-    9: "Sozial- und Verhaltenskompetenzen für die CE",
-    10: "Sonstiges"
-}
-
-# Elektrotechnik-Kompetenzfelder
-dict_ee_ekompetenzfelder = {
-    0: "Keines",
-    1: "Grundlagen der Elektrotechnik und Elektronik",
-    2: "Werkstoffe und Halbleitertechnologien",
-    3: "Elektronische Schaltungstechnik, Leiterplattenentwicklung und CAD/EDA",
-    4: "Leistungselektronik, elektrische Maschinen und Antriebe",
-    5: "Elektrische Energietechnik (Netze, Kraftwerke, Energiespeicher, erneuerbare Energien)",
-    6: "Systemtheorie, Regelungs- und Automatisierungstechnik",
-    7: "Signal-, Filter-, Nachrichten- und Kommunikationstechnik",
-    8: "Sensorik, Aktorik und Messtechnik",
-    9: "Photonik",
-    10: "Elektromagnetische Verträglichkeit (EMV) und Hochfrequenztechnik",
-    11: "Fertigungs- und Aufbautechnik der Elektronik",
-    12: "Embedded Systems, Softwareentwicklung und eingebettete Sicherheit",
-    13: "Sonstiges"
-}
-
-# Abgeflachte Feldnamen (wie in erstelle_csv), für die zusätzlich zur
-# direkten Transkription (z.B. "ce.liste" == "2; 9") je bekanntem Code
-# eine eigene Boolean-Spalte erzeugt wird (z.B. "ce.liste.02_Reduce").
-FELDER_MIT_CODES = {
-    "ce.liste": dict_ce_liste,
-    "ce.kompetenzfelder": dict_ce_kompetenzfelder,
-    "eeindustrie.ekompetenzfelder": dict_ee_ekompetenzfelder,
-}
+def felder_mit_codes():
+    """
+    Codefelder aus prompts/codelisten.toml (einmal geladen): abgeflachter Feldname -> {Code: Bezeichnung}.
+    Fehler in der Datei lösen konf.KonfigurationsFehler aus.
+    """
+    global FELDER_MIT_CODES
+    if FELDER_MIT_CODES is None:
+        FELDER_MIT_CODES = {l["feld"]: {c: l["codes"][c] for c in range(l["min"], l["max"] + 1)}
+                            for l in konf.codelisten()["listen"].values()}
+    return FELDER_MIT_CODES
 
 # Maximale Länge des aus dem Klartext-Label abgeleiteten Spaltennamen-Suffixes
 MAX_LAENGE_SPALTEN_LABEL = 25
@@ -270,7 +232,7 @@ def _spaltenname_fuer_code(feldname, code, label):
 
 def erzeuge_code_spalten(feldname, code_dict, wert):
     """
-    Dröselt ein numerisches Code-Array-Feld (z.B. "ce.liste" mit Wert
+    Dröselt ein numerisches Code-Array-Feld (z.B. "ce.r_strategien" mit Wert
     [2, 9]) in je eine eigene "1"/"0"-Spalte pro bekanntem Code auf, damit
     auch ohne Python-Kenntnisse in Excel/LibreCalc gefiltert, gezählt oder
     pivotiert werden kann. Die Original-Spalte mit der direkten
@@ -605,18 +567,23 @@ def flache_modul_ab(modul, praefix=""):
     return flach
 
 
-def erweitere_um_code_spalten(flacher_modul):
+def erweitere_um_code_spalten(flacher_modul, felder=None):
     """
     Ergänzt ein bereits abgeflachtes Modul-Dict um je eine Boolean-Spalte
-    pro bekanntem Code für die in FELDER_MIT_CODES gelisteten Felder
-    (aktuell "ce.liste", "ce.kompetenzfelder", "eeindustrie.ekompetenzfelder").
+    pro bekanntem Code für die Codefelder (felder_mit_codes(), z.B.
+    "ce.r_strategien", "sdg.ziele").
 
     Die Zusatzspalten werden direkt hinter dem jeweiligen Originalfeld
-    eingefügt, sodass die direkte Transkription (z.B. "ce.liste" == "2; 9")
-    in der CSV erhalten bleibt und die neuen Spalten (z.B. "ce.liste.02_Reduce")
+    eingefügt, sodass die direkte Transkription (z.B. "ce.r_strategien" == "2; 9")
+    in der CSV erhalten bleibt und die neuen Spalten (z.B. "ce.r_strategien.02_Reduce_Reduzieren")
     unmittelbar danebenstehen.
+
+    felder: Codefelder, die (leer) ergänzt werden, wenn sie in diesem Modul fehlen
+    (z.B. Module ohne Bewertung); None = alle. erstelle_csv() übergibt die Felder,
+    die in der Datei vorkommen, damit eine reine CE-Auswertung keine leeren SDG-Spalten erhält.
     """
 
+    codefelder = felder_mit_codes()
     erweitert = {}
     gefundene_felder = set()
 
@@ -624,7 +591,7 @@ def erweitere_um_code_spalten(flacher_modul):
 
         erweitert[schluessel] = wert
 
-        code_dict = FELDER_MIT_CODES.get(schluessel)
+        code_dict = codefelder.get(schluessel)
 
         if code_dict is not None:
             gefundene_felder.add(schluessel)
@@ -632,9 +599,9 @@ def erweitere_um_code_spalten(flacher_modul):
 
     # Felder, die in diesem Modul komplett fehlen (sollte laut Schema nicht
     # vorkommen, macht die Spaltenmenge aber auch im Fehlerfall robust/stabil)
-    for feldname, code_dict in FELDER_MIT_CODES.items():
+    for feldname, code_dict in codefelder.items():
 
-        if feldname not in gefundene_felder:
+        if feldname not in gefundene_felder and (felder is None or feldname in felder):
             erweitert.update(erzeuge_code_spalten(feldname, code_dict, None))
 
     return erweitert
@@ -646,8 +613,8 @@ def erstelle_csv(csv_datei, module_liste):
 
     Verschachtelte Felder (Dicts wie "ce" oder "modulverantwortung")
     werden vorher über flache_modul_ab() in eigene Spalten mit voller
-    Feldbezeichnung (z.B. "ce.bezug", "ce.liste") aufgeteilt. Für die in
-    FELDER_MIT_CODES gelisteten Code-Array-Felder fügt erweitere_um_code_spalten()
+    Feldbezeichnung (z.B. "ce.bezug", "ce.r_strategien") aufgeteilt. Für die
+    Code-Array-Felder aus prompts/codelisten.toml fügt erweitere_um_code_spalten()
     zusätzlich je eine "1"/"0"-Spalte pro bekanntem Code hinzu (siehe dort),
     damit auch ohne Python-Kenntnisse in Excel/LibreCalc gefiltert oder
     pivotiert werden kann.
@@ -661,10 +628,9 @@ def erstelle_csv(csv_datei, module_liste):
     Trennzeichen innerhalb von Textfeldern sind daher unproblematisch.
     """
 
-    flache_module = [
-        erweitere_um_code_spalten(flache_modul_ab(modul))
-        for modul in module_liste if isinstance(modul, dict)
-    ]
+    flach = [flache_modul_ab(modul) for modul in module_liste if isinstance(modul, dict)]
+    vorhanden = {feld for modul in flach for feld in modul if feld in felder_mit_codes()}
+    flache_module = [erweitere_um_code_spalten(modul, vorhanden) for modul in flach]
 
     fieldnames = []
     gesehen = set()
@@ -778,6 +744,12 @@ def main():
     print("==============================================")
     print("Postprocessing gestartet")
     print("==============================================")
+
+    try:
+        felder_mit_codes()
+    except konf.KonfigurationsFehler as exc:
+        print(f"FEHLER: {exc}")
+        return
 
     try:
         module_files = collect_input_paths(args.input_paths, pattern="*.json")
