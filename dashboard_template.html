@@ -77,6 +77,8 @@ a { color: var(--link); }
 .nur-vorleser { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .sprung { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 12px; border: 1px solid var(--border); border-radius: 6px; z-index: 50; }
 .sprung:focus { left: 8px; }
+/* Ziel einer Sprungmarke (Lesehilfe, "Zum Inhalt springen"): erhält den Fokus, ohne Rahmen */
+.sprungziel:focus { outline: none; }
 
 /* Kopf ------------------------------------------------------------- */
 .kopf { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 32px; padding-top: 28px; padding-bottom: 18px; }
@@ -2951,15 +2953,49 @@ table { border-collapse: collapse; width: 100%; }
   // #ansicht=anknuepfung&sg=cid_256, mehrere Studiengänge als wiederholtes sg (&sg=cid_1029&sg=cid_1031),
   // dazu sg=alle bzw. sg=keine; Zählweise und Varianten nur, wenn vom Standard abweichend.
   var adresseSchreiben = false;
+  // Studiengang aus der Adresse: Kennung (cid_1029) oder CID allein (1029)
+  function sgAusText(w) {
+    w = String(w || '').trim();
+    if (!w) return null;
+    var s = SG.filter(function (g) { return g.id === w; })[0];
+    if (s) return s;
+    var cid = w.replace(/^cid[\s_]*/i, '');
+    return SG.filter(function (g) { return g.cid != null && String(g.cid) === cid; })[0] || null;
+  }
+  // Sprungmarken (Lesehilfe, "Zum Inhalt springen") verändern den Anker nicht, denn er hält die Ansicht fest.
+  // Ein Anker ohne "=", der ein Element bezeichnet (z. B. #lesehilfe), gilt als Sprungmarke.
+  function sprungziel(roh) {
+    if (!roh || roh.indexOf('=') >= 0) return null;
+    var id = roh;
+    try { id = decodeURIComponent(roh); } catch (e) { /* unvollständige Kodierung: unverändert */ }
+    return document.getElementById(id);
+  }
+  function springeZu(ziel) {
+    if (!ziel.hasAttribute('tabindex')) ziel.setAttribute('tabindex', '-1');
+    ziel.classList.add('sprungziel');
+    ziel.scrollIntoView();
+    ziel.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
+    if (!a || ev.defaultPrevented || ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+    var ziel = sprungziel(a.getAttribute('href').slice(1));
+    if (!ziel) return;
+    ev.preventDefault();
+    springeZu(ziel);
+  });
   function liesAdresse() {
-    var h = new URLSearchParams(location.hash.replace(/^#/, ''));
-    var a = h.get('ansicht'), s = h.getAll('sg');
+    var roh = location.hash.replace(/^#/, '');
+    var h = new URLSearchParams(sprungziel(roh) ? '' : roh);
+    var a = h.get('ansicht'), s = [];
+    // sg mehrfach (sg=cid_1029&sg=cid_1031) oder durch Kommas getrennt (sg=1029,1031)
+    h.getAll('sg').forEach(function (w) { s = s.concat(w.split(',').map(function (x) { return x.trim(); }).filter(Boolean)); });
     if (a === 'potenzial') a = 'anknuepfung';      // Links aus älteren Dashboards
     if (a === 'module' || a === 'anknuepfung' || a === 'vergleich') Z.reiter = a;
     if (s.length === 1 && s[0] === 'alle') setzeSgs(SG.map(function (g) { return g.i; }));
     else if (s.length === 1 && s[0] === 'keine') setzeSgs([]);
     else if (s.length) {
-      var gefunden = SG.filter(function (g) { return s.indexOf(g.id) >= 0; }).map(function (g) { return g.i; });
+      var gefunden = s.map(sgAusText).filter(Boolean).map(function (g) { return g.i; });
       if (gefunden.length) setzeSgs(gefunden);
     }
     Z.zaehlung = h.get('zaehlung') === 'verwendung' ? 'verwendung' : 'modul';
@@ -3337,10 +3373,16 @@ table { border-collapse: collapse; width: 100%; }
   window.addEventListener('resize', beiBreite);
   letzteBreite = document.documentElement.clientWidth;
 
+  var startziel = sprungziel(location.hash.replace(/^#/, ''));
   liesAdresse();
   setzeReiter(Z.reiter, false);
   adresseSchreiben = true;
+  if (startziel) springeZu(startziel);
+  schreibeAdresse();
   window.addEventListener('hashchange', function () {
+    // Von Hand eingegebene Sprungmarke: hinspringen, Zustand im Anker wiederherstellen
+    var ziel = sprungziel(location.hash.replace(/^#/, ''));
+    if (ziel) { springeZu(ziel); schreibeAdresse(); return; }
     function stand() { return Z.reiter + '|' + Z.sgs.join(',') + '|' + Z.zaehlung + '|' + Z.varianten; }
     var vorher = stand(); liesAdresse();
     if (vorher !== stand()) setzeReiter(Z.reiter, false);

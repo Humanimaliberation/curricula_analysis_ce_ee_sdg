@@ -196,8 +196,11 @@ Die URL des Dashboards kann genutzt werden, um bestimmte Ansichten und Filter di
 
 Mögliche Parameter sind unter anderem:
 - `ansicht`: Welche Ansicht angezeigt werden soll (`module`, `anknuepfung`, `vergleich`).
-- `sg`: Ausgewählte Studiengänge (CID oder `alle`/`keine`), mehrfach möglich.
-- `varianten`: Darstellung der Varianten (`getrennt` oder `zusammen`).
+- `sg`: Ausgewählte Studiengänge als Kennung (`cid_1029`) oder als CID allein (`1029`); mehrfach (`sg=cid_1029&sg=cid_1031`) oder durch Kommas getrennt (`sg=1029,1031`); dazu `alle` und `keine`. Unbekannte Werte werden übergangen.
+- `zaehlung`: Zählweise bei mehreren Studiengängen (`modul` oder `verwendung`); steht nur in der Adresse, wenn `verwendung` gewählt ist.
+- `varianten`: Darstellung der Varianten (`getrennt` oder `zusammen`); steht nur in der Adresse, wenn vom Startzustand abweichend.
+
+Sprungmarken wie der Link zur Lesehilfe ändern die Adresse nicht; die Ansicht bleibt beim Neuladen und Weitergeben erhalten.
 
 Die Einstellung der Achsen im Graph und Filter nach einzelnen Modulen wie `CE 3, SDG 2` sind derzeit noch nicht via URL möglich.
 
@@ -393,6 +396,11 @@ Parameter:
 # Changelog
 
 ###########
+
+[11.12.26] Dashboard, Adresse: Sprungmarken („Lesehilfe zu Stufen und Kennzahlen“, „Zum Inhalt springen“)
+überschreiben den Anker nicht mehr. Bisher gingen dabei Studiengangswahl, Zählweise, Varianten, Zellauswahl und
+Modulblatt verloren, nach dem Neuladen auch die gewählten Studiengänge. `sg` nimmt auch die CID allein (`sg=1029`) und durch
+Kommas getrennte Listen; bisher wurden solche Werte stillschweigend übergangen. Nur Vorlage.
 
 [25.11.26] Dashboard: Zwei Module nebeneinander vergleichen (Knopf „Anheften“ bzw. Umschalt+Klick, zweites
 Modulblatt links daneben oder am linken Rand, gemeinsames Auf- und Zuklappen der Abschnitte; ab 1.200 px).
