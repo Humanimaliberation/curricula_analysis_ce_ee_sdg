@@ -10,6 +10,7 @@ Bewertet wird mithilfe zweier Prompts (optional erweiterbar):
 Für jeden der drei Bereiche werden Ist-Zustände der Module erfasst und bewertet.
 Für CE und SDG werden zudem Anknüpfungspunkte zu den jeweiligen Themenbereichen erfasst.
 
+**Interaktives Demo Dashboard:** https://humanimaliberation.github.io/curricula_analysis_ce_ee_sdg
 
 # Workflow
 
