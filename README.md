@@ -694,3 +694,11 @@ v0.1: einzelne Module
   + erste Version, die die JSON-Dateien einzelner Module einliest und via API an LLM sendet.
   + Neu: Speicherung der LLM-Ausgabe als rohe Textdatei für Debugging bei inkorrektem JSON-Output.
   + Note: Testlauf ca. 0,40 $ pro Modul mit systemprompt v9.1 und gpt-5.5
+
+# Projekt und Förderung
+
+<img src="./images/Kreisel_Logo_color_RGB.svg" alt="Projektlogo KreisEL" width="120"/>
+
+Dieses Repository wurde im Rahmen des Projektes [KreisEL](https://kreisel-nrw.de) entwickelt, welches durch die Europäische Union und das Land Nordrhein-Westfalen im Rahmen des EFRE/JTF-Programms NRW 2021-2027 ([Regio.NRW Transformation](https://www.efre.nrw/einfach-machen/foerderung-finden/regionrw-transformation)) gefördert wird.
+
+<img src="./images/EFRE_JTF_Logokombination_Umwelt_Naturschutz_Verkehr_CMYK_100.png" alt="Förderlogos der Europäischen Union und der Landesregierung Nordrhein-Westfalen" width="600"/>
